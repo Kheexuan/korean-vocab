@@ -1,6 +1,6 @@
 import './style.css';
 import { pickWord } from '../../core/pick';
-import { buildQuestion, glossText, type Direction, type Question } from '../../core/quiz';
+import { buildQuestion, buildSentenceQuestion, glossText, unitTopics, type Direction, type Question, type Topics } from '../../core/quiz';
 import { isChecked, isMastered, isMature, knownWordIds, planSession, Rating, review, setLearned, streak, type Progress } from '../../core/srs';
 import { allCards, dialogueExample, type CardRef, type Dialogue, type Entry, type Example, type Levels, type Vocab } from '../../core/types';
 import { icon } from './icons';
@@ -12,6 +12,7 @@ const app = document.getElementById('app')!;
 let vocab: Vocab;
 let levels: Levels;
 let cards: CardRef[];
+let topics: Topics;
 let progress: Progress;
 let persisted: boolean | undefined;
 
@@ -296,6 +297,17 @@ function wordRow(e: Entry): string {
   </li>`;
 }
 
+/** Counter text that follows the filter: "To learn" counts what's left, the others count what's learned. */
+function countText(done: number, total: number, long = false): string {
+  if (wordsView.filter === 'todo') return long ? `${total - done} of ${total} left to learn` : `${total - done} to learn`;
+  return long ? `${done} of ${total} learned` : `${done} / ${total} learned`;
+}
+
+function wordsSubText(): string {
+  const learned = vocab.entries.filter((e) => isChecked(e, progress)).length;
+  return `${countText(learned, vocab.entries.length, true)} · tap the circle to mark one`;
+}
+
 function matchesWord(e: Entry): boolean {
   const on = isChecked(e, progress);
   if (wordsView.filter === 'todo' && on) return false;
@@ -334,7 +346,7 @@ function wordsBodyHtml(): string {
           <span class="unit-num ${complete ? 'done' : ''}">${complete ? icon.check() : u.id}</span>
           <span class="unit-info">
             <span class="unit-title">${esc(u.title)}</span>
-            <span class="unit-meta">${done} / ${all.length} learned</span>
+            <span class="unit-meta">${countText(done, all.length)}</span>
             ${bar(done, all.length, u.title)}
           </span>
           ${icon.chevron()}
@@ -357,7 +369,7 @@ function wordsBodyHtml(): string {
       if (!units.length) return '';
       const words = vocab.entries.filter((e) => e.tier === t.id);
       const done = words.filter((e) => isChecked(e, progress)).length;
-      return `<h2 class="tier-head">${esc(t.name)} <span>${esc(t.topik)} · ${done}/${words.length}</span></h2>${units.map(unitHtml).join('')}`;
+      return `<h2 class="tier-head">${esc(t.name)} <span>${esc(t.topik)} · ${countText(done, words.length)}</span></h2>${units.map(unitHtml).join('')}`;
     })
     .join('');
 }
@@ -374,12 +386,11 @@ function renderWords(unitId?: number) {
     const first = levels.units.find((u) => vocab.entries.some((e) => e.unit === u.id && !isChecked(e, progress)));
     if (first) wordsView.open.add(first.id);
   }
-  const learned = vocab.entries.filter((e) => isChecked(e, progress)).length;
   app.innerHTML = `
     <header class="page-head">
       <div>
         <h1>Words</h1>
-        <p class="sub">${learned} of ${vocab.entries.length} learned · tap the circle to mark one</p>
+        <p class="sub" id="words-sub">${esc(wordsSubText())}</p>
       </div>
     </header>
     <div class="words-tools">
@@ -393,7 +404,11 @@ function renderWords(unitId?: number) {
     <div id="words-body">${wordsBodyHtml()}</div>`;
 
   const body = app.querySelector<HTMLElement>('#words-body')!;
-  const refresh = () => { body.innerHTML = wordsBodyHtml(); };
+  const sub = app.querySelector<HTMLElement>('#words-sub')!;
+  const refresh = () => {
+    body.innerHTML = wordsBodyHtml();
+    sub.textContent = wordsSubText();
+  };
   app.querySelector<HTMLInputElement>('#word-search')!.addEventListener('input', (ev) => {
     wordsView.query = (ev.target as HTMLInputElement).value;
     refresh();
@@ -590,12 +605,19 @@ function nextQuestion() {
     return renderQuiz();
   }
   quiz.current = item;
-  const direction: Direction = item.isNew || Math.random() < 0.5 ? 'ko-en' : 'en-ko';
-  quiz.question = buildQuestion(item.card, cards, direction);
+  // Korean → English questions ask for the meaning of the whole sentence; English → Korean asks for the word.
+  const direction: Direction = item.isNew || Math.random() < 0.5 ? 'sentence' : 'en-ko';
   // Words you already know well are asked inside a real conversation line instead of a basic sentence.
   const dialogues = item.card.sense.dialogues ?? [];
   quiz.dialogue = isMature(item.card.key, progress) && dialogues.length ? dialogues[Math.floor(Math.random() * dialogues.length)] : undefined;
-  if (quiz.dialogue) quiz.question.context = dialogueExample(quiz.dialogue);
+  if (direction === 'sentence') {
+    const examples = item.card.sense.examples;
+    const context = quiz.dialogue ? dialogueExample(quiz.dialogue) : examples[Math.floor(Math.random() * examples.length)];
+    quiz.question = buildSentenceQuestion(item.card, cards, context, Math.random, 4, topics, !!quiz.dialogue);
+  } else {
+    quiz.question = buildQuestion(item.card, cards, direction, Math.random, 4, topics);
+    if (quiz.dialogue) quiz.question.context = dialogueExample(quiz.dialogue);
+  }
   quiz.chosen = undefined;
   quiz.stage = 'ask';
   renderQuiz();
@@ -640,8 +662,12 @@ function renderQuiz() {
 
   const q = quiz.question!;
   const { entry, sense } = q.card;
-  const koPrompt = q.direction === 'ko-en';
-  const prompt = koPrompt
+  const koPrompt = q.direction !== 'en-ko';
+  const prompt =
+    q.direction === 'sentence'
+      ? `<p class="eyebrow">${quiz.dialogue ? 'In conversation · what does this line mean?' : 'What does this sentence mean?'}</p>
+       <h2 class="prompt-sentence" lang="ko">${highlight(q.context)}</h2>`
+      : koPrompt
     ? `<p class="eyebrow">${quiz.dialogue ? 'In conversation · what does it mean here?' : 'What does it mean here?'}</p>
        <h2 class="lemma" lang="ko">${esc(entry.lemma)}</h2>
        <p class="context ko" lang="ko">${highlight(q.context)}</p>`
@@ -734,6 +760,7 @@ async function boot() {
       s.dialogues?.forEach((d, di) => d.lines.forEach((l, li) => exampleKeys.set(l, `${e.id}:${s.id}:d${di}:${li}`)));
     }
   cards = allCards(vocab.entries);
+  topics = unitTopics(levels.units);
   // Tab bar icons.
   const tabIcons: Record<string, () => string> = { home: icon.home, words: icon.book, settings: icon.gear };
   document.querySelectorAll<HTMLAnchorElement>('#tabs a').forEach((a) => a.insertAdjacentHTML('afterbegin', tabIcons[a.dataset.tab!]?.() ?? ''));

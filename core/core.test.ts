@@ -1,12 +1,14 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { hashString, pickWord, slotKey } from './pick';
-import { buildQuestion, conflicts } from './quiz';
+import { buildQuestion, buildSentenceQuestion, conflicts, unitTopics } from './quiz';
 import { emptyProgress, isChecked, isMastered, isMature, knownWordIds, planSession, Rating, review, setLearned, State } from './srs';
-import { allCards, type Vocab } from './types';
+import { allCards, dialogueExample, type Levels, type Vocab } from './types';
 
 const vocab: Vocab = JSON.parse(readFileSync(new URL('../data/vocab.json', import.meta.url), 'utf8'));
+const levels: Levels = JSON.parse(readFileSync(new URL('../data/levels.json', import.meta.url), 'utf8'));
 const cards = allCards(vocab.entries);
+const topics = unitTopics(levels.units);
 const byLemma = (lemma: string, hom?: number) => cards.find((c) => c.entry.lemma === lemma && (hom === undefined || c.entry.homograph === hom))!;
 
 // Deterministic random numbers for repeatable tests.
@@ -46,7 +48,7 @@ describe('quiz distractors never include another correct answer', () => {
     const rng = seeded(42);
     for (const card of cards) {
       for (const dir of ['ko-en', 'en-ko'] as const) {
-        const q = buildQuestion(card, cards, dir, rng);
+        const q = buildQuestion(card, cards, dir, rng, 4, topics);
         expect(q.options).toHaveLength(4);
         expect(new Set(q.options).size).toBe(4);
         expect(q.answerIndex).toBeGreaterThanOrEqual(0);
@@ -59,6 +61,75 @@ describe('quiz distractors never include another correct answer', () => {
       }
     }
   }, 60_000);
+});
+
+describe('quiz distractors are close in meaning', () => {
+  it('groups units by topic words in their titles', () => {
+    const body = (id: number) => [...topics.get(id)!];
+    expect(body(13)).toContain('body'); // Body & health
+    expect(body(87)).toContain('body'); // Body & wellbeing
+    expect(body(23)).not.toContain('thing'); // "things" is too generic to link topics
+  });
+
+  it('takes most wrong options from the same unit or topic, with the same part of speech', () => {
+    const rng = seeded(7);
+    let near = 0;
+    let total = 0;
+    for (const card of cards) {
+      const q = buildQuestion(card, cards, 'ko-en', rng, 4, topics);
+      const t = topics.get(card.entry.unit)!;
+      q.options.forEach((opt, i) => {
+        if (i === q.answerIndex) return;
+        const owner = cards.find((c) => c.sense.gloss.join(', ') === opt)!;
+        total++;
+        const sameTopic = owner.entry.unit === card.entry.unit || [...topics.get(owner.entry.unit)!].some((w) => t.has(w));
+        if (owner.entry.pos === card.entry.pos && sameTopic) near++;
+      });
+    }
+    // Small units can run out of same-type words, so a few fall back to nearby units.
+    expect(near / total).toBeGreaterThan(0.75);
+  }, 60_000);
+
+  it('a body word gets body-related wrong options (피부 skin)', () => {
+    const q = buildQuestion(byLemma('피부'), cards, 'ko-en', seeded(1), 4, topics);
+    const units = q.options.filter((_, i) => i !== q.answerIndex).map((o) => cards.find((c) => c.sense.gloss.join(', ') === o)!.entry.unit);
+    const bodyUnits = new Set([13, 45, 87]);
+    expect(units.every((u) => bodyUnits.has(u))).toBe(true);
+  });
+});
+
+describe('sentence questions', () => {
+  it('asks for the translation of the whole sentence, with 4 distinct options, for every card', () => {
+    const rng = seeded(11);
+    for (const card of cards) {
+      const contexts = [...card.sense.examples, ...(card.sense.dialogues ?? []).map(dialogueExample)];
+      for (const ctx of contexts) {
+        const fromDialogue = !card.sense.examples.includes(ctx);
+        const q = buildSentenceQuestion(card, cards, ctx, rng, 4, topics, fromDialogue);
+        expect(q.prompt).toBe(ctx.ko);
+        expect(q.options[q.answerIndex]).toBe(ctx.en);
+        expect(q.options).toHaveLength(4);
+        expect(new Set(q.options).size).toBe(4);
+        // Wrong options never come from a word that could also be right (homographs, synonyms).
+        q.options.forEach((opt, i) => {
+          if (i === q.answerIndex) return;
+          const owners = cards.filter((c) => [...c.sense.examples, ...(c.sense.dialogues ?? []).map(dialogueExample)].some((e) => e.en === opt));
+          expect(owners.some((o) => !conflicts(card, o)), `${card.key}: "${opt}"`).toBe(true);
+        });
+      }
+    }
+  }, 120_000);
+
+  it('uses sentences about the same topic (피부 skin → body words)', () => {
+    const card = byLemma('피부');
+    const q = buildSentenceQuestion(card, cards, card.sense.examples[0], seeded(3), 4, topics);
+    const bodyUnits = new Set([13, 45, 87]);
+    q.options.forEach((opt, i) => {
+      if (i === q.answerIndex) return;
+      const owner = cards.find((c) => c.sense.examples.some((e) => e.en === opt))!;
+      expect(bodyUnits.has(owner.entry.unit), opt).toBe(true);
+    });
+  });
 });
 
 describe('spaced repetition', () => {

@@ -1,13 +1,14 @@
 // Builds multiple-choice questions. Wrong options are chosen so they can never also be
 // a correct answer: other meanings of the same spelling, linked words and synonyms are excluded.
-import type { CardRef, Example } from './types';
+import { dialogueExample, type CardRef, type Example } from './types';
 
-export type Direction = 'ko-en' | 'en-ko';
+/** ko-en: pick the word's meaning; en-ko: pick the Korean word; sentence: pick the sentence's translation. */
+export type Direction = 'ko-en' | 'en-ko' | 'sentence';
 
 export interface Question {
   card: CardRef;
   direction: Direction;
-  /** Main prompt: the Korean word (ko-en) or the English meaning (en-ko). */
+  /** Main prompt: the Korean word (ko-en), the English meaning (en-ko) or the Korean sentence (sentence). */
   prompt: string;
   /** Example that shows which meaning is being asked. */
   context: Example;
@@ -58,7 +59,36 @@ function shuffle<T>(items: T[], rng: Rng): T[] {
   return a;
 }
 
-export function buildQuestion(card: CardRef, pool: CardRef[], direction: Direction, rng: Rng = Math.random, optionCount = 4): Question {
+/** Topic keywords per unit, from unit titles ("Body & health", "Body & wellbeing" share "body"). */
+export type Topics = Map<number, Set<string>>;
+
+const TITLE_STOP = new Set(['and', 'the', 'at', 'in', 'on', 'of', 'with', 'words', 'things', 'little', 'useful', 'everyday', 'key']);
+
+export function unitTopics(units: { id: number; title: string }[]): Topics {
+  const out: Topics = new Map();
+  for (const u of units) {
+    const words = u.title.toLowerCase().replace(/[^a-z ]/g, ' ').split(/\s+/);
+    out.set(u.id, new Set(words.filter((w) => w.length > 2 && !TITLE_STOP.has(w)).map((w) => w.replace(/s$/, ''))));
+  }
+  return out;
+}
+
+/**
+ * How far `other` is in meaning from `card` (lower = closer, so a better distractor):
+ * same part of speech first, then same unit, then a unit on the same topic, then nearby units.
+ */
+export function distance(card: CardRef, other: CardRef, topics?: Topics): number {
+  const posGap = other.entry.pos === card.entry.pos ? 0 : 1000;
+  const a = card.entry.unit;
+  const b = other.entry.unit;
+  if (a === b) return posGap;
+  const ta = topics?.get(a);
+  const tb = topics?.get(b);
+  const sameTopic = !!ta && !!tb && overlaps(ta, tb);
+  return posGap + (sameTopic ? 1 : 100) + Math.abs(a - b) / 100;
+}
+
+export function buildQuestion(card: CardRef, pool: CardRef[], direction: Direction, rng: Rng = Math.random, optionCount = 4, topics?: Topics): Question {
   const context = card.sense.examples[Math.floor(rng() * card.sense.examples.length)];
   const label = (c: CardRef) => (direction === 'ko-en' ? glossText(c.sense.gloss) : c.entry.lemma);
   const answer = label(card);
@@ -67,10 +97,12 @@ export function buildQuestion(card: CardRef, pool: CardRef[], direction: Directi
   // also be right: 일 'work' looks like 일 'one'; 오다 and 내리다 share "(rain, snow) to fall".
   const blocked = new Set(pool.filter((o) => conflicts(card, o)).map(label));
   const usable = pool.filter((o) => !blocked.has(label(o)));
-  // Prefer distractors with the same part of speech: they are harder and more useful.
-  const candidates = shuffle(usable, rng).sort(
-    (a, b) => Number(b.entry.pos === card.entry.pos) - Number(a.entry.pos === card.entry.pos),
-  );
+  // Prefer distractors close in meaning (same part of speech, same topic): they are harder and
+  // more useful. Shuffle first so equally close words come out in a random order.
+  const candidates = shuffle(usable, rng)
+    .map((c) => ({ c, d: distance(card, c, topics) }))
+    .sort((x, y) => x.d - y.d)
+    .map((x) => x.c);
   const distractors: string[] = [];
   for (const c of candidates) {
     const text = label(c);
@@ -87,4 +119,32 @@ export function buildQuestion(card: CardRef, pool: CardRef[], direction: Directi
     options,
     answerIndex: options.indexOf(answer),
   };
+}
+
+/**
+ * Sentence question: the learner sees a Korean sentence (`context`, an example or a conversation
+ * line) and picks its English translation. Wrong options are translations of sentences for words
+ * close in meaning, so the learner has to understand the asked word, not just spot its topic.
+ */
+export function buildSentenceQuestion(card: CardRef, pool: CardRef[], context: Example, rng: Rng = Math.random, optionCount = 4, topics?: Topics, fromDialogue = false): Question {
+  const answer = context.en;
+  // Sentences of words that could also be right (homographs, synonyms) would be confusing; skip them.
+  const candidates = shuffle(pool.filter((o) => !conflicts(card, o)), rng)
+    .map((c) => ({ c, d: distance(card, c, topics) }))
+    .sort((x, y) => x.d - y.d)
+    .map((x) => x.c);
+  const distractors: string[] = [];
+  const usedEntries = new Set<string>();
+  for (const c of candidates) {
+    if (usedEntries.has(c.entry.id)) continue;
+    // Match the kind of sentence: a conversation line gets conversation lines as wrong options.
+    const lines = fromDialogue && c.sense.dialogues?.length ? c.sense.dialogues.map((d) => dialogueExample(d)) : c.sense.examples;
+    const pick = lines[Math.floor(rng() * lines.length)];
+    if (!pick || pick.en === answer || distractors.includes(pick.en)) continue;
+    distractors.push(pick.en);
+    usedEntries.add(c.entry.id);
+    if (distractors.length === optionCount - 1) break;
+  }
+  const options = shuffle([answer, ...distractors], rng);
+  return { card, direction: 'sentence', prompt: context.ko, context, options, answerIndex: options.indexOf(answer) };
 }
