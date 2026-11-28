@@ -47,6 +47,32 @@ Read this first when starting new work on Korean Daily Words. The README has set
 4. **Small tidy-ups:** British and American spelling are mixed in units 1–45 (Mom/Mum, color/colour, movie/film).
 5. **Later:** a native App Store app (Expo) that reuses `data/` and `core/`, once paying for the Apple developer account is worth it.
 
+## Lessons from the first session (what went wrong — don't repeat)
+
+**Process**
+- **Pushed with failing tests.** A command chain like `vitest | grep … && git commit` doesn't stop when tests fail, because `grep` succeeds. Run the tests as their own step and read the result before committing.
+- **Tests broke as the data grew.** One test hit its time limit and another searched too narrowly for a 4-meaning word. When the data grows, expect tests that loop over it to need larger limits.
+- **A duplicate word slipped in** (느끼다 was already there). Before drafting, check the planned lemmas against `data/vocab.json`.
+- **Scratch code got into the data.** A messy inline expression produced a wrong romanization (웹툰 → "woptun"; correct is "weptun"). Type values plainly, then grep to confirm them.
+- **Shell quoting broke JavaScript.** Backticks and `${}` inside `node -e "…"` were mangled by bash. Write JS that has template strings into files, not inline commands.
+- **Windows CRLF line endings** broke exact string matching in edit scripts. Normalise `\r\n` first.
+
+**Content**
+- **Editing a conversation line can break its highlight.** Changing 깨끗해요 → 깨끗했어요 left the dialogue `form` pointing at text that no longer existed. After any text fix, run `validate`.
+- **Duplicate sentences across words:** short, generic examples ("미리 예약하세요.") get reused by accident. Prefer specific sentences.
+- **Speech-level labels:** check that casual (반말) conversations aren't labelled polite (해요), and the reverse. `lint-content.mjs` catches most of these.
+- **Written style in speech:** 그는 …했다 is written Korean. Use 그 사람은 …했어요 in examples.
+- **Gender assumptions:** names (민수, 민준), 조카 and job titles don't say whether someone is male or female. Use the name or "they" in the English.
+- **Facts that go out of date:** subway fares (1,400 → 1,550 won), Cheong Wa Dae's use, the drinking-age rule. Avoid facts that change over time, or check them.
+- **Pronunciation and romanization:** pronunciation guides follow 표준발음 (e.g. 우연히 is not [우연이]). Romanization follows the official system, which doesn't mark tensed consonants (첫째 → cheotjae, 실제로 → siljero).
+- **Spacing:** 점심시간, 건강검진, 저분 and 이분 are single words; 이 층 is two.
+- **Analyser mis-splits:** Kiwi gets some words wrong, e.g. 주무세요, 왜 차요, 여권이나, 미는, 노세요, 올리브영. Spot-check the breakdown for new words and add `words`/`context` overrides.
+
+**Earlier fixes (already solved, for context)**
+- The service worker cache broke offline mode because of a `Vary` header mismatch. Fixed with `ignoreVary` and a new cache name.
+- Quiz wrong-answer options could be another correct answer (homographs, synonyms). They're now blocked by the displayed text.
+- Re-running `add-batch` changed entry ids. Ids are now keyed by unit, lemma and first meaning.
+
 ## Things to know
 
 - Kiwi (kiwipiepy 0.25.1, Python 3.14 via `py`) is used for the morphology check and the breakdown. When it mis-splits a sentence, add an override in `data/lexicon.json`: `words` for a single word or `context` for one sentence.
