@@ -14,6 +14,7 @@ export const icon = {
   close: () => svg('<path d="M6 6l12 12M18 6 6 18"/>'),
   flame: () => svg('<path d="M12 22c4 0 7-2.7 7-6.8 0-3.6-2.4-6-4-8.2-.6 2.3-1.9 3.4-3 3.9.2-2.8-.8-5.9-3.5-8.4C8.8 6.7 5 9.6 5 15.2 5 19.3 8 22 12 22z"/>'),
   lock: () => svg('<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>'),
+  reader: () => svg('<path d="M2 5.5C4.5 4 7.5 4 12 6c4.5-2 7.5-2 10-.5V19c-2.5-1.5-5.5-1.5-10 .5C7.5 17.5 4.5 17.5 2 19z"/><path d="M12 6v13.5"/>'),
   search: () => svg('<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>'),
   copy: () => svg('<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/>'),
   download: () => svg('<path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/>'),

@@ -103,4 +103,4 @@ Words are added a unit at a time from a draft file. The format is described at t
 ## Later
 
 - **Real App Store app:** when you're ready to pay Apple's $99 a year, build an Expo app that reuses `data/` and `core/`, with a native widget.
-- **Reader** (like Kimchi Reader): every entry stores its dictionary form and conjugated `forms`, and the progress export includes a `known` list of word ids, so a reader can highlight known and unknown words.
+- **Reader improvements:** the Read tab is built (`core/reader.ts`). Next could be saved texts and a stronger analyser for rare verb endings.

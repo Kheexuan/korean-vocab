@@ -17,6 +17,8 @@ Read this first when starting new work on Korean Daily Words. The README has set
 - Words with the same spelling but different meanings are kept apart (numbered and linked), and quiz distractors never include another correct answer.
 - Pronunciation uses the Web Speech API. Voice and speed are set in Settings; iPhone Enhanced/Premium voices are recommended.
 - Scriptable widget: home screen sizes and the Lock Screen. It picks a new word every 3 minutes; tapping it opens the word in the app.
+- Reader tab (`core/reader.ts`): paste Korean text and each word is coloured learned / to learn / not in the app, with a tap-to-see sheet and a "words to learn" list. Matching uses exact word shapes from the examples and breakdown first, then particle stripping, then ending rules (marked as guesses, dotted underline).
+- Quiz: Korean → English questions ask for the whole sentence's meaning; wrong options come from words on the same topic.
 
 ## How to add or change words
 
@@ -43,7 +45,7 @@ Read this first when starting new work on Korean Daily Words. The README has set
 
 1. **Native-speaker review:** have a Korean speaker check the sentences, then set `"review": "approved"`. The app shows the approved count in Settings.
 2. **Intermediate tier:** the target is 5,690 words (TOPIK 3–4), with milestones already in `data/levels.json`. Same batch pipeline, starting at unit 93.
-3. **Reader feature (Kimchi Reader–style):** entries already store dictionary forms and conjugated `forms`, and the progress export includes `known` word ids, so pasted text can be highlighted as known or unknown.
+3. **Reader improvements:** the Reader is built. Ideas: saved texts, a stronger analyser (a Kiwi WASM build) for rare endings, choosing the right meaning for homographs from context.
 4. **Small tidy-ups:** British and American spelling are mixed in units 1–45 (Mom/Mum, color/colour, movie/film).
 5. **Later:** a native App Store app (Expo) that reuses `data/` and `core/`, once paying for the Apple developer account is worth it.
 

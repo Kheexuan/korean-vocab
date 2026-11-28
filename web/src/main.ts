@@ -2,6 +2,7 @@ import './style.css';
 import { pickWord } from '../../core/pick';
 import { buildQuestion, buildSentenceQuestion, glossText, unitTopics, type Direction, type Question, type Topics } from '../../core/quiz';
 import { isChecked, isMastered, isMature, knownWordIds, planSession, Rating, review, setLearned, streak, type Progress } from '../../core/srs';
+import { analyse, buildIndex, type ReaderIndex, type Token } from '../../core/reader';
 import { allCards, dialogueExample, type CardRef, type Dialogue, type Entry, type Example, type Levels, type Vocab } from '../../core/types';
 import { icon } from './icons';
 import { koreanVoices, onVoicesChanged, quality, speakKorean, voicesSupported } from './voice';
@@ -560,6 +561,199 @@ function renderSettings() {
   });
 }
 
+// ---------- Reader: paste Korean text, see which words you know ----------
+
+const SAMPLE_TEXT =
+  '안녕하세요! 저는 요즘 한국어를 공부하고 있어요. 어제는 친구랑 같이 시장에 가서 떡볶이를 먹었어요. 조금 매웠지만 정말 맛있었어요. 주말에는 집에서 영화를 보고 싶어요.';
+const READER_KEY = 'reader-text';
+
+const readerView: { text: string; sel?: number } = { text: '' };
+let readerIndex: ReaderIndex | undefined;
+let entryById: Map<string, Entry> | undefined;
+
+try {
+  readerView.text = localStorage.getItem(READER_KEY) ?? '';
+} catch {
+  /* storage blocked: start empty */
+}
+
+function saveReaderText() {
+  try {
+    localStorage.setItem(READER_KEY, readerView.text);
+  } catch {
+    /* storage blocked: the text just isn't remembered */
+  }
+}
+
+type WordStatus = 'known' | 'todo' | 'unknown';
+
+function tokenStatus(t: Token): WordStatus {
+  if (!t.ids.length) return 'unknown';
+  return t.ids.some((id) => { const e = entryById!.get(id); return e && isChecked(e, progress); }) ? 'known' : 'todo';
+}
+
+function readerSheet(t: Token): string {
+  const status = tokenStatus(t);
+  const label = { known: 'Learned', todo: 'In the app · not learned yet', unknown: 'Not in the app yet' }[status];
+  const entries = t.ids.map((id) => entryById!.get(id)).filter(Boolean) as Entry[];
+  const parts = t.parts && t.parts.length > 1
+    ? `<p class="rs-parts"><span lang="ko">${esc(t.text)}</span> = ${t.parts
+        .map((p) => `<span class="rs-part"><b lang="ko">${esc(p.f)}</b>${p.g ? ` <small>${esc(p.g)}</small>` : ''}</span>`)
+        .join(' + ')}</p>`
+    : '';
+  return `
+    <div class="reader-sheet" role="dialog" aria-label="${esc(t.text)}">
+      <div class="rs-head">
+        <div><h2 lang="ko">${esc(t.text)}</h2><span class="rs-status s-${status}">${label}</span></div>
+        <button class="icon-btn" id="rs-close" aria-label="Close">${icon.close()}</button>
+      </div>
+      ${parts}
+      ${!t.sure && entries.length ? '<p class="rs-note">Best guess from the word ending, so it may be a different word.</p>' : ''}
+      ${entries.length > 1 ? '<p class="rs-note">This spelling has more than one meaning. Pick the one that fits.</p>' : ''}
+      ${entries
+        .map(
+          (e) => `
+        <div class="rs-entry">
+          <div class="rs-entry-top">
+            <a href="#word=${e.id}" class="rs-lemma" lang="ko">${esc(e.lemma)}${homographTag(e)}</a>
+            <span class="chip pos">${esc(POS_LABEL[e.pos] ?? e.pos)}</span>
+            ${speakButton(e.lemma)}
+          </div>
+          <p class="rs-gloss">${esc(e.senses.map((s) => glossText(s.gloss)).join(' · '))}</p>
+          <div class="rs-actions">${checkButton(e)}<a class="btn small" href="#word=${e.id}">Open word</a></div>
+        </div>`,
+        )
+        .join('')}
+      ${!entries.length ? `<p class="rs-note">This word isn't in the app's list yet. It may be a name, a harder word, or a form the Reader can't take apart.</p>${speakButton(t.text, true)}` : ''}
+    </div>`;
+}
+
+function renderReader() {
+  readerIndex ??= buildIndex(vocab.entries, breakdown);
+  entryById ??= new Map(vocab.entries.map((e) => [e.id, e]));
+  const tokens = readerView.text.trim() ? analyse(readerView.text, readerIndex) : [];
+  const wordTokens = tokens.filter((t) => t.kind === 'word');
+  const count = { known: 0, todo: 0, unknown: 0 };
+  for (const t of wordTokens) count[tokenStatus(t)]++;
+  const pct = wordTokens.length ? Math.round((count.known / wordTokens.length) * 100) : 0;
+  // Words to learn: each entry once, in the order they first appear.
+  const toLearn: Entry[] = [];
+  for (const t of wordTokens) {
+    if (tokenStatus(t) !== 'todo') continue;
+    const e = entryById.get(t.ids[0]);
+    if (e && !toLearn.includes(e)) toLearn.push(e);
+  }
+  const sel = readerView.sel !== undefined ? tokens[readerView.sel] : undefined;
+
+  const textHtml = tokens
+    .map((t, i) =>
+      t.kind === 'word'
+        ? `<button class="rw s-${tokenStatus(t)} ${t.sure ? '' : 'guess'} ${i === readerView.sel ? 'sel' : ''}" data-ti="${i}">${esc(t.text)}</button>`
+        : esc(t.text).replace(/\n/g, '<br>'),
+    )
+    .join('');
+
+  app.innerHTML = `
+    <header class="page-head">
+      <div>
+        <h1>Read</h1>
+        <p class="sub">Paste Korean text to see which words you know.</p>
+      </div>
+    </header>
+    <section class="card reader-input">
+      <textarea id="reader-text" lang="ko" rows="4" placeholder="여기에 붙여 넣으세요 · Paste Korean text here" aria-label="Korean text">${esc(readerView.text)}</textarea>
+      <div class="reader-actions">
+        ${'clipboard' in navigator && typeof navigator.clipboard?.readText === 'function' ? `<button class="btn small" id="reader-paste">${icon.copy()} Paste</button>` : ''}
+        <button class="btn small" id="reader-sample">Try an example</button>
+        ${readerView.text ? `<button class="btn small" id="reader-clear">${icon.trash()} Clear</button>` : ''}
+      </div>
+    </section>
+    ${
+      wordTokens.length
+        ? `<section class="card reader-stats">
+            <div class="rs-score"><b>${pct}%</b><span>You know ${count.known} of ${wordTokens.length} word${wordTokens.length === 1 ? '' : 's'}</span></div>
+            ${bar(count.known, wordTokens.length, 'Words you know in this text')}
+            <div class="reader-legend">
+              <span><i class="dot s-known"></i>Learned ${count.known}</span>
+              <span><i class="dot s-todo"></i>To learn ${count.todo}</span>
+              <span><i class="dot s-unknown"></i>Not in app ${count.unknown}</span>
+            </div>
+          </section>
+          <section class="card reader-out" lang="ko">${textHtml}</section>
+          <p class="muted reader-hint">Tap a word to see its meaning. A dotted line means the match is a guess.</p>
+          ${
+            toLearn.length
+              ? `<p class="section-label">Words to learn in this text · ${toLearn.length}</p>
+                 <section class="card reader-list">
+                   <ul class="word-list">${toLearn.map(wordRow).join('')}</ul>
+                   <button class="btn small block" id="reader-markall">Mark all ${toLearn.length} as learned</button>
+                 </section>`
+              : ''
+          }`
+        : readerView.text.trim()
+          ? '<p class="empty">No Korean words found in this text.</p>'
+          : ''
+    }
+    ${sel?.kind === 'word' ? `<div class="reader-scrim" id="rs-scrim"></div>${readerSheet(sel)}` : ''}`;
+
+  const area = app.querySelector<HTMLTextAreaElement>('#reader-text')!;
+  let timer: number | undefined;
+  area.addEventListener('input', () => {
+    readerView.text = area.value;
+    readerView.sel = undefined;
+    saveReaderText();
+    // Re-read the text shortly after typing stops, keeping the cursor in the box.
+    clearTimeout(timer);
+    timer = window.setTimeout(() => {
+      const { selectionStart, selectionEnd } = area;
+      renderReader();
+      const next = app.querySelector<HTMLTextAreaElement>('#reader-text')!;
+      next.focus();
+      next.setSelectionRange(selectionStart, selectionEnd);
+    }, 500);
+  });
+  const setText = (text: string) => {
+    readerView.text = text;
+    readerView.sel = undefined;
+    saveReaderText();
+    renderReader();
+  };
+  app.querySelector('#reader-sample')?.addEventListener('click', () => setText(SAMPLE_TEXT));
+  app.querySelector('#reader-clear')?.addEventListener('click', () => setText(''));
+  app.querySelector('#reader-paste')?.addEventListener('click', async () => {
+    try {
+      setText(await navigator.clipboard.readText());
+    } catch {
+      area.focus(); // clipboard blocked: let the user paste into the box
+    }
+  });
+  app.querySelectorAll<HTMLButtonElement>('.rw').forEach((b) =>
+    b.addEventListener('click', () => {
+      const i = Number(b.dataset.ti);
+      readerView.sel = readerView.sel === i ? undefined : i;
+      const y = window.scrollY;
+      renderReader();
+      window.scrollTo(0, y);
+    }),
+  );
+  const closeSheet = () => {
+    readerView.sel = undefined;
+    const y = window.scrollY;
+    renderReader();
+    window.scrollTo(0, y);
+  };
+  app.querySelector('#rs-close')?.addEventListener('click', closeSheet);
+  app.querySelector('#rs-scrim')?.addEventListener('click', closeSheet);
+  app.querySelector('#reader-markall')?.addEventListener('click', async () => {
+    let next = progress;
+    for (const e of toLearn) next = setLearned(next, e.id, true, new Date());
+    await commit(next);
+    const y = window.scrollY;
+    renderReader();
+    window.scrollTo(0, y);
+  });
+}
+
 function renderNotFound() {
   app.innerHTML = `<section class="card done"><p>Page not found.</p><a class="btn primary" href="#home">Home</a></section>`;
 }
@@ -718,6 +912,7 @@ function route(resetScroll = true) {
     case 'home': return renderHome();
     case 'word': return renderWord(arg);
     case 'words': return renderWords(arg ? Number(arg) : undefined);
+    case 'read': return renderReader();
     case 'settings': return renderSettings();
     case 'quiz': return startQuiz(arg === 'extra');
     default: return renderNotFound();
@@ -762,7 +957,7 @@ async function boot() {
   cards = allCards(vocab.entries);
   topics = unitTopics(levels.units);
   // Tab bar icons.
-  const tabIcons: Record<string, () => string> = { home: icon.home, words: icon.book, settings: icon.gear };
+  const tabIcons: Record<string, () => string> = { home: icon.home, words: icon.book, read: icon.reader, settings: icon.gear };
   document.querySelectorAll<HTMLAnchorElement>('#tabs a').forEach((a) => a.insertAdjacentHTML('afterbegin', tabIcons[a.dataset.tab!]?.() ?? ''));
   onVoicesChanged(() => {
     if (location.hash === '#settings') route(false);
