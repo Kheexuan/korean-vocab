@@ -284,8 +284,41 @@ function renderWord(id: string) {
     </section>`;
 }
 
-// Words tab: search + filter on top, then one fold-out section per unit.
-const wordsView = { query: '', filter: 'all' as 'all' | 'todo' | 'learned', open: new Set<number>() };
+// Words tab: search + filter on top, then level tabs (Beginner, Intermediate …). Inside a level,
+// units are grouped into stages of 10 that fold open; inside a stage, one fold-out section per unit.
+const STAGE_SIZE = 10;
+const wordsView = {
+  query: '',
+  filter: 'all' as 'all' | 'todo' | 'learned',
+  open: new Set<number>(),
+  tier: undefined as string | undefined,
+  stages: new Set<string>(),
+};
+
+type Unit = Levels['units'][number];
+
+/** Units of a level that have words, in order, cut into stages of 10. */
+function stagesOf(tierId: string): Unit[][] {
+  const units = levels.units.filter((u) => u.tier === tierId && vocab.entries.some((e) => e.unit === u.id));
+  const out: Unit[][] = [];
+  for (let i = 0; i < units.length; i += STAGE_SIZE) out.push(units.slice(i, i + STAGE_SIZE));
+  return out;
+}
+
+const unitDone = (u: Unit) => vocab.entries.every((e) => e.unit !== u.id || isChecked(e, progress));
+
+/** Opens the level, stage and unit that hold `unitId`, or by default the first unit not finished yet. */
+function openWordsAt(unitId?: number) {
+  const target =
+    (unitId !== undefined ? levels.units.find((u) => u.id === unitId) : undefined) ??
+    levels.units.find((u) => (!wordsView.tier || u.tier === wordsView.tier) && vocab.entries.some((e) => e.unit === u.id) && !unitDone(u)) ??
+    levels.units.find((u) => (!wordsView.tier || u.tier === wordsView.tier) && vocab.entries.some((e) => e.unit === u.id));
+  if (!target) return;
+  wordsView.tier = target.tier;
+  const si = stagesOf(target.tier).findIndex((st) => st.includes(target));
+  if (si >= 0) wordsView.stages.add(`${target.tier}:${si}`);
+  wordsView.open.add(target.id);
+}
 
 function wordRow(e: Entry): string {
   const on = isChecked(e, progress);
@@ -363,16 +396,45 @@ function wordsBodyHtml(): string {
         }
       </section>`;
   };
-  // Group units under their level (Beginner, Intermediate, Expert).
-  return levels.tiers
-    .map((t) => {
-      const units = levels.units.filter((u) => u.tier === t.id && vocab.entries.some((e) => e.unit === u.id));
-      if (!units.length) return '';
-      const words = vocab.entries.filter((e) => e.tier === t.id);
-      const done = words.filter((e) => isChecked(e, progress)).length;
-      return `<h2 class="tier-head">${esc(t.name)} <span>${esc(t.topik)} · ${countText(done, words.length)}</span></h2>${units.map(unitHtml).join('')}`;
-    })
-    .join('');
+  const tiers = levels.tiers.filter((t) => stagesOf(t.id).length);
+  const tier = tiers.find((t) => t.id === wordsView.tier) ?? tiers[0];
+  if (!tier) return '';
+  const tabs =
+    tiers.length > 1
+      ? `<div class="segmented level-tabs" role="tablist" aria-label="Level">${tiers
+          .map((t) => `<button role="tab" aria-selected="${t === tier}" data-tier="${t.id}">${esc(t.name)}</button>`)
+          .join('')}</div>`
+      : '';
+  const words = vocab.entries.filter((e) => e.tier === tier.id);
+  const done = words.filter((e) => isChecked(e, progress)).length;
+
+  const stageHtml = (units: Unit[], i: number) => {
+    const key = `${tier.id}:${i}`;
+    const open = wordsView.stages.has(key);
+    const all = vocab.entries.filter((e) => units.some((u) => u.id === e.unit));
+    const sDone = all.filter((e) => isChecked(e, progress)).length;
+    const complete = sDone === all.length;
+    const range = units.length > 1 ? `Units ${units[0].id}–${units[units.length - 1].id}` : `Unit ${units[0].id}`;
+    const topics = units.map((u) => u.title).join(' · ');
+    return `
+      <section class="stage ${open ? 'open' : ''}">
+        <button class="stage-head" data-stage="${key}" aria-expanded="${open}">
+          <span class="stage-num ${complete ? 'done' : ''}">${complete ? icon.check() : i + 1}</span>
+          <span class="stage-info">
+            <span class="stage-title">Stage ${i + 1} <small>${range}</small></span>
+            <span class="stage-topics">${esc(topics)}</span>
+            <span class="stage-meta">${countText(sDone, all.length)}</span>
+            ${bar(sDone, all.length, `Stage ${i + 1}`)}
+          </span>
+          ${icon.chevron()}
+        </button>
+        ${open ? `<div class="stage-body">${units.map(unitHtml).join('')}</div>` : ''}
+      </section>`;
+  };
+
+  return `${tabs}
+    <p class="tier-sub">${esc(tier.topik)} · ${countText(done, words.length)}</p>
+    ${stagesOf(tier.id).map(stageHtml).join('')}`;
 }
 
 let lastWordsUnit: number | undefined;
@@ -381,12 +443,8 @@ function renderWords(unitId?: number) {
   // Only act on a unit link when it is newly followed, not on every re-render.
   const followUnit = unitId !== undefined && unitId !== lastWordsUnit;
   lastWordsUnit = unitId;
-  if (followUnit) wordsView.open.add(unitId!);
-  if (!wordsView.open.size) {
-    // Open the first unit that isn't finished yet.
-    const first = levels.units.find((u) => vocab.entries.some((e) => e.unit === u.id && !isChecked(e, progress)));
-    if (first) wordsView.open.add(first.id);
-  }
+  if (followUnit) openWordsAt(unitId);
+  else if (!wordsView.tier) openWordsAt();
   app.innerHTML = `
     <header class="page-head">
       <div>
@@ -422,6 +480,22 @@ function renderWords(unitId?: number) {
     }),
   );
   body.addEventListener('click', async (ev) => {
+    const tab = (ev.target as HTMLElement).closest<HTMLElement>('[data-tier]');
+    if (tab) {
+      wordsView.tier = tab.dataset.tier;
+      // First visit to a level: open where the learner is up to in it.
+      if (![...wordsView.stages].some((k) => k.startsWith(`${wordsView.tier}:`))) openWordsAt();
+      refresh();
+      return;
+    }
+    const stage = (ev.target as HTMLElement).closest<HTMLElement>('[data-stage]');
+    if (stage) {
+      const key = stage.dataset.stage!;
+      if (wordsView.stages.has(key)) wordsView.stages.delete(key);
+      else wordsView.stages.add(key);
+      refresh();
+      return;
+    }
     const head = (ev.target as HTMLElement).closest<HTMLElement>('[data-unit]');
     if (head) {
       const id = Number(head.dataset.unit);

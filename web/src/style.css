@@ -341,3 +341,24 @@ button.row-item, label.row-item { cursor: pointer; }
   :root:not([data-theme='light']) .rs-status.s-todo { background: #3a2810; }
   :root:not([data-theme='light']) .rs-status.s-todo { color: #f0a54a; }
 }
+
+/* ───────────── Words: level tabs and stages ───────────── */
+.level-tabs { margin: 4px 0 6px; }
+.tier-sub { color: var(--muted); font-size: 0.84rem; font-weight: 600; margin: 0 4px 10px; }
+.stage { background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); margin-bottom: 10px; box-shadow: var(--shadow); overflow: hidden; }
+.stage-head { display: flex; align-items: center; gap: 12px; width: 100%; padding: 14px 14px; border: 0; background: transparent; text-align: left; cursor: pointer; }
+.stage-head .chev { transition: transform 0.15s; color: var(--muted); }
+.stage.open > .stage-head .chev { transform: rotate(90deg); }
+.stage-num { display: grid; place-items: center; width: 38px; height: 38px; flex: none; border-radius: 12px; background: var(--accent-soft); color: var(--accent); font-weight: 800; }
+.stage-num.done { background: var(--ok-soft); color: var(--ok); }
+.stage-info { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.stage-title { font-weight: 800; font-size: 1.02rem; }
+.stage-title small { color: var(--muted); font-weight: 600; font-size: 0.8rem; margin-left: 4px; }
+.stage-topics { color: var(--ink-2); font-size: 0.8rem; line-height: 1.35; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.stage-meta { color: var(--muted); font-size: 0.78rem; font-weight: 600; }
+.stage-body { padding: 0 10px 6px; border-top: 1px solid var(--line); background: var(--raise); }
+.stage-body .unit-sec { margin: 10px 0; }
+.level-tabs { background: transparent; border: 0; padding: 0; gap: 6px; }
+.level-tabs button { border: 1.5px solid var(--line); border-radius: 99px; background: var(--card); color: var(--ink-2); padding: 7px 10px; }
+.level-tabs button[aria-selected='true'] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); box-shadow: none; }
+.unit-sec { scroll-margin-top: 140px; }
