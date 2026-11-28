@@ -83,7 +83,7 @@ for (const group of Object.values(byLemma)) {
 
 levels.units = [...levels.units.filter((u) => !unitIds.has(u.id)), ...draft.units.map(({ id, title, goal, tier }) => ({ id, tier: tier ?? 'beginner', title, goal }))].sort((a, b) => a.id - b.id);
 const total = vocab.entries.length;
-vocab.meta.title = `Korean core vocabulary — Beginner, first ${total}`;
+vocab.meta.title = `Korean core vocabulary — ${total} words`;
 fs.writeFileSync(vPath, JSON.stringify(vocab, null, 2) + '\n');
 fs.writeFileSync(lPath, JSON.stringify(levels, null, 2) + '\n');
 console.log(`Added ${added.length} words in ${draft.units.length} units → ${total} words, ${vocab.entries.reduce((n, e) => n + e.senses.length, 0)} meanings`);

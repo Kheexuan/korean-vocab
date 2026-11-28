@@ -9,12 +9,12 @@ Everything is free: no Apple Developer account, no App Store, no Mac.
 
 ## What's in it now
 
-- **The full Beginner list: 1,835 words** in 92 units: 1,927 meanings, 3,854 example sentences and 1,927 short conversations (2–4 lines between two people), all with English translations. They are ordered for conversation: polite phrases first, then the words you hear most in everyday speech, then themes such as food, transport, work, health, feelings and set phrases.
+- **The full Beginner list: 1,835 words** in 92 units, plus the start of the **Intermediate** list (100 words in units 93–97 so far). Beginner has 1,927 meanings, 3,854 example sentences and 1,927 short conversations (2–4 lines between two people), all with English translations. They are ordered for conversation: polite phrases first, then the words you hear most in everyday speech, then themes such as food, transport, work, health, feelings and set phrases.
 - **Pronunciation:** tap the speaker to hear any word or sentence. Under Settings → Pronunciation you can pick the voice and speed; downloading an Enhanced or Premium Korean voice on the iPhone makes it sound much more natural.
 - **Word by word:** every sentence can be opened to show what each word and ending means (친구를 = 친구 "friend" + 를 "object marker").
 - **Mark as learned:** the quiz only asks about words you've marked. Marking a word also unlocks its conversation examples, and once you answer a meaning right a few times the quiz switches to asking it inside a conversation line.
 - Words spelled the same are kept apart. 배 is three separate words (belly, pear, boat), and 눈 is two (eye, snow). The quiz never counts a different meaning as wrong.
-- Three levels with goals: **Beginner** (1,835 words, TOPIK 2), **Intermediate** (5,690, TOPIK 3–4) and **Expert** (10,635, TOPIK 5–6). Beginner is complete; each of its 92 units has a goal.
+- Three levels with goals: **Beginner** (1,835 words, TOPIK 2), **Intermediate** (5,690, TOPIK 3–4) and **Expert** (10,635, TOPIK 5–6). Beginner is complete and Intermediate has started; every unit has a goal.
 - **All entries are drafts.** They need a native Korean speaker's approval before you can rely on them (see [Checking the words](#checking-the-words)).
 
 ## Put it on your iPhone (about 15 minutes, one time)

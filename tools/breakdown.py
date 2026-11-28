@@ -108,7 +108,14 @@ def main():
                 words = []
                 for text, morphs in parts_of(x["ko"]):
                     if text in word_fix:
-                        words.append({"w": text, "p": word_fix[text]})
+                        fixed = [dict(p) for p in word_fix[text]]
+                        # Link the word's main part (the first) when exactly one entry has that spelling.
+                        first = fixed[0] if fixed else None
+                        if first and "id" not in first and not first["f"].startswith("-"):
+                            fits = by_lemma.get(first["f"], [])
+                            if len(fits) == 1:
+                                first["id"] = fits[0]["id"]
+                        words.append({"w": text, "p": fixed})
                         continue
                     parts = []
                     for m in morphs:
