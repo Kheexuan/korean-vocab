@@ -1,0 +1,1597 @@
+{
+  "meta": {
+    "version": "0.1.0",
+    "language": "ko",
+    "title": "Korean core vocabulary — Beginner, first 100",
+    "description": "Ordered for conversation: survival phrases first, then the most frequent spoken words. Each entry is one word; words spelled the same but with different meanings are separate entries linked by 'related'.",
+    "license": "Original glosses and example sentences written for this project. To be verified against NIKL's Basic Korean Dictionary (한국어기초사전, krdict.korean.go.kr) — used for checking only, no dictionary text copied — and approved by a native speaker.",
+    "reviewStatus": "All entries are 'draft' until a native Korean speaker approves them.",
+    "speechLevels": {
+      "haeyo": "polite (해요체) — the default for talking to people you don't know well",
+      "hapsyo": "formal (합니다체) — announcements, work, set phrases",
+      "banmal": "casual (반말) — close friends and younger people only"
+    }
+  },
+  "entries": [
+    {
+      "id": "w001", "order": 1, "unit": 1, "tier": "beginner",
+      "lemma": "안녕하세요", "pos": "expression", "rom": "annyeonghaseyo",
+      "senses": [
+        { "id": "s1", "gloss": ["hello", "hi"], "note": "Polite greeting for any time of day.",
+          "examples": [
+            { "ko": "안녕하세요, 저는 민수예요.", "en": "Hello, I'm Minsu.", "form": "안녕하세요", "level": "haeyo" },
+            { "ko": "선생님, 안녕하세요!", "en": "Hello, teacher!", "form": "안녕하세요", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w002", "order": 2, "unit": 1, "tier": "beginner",
+      "lemma": "안녕히 가세요", "pos": "expression", "rom": "annyeonghi gaseyo",
+      "senses": [
+        { "id": "s1", "gloss": ["goodbye (to someone who is leaving)"], "note": "Say this when the other person leaves. If you are the one leaving, say 안녕히 계세요.",
+          "examples": [
+            { "ko": "안녕히 가세요, 내일 봐요.", "en": "Goodbye, see you tomorrow.", "form": "안녕히 가세요", "level": "haeyo" },
+            { "ko": "손님, 안녕히 가세요.", "en": "Goodbye! (shop staff to a customer)", "form": "안녕히 가세요", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w003"],
+      "review": "draft"
+    },
+    {
+      "id": "w003", "order": 3, "unit": 1, "tier": "beginner",
+      "lemma": "안녕히 계세요", "pos": "expression", "rom": "annyeonghi gyeseyo",
+      "senses": [
+        { "id": "s1", "gloss": ["goodbye (to someone who is staying)"], "note": "Say this when you leave and the other person stays.",
+          "examples": [
+            { "ko": "사장님, 안녕히 계세요.", "en": "Goodbye! (to the owner, as you leave the shop)", "form": "안녕히 계세요", "level": "haeyo" },
+            { "ko": "잘 먹었습니다. 안녕히 계세요.", "en": "Thank you for the meal. Goodbye!", "form": "안녕히 계세요", "level": "hapsyo" }
+          ] }
+      ],
+      "related": ["w002"],
+      "review": "draft"
+    },
+    {
+      "id": "w004", "order": 4, "unit": 1, "tier": "beginner",
+      "lemma": "감사합니다", "pos": "expression", "rom": "gamsahamnida", "pron": "감사함니다", "hanja": "感謝",
+      "senses": [
+        { "id": "s1", "gloss": ["thank you"], "note": "Formal and polite. Safe with anyone.",
+          "examples": [
+            { "ko": "도와주셔서 감사합니다.", "en": "Thank you for helping me.", "form": "감사합니다", "level": "hapsyo" },
+            { "ko": "선물 정말 감사합니다.", "en": "Thank you so much for the gift.", "form": "감사합니다", "level": "hapsyo" }
+          ] }
+      ],
+      "related": ["w005"],
+      "review": "draft"
+    },
+    {
+      "id": "w005", "order": 5, "unit": 1, "tier": "beginner",
+      "lemma": "고맙다", "pos": "adjective", "rom": "gomapda", "pron": "고맙따",
+      "forms": ["고마워요", "고마워", "고맙습니다"],
+      "senses": [
+        { "id": "s1", "gloss": ["to be thankful", "thanks"], "note": "고마워요 (polite) and 고마워 (casual) are the everyday ways to say thanks.",
+          "examples": [
+            { "ko": "와 줘서 고마워요.", "en": "Thanks for coming.", "form": "고마워요", "level": "haeyo" },
+            { "ko": "정말 고마워!", "en": "Thanks a lot!", "form": "고마워", "level": "banmal" }
+          ] }
+      ],
+      "related": ["w004"],
+      "review": "draft"
+    },
+    {
+      "id": "w006", "order": 6, "unit": 1, "tier": "beginner",
+      "lemma": "죄송합니다", "pos": "expression", "rom": "joesonghamnida", "pron": "죄송함니다", "hanja": "罪悚",
+      "senses": [
+        { "id": "s1", "gloss": ["I'm sorry", "I apologise", "excuse me"], "note": "Formal apology. Also used before asking someone to repeat or to make way.",
+          "examples": [
+            { "ko": "늦어서 죄송합니다.", "en": "I'm sorry I'm late.", "form": "죄송합니다", "level": "hapsyo" },
+            { "ko": "죄송합니다, 다시 한 번 말씀해 주세요.", "en": "I'm sorry, could you say that again?", "form": "죄송합니다", "level": "hapsyo" }
+          ] }
+      ],
+      "related": ["w007"],
+      "review": "draft"
+    },
+    {
+      "id": "w007", "order": 7, "unit": 1, "tier": "beginner",
+      "lemma": "미안하다", "pos": "adjective", "rom": "mianhada", "hanja": "未安",
+      "forms": ["미안해요", "미안해", "미안합니다"],
+      "senses": [
+        { "id": "s1", "gloss": ["to be sorry", "sorry"], "note": "Less formal than 죄송합니다. 미안해 is for friends.",
+          "examples": [
+            { "ko": "미안해요, 제가 잊어버렸어요.", "en": "Sorry, I forgot.", "form": "미안해요", "level": "haeyo" },
+            { "ko": "늦어서 미안해.", "en": "Sorry I'm late.", "form": "미안해", "level": "banmal" }
+          ] }
+      ],
+      "related": ["w006"],
+      "review": "draft"
+    },
+    {
+      "id": "w008", "order": 8, "unit": 1, "tier": "beginner",
+      "lemma": "네", "pos": "interjection", "rom": "ne",
+      "note": "Not the same as 네 meaning 'your' (short for 너의), which is a different word.",
+      "senses": [
+        { "id": "s1", "gloss": ["yes", "okay"],
+          "examples": [
+            { "ko": "네, 맞아요.", "en": "Yes, that's right.", "form": "네", "level": "haeyo" },
+            { "ko": "네, 알겠어요.", "en": "Okay, I understand.", "form": "네", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["pardon?", "sorry?"], "note": "With a rising tone, when you didn't hear or understand.",
+          "examples": [
+            { "ko": "네? 다시 말해 주세요.", "en": "Pardon? Please say that again.", "form": "네", "level": "haeyo" },
+            { "ko": "네? 뭐라고요?", "en": "Sorry? What did you say?", "form": "네", "level": "haeyo" }
+          ] },
+        { "id": "s3", "gloss": ["uh-huh", "I see"], "note": "Said while listening, to show you are following.",
+          "examples": [
+            { "ko": "네, 네, 그래서요?", "en": "Uh-huh, yeah, and then?", "form": "네", "level": "haeyo" },
+            { "ko": "아, 네. 그렇군요.", "en": "Ah, I see.", "form": "네", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w009"],
+      "review": "draft"
+    },
+    {
+      "id": "w009", "order": 9, "unit": 1, "tier": "beginner",
+      "lemma": "아니요", "pos": "interjection", "rom": "aniyo",
+      "note": "Casual form: 아니.",
+      "senses": [
+        { "id": "s1", "gloss": ["no"],
+          "examples": [
+            { "ko": "아니요, 괜찮아요.", "en": "No, it's okay. / No, thank you.", "form": "아니요", "level": "haeyo" },
+            { "ko": "아니요, 저는 학생이 아니에요.", "en": "No, I'm not a student.", "form": "아니요", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w008", "w046"],
+      "review": "draft"
+    },
+    {
+      "id": "w010", "order": 10, "unit": 1, "tier": "beginner",
+      "lemma": "괜찮다", "pos": "adjective", "rom": "gwaenchanta", "pron": "괜찬타",
+      "forms": ["괜찮아요", "괜찮아", "괜찮았어요"],
+      "senses": [
+        { "id": "s1", "gloss": ["to be okay", "to be fine", "to be all right"],
+          "examples": [
+            { "ko": "괜찮아요? 다쳤어요?", "en": "Are you okay? Did you get hurt?", "form": "괜찮아요", "level": "haeyo" },
+            { "ko": "저는 괜찮아요.", "en": "I'm fine.", "form": "괜찮아요", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["no, thank you"], "note": "A polite way to decline an offer.",
+          "examples": [
+            { "ko": "아니요, 괜찮아요. 배불러요.", "en": "No, thanks. I'm full.", "form": "괜찮아요", "level": "haeyo" },
+            { "ko": "봉투는 괜찮아요.", "en": "I don't need a bag, thanks.", "form": "괜찮아요", "level": "haeyo" }
+          ] },
+        { "id": "s3", "gloss": ["to be pretty good", "to be decent"],
+          "examples": [
+            { "ko": "이 식당 꽤 괜찮아요.", "en": "This restaurant is pretty good.", "form": "괜찮아요", "level": "haeyo" },
+            { "ko": "그 영화 괜찮았어요.", "en": "That movie was pretty good.", "form": "괜찮았어요", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w011", "order": 11, "unit": 1, "tier": "beginner",
+      "lemma": "저기요", "pos": "interjection", "rom": "jeogiyo",
+      "senses": [
+        { "id": "s1", "gloss": ["excuse me (to get attention)"], "note": "Used to call a server or speak to a stranger.",
+          "examples": [
+            { "ko": "저기요, 여기 물 좀 주세요.", "en": "Excuse me, could we get some water here?", "form": "저기요", "level": "haeyo" },
+            { "ko": "저기요, 화장실이 어디예요?", "en": "Excuse me, where's the bathroom?", "form": "저기요", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w028"],
+      "review": "draft"
+    },
+    {
+      "id": "w012", "order": 12, "unit": 1, "tier": "beginner",
+      "lemma": "처음 뵙겠습니다", "pos": "expression", "rom": "cheoeum boepgetseumnida", "pron": "처음 뵙겓씀니다",
+      "senses": [
+        { "id": "s1", "gloss": ["nice to meet you (formal)"], "note": "Literally 'I am seeing you for the first time'. Used at a first meeting.",
+          "examples": [
+            { "ko": "처음 뵙겠습니다. 김지수입니다.", "en": "Nice to meet you. I'm Kim Jisu.", "form": "처음 뵙겠습니다", "level": "hapsyo" },
+            { "ko": "안녕하세요, 처음 뵙겠습니다.", "en": "Hello, nice to meet you.", "form": "처음 뵙겠습니다", "level": "hapsyo" }
+          ] }
+      ],
+      "related": ["w013"],
+      "review": "draft"
+    },
+    {
+      "id": "w013", "order": 13, "unit": 1, "tier": "beginner",
+      "lemma": "반갑다", "pos": "adjective", "rom": "bangapda", "pron": "반갑따",
+      "forms": ["반가워요", "반갑습니다", "반가워"],
+      "senses": [
+        { "id": "s1", "gloss": ["to be glad (to see someone)", "nice to meet you"],
+          "examples": [
+            { "ko": "만나서 반가워요.", "en": "Nice to meet you.", "form": "반가워요", "level": "haeyo" },
+            { "ko": "오랜만이에요! 정말 반가워요.", "en": "Long time no see! I'm so glad to see you.", "form": "반가워요", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w012", "w054"],
+      "review": "draft"
+    },
+    {
+      "id": "w014", "order": 14, "unit": 1, "tier": "beginner",
+      "lemma": "이름", "pos": "noun", "rom": "ireum",
+      "senses": [
+        { "id": "s1", "gloss": ["name"],
+          "examples": [
+            { "ko": "이름이 뭐예요?", "en": "What's your name?", "form": "이름", "level": "haeyo" },
+            { "ko": "제 이름은 사라예요.", "en": "My name is Sarah.", "form": "이름", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w015", "order": 15, "unit": 1, "tier": "beginner",
+      "lemma": "주다", "pos": "verb", "rom": "juda",
+      "forms": ["줘요", "줬어요", "주세요", "줘"],
+      "senses": [
+        { "id": "s1", "gloss": ["to give"],
+          "examples": [
+            { "ko": "친구에게 선물을 줬어요.", "en": "I gave my friend a present.", "form": "줬어요", "level": "haeyo" },
+            { "ko": "엄마가 용돈을 줬어요.", "en": "Mom gave me pocket money.", "form": "줬어요", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["please give me", "I'll have …"], "note": "주세요 is how you order or ask for things.",
+          "examples": [
+            { "ko": "커피 한 잔 주세요.", "en": "One coffee, please.", "form": "주세요", "level": "haeyo" },
+            { "ko": "이거 주세요.", "en": "I'll take this one, please.", "form": "주세요", "level": "haeyo" }
+          ] },
+        { "id": "s3", "gloss": ["to do something for someone"], "note": "After another verb: verb + 아/어 주다.",
+          "examples": [
+            { "ko": "사진 좀 찍어 주세요.", "en": "Could you take a picture for me?", "form": "주세요", "level": "haeyo" },
+            { "ko": "문 좀 열어 주세요.", "en": "Please open the door for me.", "form": "주세요", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+
+    {
+      "id": "w016", "order": 16, "unit": 2, "tier": "beginner",
+      "lemma": "저", "homograph": 1, "pos": "pronoun", "rom": "jeo",
+      "forms": ["저는", "저도", "제가", "제"],
+      "note": "Becomes 제가 before the subject marker 가, and 제 means 'my'. Different word from 저 'that (over there)'.",
+      "senses": [
+        { "id": "s1", "gloss": ["I", "me"], "note": "Humble and polite. Use it with people you don't know well.",
+          "examples": [
+            { "ko": "저는 미국 사람이에요.", "en": "I'm American.", "form": "저는", "level": "haeyo" },
+            { "ko": "저도 커피 좋아해요.", "en": "I like coffee too.", "form": "저도", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w017", "w024"],
+      "review": "draft"
+    },
+    {
+      "id": "w017", "order": 17, "unit": 2, "tier": "beginner",
+      "lemma": "나", "pos": "pronoun", "rom": "na",
+      "forms": ["나는", "나도", "내가", "내"],
+      "note": "Becomes 내가 before 가, and 내 means 'my'.",
+      "senses": [
+        { "id": "s1", "gloss": ["I", "me"], "note": "Casual. Use with friends and younger people.",
+          "examples": [
+            { "ko": "나는 학생이야.", "en": "I'm a student.", "form": "나는", "level": "banmal" },
+            { "ko": "나도 갈래.", "en": "I want to go too.", "form": "나도", "level": "banmal" }
+          ] }
+      ],
+      "related": ["w016"],
+      "review": "draft"
+    },
+    {
+      "id": "w018", "order": 18, "unit": 2, "tier": "beginner",
+      "lemma": "너", "pos": "pronoun", "rom": "neo",
+      "forms": ["너는", "너도", "네가", "니가"],
+      "senses": [
+        { "id": "s1", "gloss": ["you"], "note": "Casual only — never to older people. Koreans usually say the person's name or title instead of 'you'.",
+          "examples": [
+            { "ko": "너 어디야?", "en": "Where are you?", "form": "너", "level": "banmal" },
+            { "ko": "너도 같이 가자.", "en": "You come with us too.", "form": "너도", "level": "banmal" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w019", "order": 19, "unit": 2, "tier": "beginner",
+      "lemma": "우리", "pos": "pronoun", "rom": "uri",
+      "senses": [
+        { "id": "s1", "gloss": ["we", "us"],
+          "examples": [
+            { "ko": "우리 같이 밥 먹을래요?", "en": "Shall we eat together?", "form": "우리", "level": "haeyo" },
+            { "ko": "우리는 친구예요.", "en": "We're friends.", "form": "우리", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["our", "my (family, home, country)"], "note": "Koreans say 'our mom', 'our house' where English says 'my'.",
+          "examples": [
+            { "ko": "우리 엄마는 요리를 잘해요.", "en": "My mom is a good cook.", "form": "우리", "level": "haeyo" },
+            { "ko": "우리 집에 놀러 오세요.", "en": "Come over to my place.", "form": "우리", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w020", "order": 20, "unit": 2, "tier": "beginner",
+      "lemma": "사람", "pos": "noun", "rom": "saram",
+      "senses": [
+        { "id": "s1", "gloss": ["person", "people"],
+          "examples": [
+            { "ko": "그 사람 누구예요?", "en": "Who is that person?", "form": "사람", "level": "haeyo" },
+            { "ko": "사람이 너무 많아요.", "en": "There are too many people.", "form": "사람", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["(after a country) a person from …"], "note": "Country + 사람 = nationality.",
+          "examples": [
+            { "ko": "한국 사람이에요?", "en": "Are you Korean?", "form": "사람", "level": "haeyo" },
+            { "ko": "저는 캐나다 사람이에요.", "en": "I'm Canadian.", "form": "사람", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w021", "order": 21, "unit": 2, "tier": "beginner",
+      "lemma": "친구", "pos": "noun", "rom": "chingu", "hanja": "親舊",
+      "senses": [
+        { "id": "s1", "gloss": ["friend"], "note": "Strictly, someone the same age as you.",
+          "examples": [
+            { "ko": "제 친구를 소개할게요.", "en": "Let me introduce my friend.", "form": "친구", "level": "haeyo" },
+            { "ko": "주말에 친구를 만났어요.", "en": "I met a friend on the weekend.", "form": "친구", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w022", "order": 22, "unit": 2, "tier": "beginner",
+      "lemma": "이", "pos": "determiner", "rom": "i",
+      "note": "이거 = this thing. Not to be confused with 이 'tooth', 이 'two', or the subject marker 이/가.",
+      "senses": [
+        { "id": "s1", "gloss": ["this"], "note": "Something near the speaker.",
+          "examples": [
+            { "ko": "이 사람은 제 동생이에요.", "en": "This is my younger sibling.", "form": "이", "level": "haeyo" },
+            { "ko": "이 가방 얼마예요?", "en": "How much is this bag?", "form": "이", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w023", "w024"],
+      "review": "draft"
+    },
+    {
+      "id": "w023", "order": 23, "unit": 2, "tier": "beginner",
+      "lemma": "그", "pos": "determiner", "rom": "geu",
+      "note": "그거 = that thing.",
+      "senses": [
+        { "id": "s1", "gloss": ["that", "the"], "note": "Something near the listener, or something already mentioned.",
+          "examples": [
+            { "ko": "그 영화 봤어요?", "en": "Did you see that movie?", "form": "그", "level": "haeyo" },
+            { "ko": "그 책 재미있어요?", "en": "Is that book good?", "form": "그", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w022", "w024"],
+      "review": "draft"
+    },
+    {
+      "id": "w024", "order": 24, "unit": 2, "tier": "beginner",
+      "lemma": "저", "homograph": 2, "pos": "determiner", "rom": "jeo",
+      "note": "저거 = that thing over there. Different word from 저 'I'.",
+      "senses": [
+        { "id": "s1", "gloss": ["that (over there)"], "note": "Something far from both speaker and listener.",
+          "examples": [
+            { "ko": "저 건물이 뭐예요?", "en": "What's that building over there?", "form": "저", "level": "haeyo" },
+            { "ko": "저 사람 알아요?", "en": "Do you know that person over there?", "form": "저", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w016", "w022", "w023"],
+      "review": "draft"
+    },
+    {
+      "id": "w025", "order": 25, "unit": 2, "tier": "beginner",
+      "lemma": "거", "pos": "noun", "rom": "geo",
+      "forms": ["이거", "그거", "저거", "거예요"],
+      "note": "Spoken form of 것. 이거 / 그거 / 저거 = this / that / that thing over there.",
+      "senses": [
+        { "id": "s1", "gloss": ["thing", "stuff", "something"],
+          "examples": [
+            { "ko": "이거 뭐예요?", "en": "What's this?", "form": "이거", "level": "haeyo" },
+            { "ko": "맛있는 거 먹고 싶어요.", "en": "I want to eat something tasty.", "form": "거", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["(someone's) one — mine, yours"], "note": "제 거 = mine, 누구 거 = whose.",
+          "examples": [
+            { "ko": "이거 제 거예요.", "en": "This is mine.", "form": "거예요", "level": "haeyo" },
+            { "ko": "이 우산 누구 거예요?", "en": "Whose umbrella is this?", "form": "거예요", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w026", "order": 26, "unit": 2, "tier": "beginner",
+      "lemma": "여기", "pos": "pronoun", "rom": "yeogi",
+      "senses": [
+        { "id": "s1", "gloss": ["here", "this place"],
+          "examples": [
+            { "ko": "여기 앉으세요.", "en": "Please sit here.", "form": "여기", "level": "haeyo" },
+            { "ko": "여기가 어디예요?", "en": "Where is this? / Where am I?", "form": "여기", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["here you are"], "note": "When handing something over: 여기 있어요.",
+          "examples": [
+            { "ko": "여기 있어요.", "en": "Here you go.", "form": "여기", "level": "haeyo" },
+            { "ko": "주문하신 커피 여기 있습니다.", "en": "Here's the coffee you ordered.", "form": "여기", "level": "hapsyo" }
+          ] }
+      ],
+      "related": ["w027", "w028"],
+      "review": "draft"
+    },
+    {
+      "id": "w027", "order": 27, "unit": 2, "tier": "beginner",
+      "lemma": "거기", "pos": "pronoun", "rom": "geogi",
+      "senses": [
+        { "id": "s1", "gloss": ["there", "that place"], "note": "A place near the listener, or one already mentioned.",
+          "examples": [
+            { "ko": "거기 어때요?", "en": "How is it there?", "form": "거기", "level": "haeyo" },
+            { "ko": "거기서 기다려요.", "en": "Wait there.", "form": "거기서", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w026", "w028"],
+      "review": "draft"
+    },
+    {
+      "id": "w028", "order": 28, "unit": 2, "tier": "beginner",
+      "lemma": "저기", "pos": "pronoun", "rom": "jeogi",
+      "senses": [
+        { "id": "s1", "gloss": ["over there"], "note": "A place far from both of you.",
+          "examples": [
+            { "ko": "저기 버스 정류장이 있어요.", "en": "There's a bus stop over there.", "form": "저기", "level": "haeyo" },
+            { "ko": "화장실은 저기예요.", "en": "The bathroom is over there.", "form": "저기", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["um", "well", "hey"], "note": "Hesitation before asking something.",
+          "examples": [
+            { "ko": "저기, 혹시 시간 있어요?", "en": "Um, do you have a minute by any chance?", "form": "저기", "level": "haeyo" },
+            { "ko": "저기… 부탁 하나만 해도 돼요?", "en": "Um… can I ask you a favour?", "form": "저기", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w011", "w026", "w027"],
+      "review": "draft"
+    },
+    {
+      "id": "w029", "order": 29, "unit": 2, "tier": "beginner",
+      "lemma": "뭐", "pos": "pronoun", "rom": "mwo",
+      "note": "Spoken form of 무엇.",
+      "senses": [
+        { "id": "s1", "gloss": ["what"],
+          "examples": [
+            { "ko": "뭐 먹을래요?", "en": "What do you want to eat?", "form": "뭐", "level": "haeyo" },
+            { "ko": "지금 뭐 해요?", "en": "What are you doing now?", "form": "뭐", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["something", "anything"],
+          "examples": [
+            { "ko": "뭐 좀 마실래요?", "en": "Do you want something to drink?", "form": "뭐", "level": "haeyo" },
+            { "ko": "뭐 필요한 거 있어요?", "en": "Do you need anything?", "form": "뭐", "level": "haeyo" }
+          ] },
+        { "id": "s3", "gloss": ["what?! (surprise)"],
+          "examples": [
+            { "ko": "뭐? 진짜?", "en": "What? Really?", "form": "뭐", "level": "banmal" },
+            { "ko": "뭐라고요? 다시 말해 주세요.", "en": "What did you say? Please say it again.", "form": "뭐", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w030", "order": 30, "unit": 2, "tier": "beginner",
+      "lemma": "누구", "pos": "pronoun", "rom": "nugu",
+      "note": "Becomes 누가 when it is the subject: 누가 왔어요? 'Who came?'",
+      "senses": [
+        { "id": "s1", "gloss": ["who", "whose (누구 거)"],
+          "examples": [
+            { "ko": "누구세요?", "en": "Who is it? / Who are you?", "form": "누구", "level": "haeyo" },
+            { "ko": "이 가방 누구 거예요?", "en": "Whose bag is this?", "form": "누구", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w031", "order": 31, "unit": 2, "tier": "beginner",
+      "lemma": "어디", "pos": "pronoun", "rom": "eodi",
+      "senses": [
+        { "id": "s1", "gloss": ["where"],
+          "examples": [
+            { "ko": "어디 가요?", "en": "Where are you going?", "form": "어디", "level": "haeyo" },
+            { "ko": "집이 어디예요?", "en": "Where do you live? (lit. Where is your home?)", "form": "어디", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["somewhere", "anywhere"],
+          "examples": [
+            { "ko": "어디 아파요?", "en": "Are you sick? (lit. Does it hurt somewhere?)", "form": "어디", "level": "haeyo" },
+            { "ko": "주말에 어디 갔다 왔어요?", "en": "Did you go anywhere on the weekend?", "form": "어디", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w032", "order": 32, "unit": 2, "tier": "beginner",
+      "lemma": "언제", "pos": "pronoun", "rom": "eonje",
+      "senses": [
+        { "id": "s1", "gloss": ["when"],
+          "examples": [
+            { "ko": "생일이 언제예요?", "en": "When is your birthday?", "form": "언제", "level": "haeyo" },
+            { "ko": "언제 한국에 왔어요?", "en": "When did you come to Korea?", "form": "언제", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["sometime"],
+          "examples": [
+            { "ko": "언제 밥 한번 먹어요.", "en": "Let's grab a meal sometime.", "form": "언제", "level": "haeyo" },
+            { "ko": "언제 한번 놀러 와요.", "en": "Come over sometime.", "form": "언제", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w033", "order": 33, "unit": 2, "tier": "beginner",
+      "lemma": "왜", "pos": "adverb", "rom": "wae",
+      "senses": [
+        { "id": "s1", "gloss": ["why"],
+          "examples": [
+            { "ko": "왜 안 왔어요?", "en": "Why didn't you come?", "form": "왜", "level": "haeyo" },
+            { "ko": "왜요? 무슨 일 있어요?", "en": "Why? Is something wrong?", "form": "왜", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w034", "order": 34, "unit": 2, "tier": "beginner",
+      "lemma": "어떻게", "pos": "adverb", "rom": "eotteoke", "pron": "어떠케",
+      "senses": [
+        { "id": "s1", "gloss": ["how"],
+          "examples": [
+            { "ko": "거기 어떻게 가요?", "en": "How do I get there?", "form": "어떻게", "level": "haeyo" },
+            { "ko": "이거 어떻게 먹어요?", "en": "How do you eat this?", "form": "어떻게", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w036"],
+      "review": "draft"
+    },
+    {
+      "id": "w035", "order": 35, "unit": 2, "tier": "beginner",
+      "lemma": "얼마", "pos": "noun", "rom": "eolma",
+      "senses": [
+        { "id": "s1", "gloss": ["how much (price)"],
+          "examples": [
+            { "ko": "이거 얼마예요?", "en": "How much is this?", "form": "얼마", "level": "haeyo" },
+            { "ko": "전부 얼마예요?", "en": "How much is it altogether?", "form": "얼마", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w036", "order": 36, "unit": 2, "tier": "beginner",
+      "lemma": "어떻다", "pos": "adjective", "rom": "eotteota", "pron": "어떠타",
+      "forms": ["어때요", "어때", "어땠어요"],
+      "senses": [
+        { "id": "s1", "gloss": ["to be how", "what is it like?", "how about …?"],
+          "examples": [
+            { "ko": "요즘 어때요?", "en": "How are things these days?", "form": "어때요", "level": "haeyo" },
+            { "ko": "이 옷 어때요?", "en": "How does this outfit look?", "form": "어때요", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w034"],
+      "review": "draft"
+    },
+
+    {
+      "id": "w037", "order": 37, "unit": 3, "tier": "beginner",
+      "lemma": "하다", "pos": "verb", "rom": "hada",
+      "forms": ["해요", "했어요", "해", "합니다"],
+      "note": "The most frequent word in spoken Korean. Many verbs are a noun + 하다: 공부하다 (study), 운동하다 (exercise), 일하다 (work).",
+      "senses": [
+        { "id": "s1", "gloss": ["to do"],
+          "examples": [
+            { "ko": "주말에 보통 뭐 해요?", "en": "What do you usually do on weekends?", "form": "해요", "level": "haeyo" },
+            { "ko": "숙제 했어요?", "en": "Did you do your homework?", "form": "했어요", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["(after a noun) to do that activity"],
+          "examples": [
+            { "ko": "매일 운동해요.", "en": "I work out every day.", "form": "운동해요", "level": "haeyo" },
+            { "ko": "주말에 청소했어요.", "en": "I cleaned on the weekend.", "form": "청소했어요", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w038", "order": 38, "unit": 3, "tier": "beginner",
+      "lemma": "있다", "pos": "adjective", "rom": "itda", "pron": "읻따",
+      "forms": ["있어요", "있었어요", "있어", "있을게요"],
+      "senses": [
+        { "id": "s1", "gloss": ["there is", "to exist"],
+          "examples": [
+            { "ko": "근처에 편의점 있어요?", "en": "Is there a convenience store nearby?", "form": "있어요", "level": "haeyo" },
+            { "ko": "문제가 있어요.", "en": "There's a problem.", "form": "있어요", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["to have"],
+          "examples": [
+            { "ko": "내일 시간 있어요?", "en": "Do you have time tomorrow?", "form": "있어요", "level": "haeyo" },
+            { "ko": "저는 동생이 있어요.", "en": "I have a younger sibling.", "form": "있어요", "level": "haeyo" }
+          ] },
+        { "id": "s3", "gloss": ["to be (somewhere)", "to stay"],
+          "examples": [
+            { "ko": "지금 집에 있어요.", "en": "I'm at home now.", "form": "있어요", "level": "haeyo" },
+            { "ko": "여기 있을게요.", "en": "I'll stay here.", "form": "있을게요", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w039"],
+      "review": "draft"
+    },
+    {
+      "id": "w039", "order": 39, "unit": 3, "tier": "beginner",
+      "lemma": "없다", "pos": "adjective", "rom": "eopda", "pron": "업따",
+      "forms": ["없어요", "없었어요", "없어"],
+      "senses": [
+        { "id": "s1", "gloss": ["there isn't", "to not exist"],
+          "examples": [
+            { "ko": "여기 와이파이 없어요?", "en": "Is there no Wi-Fi here?", "form": "없어요", "level": "haeyo" },
+            { "ko": "가게에 사람이 없어요.", "en": "There's nobody in the shop.", "form": "없어요", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["to not have"],
+          "examples": [
+            { "ko": "지금 현금이 없어요.", "en": "I don't have any cash right now.", "form": "없어요", "level": "haeyo" },
+            { "ko": "오늘은 시간이 없어요.", "en": "I don't have time today.", "form": "없어요", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w038"],
+      "review": "draft"
+    },
+    {
+      "id": "w040", "order": 40, "unit": 3, "tier": "beginner",
+      "lemma": "되다", "pos": "verb", "rom": "doeda",
+      "forms": ["돼요", "됐어요", "되고", "안 돼요", "돼"],
+      "senses": [
+        { "id": "s1", "gloss": ["to become"],
+          "examples": [
+            { "ko": "의사가 되고 싶어요.", "en": "I want to become a doctor.", "form": "되고", "level": "haeyo" },
+            { "ko": "벌써 겨울이 됐어요.", "en": "It's already winter.", "form": "됐어요", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["to be okay", "to be allowed"], "note": "돼요 = it's okay / allowed; 안 돼요 = not allowed / no way.",
+          "examples": [
+            { "ko": "여기 앉아도 돼요?", "en": "Is it okay if I sit here?", "form": "돼요", "level": "haeyo" },
+            { "ko": "여기서 사진 찍으면 안 돼요.", "en": "You can't take pictures here.", "form": "안 돼요", "level": "haeyo" }
+          ] },
+        { "id": "s3", "gloss": ["to be ready", "to be done", "to work (be possible)"],
+          "examples": [
+            { "ko": "밥 다 됐어요.", "en": "The food is ready.", "form": "됐어요", "level": "haeyo" },
+            { "ko": "카드 돼요?", "en": "Can I pay by card?", "form": "돼요", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w041", "order": 41, "unit": 3, "tier": "beginner",
+      "lemma": "보다", "pos": "verb", "rom": "boda",
+      "forms": ["봐요", "봤어요", "보세요", "봐"],
+      "senses": [
+        { "id": "s1", "gloss": ["to see", "to look at"],
+          "examples": [
+            { "ko": "저기 좀 보세요.", "en": "Look over there.", "form": "보세요", "level": "haeyo" },
+            { "ko": "창밖을 봤어요.", "en": "I looked out the window.", "form": "봤어요", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["to watch"],
+          "examples": [
+            { "ko": "어제 영화를 봤어요.", "en": "I watched a movie yesterday.", "form": "봤어요", "level": "haeyo" },
+            { "ko": "드라마 자주 봐요?", "en": "Do you watch dramas often?", "form": "봐요", "level": "haeyo" }
+          ] },
+        { "id": "s3", "gloss": ["to see (a person)", "to meet"],
+          "examples": [
+            { "ko": "내일 봐요!", "en": "See you tomorrow!", "form": "봐요", "level": "haeyo" },
+            { "ko": "오랜만에 친구를 봤어요.", "en": "I saw a friend for the first time in ages.", "form": "봤어요", "level": "haeyo" }
+          ] },
+        { "id": "s4", "gloss": ["to take (an exam)"], "note": "시험을 보다 = to take a test.",
+          "examples": [
+            { "ko": "다음 주에 시험을 봐요.", "en": "I'm taking an exam next week.", "form": "봐요", "level": "haeyo" },
+            { "ko": "토픽 시험 봤어요?", "en": "Did you take the TOPIK?", "form": "봤어요", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w042", "order": 42, "unit": 3, "tier": "beginner",
+      "lemma": "알다", "pos": "verb", "rom": "alda",
+      "forms": ["알아요", "알겠어요", "알았어요", "알아"],
+      "senses": [
+        { "id": "s1", "gloss": ["to know"],
+          "examples": [
+            { "ko": "그 사람 알아요?", "en": "Do you know that person?", "form": "알아요", "level": "haeyo" },
+            { "ko": "저도 그 노래 알아요.", "en": "I know that song too.", "form": "알아요", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["to understand", "got it"], "note": "알겠어요 / 알았어요 = 'Got it', 'Okay'.",
+          "examples": [
+            { "ko": "네, 알겠어요. 바로 할게요.", "en": "Okay, got it. I'll do it right away.", "form": "알겠어요", "level": "haeyo" },
+            { "ko": "무슨 말인지 알아요.", "en": "I know what you mean.", "form": "알아요", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w043"],
+      "review": "draft"
+    },
+    {
+      "id": "w043", "order": 43, "unit": 3, "tier": "beginner",
+      "lemma": "모르다", "pos": "verb", "rom": "moreuda",
+      "forms": ["몰라요", "모르겠어요", "몰랐어요", "몰라"],
+      "senses": [
+        { "id": "s1", "gloss": ["to not know"], "note": "Irregular: 모르다 → 몰라요.",
+          "examples": [
+            { "ko": "잘 모르겠어요.", "en": "I'm not sure. / I don't really know.", "form": "모르겠어요", "level": "haeyo" },
+            { "ko": "그 사람 이름을 몰라요.", "en": "I don't know that person's name.", "form": "몰라요", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w042"],
+      "review": "draft"
+    },
+    {
+      "id": "w044", "order": 44, "unit": 3, "tier": "beginner",
+      "lemma": "가다", "pos": "verb", "rom": "gada",
+      "forms": ["가요", "갔어요", "갈", "갈게요", "가"],
+      "senses": [
+        { "id": "s1", "gloss": ["to go"],
+          "examples": [
+            { "ko": "학교에 가요.", "en": "I'm going to school.", "form": "가요", "level": "haeyo" },
+            { "ko": "내일 부산에 갈 거예요.", "en": "I'm going to Busan tomorrow.", "form": "갈", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["to leave", "to head off"],
+          "examples": [
+            { "ko": "저 먼저 갈게요.", "en": "I'll head out first.", "form": "갈게요", "level": "haeyo" },
+            { "ko": "벌써 가요?", "en": "Are you leaving already?", "form": "가요", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w045"],
+      "review": "draft"
+    },
+    {
+      "id": "w045", "order": 45, "unit": 3, "tier": "beginner",
+      "lemma": "오다", "pos": "verb", "rom": "oda",
+      "forms": ["와요", "왔어요", "와", "올"],
+      "senses": [
+        { "id": "s1", "gloss": ["to come"],
+          "examples": [
+            { "ko": "친구가 집에 왔어요.", "en": "My friend came over.", "form": "왔어요", "level": "haeyo" },
+            { "ko": "빨리 와요!", "en": "Come quickly!", "form": "와요", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["(rain, snow) to fall"], "note": "비가 오다 = to rain, 눈이 오다 = to snow.",
+          "examples": [
+            { "ko": "지금 비가 와요.", "en": "It's raining now.", "form": "와요", "level": "haeyo" },
+            { "ko": "어제 눈이 많이 왔어요.", "en": "It snowed a lot yesterday.", "form": "왔어요", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w044"],
+      "review": "draft"
+    },
+    {
+      "id": "w046", "order": 46, "unit": 3, "tier": "beginner",
+      "lemma": "아니다", "pos": "adjective", "rom": "anida",
+      "forms": ["아니에요", "아니야", "아닙니다"],
+      "senses": [
+        { "id": "s1", "gloss": ["to not be", "it's not …"], "note": "Negative of 이다 'to be': N이/가 아니에요.",
+          "examples": [
+            { "ko": "저는 학생이 아니에요.", "en": "I'm not a student.", "form": "아니에요", "level": "haeyo" },
+            { "ko": "그게 아니에요.", "en": "That's not what I mean.", "form": "아니에요", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w009"],
+      "review": "draft"
+    },
+    {
+      "id": "w047", "order": 47, "unit": 3, "tier": "beginner",
+      "lemma": "그렇다", "pos": "adjective", "rom": "geureota", "pron": "그러타",
+      "forms": ["그래요", "그렇죠", "그래", "그렇게"],
+      "senses": [
+        { "id": "s1", "gloss": ["to be so", "to be like that"], "note": "그래요? = Really? / Is that so? · 그렇죠 = Right. · 그래 = Okay (casual).",
+          "examples": [
+            { "ko": "그래요? 몰랐어요.", "en": "Really? I didn't know.", "form": "그래요", "level": "haeyo" },
+            { "ko": "맞아요, 그렇죠.", "en": "Yes, that's right.", "form": "그렇죠", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w048", "order": 48, "unit": 3, "tier": "beginner",
+      "lemma": "같다", "pos": "adjective", "rom": "gatda", "pron": "갇따",
+      "forms": ["같아요", "같은", "같아"],
+      "senses": [
+        { "id": "s1", "gloss": ["to be the same"],
+          "examples": [
+            { "ko": "우리 나이가 같아요.", "en": "We're the same age.", "form": "같아요", "level": "haeyo" },
+            { "ko": "친구랑 같은 옷을 샀어요.", "en": "I bought the same clothes as my friend.", "form": "같은", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["to seem", "I think …"], "note": "Verb + ㄴ/ㄹ 것 같아요 = it seems / I think. Very common for softening.",
+          "examples": [
+            { "ko": "비가 올 것 같아요.", "en": "It looks like it's going to rain.", "form": "같아요", "level": "haeyo" },
+            { "ko": "이거 좀 비싼 것 같아요.", "en": "I think this is a bit expensive.", "form": "같아요", "level": "haeyo" }
+          ] },
+        { "id": "s3", "gloss": ["to be like (something)"],
+          "examples": [
+            { "ko": "꿈 같아요.", "en": "It's like a dream.", "form": "같아요", "level": "haeyo" },
+            { "ko": "날씨가 봄 같아요.", "en": "The weather feels like spring.", "form": "같아요", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w092"],
+      "review": "draft"
+    },
+    {
+      "id": "w049", "order": 49, "unit": 3, "tier": "beginner",
+      "lemma": "좋다", "pos": "adjective", "rom": "jota", "pron": "조타",
+      "forms": ["좋아요", "좋은", "좋아", "좋았어요"],
+      "senses": [
+        { "id": "s1", "gloss": ["to be good", "to be nice"],
+          "examples": [
+            { "ko": "오늘 날씨가 좋아요.", "en": "The weather is nice today.", "form": "좋아요", "level": "haeyo" },
+            { "ko": "좋은 생각이에요.", "en": "That's a good idea.", "form": "좋은", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["to like (something)"], "note": "N이/가 좋아요 = I like N.",
+          "examples": [
+            { "ko": "저는 여름이 좋아요.", "en": "I like summer.", "form": "좋아요", "level": "haeyo" },
+            { "ko": "네가 좋아.", "en": "I like you.", "form": "좋아", "level": "banmal" }
+          ] },
+        { "id": "s3", "gloss": ["okay!", "sounds good"], "note": "Agreeing to a suggestion.",
+          "examples": [
+            { "ko": "좋아요, 그렇게 해요.", "en": "Sounds good, let's do that.", "form": "좋아요", "level": "haeyo" },
+            { "ko": "좋아, 가자!", "en": "Okay, let's go!", "form": "좋아", "level": "banmal" }
+          ] }
+      ],
+      "related": ["w050"],
+      "review": "draft"
+    },
+    {
+      "id": "w050", "order": 50, "unit": 3, "tier": "beginner",
+      "lemma": "좋아하다", "pos": "verb", "rom": "joahada", "pron": "조아하다",
+      "forms": ["좋아해요", "좋아했어요", "좋아해"],
+      "senses": [
+        { "id": "s1", "gloss": ["to like", "to be fond of"], "note": "N을/를 좋아해요 = I like N.",
+          "examples": [
+            { "ko": "저는 한국 음식을 좋아해요.", "en": "I like Korean food.", "form": "좋아해요", "level": "haeyo" },
+            { "ko": "무슨 운동 좋아해요?", "en": "What sports do you like?", "form": "좋아해요", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w049"],
+      "review": "draft"
+    },
+    {
+      "id": "w051", "order": 51, "unit": 3, "tier": "beginner",
+      "lemma": "먹다", "pos": "verb", "rom": "meokda", "pron": "먹따",
+      "forms": ["먹어요", "먹었어요", "먹어", "먹을래요"],
+      "senses": [
+        { "id": "s1", "gloss": ["to eat"],
+          "examples": [
+            { "ko": "아침 먹었어요?", "en": "Did you have breakfast?", "form": "먹었어요", "level": "haeyo" },
+            { "ko": "같이 저녁 먹어요.", "en": "Let's have dinner together.", "form": "먹어요", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["to take (medicine)"], "note": "Koreans 'eat' medicine: 약을 먹다.",
+          "examples": [
+            { "ko": "약 먹었어요?", "en": "Did you take your medicine?", "form": "먹었어요", "level": "haeyo" },
+            { "ko": "이 약은 하루에 세 번 먹어요.", "en": "Take this medicine three times a day.", "form": "먹어요", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w052", "order": 52, "unit": 3, "tier": "beginner",
+      "lemma": "마시다", "pos": "verb", "rom": "masida",
+      "forms": ["마셔요", "마셨어요", "마실래요"],
+      "senses": [
+        { "id": "s1", "gloss": ["to drink"],
+          "examples": [
+            { "ko": "물 좀 마셔요.", "en": "Drink some water.", "form": "마셔요", "level": "haeyo" },
+            { "ko": "커피 마실래요?", "en": "Do you want to have some coffee?", "form": "마실래요", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w053", "order": 53, "unit": 3, "tier": "beginner",
+      "lemma": "말하다", "pos": "verb", "rom": "malhada",
+      "forms": ["말해요", "말했어요", "말해"],
+      "note": "Honorific form: 말씀하다.",
+      "senses": [
+        { "id": "s1", "gloss": ["to speak", "to say", "to tell"],
+          "examples": [
+            { "ko": "천천히 말해 주세요.", "en": "Please speak slowly.", "form": "말해", "level": "haeyo" },
+            { "ko": "누구한테 말했어요?", "en": "Who did you tell?", "form": "말했어요", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w055"],
+      "review": "draft"
+    },
+    {
+      "id": "w054", "order": 54, "unit": 3, "tier": "beginner",
+      "lemma": "만나다", "pos": "verb", "rom": "mannada",
+      "forms": ["만나요", "만났어요", "만나서", "만날까요"],
+      "senses": [
+        { "id": "s1", "gloss": ["to meet"],
+          "examples": [
+            { "ko": "어디서 만날까요?", "en": "Where should we meet?", "form": "만날까요", "level": "haeyo" },
+            { "ko": "내일 몇 시에 만나요?", "en": "What time are we meeting tomorrow?", "form": "만나요", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w013"],
+      "review": "draft"
+    },
+
+    {
+      "id": "w055", "order": 55, "unit": 4, "tier": "beginner",
+      "lemma": "말", "pos": "noun", "rom": "mal",
+      "note": "Different word from 말 'horse' and 말 'the end of (a month/year)'.",
+      "senses": [
+        { "id": "s1", "gloss": ["words", "what someone says", "talk"],
+          "examples": [
+            { "ko": "무슨 말이에요?", "en": "What do you mean?", "form": "말", "level": "haeyo" },
+            { "ko": "그 말 진짜예요?", "en": "Is that true? (lit. Is what you said real?)", "form": "말", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["language"], "note": "한국말 = the Korean language (spoken).",
+          "examples": [
+            { "ko": "한국말을 배우고 있어요.", "en": "I'm learning Korean.", "form": "한국말", "compound": true, "level": "haeyo" },
+            { "ko": "한국말 잘하시네요!", "en": "You speak Korean well!", "form": "한국말", "compound": true, "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w053"],
+      "review": "draft"
+    },
+    {
+      "id": "w056", "order": 56, "unit": 4, "tier": "beginner",
+      "lemma": "일", "homograph": 1, "pos": "noun", "rom": "il",
+      "note": "Different word from 일 'one' (Sino-Korean number).",
+      "senses": [
+        { "id": "s1", "gloss": ["work", "job"],
+          "examples": [
+            { "ko": "오늘 일이 많아요.", "en": "I have a lot of work today.", "form": "일", "level": "haeyo" },
+            { "ko": "무슨 일 하세요?", "en": "What do you do for work?", "form": "일", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["matter", "thing", "something that happens"],
+          "examples": [
+            { "ko": "무슨 일 있어요?", "en": "Is something wrong? / What's going on?", "form": "일", "level": "haeyo" },
+            { "ko": "좋은 일이 생겼어요.", "en": "Something good happened.", "form": "일", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w057", "w079"],
+      "review": "draft"
+    },
+    {
+      "id": "w057", "order": 57, "unit": 4, "tier": "beginner",
+      "lemma": "일", "homograph": 2, "pos": "numeral", "rom": "il", "hanja": "一",
+      "note": "Sino-Korean numbers (일, 이, 삼, 사 …) are used for floors, dates, money, minutes and phone numbers. Native numbers (하나, 둘, 셋 …) are used for counting things and hours.",
+      "senses": [
+        { "id": "s1", "gloss": ["one (Sino-Korean)"],
+          "examples": [
+            { "ko": "일, 이, 삼, 사.", "en": "One, two, three, four.", "form": "일", "level": "haeyo" },
+            { "ko": "화장실은 일 층에 있어요.", "en": "The bathroom is on the first floor.", "form": "일", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["day (in dates and day counts)"], "note": "This 일 (日) is a separate character, but sounds the same.",
+          "examples": [
+            { "ko": "오늘은 십오 일이에요.", "en": "Today is the 15th.", "form": "일", "level": "haeyo" },
+            { "ko": "삼 일 동안 여행했어요.", "en": "I travelled for three days.", "form": "일", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w056"],
+      "review": "draft"
+    },
+    {
+      "id": "w058", "order": 58, "unit": 4, "tier": "beginner",
+      "lemma": "시간", "pos": "noun", "rom": "sigan", "hanja": "時間",
+      "senses": [
+        { "id": "s1", "gloss": ["time", "free time"],
+          "examples": [
+            { "ko": "시간이 정말 빨리 가요.", "en": "Time really flies.", "form": "시간", "level": "haeyo" },
+            { "ko": "내일 시간 괜찮아요?", "en": "Are you free tomorrow?", "form": "시간", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["hour(s)"],
+          "examples": [
+            { "ko": "서울까지 두 시간 걸려요.", "en": "It takes two hours to get to Seoul.", "form": "시간", "level": "haeyo" },
+            { "ko": "한 시간 동안 기다렸어요.", "en": "I waited for an hour.", "form": "시간", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w059", "order": 59, "unit": 4, "tier": "beginner",
+      "lemma": "지금", "pos": "noun", "rom": "jigeum", "hanja": "只今",
+      "senses": [
+        { "id": "s1", "gloss": ["now", "right now"],
+          "examples": [
+            { "ko": "지금 어디예요?", "en": "Where are you now?", "form": "지금", "level": "haeyo" },
+            { "ko": "지금 바빠요?", "en": "Are you busy right now?", "form": "지금", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w060", "order": 60, "unit": 4, "tier": "beginner",
+      "lemma": "오늘", "pos": "noun", "rom": "oneul",
+      "senses": [
+        { "id": "s1", "gloss": ["today"],
+          "examples": [
+            { "ko": "오늘 날씨 어때요?", "en": "How's the weather today?", "form": "오늘", "level": "haeyo" },
+            { "ko": "오늘은 일찍 잘 거예요.", "en": "I'm going to bed early today.", "form": "오늘", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w061", "w062"],
+      "review": "draft"
+    },
+    {
+      "id": "w061", "order": 61, "unit": 4, "tier": "beginner",
+      "lemma": "내일", "pos": "noun", "rom": "naeil", "hanja": "來日",
+      "senses": [
+        { "id": "s1", "gloss": ["tomorrow"],
+          "examples": [
+            { "ko": "내일 뭐 해요?", "en": "What are you doing tomorrow?", "form": "내일", "level": "haeyo" },
+            { "ko": "내일은 비가 올 거예요.", "en": "It's going to rain tomorrow.", "form": "내일", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w060", "w062"],
+      "review": "draft"
+    },
+    {
+      "id": "w062", "order": 62, "unit": 4, "tier": "beginner",
+      "lemma": "어제", "pos": "noun", "rom": "eoje",
+      "senses": [
+        { "id": "s1", "gloss": ["yesterday"],
+          "examples": [
+            { "ko": "어제 뭐 했어요?", "en": "What did you do yesterday?", "form": "어제", "level": "haeyo" },
+            { "ko": "어제 너무 피곤했어요.", "en": "I was so tired yesterday.", "form": "어제", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w060", "w061"],
+      "review": "draft"
+    },
+    {
+      "id": "w063", "order": 63, "unit": 4, "tier": "beginner",
+      "lemma": "집", "pos": "noun", "rom": "jip",
+      "senses": [
+        { "id": "s1", "gloss": ["house", "home"],
+          "examples": [
+            { "ko": "집에 가고 싶어요.", "en": "I want to go home.", "form": "집", "level": "haeyo" },
+            { "ko": "우리 집은 학교 근처에 있어요.", "en": "My house is near the school.", "form": "집", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["shop", "restaurant", "place"], "note": "빵집 = bakery, 맛집 = a great place to eat.",
+          "examples": [
+            { "ko": "이 집 진짜 맛있어요.", "en": "This place is really good.", "form": "집", "level": "haeyo" },
+            { "ko": "아침에 빵집에 갔어요.", "en": "I went to the bakery this morning.", "form": "빵집", "compound": true, "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w064", "order": 64, "unit": 4, "tier": "beginner",
+      "lemma": "물", "pos": "noun", "rom": "mul",
+      "senses": [
+        { "id": "s1", "gloss": ["water"],
+          "examples": [
+            { "ko": "물 한 잔 주세요.", "en": "A glass of water, please.", "form": "물", "level": "haeyo" },
+            { "ko": "저는 물을 많이 마셔요.", "en": "I drink a lot of water.", "form": "물", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w065", "order": 65, "unit": 4, "tier": "beginner",
+      "lemma": "밥", "pos": "noun", "rom": "bap",
+      "senses": [
+        { "id": "s1", "gloss": ["cooked rice"],
+          "examples": [
+            { "ko": "밥 좀 더 주세요.", "en": "A bit more rice, please.", "form": "밥", "level": "haeyo" },
+            { "ko": "밥하고 김치를 먹었어요.", "en": "I had rice and kimchi.", "form": "밥", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["meal", "food"],
+          "examples": [
+            { "ko": "밥 먹었어요?", "en": "Have you eaten? (a common greeting)", "form": "밥", "level": "haeyo" },
+            { "ko": "같이 밥 먹을래요?", "en": "Want to grab a meal together?", "form": "밥", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w066", "order": 66, "unit": 4, "tier": "beginner",
+      "lemma": "돈", "pos": "noun", "rom": "don",
+      "senses": [
+        { "id": "s1", "gloss": ["money"],
+          "examples": [
+            { "ko": "이번 달에 돈을 많이 썼어요.", "en": "I spent a lot of money this month.", "form": "돈", "level": "haeyo" },
+            { "ko": "돈 좀 빌려줄 수 있어요?", "en": "Could you lend me some money?", "form": "돈", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w067", "order": 67, "unit": 4, "tier": "beginner",
+      "lemma": "화장실", "pos": "noun", "rom": "hwajangsil", "hanja": "化粧室",
+      "senses": [
+        { "id": "s1", "gloss": ["bathroom", "toilet", "restroom"],
+          "examples": [
+            { "ko": "화장실이 어디예요?", "en": "Where's the bathroom?", "form": "화장실", "level": "haeyo" },
+            { "ko": "잠깐 화장실 좀 다녀올게요.", "en": "I'll just pop to the bathroom.", "form": "화장실", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w068", "order": 68, "unit": 4, "tier": "beginner",
+      "lemma": "사다", "pos": "verb", "rom": "sada",
+      "forms": ["사요", "샀어요", "사고", "사"],
+      "senses": [
+        { "id": "s1", "gloss": ["to buy"],
+          "examples": [
+            { "ko": "뭐 샀어요?", "en": "What did you buy?", "form": "샀어요", "level": "haeyo" },
+            { "ko": "새 휴대폰을 사고 싶어요.", "en": "I want to buy a new phone.", "form": "사고", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w069", "order": 69, "unit": 4, "tier": "beginner",
+      "lemma": "맛있다", "pos": "adjective", "rom": "masitda", "pron": "마싣따 / 마딛따",
+      "forms": ["맛있어요", "맛있게", "맛있는"],
+      "senses": [
+        { "id": "s1", "gloss": ["to be delicious", "tasty"],
+          "examples": [
+            { "ko": "이거 정말 맛있어요!", "en": "This is really delicious!", "form": "맛있어요", "level": "haeyo" },
+            { "ko": "맛있게 드세요.", "en": "Enjoy your meal.", "form": "맛있게", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w070", "order": 70, "unit": 4, "tier": "beginner",
+      "lemma": "많다", "pos": "adjective", "rom": "manta", "pron": "만타",
+      "forms": ["많아요", "많은", "많아"],
+      "senses": [
+        { "id": "s1", "gloss": ["to be many", "to be a lot"],
+          "examples": [
+            { "ko": "주말이라서 사람이 많아요.", "en": "It's the weekend, so there are a lot of people.", "form": "많아요", "level": "haeyo" },
+            { "ko": "오늘 할 일이 많아요.", "en": "I have a lot to do today.", "form": "많아요", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w091"],
+      "review": "draft"
+    },
+    {
+      "id": "w071", "order": 71, "unit": 4, "tier": "beginner",
+      "lemma": "크다", "pos": "adjective", "rom": "keuda",
+      "forms": ["커요", "큰", "컸어요"],
+      "senses": [
+        { "id": "s1", "gloss": ["to be big", "to be large"],
+          "examples": [
+            { "ko": "이 옷은 저한테 너무 커요.", "en": "These clothes are too big for me.", "form": "커요", "level": "haeyo" },
+            { "ko": "큰 집에 살고 싶어요.", "en": "I want to live in a big house.", "form": "큰", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["to be tall (person)"], "note": "키가 크다 = to be tall.",
+          "examples": [
+            { "ko": "제 동생은 키가 커요.", "en": "My younger sibling is tall.", "form": "커요", "level": "haeyo" },
+            { "ko": "키가 큰 사람이 제 친구예요.", "en": "The tall person is my friend.", "form": "큰", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w072"],
+      "review": "draft"
+    },
+    {
+      "id": "w072", "order": 72, "unit": 4, "tier": "beginner",
+      "lemma": "작다", "pos": "adjective", "rom": "jakda", "pron": "작따",
+      "forms": ["작아요", "작은", "작았어요"],
+      "senses": [
+        { "id": "s1", "gloss": ["to be small"],
+          "examples": [
+            { "ko": "방이 좀 작아요.", "en": "The room is a little small.", "form": "작아요", "level": "haeyo" },
+            { "ko": "작은 가방을 샀어요.", "en": "I bought a small bag.", "form": "작은", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["to be short (person)"], "note": "키가 작다 = to be short.",
+          "examples": [
+            { "ko": "저는 키가 작아요.", "en": "I'm short.", "form": "작아요", "level": "haeyo" },
+            { "ko": "동생은 저보다 키가 작아요.", "en": "My younger sibling is shorter than me.", "form": "작아요", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w071"],
+      "review": "draft"
+    },
+    {
+      "id": "w073", "order": 73, "unit": 4, "tier": "beginner",
+      "lemma": "살다", "pos": "verb", "rom": "salda",
+      "forms": ["살아요", "살았어요", "살고"],
+      "senses": [
+        { "id": "s1", "gloss": ["to live"],
+          "examples": [
+            { "ko": "어디 살아요?", "en": "Where do you live?", "form": "살아요", "level": "haeyo" },
+            { "ko": "서울에서 삼 년 동안 살았어요.", "en": "I lived in Seoul for three years.", "form": "살았어요", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w074", "order": 74, "unit": 4, "tier": "beginner",
+      "lemma": "자다", "pos": "verb", "rom": "jada",
+      "forms": ["자요", "잤어요", "자"],
+      "senses": [
+        { "id": "s1", "gloss": ["to sleep", "to go to bed"],
+          "examples": [
+            { "ko": "잘 자요.", "en": "Good night. (Sleep well.)", "form": "자요", "level": "haeyo" },
+            { "ko": "어제 늦게 잤어요.", "en": "I went to bed late last night.", "form": "잤어요", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w075", "order": 75, "unit": 4, "tier": "beginner",
+      "lemma": "기다리다", "pos": "verb", "rom": "gidarida",
+      "forms": ["기다려요", "기다렸어요", "기다려"],
+      "senses": [
+        { "id": "s1", "gloss": ["to wait"],
+          "examples": [
+            { "ko": "잠깐만 기다려 주세요.", "en": "Please wait a moment.", "form": "기다려", "level": "haeyo" },
+            { "ko": "오래 기다렸어요?", "en": "Did you wait long?", "form": "기다렸어요", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w076", "order": 76, "unit": 4, "tier": "beginner",
+      "lemma": "듣다", "pos": "verb", "rom": "deutda", "pron": "듣따",
+      "forms": ["들어요", "들었어요", "들어"],
+      "note": "Irregular: the ㄷ becomes ㄹ before a vowel (듣다 → 들어요).",
+      "senses": [
+        { "id": "s1", "gloss": ["to listen", "to hear"],
+          "examples": [
+            { "ko": "보통 출근할 때 음악을 들어요.", "en": "I usually listen to music on my way to work.", "form": "들어요", "level": "haeyo" },
+            { "ko": "그 소식 들었어요?", "en": "Did you hear the news?", "form": "들었어요", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["to take (a class)"],
+          "examples": [
+            { "ko": "요즘 한국어 수업을 들어요.", "en": "I'm taking a Korean class these days.", "form": "들어요", "level": "haeyo" },
+            { "ko": "그 수업 들었어요?", "en": "Did you take that class?", "form": "들었어요", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w077", "order": 77, "unit": 4, "tier": "beginner",
+      "lemma": "배우다", "pos": "verb", "rom": "baeuda",
+      "forms": ["배워요", "배웠어요", "배우고"],
+      "senses": [
+        { "id": "s1", "gloss": ["to learn"],
+          "examples": [
+            { "ko": "요즘 한국어를 배우고 있어요.", "en": "I'm learning Korean these days.", "form": "배우고", "level": "haeyo" },
+            { "ko": "한국어 어디서 배웠어요?", "en": "Where did you learn Korean?", "form": "배웠어요", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w078"],
+      "review": "draft"
+    },
+    {
+      "id": "w078", "order": 78, "unit": 4, "tier": "beginner",
+      "lemma": "공부하다", "pos": "verb", "rom": "gongbuhada", "hanja": "工夫",
+      "forms": ["공부해요", "공부했어요", "공부해"],
+      "senses": [
+        { "id": "s1", "gloss": ["to study"],
+          "examples": [
+            { "ko": "도서관에서 공부해요.", "en": "I study at the library.", "form": "공부해요", "level": "haeyo" },
+            { "ko": "어젯밤 늦게까지 공부했어요.", "en": "I studied until late last night.", "form": "공부했어요", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w077"],
+      "review": "draft"
+    },
+    {
+      "id": "w079", "order": 79, "unit": 4, "tier": "beginner",
+      "lemma": "일하다", "pos": "verb", "rom": "ilhada",
+      "forms": ["일해요", "일했어요", "일해"],
+      "senses": [
+        { "id": "s1", "gloss": ["to work"],
+          "examples": [
+            { "ko": "어디서 일해요?", "en": "Where do you work?", "form": "일해요", "level": "haeyo" },
+            { "ko": "오늘 열 시간 일했어요.", "en": "I worked ten hours today.", "form": "일했어요", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w056"],
+      "review": "draft"
+    },
+
+    {
+      "id": "w080", "order": 80, "unit": 5, "tier": "beginner",
+      "lemma": "안", "pos": "adverb", "rom": "an",
+      "note": "Goes right before the verb. With noun + 하다 verbs it goes between: 공부 안 해요.",
+      "senses": [
+        { "id": "s1", "gloss": ["not", "don't"],
+          "examples": [
+            { "ko": "저는 고기를 안 먹어요.", "en": "I don't eat meat.", "form": "안", "level": "haeyo" },
+            { "ko": "오늘은 안 바빠요.", "en": "I'm not busy today.", "form": "안", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w081"],
+      "review": "draft"
+    },
+    {
+      "id": "w081", "order": 81, "unit": 5, "tier": "beginner",
+      "lemma": "못", "pos": "adverb", "rom": "mot", "pron": "몯",
+      "note": "Different word from 못 'nail'.",
+      "senses": [
+        { "id": "s1", "gloss": ["can't", "unable to"],
+          "examples": [
+            { "ko": "저는 수영 못 해요.", "en": "I can't swim.", "form": "못", "level": "haeyo" },
+            { "ko": "어젯밤에 잠을 못 잤어요.", "en": "I couldn't sleep last night.", "form": "못", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w080"],
+      "review": "draft"
+    },
+    {
+      "id": "w082", "order": 82, "unit": 5, "tier": "beginner",
+      "lemma": "좀", "pos": "adverb", "rom": "jom",
+      "note": "Short for 조금.",
+      "senses": [
+        { "id": "s1", "gloss": ["a little", "a bit"],
+          "examples": [
+            { "ko": "오늘 좀 추워요.", "en": "It's a bit cold today.", "form": "좀", "level": "haeyo" },
+            { "ko": "좀 더 주세요.", "en": "A bit more, please.", "form": "좀", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["please (softens a request)"],
+          "examples": [
+            { "ko": "물 좀 주세요.", "en": "Could I have some water, please?", "form": "좀", "level": "haeyo" },
+            { "ko": "이것 좀 도와주세요.", "en": "Could you help me with this, please?", "form": "좀", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w083", "order": 83, "unit": 5, "tier": "beginner",
+      "lemma": "진짜", "pos": "adverb", "rom": "jinjja",
+      "senses": [
+        { "id": "s1", "gloss": ["really", "so"],
+          "examples": [
+            { "ko": "이 떡볶이 진짜 맛있어요.", "en": "This tteokbokki is really good.", "form": "진짜", "level": "haeyo" },
+            { "ko": "진짜 고마워요.", "en": "Thank you so much.", "form": "진짜", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["really?", "seriously?"], "note": "Reaction of surprise.",
+          "examples": [
+            { "ko": "진짜요?", "en": "Really?", "form": "진짜", "level": "haeyo" },
+            { "ko": "진짜? 대박!", "en": "Seriously? That's amazing!", "form": "진짜", "level": "banmal" }
+          ] },
+        { "id": "s3", "gloss": ["the real thing", "true", "genuine"], "note": "Used as a noun: 진짜예요 = It's real / It's true.",
+          "examples": [
+            { "ko": "진짜예요, 거짓말 아니에요.", "en": "It's true, I'm not lying.", "form": "진짜", "level": "haeyo" },
+            { "ko": "이거 진짜 금이에요?", "en": "Is this real gold?", "form": "진짜", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w084", "order": 84, "unit": 5, "tier": "beginner",
+      "lemma": "너무", "pos": "adverb", "rom": "neomu",
+      "senses": [
+        { "id": "s1", "gloss": ["too (much)"],
+          "examples": [
+            { "ko": "이거 너무 비싸요.", "en": "This is too expensive.", "form": "너무", "level": "haeyo" },
+            { "ko": "너무 늦었어요.", "en": "It's too late.", "form": "너무", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["so", "very"], "note": "In everyday speech it often just means 'very'.",
+          "examples": [
+            { "ko": "너무 좋아요!", "en": "I love it! / It's so good!", "form": "너무", "level": "haeyo" },
+            { "ko": "너무 보고 싶어요.", "en": "I miss you so much.", "form": "너무", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w085", "order": 85, "unit": 5, "tier": "beginner",
+      "lemma": "잘", "pos": "adverb", "rom": "jal",
+      "senses": [
+        { "id": "s1", "gloss": ["well"],
+          "examples": [
+            { "ko": "잘 지냈어요?", "en": "How have you been? (lit. Have you been well?)", "form": "잘", "level": "haeyo" },
+            { "ko": "잘 먹겠습니다.", "en": "Thank you for the food. (said before eating)", "form": "잘", "level": "hapsyo" }
+          ] },
+        { "id": "s2", "gloss": ["often", "easily"],
+          "examples": [
+            { "ko": "저는 감기에 잘 걸려요.", "en": "I catch colds easily.", "form": "잘", "level": "haeyo" },
+            { "ko": "그 카페에 잘 가요.", "en": "I go to that café a lot.", "form": "잘", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w086", "order": 86, "unit": 5, "tier": "beginner",
+      "lemma": "다", "pos": "adverb", "rom": "da",
+      "senses": [
+        { "id": "s1", "gloss": ["all", "everything", "completely"],
+          "examples": [
+            { "ko": "벌써 다 먹었어요.", "en": "I've already eaten it all.", "form": "다", "level": "haeyo" },
+            { "ko": "다 왔어요.", "en": "We're here. (lit. We've all the way come.)", "form": "다", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w087", "order": 87, "unit": 5, "tier": "beginner",
+      "lemma": "그냥", "pos": "adverb", "rom": "geunyang",
+      "senses": [
+        { "id": "s1", "gloss": ["just", "simply"],
+          "examples": [
+            { "ko": "그냥 물 주세요.", "en": "Just water, please.", "form": "그냥", "level": "haeyo" },
+            { "ko": "오늘은 그냥 집에 있을래요.", "en": "I'll just stay home today.", "form": "그냥", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["for no reason", "just because"],
+          "examples": [
+            { "ko": "그냥 전화했어요.", "en": "I just called (for no particular reason).", "form": "그냥", "level": "haeyo" },
+            { "ko": "왜요? — 그냥요.", "en": "Why? — No reason.", "form": "그냥", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w088", "order": 88, "unit": 5, "tier": "beginner",
+      "lemma": "그런데", "pos": "adverb", "rom": "geureonde",
+      "forms": ["근데"],
+      "note": "In speech it is usually shortened to 근데.",
+      "senses": [
+        { "id": "s1", "gloss": ["but", "however"],
+          "examples": [
+            { "ko": "맛있어요. 그런데 좀 비싸요.", "en": "It's tasty. But it's a bit expensive.", "form": "그런데", "level": "haeyo" },
+            { "ko": "가고 싶어요. 근데 시간이 없어요.", "en": "I want to go. But I don't have time.", "form": "근데", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["by the way"],
+          "examples": [
+            { "ko": "그런데 이름이 뭐예요?", "en": "By the way, what's your name?", "form": "그런데", "level": "haeyo" },
+            { "ko": "근데 내일 뭐 해?", "en": "By the way, what are you doing tomorrow?", "form": "근데", "level": "banmal" }
+          ] }
+      ],
+      "related": ["w089", "w090"],
+      "review": "draft"
+    },
+    {
+      "id": "w089", "order": 89, "unit": 5, "tier": "beginner",
+      "lemma": "그래서", "pos": "adverb", "rom": "geuraeseo",
+      "senses": [
+        { "id": "s1", "gloss": ["so", "therefore"],
+          "examples": [
+            { "ko": "늦게 일어났어요. 그래서 지각했어요.", "en": "I woke up late. So I was late.", "form": "그래서", "level": "haeyo" },
+            { "ko": "비가 왔어요. 그래서 집에 있었어요.", "en": "It rained. So I stayed home.", "form": "그래서", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["and then?", "so what happened?"], "note": "As a question, asking someone to keep going.",
+          "examples": [
+            { "ko": "그래서요? 어떻게 됐어요?", "en": "And then? What happened?", "form": "그래서", "level": "haeyo" },
+            { "ko": "그래서? 계속 말해 봐.", "en": "And? Keep going.", "form": "그래서", "level": "banmal" }
+          ] }
+      ],
+      "related": ["w088", "w090"],
+      "review": "draft"
+    },
+    {
+      "id": "w090", "order": 90, "unit": 5, "tier": "beginner",
+      "lemma": "그리고", "pos": "adverb", "rom": "geurigo",
+      "note": "Links two sentences. To join two nouns, use 하고 or 이랑/랑 instead.",
+      "senses": [
+        { "id": "s1", "gloss": ["and", "and then"],
+          "examples": [
+            { "ko": "밥을 먹었어요. 그리고 커피를 마셨어요.", "en": "I ate. And then I had coffee.", "form": "그리고", "level": "haeyo" },
+            { "ko": "저는 학생이에요. 그리고 카페에서 일해요.", "en": "I'm a student. And I work at a café.", "form": "그리고", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w088", "w089"],
+      "review": "draft"
+    },
+    {
+      "id": "w091", "order": 91, "unit": 5, "tier": "beginner",
+      "lemma": "많이", "pos": "adverb", "rom": "mani", "pron": "마니",
+      "senses": [
+        { "id": "s1", "gloss": ["a lot", "much", "very"],
+          "examples": [
+            { "ko": "많이 드세요.", "en": "Help yourself! (lit. Eat a lot.)", "form": "많이", "level": "haeyo" },
+            { "ko": "많이 피곤해요?", "en": "Are you very tired?", "form": "많이", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w070"],
+      "review": "draft"
+    },
+    {
+      "id": "w092", "order": 92, "unit": 5, "tier": "beginner",
+      "lemma": "같이", "pos": "adverb", "rom": "gachi", "pron": "가치",
+      "senses": [
+        { "id": "s1", "gloss": ["together", "with (someone)"],
+          "examples": [
+            { "ko": "같이 가요!", "en": "Let's go together!", "form": "같이", "level": "haeyo" },
+            { "ko": "친구랑 같이 살아요.", "en": "I live with a friend.", "form": "같이", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w048"],
+      "review": "draft"
+    },
+
+    {
+      "id": "w093", "order": 93, "unit": 5, "tier": "beginner",
+      "lemma": "눈", "homograph": 1, "pos": "noun", "rom": "nun",
+      "note": "Same spelling as 눈 'snow'. In standard pronunciation 'snow' has a long vowel [눈ː], but most young speakers say them the same.",
+      "senses": [
+        { "id": "s1", "gloss": ["eye"],
+          "examples": [
+            { "ko": "눈이 아파요.", "en": "My eyes hurt.", "form": "눈", "level": "haeyo" },
+            { "ko": "그 아이는 눈이 정말 커요.", "en": "That child has really big eyes.", "form": "눈", "level": "haeyo" }
+          ] },
+        { "id": "s2", "gloss": ["eyesight", "vision"],
+          "examples": [
+            { "ko": "저는 눈이 나빠서 안경을 써요.", "en": "I have bad eyesight, so I wear glasses.", "form": "눈", "level": "haeyo" },
+            { "ko": "할아버지는 아직 눈이 좋으세요.", "en": "My grandfather still has good eyesight.", "form": "눈", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w094"],
+      "review": "draft"
+    },
+    {
+      "id": "w094", "order": 94, "unit": 5, "tier": "beginner",
+      "lemma": "눈", "homograph": 2, "pos": "noun", "rom": "nun", "pron": "눈ː",
+      "senses": [
+        { "id": "s1", "gloss": ["snow"],
+          "examples": [
+            { "ko": "밖에 눈이 와요.", "en": "It's snowing outside.", "form": "눈", "level": "haeyo" },
+            { "ko": "밤새 눈이 많이 쌓였어요.", "en": "A lot of snow piled up overnight.", "form": "눈", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w093"],
+      "review": "draft"
+    },
+    {
+      "id": "w095", "order": 95, "unit": 5, "tier": "beginner",
+      "lemma": "배", "homograph": 1, "pos": "noun", "rom": "bae",
+      "note": "Three different words share this spelling: belly, pear and boat.",
+      "senses": [
+        { "id": "s1", "gloss": ["stomach", "belly"], "note": "배고파요 = I'm hungry; 배불러요 = I'm full.",
+          "examples": [
+            { "ko": "배가 아파요.", "en": "My stomach hurts.", "form": "배", "level": "haeyo" },
+            { "ko": "배고파요. 밥 먹으러 가요.", "en": "I'm hungry. Let's go eat.", "form": "배고파요", "compound": true, "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w096", "w097"],
+      "review": "draft"
+    },
+    {
+      "id": "w096", "order": 96, "unit": 5, "tier": "beginner",
+      "lemma": "배", "homograph": 2, "pos": "noun", "rom": "bae",
+      "senses": [
+        { "id": "s1", "gloss": ["pear (Korean pear)"],
+          "examples": [
+            { "ko": "이 배 정말 달아요.", "en": "This pear is really sweet.", "form": "배", "level": "haeyo" },
+            { "ko": "배 하나에 얼마예요?", "en": "How much for one pear?", "form": "배", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w095", "w097"],
+      "review": "draft"
+    },
+    {
+      "id": "w097", "order": 97, "unit": 5, "tier": "beginner",
+      "lemma": "배", "homograph": 3, "pos": "noun", "rom": "bae",
+      "senses": [
+        { "id": "s1", "gloss": ["boat", "ship"],
+          "examples": [
+            { "ko": "배를 타고 제주도에 갔어요.", "en": "I went to Jeju Island by boat.", "form": "배", "level": "haeyo" },
+            { "ko": "배가 곧 출발해요.", "en": "The boat is leaving soon.", "form": "배", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w095", "w096"],
+      "review": "draft"
+    },
+    {
+      "id": "w098", "order": 98, "unit": 5, "tier": "beginner",
+      "lemma": "차", "homograph": 1, "pos": "noun", "rom": "cha", "hanja": "車",
+      "note": "Same spelling as 차 'tea'.",
+      "senses": [
+        { "id": "s1", "gloss": ["car", "vehicle"],
+          "examples": [
+            { "ko": "퇴근 시간이라서 차가 많이 막혀요.", "en": "It's rush hour, so traffic is really bad.", "form": "차", "level": "haeyo" },
+            { "ko": "회사에 차로 가요.", "en": "I drive to work. (lit. I go to work by car.)", "form": "차", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w099"],
+      "review": "draft"
+    },
+    {
+      "id": "w099", "order": 99, "unit": 5, "tier": "beginner",
+      "lemma": "차", "homograph": 2, "pos": "noun", "rom": "cha", "hanja": "茶",
+      "senses": [
+        { "id": "s1", "gloss": ["tea"],
+          "examples": [
+            { "ko": "차 한 잔 하실래요?", "en": "Would you like a cup of tea?", "form": "차", "level": "haeyo" },
+            { "ko": "저는 커피보다 차를 더 좋아해요.", "en": "I like tea more than coffee.", "form": "차", "level": "haeyo" }
+          ] }
+      ],
+      "related": ["w098"],
+      "review": "draft"
+    },
+    {
+      "id": "w100", "order": 100, "unit": 5, "tier": "beginner",
+      "lemma": "밤", "homograph": 1, "pos": "noun", "rom": "bam",
+      "note": "Same spelling as 밤 'chestnut' (standard pronunciation [밤ː]).",
+      "senses": [
+        { "id": "s1", "gloss": ["night", "evening"],
+          "examples": [
+            { "ko": "어젯밤에 뭐 했어요?", "en": "What did you do last night?", "form": "어젯밤", "compound": true, "level": "haeyo" },
+            { "ko": "밤에는 좀 추워요.", "en": "It's a bit cold at night.", "form": "밤", "level": "haeyo" }
+          ] }
+      ],
+      "review": "draft"
+    }
+  ]
+}

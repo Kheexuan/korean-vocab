@@ -1,0 +1,93 @@
+# Korean Daily Words
+
+Learn the most common Korean words for conversation. There are two parts:
+
+- **The app** (a web app you add to your iPhone's home screen): browse words, see every meaning with example sentences, and take quizzes. Spaced repetition (FSRS) decides when each word comes back.
+- **The widget** (made with the free [Scriptable](https://apps.apple.com/app/scriptable/id1405459188) app): shows a Korean word, its English meanings and example sentences on your home screen or Lock Screen, and changes every hour.
+
+Everything is free: no Apple Developer account, no App Store, no Mac.
+
+## What's in it now
+
+- **100 Beginner words**, 150 meanings and 300 example sentences with English translations. They are ordered for conversation: polite phrases first, then the words you hear most in everyday speech.
+- Words spelled the same are kept apart. 배 is three separate words (belly, pear, boat), and 눈 is two (eye, snow). The quiz never counts a different meaning as wrong.
+- Three levels with goals: **Beginner** (1,835 words, TOPIK 2), **Intermediate** (5,690, TOPIK 3–4) and **Expert** (10,635, TOPIK 5–6). The first 100 words are in 5 units, each with a goal.
+- **All entries are drafts.** They need a native Korean speaker's approval before you can rely on them (see [Checking the words](#checking-the-words)).
+
+## Put it on your iPhone (about 15 minutes, one time)
+
+### 1. Publish the app for free with GitHub Pages
+1. Create a free account at github.com.
+2. Create a new **public** repository called `korean-vocab`.
+3. Upload this folder to it. The easiest way is GitHub Desktop, or from this folder run:
+   ```powershell
+   git init -b main
+   git add .
+   git commit -m "Korean Daily Words"
+   git remote add origin https://github.com/YOUR-GITHUB-NAME/korean-vocab.git
+   git push -u origin main
+   ```
+4. In the repository, open **Settings → Pages**, and under **Source** choose **GitHub Actions**.
+5. Open the **Actions** tab and wait for the green tick (about 1 minute). Your app is now live at
+   `https://YOUR-GITHUB-NAME.github.io/korean-vocab/`
+
+### 2. Add the app to your home screen
+1. On the iPhone, open that address in **Safari**.
+2. Tap **Share → Add to Home Screen → Add**.
+3. Open it from the home screen once while online. After that it also works in airplane mode.
+
+### 3. Add the widget
+1. Install **Scriptable** from the App Store (free).
+2. In Scriptable, tap **+**, and paste the contents of [`scriptable/VocabWidget.js`](scriptable/VocabWidget.js).
+3. The addresses at the top of the script (`DATA_URL`, `APP_URL`) already point to `https://kheexuan.github.io/korean-vocab/`. If you fork this, change them to yours; the app shows both under **Settings → Home-screen widget**.
+4. Name the script (for example *Korean Word*) and tap ▶ to preview it.
+5. Long-press the home screen → **+** → **Scriptable** → choose a size → **Add Widget**. Then long-press the new widget → **Edit Widget** → **Script** → *Korean Word*.
+6. Optional: set **Parameter** to a unit number (for example `1` or `1,2`) so the widget only shows words from those units.
+7. For the Lock Screen, long-press the Lock Screen → **Customize** → add a Scriptable widget, and choose the same script.
+
+Tapping the widget opens that word in the app. iOS decides exactly when widgets refresh, so the word normally changes about once an hour.
+
+## Working on it (Windows)
+
+```powershell
+npm install
+```
+```powershell
+npm run dev
+```
+Then open http://localhost:5173. To try it on your iPhone over the same Wi-Fi, open the "Network" address Vite prints.
+
+| Command | What it does |
+|---|---|
+| `npm run validate` | Checks `data/vocab.json`: every meaning has ≥ 2 examples, each example contains the word, words spelled the same are numbered and linked, and so on |
+| `py tools/check_morph.py` | Uses the Kiwi Korean analyser to confirm each example sentence really contains its word, even when conjugated (갔어요 → 가다). Install it first with `py -m pip install kiwipiepy` |
+| `npm test` | Tests for quiz logic, spaced repetition and the widget (run against a fake Scriptable) |
+| `npm run build` | Validates the data, then builds the site into `dist/` |
+
+### Layout
+```
+data/vocab.json      the words (the one file to edit to add words)
+data/levels.json     tiers, milestones and unit goals
+core/                shared logic, no browser code: word of the hour, quiz, FSRS scheduling
+web/                 the app
+scriptable/          the widget script
+tools/               data checks and helpers
+```
+
+## Checking the words
+
+Every entry has `"review": "draft"`. Before trusting an entry:
+
+1. Run `npm run validate` and `py tools/check_morph.py` (both must pass).
+2. Check each word's meanings against the [Basic Korean Dictionary](https://krdict.korean.go.kr/eng/). Use it only to check; don't copy its text, because its license would then apply to your data.
+3. Have a **native speaker** read each example sentence and translation. They should check that it sounds natural, uses the right meaning, and uses the speech level marked (polite, formal or casual).
+4. Change `"review"` to `"approved"`. The app shows how many entries are approved under Settings → About the words.
+
+## Adding words
+
+Copy an existing entry in `data/vocab.json` and give it the next `id` and `order`. Each meaning needs at least 2 examples, and `form` must be the exact text of the word inside the sentence (it gets highlighted). If a word has the same spelling as another, give both a `homograph` number and list each other under `related`. Then run the checks above.
+
+## Later
+
+- **Real App Store app:** when you're ready to pay Apple's $99 a year, build an Expo app that reuses `data/` and `core/`, with a native widget.
+- **Reader** (like Kimchi Reader): every entry stores its dictionary form and conjugated `forms`, and the progress export includes a `known` list of word ids, so a reader can highlight known and unknown words.

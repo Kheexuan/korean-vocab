@@ -1,0 +1,23 @@
+{
+  "name": "korean-vocab",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "sync-data": "node tools/sync-data.mjs",
+    "dev": "npm run sync-data && vite",
+    "build": "npm run validate && npm run sync-data && vite build",
+    "preview": "vite preview",
+    "validate": "node tools/validate.mjs",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "ts-fsrs": "^6.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}
