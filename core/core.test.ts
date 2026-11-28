@@ -131,3 +131,15 @@ describe('spaced repetition', () => {
     expect(isMature(key, p)).toBe(true);
   });
 });
+
+describe('streak', () => {
+  it('counts consecutive active days, allowing today to be empty so far', async () => {
+    const { streak } = await import('./srs');
+    const p = emptyProgress();
+    p.days = { '2026-11-25': { new: 1, reviews: 0 }, '2026-11-26': { new: 0, reviews: 3 }, '2026-11-27': { new: 2, reviews: 1 } };
+    expect(streak(p, new Date(2026, 10, 28, 9))).toBe(3);
+    p.days['2026-11-28'] = { new: 0, reviews: 1 };
+    expect(streak(p, new Date(2026, 10, 28, 20))).toBe(4);
+    expect(streak(p, new Date(2026, 10, 30, 9))).toBe(0);
+  });
+});

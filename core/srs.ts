@@ -128,3 +128,19 @@ export function isStarted(entry: Entry, progress: Progress): boolean {
 export function knownWordIds(entries: Entry[], progress: Progress): string[] {
   return entries.filter((e) => isChecked(e, progress)).map((e) => e.id);
 }
+
+/** Days in a row with at least one answer, counting back from today (or yesterday, if nothing yet today). */
+export function streak(progress: Progress, now: Date): number {
+  const active = (d: Date) => {
+    const s = progress.days[dayKey(d)];
+    return Boolean(s && s.new + s.reviews > 0);
+  };
+  const d = new Date(now);
+  if (!active(d)) d.setDate(d.getDate() - 1);
+  let n = 0;
+  while (active(d)) {
+    n++;
+    d.setDate(d.getDate() - 1);
+  }
+  return n;
+}

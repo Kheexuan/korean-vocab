@@ -1,8 +1,9 @@
 import './style.css';
 import { pickWord } from '../../core/pick';
 import { buildQuestion, glossText, type Direction, type Question } from '../../core/quiz';
-import { isChecked, isMastered, isMature, knownWordIds, planSession, Rating, review, setLearned, type Progress } from '../../core/srs';
+import { isChecked, isMastered, isMature, knownWordIds, planSession, Rating, review, setLearned, streak, type Progress } from '../../core/srs';
 import { allCards, dialogueExample, type CardRef, type Dialogue, type Entry, type Example, type Levels, type Vocab } from '../../core/types';
+import { icon } from './icons';
 import { loadProgress, normalise, requestPersistence, saveProgress } from './store';
 
 const app = document.getElementById('app')!;
@@ -30,9 +31,9 @@ const POS_LABEL: Record<string, string> = {
 
 const LEVEL_LABEL: Record<string, string> = { haeyo: 'polite', hapsyo: 'formal', banmal: 'casual' };
 
-function speakButton(text: string): string {
+function speakButton(text: string, big = false): string {
   return 'speechSynthesis' in window
-    ? `<button class="speak" data-say="${esc(text)}" aria-label="Play pronunciation of ${esc(text)}">🔊</button>`
+    ? `<button class="speak ${big ? 'big' : ''}" data-say="${esc(text)}" aria-label="Play pronunciation">${icon.speaker()}</button>`
     : '';
 }
 
@@ -50,13 +51,21 @@ function homographTag(e: Entry): string {
   return e.homograph ? `<sup class="hom" title="One of several words spelled ${esc(e.lemma)}">${e.homograph}</sup>` : '';
 }
 
+function metaChips(e: Entry): string {
+  return `<div class="chips">
+    <span class="chip pos">${POS_LABEL[e.pos] ?? e.pos}</span>
+    <span class="chip">${esc(e.rom)}</span>
+    ${e.pron ? `<span class="chip" title="Pronounced">[${esc(e.pron)}]</span>` : ''}
+    ${e.hanja ? `<span class="chip" lang="zh" title="Chinese characters">${esc(e.hanja)}</span>` : ''}
+  </div>`;
+}
+
 function wordHeader(e: Entry, big = true): string {
   return `
-    <div class="word-head">
-      <h2 class="${big ? 'lemma' : 'lemma small'}" lang="ko">${esc(e.lemma)}${homographTag(e)}</h2>
-      ${speakButton(e.lemma)}
-    </div>
-    <p class="meta">${esc(e.rom)}${e.pron ? ` · [${esc(e.pron)}]` : ''} · ${POS_LABEL[e.pos] ?? e.pos}${e.hanja ? ` · <span lang="zh">${esc(e.hanja)}</span>` : ''}</p>`;
+    <div class="lemma-row">
+      <h2 class="${big ? 'lemma' : 'lemma small'} grow" lang="ko">${esc(e.lemma)}${homographTag(e)}</h2>
+      ${speakButton(e.lemma, true)}
+    </div>`;
 }
 
 // Word-by-word breakdown of each example (built by tools/breakdown.py from data/lexicon.json).
@@ -74,7 +83,7 @@ function breakdownHtml(ex: object): string {
   };
   return `
     <details class="bd">
-      <summary>Word by word</summary>
+      <summary>Word by word ${icon.chevron()}</summary>
       <ul>${words
         .map((w) => `<li><span class="bd-w" lang="ko">${esc(w.w)}</span><span class="bd-parts">${w.p.map(part).join('<span class="bd-plus">+</span>')}</span></li>`)
         .join('')}</ul>
@@ -84,7 +93,7 @@ function breakdownHtml(ex: object): string {
 function exampleHtml(ex: Example): string {
   return `
     <li class="example">
-      <p class="ko" lang="ko">${highlight(ex)} ${speakButton(ex.ko)}</p>
+      <div class="ko-line"><p class="ko" lang="ko">${highlight(ex)}</p>${speakButton(ex.ko)}</div>
       <p class="en">${esc(ex.en)} <span class="lvl">${LEVEL_LABEL[ex.level] ?? ex.level}</span></p>
       ${breakdownHtml(ex)}
     </li>`;
@@ -96,8 +105,8 @@ function dialogueHtml(d: Dialogue): string {
       .map(
         (l) => `<div class="line">
           <span class="who who-${l.s}">${l.s}</span>
-          <div class="line-body">
-            <p class="ko" lang="ko">${l.ko.includes(d.form) ? highlight({ ko: l.ko, en: l.en, form: d.form, level: d.level }) : esc(l.ko)} ${speakButton(l.ko)}</p>
+          <div>
+            <div class="ko-line"><p class="ko" lang="ko">${l.ko.includes(d.form) ? highlight({ ko: l.ko, en: l.en, form: d.form, level: d.level }) : esc(l.ko)}</p>${speakButton(l.ko)}</div>
             <p class="en">${esc(l.en)}</p>
             ${breakdownHtml(l)}
           </div>
@@ -110,37 +119,39 @@ function dialogueHtml(d: Dialogue): string {
 
 function checkButton(e: Entry): string {
   const on = isChecked(e, progress);
-  return `<button class="check ${on ? 'on' : ''}" data-check="${e.id}" aria-pressed="${on}">${on ? '✓ Learned' : '○ Mark as learned'}</button>`;
+  return `<button class="check ${on ? 'on' : ''}" data-check="${e.id}" aria-pressed="${on}">${on ? icon.check() + ' Learned' : icon.circle() + ' Mark as learned'}</button>`;
 }
 
-function sensesHtml(e: Entry, examplesPerSense = 99, withDialogues = false): string {
+/** One card per meaning: gloss, examples, and (once the word is learned) its conversations. */
+function senseCard(e: Entry, si: number): string {
+  const s = e.senses[si];
   const many = e.senses.length > 1;
   const unlocked = isChecked(e, progress);
-  return `<ol class="senses ${many ? 'numbered' : ''}">${e.senses
-    .map(
-      (s) => `
-      <li>
-        <p class="gloss">${esc(glossText(s.gloss))}</p>
-        ${s.note ? `<p class="note">${esc(s.note)}</p>` : ''}
-        <ul class="examples">${s.examples.slice(0, examplesPerSense).map(exampleHtml).join('')}</ul>
-        ${
-          withDialogues && s.dialogues?.length
-            ? unlocked
-              ? `<p class="conv-title">In conversation</p><ul class="dialogues">${s.dialogues.map(dialogueHtml).join('')}</ul>`
-              : `<p class="locked">🔒 Mark this word as learned to unlock real conversation examples.</p>`
-            : ''
-        }
-      </li>`,
-    )
-    .join('')}</ol>`;
+  return `
+    <section class="card">
+      <div class="sense-head">
+        ${many ? `<span class="sense-num">${si + 1}</span>` : ''}
+        <div>
+          <p class="gloss">${esc(glossText(s.gloss))}</p>
+          ${s.note ? `<p class="sense-note">${esc(s.note)}</p>` : ''}
+        </div>
+      </div>
+      <p class="block-label">Examples</p>
+      <ul class="examples">${s.examples.map(exampleHtml).join('')}</ul>
+      ${
+        unlocked && s.dialogues?.length
+          ? `<p class="block-label conv">${icon.bubbles()} In conversation</p><ul class="dialogues">${s.dialogues.map(dialogueHtml).join('')}</ul>`
+          : ''
+      }
+    </section>`;
 }
 
 function relatedHtml(e: Entry): string {
   const rel = (e.related ?? []).map((id) => vocab.entries.find((x) => x.id === id)).filter(Boolean) as Entry[];
   if (!rel.length) return '';
-  return `<p class="related">See also: ${rel
-    .map((r) => `<a href="#word=${r.id}" lang="ko">${esc(r.lemma)}${r.homograph ? `<sup>${r.homograph}</sup>` : ''}</a> <span class="muted">${esc(r.senses[0].gloss[0])}</span>`)
-    .join(' · ')}</p>`;
+  return `<div><h3>See also</h3><div class="chips">${rel
+    .map((r) => `<a class="chip" href="#word=${r.id}"><span lang="ko">${esc(r.lemma)}${r.homograph ? `<sup>${r.homograph}</sup>` : ''}</span> <small>${esc(r.senses[0].gloss[0])}</small></a>`)
+    .join('')}</div></div>`;
 }
 
 function bar(value: number, max: number, label: string): string {
@@ -155,6 +166,8 @@ async function commit(next: Progress) {
 
 // ---------- screens ----------
 
+const DATE_FMT = new Intl.DateTimeFormat('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
+
 function renderHome() {
   const now = new Date();
   const word = pickWord(vocab.entries, now);
@@ -163,70 +176,114 @@ function renderHome() {
   const tier = levels.tiers[0];
   const tierEntries = vocab.entries.filter((e) => e.tier === tier.id);
   const learned = tierEntries.filter((e) => isChecked(e, progress)).length;
-  const mastered = tierEntries.filter((e) => isMastered(e, progress)).length;
   const checkedTotal = Object.keys(progress.learned).length;
+  const days = streak(progress, now);
   const next = tier.milestones.find((m) => m.words > learned) ?? tier.milestones[tier.milestones.length - 1];
+  // The unit to continue: the first one with words not yet learned.
+  const unit = levels.units.find((u) => vocab.entries.some((e) => e.unit === u.id && !isChecked(e, progress)));
+  const unitWords = unit ? vocab.entries.filter((e) => e.unit === unit.id) : [];
+  const unitLeft = unitWords.filter((e) => !isChecked(e, progress)).length;
+  const firstEx = word.senses[0].examples[0];
 
   app.innerHTML = `
-    <header class="top"><h1>한국어 <span>Daily Words</span></h1></header>
+    <header class="page-head">
+      <div>
+        <p class="sub">${esc(DATE_FMT.format(now))}</p>
+        <h1>오늘의 한국어</h1>
+      </div>
+    </header>
 
-    <section class="card hero">
-      <p class="eyebrow">Word right now</p>
+    <div class="stats">
+      <div class="stat"><b>${learned}<small>/${tierEntries.length}</small></b><span>Learned</span></div>
+      <div class="stat"><b>${session.due.length}</b><span>Due now</span></div>
+      <div class="stat"><b>${icon.flame()}${days}</b><span>Day streak</span></div>
+    </div>
+
+    <section class="card word-card">
+      <div class="wc-top"><p class="eyebrow">Word right now</p>${isChecked(word, progress) ? '<span class="badge ok">Learned</span>' : ''}</div>
       ${wordHeader(word)}
-      ${sensesHtml(word, 1)}
-      <div class="row spread"><a class="more" href="#word=${word.id}">All examples →</a>${checkButton(word)}</div>
+      <p class="meta">${esc(word.rom)} · ${POS_LABEL[word.pos] ?? word.pos}</p>
+      <ol class="wc-glosses">${word.senses
+        .map((s, i) => `<li class="wc-gloss">${word.senses.length > 1 ? `<small>${i + 1}</small>` : ''}${esc(glossText(s.gloss))}</li>`)
+        .join('')}</ol>
+      <div class="wc-example">
+        <div class="ko-line"><p class="ko" lang="ko">${highlight(firstEx)}</p>${speakButton(firstEx.ko)}</div>
+        <p class="en">${esc(firstEx.en)}</p>
+      </div>
+      <div class="wc-actions">
+        <a class="btn" href="#word=${word.id}">All examples</a>
+        ${checkButton(word)}
+      </div>
     </section>
 
-    <section class="card">
-      <h3>Practice</h3>
+    <section class="card cta">
+      <div class="cta-text">
+        <h3>Practice</h3>
+        <p>${
+          !checkedTotal
+            ? 'Mark words as learned to build your quiz.'
+            : total
+              ? `${total} question${total === 1 ? '' : 's'} from your ${checkedTotal} learned word${checkedTotal === 1 ? '' : 's'}`
+              : 'All caught up — nothing due right now.'
+        }</p>
+      </div>
       ${
         !checkedTotal
-          ? `<p>The quiz uses the words you've learned. Mark words as learned on their page or in the word list.</p>
-             <a class="btn primary" href="#words">Choose words</a>`
+          ? '<a class="btn primary" href="#words">Choose words</a>'
           : total
-            ? `<p>${session.due.length} review${session.due.length === 1 ? '' : 's'} due · ${session.fresh.length} not quizzed yet · from your ${checkedTotal} learned word${checkedTotal === 1 ? '' : 's'}</p>
-               <a class="btn primary" href="#quiz">Start quiz</a>`
-            : `<p>All caught up on your ${checkedTotal} learned words. Come back later, or learn more words.</p><a class="btn" href="#quiz=extra">Practise anyway</a>`
+            ? '<a class="btn primary" href="#quiz">Start quiz</a>'
+            : '<a class="btn" href="#quiz=extra">Practise</a>'
       }
     </section>
 
-    <section class="card">
-      <h3>${esc(tier.name)} goal</h3>
-      <p class="big-number">${learned} <span>/ ${tier.targetWords.toLocaleString()} words</span></p>
+    <section class="card path">
+      <div class="path-top">
+        <span class="eyebrow">${esc(tier.name)} · ${esc(tier.topik)}</span>
+        <b>${learned}<small> / ${tier.targetWords.toLocaleString()}</small></b>
+      </div>
       ${bar(learned, tier.targetWords, `${tier.name} progress`)}
-      <p class="muted">${mastered} mastered in quizzes · ${tierEntries.length} available so far · ${esc(tier.topik)}</p>
-      <p class="milestone"><strong>Next milestone: ${next.words.toLocaleString()} words.</strong> ${esc(next.goal)}</p>
-    </section>
-
-    <section class="card">
-      <h3>Units</h3>
-      <ul class="units">${levels.units
-        .map((u) => {
-          const es = vocab.entries.filter((e) => e.unit === u.id);
-          const done = es.filter((e) => isChecked(e, progress)).length;
-          return `<li><a href="#words=${u.id}">
-            <span class="unit-title">${u.id}. ${esc(u.title)}</span>
-            <span class="muted">${done}/${es.length}</span>
-            ${bar(done, es.length, u.title)}
-            <span class="unit-goal">${esc(u.goal)}</span></a></li>`;
-        })
-        .join('')}</ul>
+      <p class="milestone"><b>Next: ${next.words.toLocaleString()} words.</b> ${esc(next.goal)}</p>
+      ${
+        unit
+          ? `<a class="unit-link" href="#words=${unit.id}">
+              <span class="unit-num">${unit.id}</span>
+              <span class="ul-text"><b>${esc(unit.title)}</b><span>${unitLeft} of ${unitWords.length} words left · continue</span></span>
+              ${icon.chevron()}
+            </a>`
+          : ''
+      }
     </section>`;
 }
 
 function renderWord(id: string) {
   const e = vocab.entries.find((x) => x.id === id);
   if (!e) return renderNotFound();
+  const unit = levels.units.find((u) => u.id === e.unit);
+  const checked = isChecked(e, progress);
+  const convCount = e.senses.reduce((n, s) => n + (s.dialogues?.length ?? 0), 0);
+  const status = isMastered(e, progress) ? 'Mastered in quizzes' : checked ? 'Learned · in your quiz' : 'Not learned yet';
   app.innerHTML = `
-    <header class="top"><a class="back" href="#words=${e.unit}">← Words</a></header>
-    <section class="card">
+    <header class="sub-top">
+      <a class="back-link" href="#words=${e.unit}">${icon.back()} Words</a>
+      ${unit ? `<span class="crumb">Unit ${unit.id} · ${esc(unit.title)}</span>` : ''}
+    </header>
+
+    <section class="card word-hero">
       ${wordHeader(e)}
-      ${e.note ? `<p class="note">${esc(e.note)}</p>` : ''}
-      <div class="row">${checkButton(e)}</div>
-      ${sensesHtml(e, 99, true)}
-      ${e.forms?.length ? `<p class="forms"><span class="muted">Forms you'll hear:</span> <span lang="ko">${e.forms.map(esc).join(', ')}</span></p>` : ''}
+      ${metaChips(e)}
+      ${e.note ? `<p class="callout">${esc(e.note)}</p>` : ''}
+      <div class="hero-actions">
+        ${checkButton(e)}
+        ${!checked && convCount ? `<span class="lock-hint">${icon.lock()} ${convCount} conversation${convCount === 1 ? '' : 's'} locked</span>` : ''}
+      </div>
+    </section>
+
+    ${e.senses.map((_, i) => senseCard(e, i)).join('')}
+
+    <section class="card extras">
+      ${e.forms?.length ? `<div><h3>Forms you'll hear</h3><div class="chips">${e.forms.map((f) => `<span class="chip" lang="ko">${esc(f)}</span>`).join('')}</div></div>` : ''}
       ${relatedHtml(e)}
-      <p class="status">${isMastered(e, progress) ? 'Mastered in quizzes' : isChecked(e, progress) ? 'Learned — in your quiz' : 'Not learned yet'}${e.review !== 'approved' ? ' · <span class="draft" title="Not yet checked by a native speaker">draft</span>' : ''}</p>
+      <div class="status-line"><span>${status}</span>${e.review !== 'approved' ? '<span class="badge" title="Not yet checked by a native speaker">Draft</span>' : '<span class="badge ok">Reviewed</span>'}</div>
     </section>`;
 }
 
@@ -240,7 +297,7 @@ function wordRow(e: Entry): string {
       <span class="wl-ko" lang="ko">${esc(e.lemma)}${e.homograph ? `<sup>${e.homograph}</sup>` : ''}</span>
       <span class="wl-en">${esc(e.senses.map((s) => s.gloss[0]).join(' · '))}</span>
     </a>
-    <button class="tick ${on ? 'on' : ''}" data-check="${e.id}" aria-pressed="${on}" aria-label="${on ? 'Unmark' : 'Mark'} ${esc(e.lemma)} as learned">${on ? '✓' : ''}</button>
+    <button class="tick ${on ? 'on' : ''}" data-check="${e.id}" aria-pressed="${on}" aria-label="${on ? 'Unmark' : 'Mark'} ${esc(e.lemma)} as learned">${on ? icon.check() : ''}</button>
   </li>`;
 }
 
@@ -279,20 +336,20 @@ function wordsBodyHtml(): string {
       return `
       <section class="unit-sec ${open ? 'open' : ''}" id="unit-${u.id}">
         <button class="unit-head" data-unit="${u.id}" aria-expanded="${open}">
-          <span class="unit-num ${complete ? 'done' : ''}">${complete ? '✓' : u.id}</span>
+          <span class="unit-num ${complete ? 'done' : ''}">${complete ? icon.check() : u.id}</span>
           <span class="unit-info">
             <span class="unit-title">${esc(u.title)}</span>
             <span class="unit-meta">${done} / ${all.length} learned</span>
             ${bar(done, all.length, u.title)}
           </span>
-          <span class="chev" aria-hidden="true">›</span>
+          ${icon.chevron()}
         </button>
         ${
           open
             ? `<div class="unit-body">
                 <p class="unit-goal">${esc(u.goal)}</p>
                 ${shown.length ? `<ul class="word-list">${shown.map(wordRow).join('')}</ul>` : `<p class="empty">Nothing here for this filter.</p>`}
-                <button class="btn small" data-markall="${u.id}">${complete ? 'Unmark all in this unit' : 'Mark all in this unit as learned'}</button>
+                <button class="btn small block" data-markall="${u.id}">${complete ? 'Unmark all in this unit' : 'Mark all in this unit as learned'}</button>
               </div>`
             : ''
         }
@@ -324,14 +381,14 @@ function renderWords(unitId?: number) {
   }
   const learned = vocab.entries.filter((e) => isChecked(e, progress)).length;
   app.innerHTML = `
-    <header class="top words-top">
+    <header class="page-head">
       <div>
         <h1>Words</h1>
-        <p class="muted sub">${learned} of ${vocab.entries.length} learned · tap ○ to mark</p>
+        <p class="sub">${learned} of ${vocab.entries.length} learned · tap the circle to mark one</p>
       </div>
     </header>
     <div class="words-tools">
-      <input type="search" id="word-search" placeholder="Search Korean or English" value="${esc(wordsView.query)}" autocomplete="off" />
+      <label class="search">${icon.search()}<input type="search" id="word-search" placeholder="Search Korean or English" value="${esc(wordsView.query)}" autocomplete="off" aria-label="Search words" /></label>
       <div class="segmented small" role="radiogroup" aria-label="Show">
         ${(['all', 'todo', 'learned'] as const)
           .map((f) => `<button role="radio" aria-checked="${wordsView.filter === f}" data-filter="${f}">${{ all: 'All', todo: 'To learn', learned: 'Learned' }[f]}</button>`)
@@ -380,37 +437,52 @@ function renderWords(unitId?: number) {
 function renderSettings() {
   const dataUrl = new URL('vocab.json', location.href).href;
   const appUrl = location.href.split('#')[0];
+  const approved = vocab.entries.filter((e) => e.review === 'approved').length;
+  const row = (ic: string, title: string, sub: string, tail = '') =>
+    `<span class="row-icon">${ic}</span><span class="row-text"><b>${title}</b><span>${sub}</span></span>${tail}`;
   app.innerHTML = `
-    <header class="top"><h1>Settings</h1></header>
-    <section class="card">
-      <h3>Questions per quiz</h3>
-      <p class="muted">The quiz asks about the words you've marked as learned — each meaning separately — and brings back the ones you're about to forget.</p>
-      <div class="segmented" role="radiogroup">${[10, 20, 30, 50]
-        .map((n) => `<button role="radio" aria-checked="${progress.settings.quizSize === n}" data-size="${n}">${n}</button>`)
-        .join('')}</div>
-    </section>
-    <section class="card">
-      <h3>Home-screen widget</h3>
-      <p>The widget runs in the free <strong>Scriptable</strong> app. Paste these two addresses at the top of the widget script:</p>
-      <label class="copy">Word list<input readonly value="${esc(dataUrl)}" /></label>
-      <label class="copy">This app<input readonly value="${esc(appUrl)}" /></label>
-      <p class="muted">Full steps are in the project README.</p>
-    </section>
-    <section class="card">
-      <h3>Your progress</h3>
-      <p class="muted">Saved on this phone${persisted ? ' (protected storage)' : ''}. Export a backup now and then.</p>
-      <div class="row">
-        <button class="btn" id="export">Export</button>
-        <label class="btn">Import<input type="file" id="import" accept="application/json,.json" hidden /></label>
-        <button class="btn danger" id="reset">Reset</button>
-      </div>
-    </section>
-    <section class="card about">
-      <h3>About the words</h3>
-      <p>${vocab.entries.length} words, ordered by how often they come up in everyday conversation. Meanings and example sentences are original and are being checked against the National Institute of Korean Language's Basic Korean Dictionary (한국어기초사전) and by a native speaker.</p>
-      <p class="muted">${vocab.entries.filter((e) => e.review === 'approved').length} of ${vocab.entries.length} entries have been approved by a native speaker so far; the rest are marked draft. Data version ${esc(vocab.meta.version)}.</p>
-    </section>`;
+    <header class="page-head"><h1>Settings</h1></header>
 
+    <p class="section-label">Quiz</p>
+    <div class="group">
+      <div class="row-stack">
+        <div class="row-text"><b>Questions per quiz</b><span>Each meaning of a learned word is one question.</span></div>
+        <div class="segmented" role="radiogroup" aria-label="Questions per quiz">${[10, 20, 30, 50]
+          .map((n) => `<button role="radio" aria-checked="${progress.settings.quizSize === n}" data-size="${n}">${n}</button>`)
+          .join('')}</div>
+      </div>
+    </div>
+
+    <p class="section-label">Home-screen widget</p>
+    <div class="group">
+      <div class="row-item">${row(icon.layers(), 'Word list address', esc(dataUrl), `<button class="copy-btn" data-copy="${esc(dataUrl)}">${icon.copy()} Copy</button>`)}</div>
+      <div class="row-item">${row(icon.home(), 'App address', esc(appUrl), `<button class="copy-btn" data-copy="${esc(appUrl)}">${icon.copy()} Copy</button>`)}</div>
+    </div>
+
+    <p class="section-label">Your progress</p>
+    <div class="group">
+      <button class="row-item" id="export">${row(icon.download(), 'Export backup', 'Save your progress as a file', icon.chevron())}</button>
+      <label class="row-item">${row(icon.upload(), 'Import backup', 'Restore from a saved file', icon.chevron())}<input type="file" id="import" accept="application/json,.json" hidden /></label>
+      <button class="row-item danger" id="reset">${row(icon.trash(), 'Reset progress', 'Delete everything on this phone')}</button>
+    </div>
+
+    <p class="section-label">About the words</p>
+    <div class="group">
+      <div class="row-item">${row(icon.book(), 'Words', 'Ordered by how often they come up in conversation', `<span class="value">${vocab.entries.length}</span>`)}</div>
+      <div class="row-item">${row(icon.check(), 'Checked by a native speaker', 'Unreviewed entries are marked Draft', `<span class="value">${approved}/${vocab.entries.length}</span>`)}</div>
+    </div>
+    <p class="foot-note">Saved on this phone${persisted ? ' · protected storage' : ''} · data v${esc(vocab.meta.version)}</p>`;
+
+  app.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((b) =>
+    b.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(b.dataset.copy!);
+        b.innerHTML = `${icon.check()} Copied`;
+      } catch {
+        prompt('Copy this address:', b.dataset.copy!);
+      }
+    }),
+  );
   app.querySelectorAll<HTMLButtonElement>('[data-size]').forEach((b) =>
     b.addEventListener('click', async () => {
       await commit({ ...progress, settings: { ...progress.settings, quizSize: Number(b.dataset.size) } });
@@ -445,7 +517,7 @@ function renderSettings() {
 }
 
 function renderNotFound() {
-  app.innerHTML = `<section class="card"><p>Page not found.</p><a class="btn" href="#home">Home</a></section>`;
+  app.innerHTML = `<section class="card done"><p>Page not found.</p><a class="btn primary" href="#home">Home</a></section>`;
 }
 
 // ---------- quiz ----------
@@ -518,42 +590,30 @@ async function answer(index: number) {
 function renderQuiz() {
   if (!quiz) return;
   const remaining = quiz.queue.length + (quiz.stage === 'done' ? 0 : 1);
-  const head = `<header class="top quiz-top"><a class="back" href="#home">✕</a><span class="muted">${remaining} left</span></header>`;
+  const done = quiz.stage === 'feedback' ? quiz.answered : quiz.answered;
+  const totalQ = quiz.answered + remaining - (quiz.stage === 'feedback' ? 1 : 0);
+  const head = `<header class="quiz-top">
+      <a class="icon-btn" href="#home" aria-label="Close quiz">${icon.close()}</a>
+      ${bar(done, Math.max(totalQ, 1), 'Quiz progress')}
+      <span class="count">${Math.min(done + (quiz.stage === 'ask' ? 1 : 0), totalQ)}/${totalQ}</span>
+    </header>`;
 
   if (quiz.stage === 'done') {
+    const pct = quiz.answered ? Math.round((quiz.correct / quiz.answered) * 100) : 0;
     app.innerHTML = `${head}
-      <section class="card center">
-        <h2>${quiz.answered ? 'Nice work!' : 'Nothing to practise right now'}</h2>
-        ${quiz.answered ? `<p class="big-number">${quiz.correct} <span>/ ${quiz.answered} correct</span></p>` : ''}
-        <a class="btn primary" href="#home">Back home</a>
+      <section class="card done">
+        <h1>${quiz.answered ? (pct >= 80 ? 'Great job!' : 'Nice work!') : 'Nothing to practise'}</h1>
+        ${quiz.answered ? `<div class="score-ring" style="--p:${pct}"><div><b>${pct}%</b></div></div><p>${quiz.correct} of ${quiz.answered} answers correct</p>` : '<p>Mark some words as learned first.</p>'}
+        <a class="btn primary block" href="#home">Back home</a>
       </section>`;
     return;
   }
 
   const q = quiz.question!;
   const { entry, sense } = q.card;
-
-  if (quiz.stage === 'intro') {
-    app.innerHTML = `${head}
-      <section class="card">
-        <p class="eyebrow">New word${entry.senses.length > 1 ? ` · meaning ${entry.senses.indexOf(sense) + 1} of ${entry.senses.length}` : ''}</p>
-        ${wordHeader(entry)}
-        <p class="gloss big">${esc(glossText(sense.gloss))}</p>
-        ${sense.note ? `<p class="note">${esc(sense.note)}</p>` : ''}
-        <ul class="examples">${sense.examples.map(exampleHtml).join('')}</ul>
-        ${entry.note ? `<p class="note">${esc(entry.note)}</p>` : ''}
-        <button class="btn primary" id="go">Got it — quiz me</button>
-      </section>`;
-    app.querySelector('#go')!.addEventListener('click', () => {
-      quiz!.stage = 'ask';
-      renderQuiz();
-    });
-    return;
-  }
-
   const koPrompt = q.direction === 'ko-en';
   const prompt = koPrompt
-    ? `<p class="eyebrow">${quiz.dialogue ? 'In conversation — what does this mean here?' : 'What does this mean here?'}</p>
+    ? `<p class="eyebrow">${quiz.dialogue ? 'In conversation · what does it mean here?' : 'What does it mean here?'}</p>
        <h2 class="lemma" lang="ko">${esc(entry.lemma)}</h2>
        <p class="context ko" lang="ko">${highlight(q.context)}</p>`
     : `<p class="eyebrow">Which Korean word fits?</p>
@@ -563,31 +623,31 @@ function renderQuiz() {
   const fb = quiz.stage === 'feedback';
   const right = fb && quiz.chosen === q.answerIndex;
   app.innerHTML = `${head}
-    <section class="card">
+    <section class="card q-card">
       ${prompt}
       <div class="options ${koPrompt ? '' : 'ko-options'}">${q.options
         .map((o, i) => {
           const cls = fb ? (i === q.answerIndex ? 'right' : i === quiz!.chosen ? 'wrong' : 'dim') : '';
-          return `<button class="option ${cls}" data-i="${i}" ${fb ? 'disabled' : ''} ${koPrompt ? '' : 'lang="ko"'}>${esc(o)}</button>`;
+          return `<button class="option ${cls}" data-i="${i}" ${fb ? 'disabled' : ''} ${koPrompt ? '' : 'lang="ko"'}><span class="key">${'ABCD'[i]}</span><span>${esc(o)}</span></button>`;
         })
         .join('')}</div>
       ${
         fb
           ? `<div class="feedback ${right ? 'ok' : 'no'}">
-              <p class="verdict">${right ? '✓ Correct' : '✗ Not quite'}</p>
+              <p class="verdict">${right ? icon.check() + ' Correct' : icon.close() + ' Not quite'}</p>
               ${wordHeader(entry, false)}
               <p class="gloss">${esc(glossText(sense.gloss))}</p>
-              ${quiz.dialogue ? `<p class="conv-title">The whole conversation</p><ul class="dialogues">${dialogueHtml(quiz.dialogue)}</ul>` : `<ul class="examples">${exampleHtml(q.context)}</ul>`}
-              ${entry.senses.length > 1 ? `<p class="muted">This word has ${entry.senses.length} meanings. <a href="#word=${entry.id}" target="_self">See all</a></p>` : ''}
-              <button class="btn primary" id="next">Next</button>
+              ${quiz.dialogue ? `<ul class="dialogues">${dialogueHtml(quiz.dialogue)}</ul>` : `<ul class="examples">${exampleHtml(q.context)}</ul>`}
+              ${entry.senses.length > 1 ? `<a class="more-link" href="#word=${entry.id}">All ${entry.senses.length} meanings of ${esc(entry.lemma)} →</a>` : ''}
             </div>`
           : ''
       }
-    </section>`;
+    </section>
+    ${fb ? '<div class="next-bar"><button class="btn primary block" id="next">Next</button></div>' : ''}`;
 
   app.querySelectorAll<HTMLButtonElement>('.option').forEach((b) => b.addEventListener('click', () => answer(Number(b.dataset.i))));
   app.querySelector('#next')?.addEventListener('click', nextQuestion);
-  if (fb && koPrompt === false && right) speak(entry.lemma);
+  if (fb && !koPrompt && right) speak(entry.lemma);
 }
 
 // ---------- router ----------
@@ -645,6 +705,9 @@ async function boot() {
       s.dialogues?.forEach((d, di) => d.lines.forEach((l, li) => exampleKeys.set(l, `${e.id}:${s.id}:d${di}:${li}`)));
     }
   cards = allCards(vocab.entries);
+  // Tab bar icons.
+  const tabIcons: Record<string, () => string> = { home: icon.home, words: icon.book, settings: icon.gear };
+  document.querySelectorAll<HTMLAnchorElement>('#tabs a').forEach((a) => a.insertAdjacentHTML('afterbegin', tabIcons[a.dataset.tab!]?.() ?? ''));
   window.addEventListener('hashchange', () => route());
   route();
   persisted = await requestPersistence();
