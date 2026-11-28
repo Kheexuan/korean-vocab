@@ -129,8 +129,9 @@ def main():
                         part = {"f": display(m), "g": gloss}
                         # The same word as a noun or a 하다/되다 verb (입원 ↔ 입원하다, 격려하다 ↔ 격려) also
                         # belongs to the headword, but keeps its own meaning.
-                        related_form = not own and any(
-                            m["lemma"] == e["lemma"] + suffix or e["lemma"] == m["lemma"] + suffix for suffix in ("하다", "되다")
+                        stem = lambda w: w[:-2] if w.endswith(("하다", "되다")) else w
+                        related_form = (
+                            not own and m["lemma"] != e["lemma"] and stem(m["lemma"]) != "" and stem(m["lemma"]) == stem(e["lemma"])
                         )
                         # Link to our dictionary: the example's own headword, or an unambiguous match.
                         if own:
