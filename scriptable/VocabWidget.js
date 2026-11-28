@@ -5,7 +5,8 @@
 // ─────────────────────────────────────────────────────────────
 //  Korean Daily Words — home-screen & Lock Screen widget
 //  Shows a Korean word, its English meanings and example sentences.
-//  A new word every hour (iOS decides the exact refresh moment).
+//  A new word every time iOS refreshes the widget. The script asks for a
+//  refresh every 3 minutes, but iOS decides — usually every 15–60 minutes.
 //
 //  SETUP: paste your two addresses below (they are shown in the
 //  app under Settings → Home-screen widget).
@@ -23,7 +24,7 @@ const INK = Color.dynamic(new Color('#1d1f24'), new Color('#eceef2'));
 const MUTED = Color.dynamic(new Color('#6b6f78'), new Color('#9aa0ab'));
 const BG = Color.dynamic(new Color('#fbf9f5'), new Color('#1c1e24'));
 
-// Same formula as core/pick.ts, so the app shows the same "word of the hour".
+// Same formula as core/pick.ts. Each 3-minute slot of the day has its own word.
 function hashString(s) {
   let h = 0x811c9dc5;
   for (let i = 0; i < s.length; i++) {
@@ -33,9 +34,10 @@ function hashString(s) {
   return h >>> 0;
 }
 
-function hourKey(d) {
+const SLOT_MINUTES = 3;
+function slotKey(d) {
   const p = (n) => String(n).padStart(2, '0');
-  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}T${p(d.getHours())}`;
+  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}T${p(d.getHours())}:${p(Math.floor(d.getMinutes() / SLOT_MINUTES))}`;
 }
 
 async function loadVocab() {
@@ -63,7 +65,7 @@ function chooseEntry(data, date, param) {
     const filtered = entries.filter((e) => units.includes(e.unit));
     if (filtered.length) entries = filtered;
   }
-  return entries[hashString(hourKey(date)) % entries.length];
+  return entries[hashString(slotKey(date)) % entries.length];
 }
 
 const glossText = (sense) => sense.gloss.join(', ');
@@ -210,9 +212,8 @@ async function main() {
     widget = family.startsWith('accessory') ? buildLockScreen(entry, family) : buildHome(entry, family);
   }
 
-  // Ask iOS to refresh at the start of the next hour.
-  const next = new Date();
-  next.setMinutes(60, 5, 0);
+  // Ask iOS to refresh in 3 minutes (iOS may wait longer to save battery).
+  const next = new Date(Date.now() + SLOT_MINUTES * 60 * 1000);
   widget.refreshAfterDate = next;
 
   if (config.runsInWidget) {

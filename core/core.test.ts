@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { hashString, hourKey, pickWord } from './pick';
+import { hashString, pickWord, slotKey } from './pick';
 import { buildQuestion, conflicts } from './quiz';
 import { emptyProgress, isLearned, planSession, Rating, review, State } from './srs';
 import { allCards, type Vocab } from './types';
@@ -15,17 +15,17 @@ function seeded(seed: number) {
 }
 
 describe('pickWord', () => {
-  it('matches the widget formula (FNV-1a of local date + hour)', () => {
+  it('matches the widget formula (FNV-1a of local date + 3-minute slot)', () => {
     expect(hashString('')).toBe(0x811c9dc5);
     expect(hashString('a')).toBe(0xe40c292c);
-    const d = new Date(2026, 10, 28, 14, 30);
-    expect(hourKey(d)).toBe('2026-11-28T14');
-    expect(pickWord(vocab.entries, d)).toBe(pickWord(vocab.entries, new Date(2026, 10, 28, 14, 59)));
+    const d = new Date(2026, 10, 28, 14, 15);
+    expect(slotKey(d)).toBe('2026-11-28T14:05');
+    expect(pickWord(vocab.entries, d)).toBe(pickWord(vocab.entries, new Date(2026, 10, 28, 14, 17, 59)));
   });
 
-  it('changes word across hours', () => {
-    const ids = new Set(Array.from({ length: 24 }, (_, h) => pickWord(vocab.entries, new Date(2026, 10, 28, h)).id));
-    expect(ids.size).toBeGreaterThan(10);
+  it('changes word every 3 minutes', () => {
+    const ids = Array.from({ length: 20 }, (_, i) => pickWord(vocab.entries, new Date(2026, 10, 28, 9, i * 3)).id);
+    expect(new Set(ids).size).toBeGreaterThan(12);
   });
 });
 

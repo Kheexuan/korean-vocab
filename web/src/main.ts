@@ -59,11 +59,34 @@ function wordHeader(e: Entry, big = true): string {
     <p class="meta">${esc(e.rom)}${e.pron ? ` · [${esc(e.pron)}]` : ''} · ${POS_LABEL[e.pos] ?? e.pos}${e.hanja ? ` · <span lang="zh">${esc(e.hanja)}</span>` : ''}</p>`;
 }
 
+// Word-by-word breakdown of each example (built by tools/breakdown.py from data/lexicon.json).
+interface Part { f: string; g: string; id?: string }
+interface WordParts { w: string; p: Part[] }
+let breakdown: Record<string, WordParts[]> = {};
+const exampleKeys = new Map<Example, string>();
+
+function breakdownHtml(ex: Example): string {
+  const words = breakdown[exampleKeys.get(ex) ?? ''];
+  if (!words?.length) return '';
+  const part = (p: Part) => {
+    const ko = `<span class="bd-ko" lang="ko">${esc(p.f)}</span>`;
+    return `<span class="bd-part">${p.id ? `<a href="#word=${p.id}">${ko}</a>` : ko} <span class="bd-g">${esc(p.g)}</span></span>`;
+  };
+  return `
+    <details class="bd">
+      <summary>Word by word</summary>
+      <ul>${words
+        .map((w) => `<li><span class="bd-w" lang="ko">${esc(w.w)}</span><span class="bd-parts">${w.p.map(part).join('<span class="bd-plus">+</span>')}</span></li>`)
+        .join('')}</ul>
+    </details>`;
+}
+
 function exampleHtml(ex: Example): string {
   return `
     <li class="example">
       <p class="ko" lang="ko">${highlight(ex)} ${speakButton(ex.ko)}</p>
       <p class="en">${esc(ex.en)} <span class="lvl">${LEVEL_LABEL[ex.level] ?? ex.level}</span></p>
+      ${breakdownHtml(ex)}
     </li>`;
 }
 
@@ -116,7 +139,7 @@ function renderHome() {
     <header class="top"><h1>한국어 <span>Daily Words</span></h1></header>
 
     <section class="card hero">
-      <p class="eyebrow">Word of the hour</p>
+      <p class="eyebrow">Word right now</p>
       ${wordHeader(word)}
       ${sensesHtml(word, 1)}
       <a class="more" href="#word=${word.id}">All examples →</a>
@@ -428,19 +451,22 @@ document.addEventListener('click', (ev) => {
 
 async function boot() {
   app.innerHTML = '<p class="loading">불러오는 중… Loading…</p>';
-  const [v, l, p] = await Promise.all([
+  const [v, l, p, b] = await Promise.all([
     fetch('./vocab.json').then((r) => r.json()),
     fetch('./levels.json').then((r) => r.json()),
     loadProgress(),
+    fetch('./breakdown.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
   ]);
   vocab = v;
   levels = l;
   progress = p;
+  breakdown = b;
+  for (const e of vocab.entries) for (const s of e.senses) s.examples.forEach((ex, i) => exampleKeys.set(ex, `${e.id}:${s.id}:${i}`));
   cards = allCards(vocab.entries);
   window.addEventListener('hashchange', route);
   route();
   persisted = await requestPersistence();
-  // Refresh the "word of the hour" when the app comes back to the foreground.
+  // Refresh the "word right now" when the app comes back to the foreground.
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'visible' && (location.hash || '#home') === '#home') renderHome();
   });

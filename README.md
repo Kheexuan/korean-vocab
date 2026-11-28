@@ -45,7 +45,7 @@ Everything is free: no Apple Developer account, no App Store, no Mac.
 6. Optional: set **Parameter** to a unit number (for example `1` or `1,2`) so the widget only shows words from those units.
 7. For the Lock Screen, long-press the Lock Screen → **Customize** → add a Scriptable widget, and choose the same script.
 
-Tapping the widget opens that word in the app. iOS decides exactly when widgets refresh, so the word normally changes about once an hour.
+Tapping the widget opens that word in the app, where every example has a **Word by word** breakdown. The script asks for a new word every 3 minutes, but iOS decides when widgets actually refresh (usually every 15–60 minutes, less often in Low Power Mode).
 
 ## Working on it (Windows)
 
@@ -61,6 +61,7 @@ Then open http://localhost:5173. To try it on your iPhone over the same Wi-Fi, o
 |---|---|
 | `npm run validate` | Checks `data/vocab.json`: every meaning has ≥ 2 examples, each example contains the word, words spelled the same are numbered and linked, and so on |
 | `py tools/check_morph.py` | Uses the Kiwi Korean analyser to confirm each example sentence really contains its word, even when conjugated (갔어요 → 가다). Install it first with `py -m pip install kiwipiepy` |
+| `py tools/breakdown.py` | Rebuilds the **word-by-word breakdown** of every example (`data/breakdown.json`). Kiwi splits each sentence into parts, and the English meaning of each part comes from the hand-written `data/lexicon.json`. Run `py tools/breakdown.py --todo` to list parts that still need a meaning. Run it after editing any sentence; `npm run validate` fails if a breakdown is out of date |
 | `npm test` | Tests for quiz logic, spaced repetition and the widget (run against a fake Scriptable) |
 | `npm run build` | Validates the data, then builds the site into `dist/` |
 
@@ -68,7 +69,9 @@ Then open http://localhost:5173. To try it on your iPhone over the same Wi-Fi, o
 ```
 data/vocab.json      the words (the one file to edit to add words)
 data/levels.json     tiers, milestones and unit goals
-core/                shared logic, no browser code: word of the hour, quiz, FSRS scheduling
+data/lexicon.json    English meanings for every word and ending used in the examples
+data/breakdown.json  word-by-word breakdown of each example (generated)
+core/                shared logic, no browser code: word picker, quiz, FSRS scheduling
 web/                 the app
 scriptable/          the widget script
 tools/               data checks and helpers

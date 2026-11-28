@@ -84,6 +84,22 @@ for (const [lemma, group] of byLemma) {
   }
 }
 
+// The word-by-word breakdown (data/breakdown.json) must match the current sentences.
+// If you edit a sentence, run:  py tools/breakdown.py
+const breakdown = JSON.parse(readFileSync(new URL('../data/breakdown.json', import.meta.url), 'utf8'));
+for (const e of entries) {
+  for (const s of e.senses) {
+    s.examples.forEach((x, n) => {
+      const key = `${e.id}:${s.id}:${n}`;
+      const words = breakdown[key];
+      const expected = x.ko.split(' ').map((w) => w.replace(/[.?!,…—]+$/, '')).filter(Boolean);
+      if (!words) err(key, 'no word-by-word breakdown — run: py tools/breakdown.py');
+      else if (words.map((w) => w.w).join(' ') !== expected.join(' ')) err(key, `breakdown is out of date for "${x.ko}" — run: py tools/breakdown.py`);
+      else if (words.some((w) => w.p.length === 0 || w.p.some((p) => !p.g))) err(key, 'breakdown has a word without a meaning');
+    });
+  }
+}
+
 const senses = entries.reduce((n, e) => n + e.senses.length, 0);
 const examples = entries.reduce((n, e) => n + e.senses.reduce((m, s) => m + s.examples.length, 0), 0);
 for (const l of [...errors, ...warns]) console.log(l);

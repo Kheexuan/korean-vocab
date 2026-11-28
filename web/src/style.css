@@ -146,3 +146,19 @@ mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1
 #tabs { position: fixed; left: 0; right: 0; bottom: 0; display: flex; justify-content: center; background: color-mix(in srgb, var(--card) 92%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom); }
 #tabs a { flex: 1; max-width: 180px; text-align: center; padding: 14px 0; text-decoration: none; color: var(--muted); font-weight: 600; font-size: .92rem; }
 #tabs a.on { color: var(--accent); }
+
+/* Word-by-word breakdown under each example */
+.bd { margin-top: 4px; font-size: .88rem; }
+.bd summary { cursor: pointer; color: var(--blue); font-weight: 600; list-style: none; display: inline-block; padding: 2px 0; }
+.bd summary::-webkit-details-marker { display: none; }
+.bd summary::before { content: '▸ '; }
+.bd[open] summary::before { content: '▾ '; }
+.bd ul { list-style: none; padding: 8px 10px; margin: 4px 0 0; background: var(--bg); border-radius: 10px; display: grid; gap: 6px; }
+.bd li { display: grid; grid-template-columns: minmax(70px, auto) 1fr; gap: 10px; align-items: baseline; }
+.bd-w { font-weight: 700; font-size: 1rem; }
+.bd-parts { display: flex; flex-wrap: wrap; gap: 2px 4px; align-items: baseline; }
+.bd-part { white-space: normal; }
+.bd-ko { font-weight: 600; }
+.bd-part a { text-decoration: none; border-bottom: 1px dotted var(--blue); }
+.bd-g { color: var(--muted); }
+.bd-plus { color: var(--muted); padding: 0 2px; }

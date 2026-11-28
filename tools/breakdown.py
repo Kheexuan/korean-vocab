@@ -1,0 +1,143 @@
+"""Builds a word-by-word breakdown of every example sentence.
+
+    제 친구를 소개할게요.
+    → 제 = 저 "I (humble)" + 의 "'s"   친구를 = 친구 "friend" + 를 "object marker"
+      소개할게요 = 소개하다 "to introduce" + -ㄹ게요 "I'll (promise)"
+
+Kiwi (kiwipiepy) splits each sentence into parts and gives each part its dictionary form.
+The English meaning of every part comes from data/lexicon.json, which is written and
+reviewed by hand, so the analyser never invents meanings.
+
+    py tools/breakdown.py --todo   list parts that still need an English meaning
+    py tools/breakdown.py          write data/breakdown.json (fails if anything is missing)
+"""
+import json
+import sys
+from collections import OrderedDict
+from pathlib import Path
+
+from kiwipiepy import Kiwi
+
+sys.stdout.reconfigure(encoding="utf-8")
+ROOT = Path(__file__).resolve().parent.parent
+vocab = json.loads((ROOT / "data" / "vocab.json").read_text(encoding="utf-8"))
+lex_path = ROOT / "data" / "lexicon.json"
+lex = json.loads(lex_path.read_text(encoding="utf-8")) if lex_path.exists() else {}
+lexicon = lex.get("parts", {})      # "lemma/TAG" -> English meaning
+word_fix = lex.get("words", {})     # whole word -> hand-written parts (where the analyser is wrong)
+context = lex.get("context", {})    # sentence -> {"lemma/TAG": meaning} (same spelling, different word)
+kiwi = Kiwi()
+
+PUNCT = {"SF", "SP", "SS", "SSO", "SSC", "SE", "SO", "SW"}
+VERBAL = {"VV", "VA", "VX", "VCP", "VCN"}
+# Kiwi writes some endings with "trailing consonant" jamo (ᆯ, ᆫ, ᆸ, ᆷ); show the normal letters.
+JAMO = str.maketrans({"ᆫ": "ㄴ", "ᆯ": "ㄹ", "ᆸ": "ㅂ", "ᆷ": "ㅁ", "ᆨ": "ㄱ", "ᆻ": "ㅆ", "ᆼ": "ㅇ", "ᆺ": "ㅅ"})
+
+# Words in our own dictionary, so the app can link to them.
+by_lemma = {}
+for e in vocab["entries"]:
+    by_lemma.setdefault(e["lemma"], []).append(e)
+
+
+# Tags that count as "the same word" as a dictionary entry of this part of speech.
+POS_TAGS = {
+    "noun": {"NNG", "NNP", "NNB", "NR", "NP"}, "pronoun": {"NP", "NNG", "NNB", "MM", "IC"},
+    "numeral": {"NR", "NNB", "NNG"}, "verb": {"VV", "VX", "VA"}, "adjective": {"VA", "VV", "VX", "VCN"},
+    "adverb": {"MAG", "MAJ", "NNG"}, "determiner": {"MM", "NP"}, "interjection": {"IC", "NP", "MAG"},
+}
+
+
+def base(tag: str) -> str:
+    return tag.split("-")[0]
+
+
+def parts_of(sentence: str):
+    """Returns [(eojeol_text, [morpheme dicts])] for one sentence."""
+    tokens = [t for t in kiwi.tokenize(sentence) if base(t.tag) not in PUNCT]
+    # Space-separated chunks of the sentence (어절) and where each starts.
+    chunks, pos = [], 0
+    for word in sentence.split(" "):
+        chunks.append((pos, pos + len(word), word))
+        pos += len(word) + 1
+    grouped = OrderedDict()
+    for t in tokens:
+        idx = next(i for i, (s, e, _) in enumerate(chunks) if s <= t.start < e)
+        grouped.setdefault(idx, []).append(t)
+
+    result = []
+    for idx, toks in grouped.items():
+        morphs, i = [], 0
+        while i < len(toks):
+            t, tag = toks[i], base(toks[i].tag)
+            nxt = toks[i + 1] if i + 1 < len(toks) else None
+            # Noun + 하다/되다 suffix → one verb/adjective (소개 + 하 → 소개하다).
+            if tag in {"NNG", "XR", "MAG"} and nxt is not None and base(nxt.tag) in {"XSV", "XSA"}:
+                kind = "VV" if base(nxt.tag) == "XSV" else "VA"
+                morphs.append({"form": t.form + nxt.form, "lemma": t.form + nxt.form + "다", "tag": kind})
+                i += 2
+                continue
+            if tag in VERBAL or tag.startswith("V"):
+                morphs.append({"form": t.form, "lemma": t.lemma if t.lemma.endswith("다") else t.form + "다", "tag": tag})
+            else:
+                form = t.form.translate(JAMO)
+                morphs.append({"form": form, "lemma": form, "tag": tag})
+            i += 1
+        text = chunks[idx][2].rstrip(".?!,…—")
+        result.append((text, morphs))
+    return result
+
+
+def key(m) -> str:
+    return f"{m['lemma']}/{m['tag']}"
+
+
+def display(m) -> str:
+    return "-" + m["form"] if m["tag"].startswith("E") else m["lemma"] if m["tag"] in VERBAL or m["tag"].startswith("V") else m["form"]
+
+
+def main():
+    todo = OrderedDict()
+    out = {}
+    for e in vocab["entries"]:
+        for s in e["senses"]:
+            for n, x in enumerate(s["examples"]):
+                words = []
+                for text, morphs in parts_of(x["ko"]):
+                    if text in word_fix:
+                        words.append({"w": text, "p": word_fix[text]})
+                        continue
+                    parts = []
+                    for m in morphs:
+                        k = key(m)
+                        own = m["lemma"] == e["lemma"] and m["tag"] in POS_TAGS.get(e["pos"], set())
+                        # The word this example teaches gets the exact meaning being taught.
+                        gloss = ", ".join(s["gloss"][:2]) if own else context.get(x["ko"], {}).get(k) or lexicon.get(k)
+                        if gloss is None:
+                            todo.setdefault(k, x["ko"])
+                            continue
+                        part = {"f": display(m), "g": gloss}
+                        # Link to our dictionary: the example's own headword, or an unambiguous match.
+                        if own:
+                            part["id"] = e["id"]
+                        else:
+                            # Another dictionary word: link only if exactly one entry fits this spelling AND part of speech
+                            # (so the subject marker 이 never links to 이 "this").
+                            fits = [o for o in by_lemma.get(m["lemma"], []) if m["tag"] in POS_TAGS.get(o["pos"], set())]
+                            if len(fits) == 1:
+                                part["id"] = fits[0]["id"]
+                        parts.append(part)
+                    words.append({"w": text, "p": parts})
+                out[f"{e['id']}:{s['id']}:{n}"] = words
+
+    if "--todo" in sys.argv or todo:
+        for k, sample in todo.items():
+            print(f"{k}\t{sample}")
+        print(f"\n{len(todo)} parts need an English meaning in data/lexicon.json", file=sys.stderr)
+        sys.exit(1 if todo else 0)
+
+    (ROOT / "data" / "breakdown.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    unused = set(lexicon) - {key(m) for e in vocab["entries"] for s in e["senses"] for x in s["examples"] for _, ms in parts_of(x["ko"]) for m in ms}
+    print(f"Wrote data/breakdown.json for {len(out)} examples ({len(lexicon)} lexicon entries, {len(unused)} unused)")
+
+
+main()
