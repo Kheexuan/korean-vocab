@@ -127,6 +127,11 @@ def main():
                             todo.setdefault(k, x["ko"])
                             continue
                         part = {"f": display(m), "g": gloss}
+                        # The same word as a noun or a 하다/되다 verb (입원 ↔ 입원하다, 격려하다 ↔ 격려) also
+                        # belongs to the headword, but keeps its own meaning.
+                        related_form = not own and any(
+                            m["lemma"] == e["lemma"] + suffix or e["lemma"] == m["lemma"] + suffix for suffix in ("하다", "되다")
+                        )
                         # Link to our dictionary: the example's own headword, or an unambiguous match.
                         if own:
                             part["id"] = e["id"]
@@ -136,6 +141,9 @@ def main():
                             fits = [o for o in by_lemma.get(m["lemma"], []) if m["tag"] in POS_TAGS.get(o["pos"], set())]
                             if len(fits) == 1:
                                 part["id"] = fits[0]["id"]
+                            elif related_form and not by_lemma.get(m["lemma"]):
+                                # No entry of its own (e.g. 입원하다 when only 입원 is listed): link to the headword.
+                                part["id"] = e["id"]
                         parts.append(part)
                     words.append({"w": text, "p": parts})
                 out[out_key] = words

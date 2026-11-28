@@ -6,7 +6,7 @@ Read this first when starting new work on Korean Daily Words. The README has set
 
 - **Live:** https://kheexuan.github.io/korean-vocab/ (GitHub `Kheexuan/korean-vocab`, branch `main`). Every push deploys through GitHub Actions in about 1 minute.
 - **Content:** the Beginner tier is complete: 1,835 words in 92 units, 1,927 meanings, 3,854 example sentences, 1,927 short conversations, and a word-by-word breakdown of every sentence.
-- **Intermediate tier started:** units 93–97 (100 words: life events & memories, getting along with people, careers, opinions & discussion, renting & home problems). Total now 1,935 words, 2,028 meanings, 8,122 sentences with breakdowns. Next batch starts at unit 98.
+- **Intermediate tier started:** units 93–102 (200 words: life events & memories, getting along with people, careers, opinions & discussion, renting & home problems, medical care, society & the news, feelings 4, online life, university life 2). Total now 2,035 words, 2,129 meanings, 8,527 sentences with breakdowns. Next batch starts at unit 103.
 - **Quality:** all checks pass (`npm run validate`, `py tools/check_morph.py`, `npm test`, 24 tests). A full read-through review was done (70 fixes). Every entry is still `"review": "draft"` because no native Korean speaker has checked it yet.
 - **Widget:** `scriptable/VocabWidget.js` is current. It hasn't changed since the user last pasted it into Scriptable.
 
@@ -45,7 +45,7 @@ Read this first when starting new work on Korean Daily Words. The README has set
 ## Possible next steps
 
 1. **Native-speaker review:** have a Korean speaker check the sentences, then set `"review": "approved"`. The app shows the approved count in Settings.
-2. **Intermediate tier:** in progress (units 93–97 done). The target is 5,690 words in total (TOPIK 3–4), with milestones in `data/levels.json`. Same batch pipeline; set `tier: 'intermediate'` on each unit. The Home screen still shows Beginner progress only.
+2. **Intermediate tier:** in progress (units 93–102 done). The target is 5,690 words in total (TOPIK 3–4), with milestones in `data/levels.json`. Same batch pipeline; set `tier: 'intermediate'` on each unit. The Home screen still shows Beginner progress only.
 3. **Reader improvements:** the Reader is built. Ideas: saved texts, a stronger analyser (a Kiwi WASM build) for rare endings, choosing the right meaning for homographs from context.
 4. **Small tidy-ups:** British and American spelling are mixed in units 1–45 (Mom/Mum, color/colour, movie/film).
 5. **Later:** a native App Store app (Expo) that reuses `data/` and `core/`, once paying for the Apple developer account is worth it.
@@ -55,7 +55,7 @@ Read this first when starting new work on Korean Daily Words. The README has set
 **Process**
 - **Pushed with failing tests.** A command chain like `vitest | grep … && git commit` doesn't stop when tests fail, because `grep` succeeds. Run the tests as their own step and read the result before committing.
 - **Tests broke as the data grew.** One test hit its time limit and another searched too narrowly for a 4-meaning word. When the data grows, expect tests that loop over it to need larger limits.
-- **A duplicate word slipped in** (느끼다 was already there). Before drafting, check the planned lemmas against `data/vocab.json`.
+- **A duplicate word slipped in** (느끼다 was already there). Before drafting, check the planned lemmas against `data/vocab.json`, including noun/하다-verb pairs (출근 vs 출근하다). Pairs are allowed, but the noun entry's examples must use the noun (출근 첫날), not the verb, or they repeat the verb entry.
 - **Scratch code got into the data.** A messy inline expression produced a wrong romanization (웹툰 → "woptun"; correct is "weptun"). Type values plainly, then grep to confirm them.
 - **Shell quoting broke JavaScript.** Backticks and `${}` inside `node -e "…"` were mangled by bash. Write JS that has template strings into files, not inline commands.
 - **Windows CRLF line endings** broke exact string matching in edit scripts. Normalise `\r\n` first.
