@@ -9,11 +9,12 @@ Everything is free: no Apple Developer account, no App Store, no Mac.
 
 ## What's in it now
 
-- **300 Beginner words** in 15 units: 378 meanings, 756 basic example sentences and 378 short conversations (2–4 lines between two people), all with English translations. They are ordered for conversation: polite phrases first, then the words you hear most in everyday speech.
+- **The full Beginner list: 1,835 words** in 92 units: 1,927 meanings, 3,854 example sentences and 1,927 short conversations (2–4 lines between two people), all with English translations. They are ordered for conversation: polite phrases first, then the words you hear most in everyday speech, then themes such as food, transport, work, health, feelings and set phrases.
+- **Pronunciation:** tap the speaker to hear any word or sentence. Under Settings → Pronunciation you can pick the voice and speed; downloading an Enhanced or Premium Korean voice on the iPhone makes it sound much more natural.
 - **Word by word:** every sentence can be opened to show what each word and ending means (친구를 = 친구 "friend" + 를 "object marker").
 - **Mark as learned:** the quiz only asks about words you've marked. Marking a word also unlocks its conversation examples, and once you answer a meaning right a few times the quiz switches to asking it inside a conversation line.
 - Words spelled the same are kept apart. 배 is three separate words (belly, pear, boat), and 눈 is two (eye, snow). The quiz never counts a different meaning as wrong.
-- Three levels with goals: **Beginner** (1,835 words, TOPIK 2), **Intermediate** (5,690, TOPIK 3–4) and **Expert** (10,635, TOPIK 5–6). The first 300 words are in 15 units, each with a goal.
+- Three levels with goals: **Beginner** (1,835 words, TOPIK 2), **Intermediate** (5,690, TOPIK 3–4) and **Expert** (10,635, TOPIK 5–6). Beginner is complete; each of its 92 units has a goal.
 - **All entries are drafts.** They need a native Korean speaker's approval before you can rely on them (see [Checking the words](#checking-the-words)).
 
 ## Put it on your iPhone (about 15 minutes, one time)
@@ -90,7 +91,12 @@ Every entry has `"review": "draft"`. Before trusting an entry:
 
 ## Adding words
 
-Copy an existing entry in `data/vocab.json` and give it the next `id` and `order`. Each meaning needs at least 2 examples, and `form` must be the exact text of the word inside the sentence (it gets highlighted). If a word has the same spelling as another, give both a `homograph` number and list each other under `related`. Then run the checks above.
+Words are added a unit at a time from a draft file. The format is described at the top of [`tools/add-batch.cjs`](tools/add-batch.cjs).
+
+1. `node tools/add-batch.cjs path/to/draft.cjs` adds the units. It keeps ids stable when you run it again, and numbers and links words that are spelled the same.
+2. Run `npm run validate` and `py tools/check_morph.py`. Each meaning needs at least 2 examples and a conversation, and `form` must be the exact text of the word inside the sentence (it gets highlighted).
+3. Run `py tools/breakdown.py --todo`, add English meanings for the parts it lists to a small file of `{ parts, words, context }`, and merge it with `node tools/merge-lexicon.cjs file.cjs`.
+4. Run `py tools/breakdown.py` and `npm test`.
 
 ## Later
 
