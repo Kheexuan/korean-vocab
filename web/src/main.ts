@@ -230,25 +230,151 @@ function renderWord(id: string) {
     </section>`;
 }
 
+// Words tab: search + filter on top, then one fold-out section per unit.
+const wordsView = { query: '', filter: 'all' as 'all' | 'todo' | 'learned', open: new Set<number>() };
+
+function wordRow(e: Entry): string {
+  const on = isChecked(e, progress);
+  return `<li class="${on ? 'is-on' : ''}">
+    <a href="#word=${e.id}">
+      <span class="wl-ko" lang="ko">${esc(e.lemma)}${e.homograph ? `<sup>${e.homograph}</sup>` : ''}</span>
+      <span class="wl-en">${esc(e.senses.map((s) => s.gloss[0]).join(' · '))}</span>
+    </a>
+    <button class="tick ${on ? 'on' : ''}" data-check="${e.id}" aria-pressed="${on}" aria-label="${on ? 'Unmark' : 'Mark'} ${esc(e.lemma)} as learned">${on ? '✓' : ''}</button>
+  </li>`;
+}
+
+function matchesWord(e: Entry): boolean {
+  const on = isChecked(e, progress);
+  if (wordsView.filter === 'todo' && on) return false;
+  if (wordsView.filter === 'learned' && !on) return false;
+  const q = wordsView.query.trim().toLowerCase();
+  if (!q) return true;
+  // English and romanization match from the start of a word ("eat" finds "to eat", not "weather").
+  const safe = q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const wordStart = new RegExp('(^|[^a-z])' + safe);
+  return (
+    e.lemma.includes(q) ||
+    e.rom.startsWith(q) ||
+    (e.forms ?? []).some((f) => f.includes(q)) ||
+    e.senses.some((s) => s.gloss.some((g) => wordStart.test(g.toLowerCase())))
+  );
+}
+
+function wordsBodyHtml(): string {
+  const searching = wordsView.query.trim() !== '';
+  if (searching) {
+    const hits = vocab.entries.filter(matchesWord);
+    return hits.length
+      ? `<p class="muted result-count">${hits.length} word${hits.length === 1 ? '' : 's'} found</p><ul class="word-list">${hits.map(wordRow).join('')}</ul>`
+      : `<p class="empty">No words match “${esc(wordsView.query)}”.</p>`;
+  }
+  const unitHtml = (u: (typeof levels.units)[number]) => {
+      const all = vocab.entries.filter((e) => e.unit === u.id);
+      if (!all.length) return '';
+      const shown = all.filter(matchesWord);
+      const done = all.filter((e) => isChecked(e, progress)).length;
+      const complete = done === all.length;
+      const open = wordsView.open.has(u.id);
+      return `
+      <section class="unit-sec ${open ? 'open' : ''}" id="unit-${u.id}">
+        <button class="unit-head" data-unit="${u.id}" aria-expanded="${open}">
+          <span class="unit-num ${complete ? 'done' : ''}">${complete ? '✓' : u.id}</span>
+          <span class="unit-info">
+            <span class="unit-title">${esc(u.title)}</span>
+            <span class="unit-meta">${done} / ${all.length} learned</span>
+            ${bar(done, all.length, u.title)}
+          </span>
+          <span class="chev" aria-hidden="true">›</span>
+        </button>
+        ${
+          open
+            ? `<div class="unit-body">
+                <p class="unit-goal">${esc(u.goal)}</p>
+                ${shown.length ? `<ul class="word-list">${shown.map(wordRow).join('')}</ul>` : `<p class="empty">Nothing here for this filter.</p>`}
+                <button class="btn small" data-markall="${u.id}">${complete ? 'Unmark all in this unit' : 'Mark all in this unit as learned'}</button>
+              </div>`
+            : ''
+        }
+      </section>`;
+  };
+  // Group units under their level (Beginner, Intermediate, Expert).
+  return levels.tiers
+    .map((t) => {
+      const units = levels.units.filter((u) => u.tier === t.id && vocab.entries.some((e) => e.unit === u.id));
+      if (!units.length) return '';
+      const words = vocab.entries.filter((e) => e.tier === t.id);
+      const done = words.filter((e) => isChecked(e, progress)).length;
+      return `<h2 class="tier-head">${esc(t.name)} <span>${esc(t.topik)} · ${done}/${words.length}</span></h2>${units.map(unitHtml).join('')}`;
+    })
+    .join('');
+}
+
+let lastWordsUnit: number | undefined;
+
 function renderWords(unitId?: number) {
-  const unit = unitId ? levels.units.find((u) => u.id === unitId) : undefined;
-  const list = vocab.entries.filter((e) => !unit || e.unit === unit.id);
+  // Only act on a unit link when it is newly followed, not on every re-render.
+  const followUnit = unitId !== undefined && unitId !== lastWordsUnit;
+  lastWordsUnit = unitId;
+  if (followUnit) wordsView.open.add(unitId!);
+  if (!wordsView.open.size) {
+    // Open the first unit that isn't finished yet.
+    const first = levels.units.find((u) => vocab.entries.some((e) => e.unit === u.id && !isChecked(e, progress)));
+    if (first) wordsView.open.add(first.id);
+  }
+  const learned = vocab.entries.filter((e) => isChecked(e, progress)).length;
   app.innerHTML = `
-    <header class="top"><h1>${unit ? esc(unit.title) : 'All words'}</h1></header>
-    <div class="chips">
-      <a href="#words" class="${unit ? '' : 'on'}">All</a>
-      ${levels.units.map((u) => `<a href="#words=${u.id}" class="${u.id === unit?.id ? 'on' : ''}">Unit ${u.id}</a>`).join('')}
+    <header class="top words-top">
+      <div>
+        <h1>Words</h1>
+        <p class="muted sub">${learned} of ${vocab.entries.length} learned · tap ○ to mark</p>
+      </div>
+    </header>
+    <div class="words-tools">
+      <input type="search" id="word-search" placeholder="Search Korean or English" value="${esc(wordsView.query)}" autocomplete="off" />
+      <div class="segmented small" role="radiogroup" aria-label="Show">
+        ${(['all', 'todo', 'learned'] as const)
+          .map((f) => `<button role="radio" aria-checked="${wordsView.filter === f}" data-filter="${f}">${{ all: 'All', todo: 'To learn', learned: 'Learned' }[f]}</button>`)
+          .join('')}
+      </div>
     </div>
-    ${unit ? `<p class="unit-goal-block">Goal: ${esc(unit.goal)}</p>` : ''}
-    <p class="muted hint">Tap the circle to mark a word as learned. The quiz only asks about words you've marked.</p>
-    <ul class="word-list">${list
-      .map(
-        (e) => `<li><a href="#word=${e.id}">
-          <span class="wl-ko" lang="ko">${esc(e.lemma)}${e.homograph ? `<sup>${e.homograph}</sup>` : ''}</span>
-          <span class="wl-en">${esc(e.senses.map((s) => s.gloss[0]).join('; '))}</span></a>
-          <button class="tick ${isChecked(e, progress) ? 'on' : ''}" data-check="${e.id}" aria-pressed="${isChecked(e, progress)}" aria-label="Mark ${esc(e.lemma)} as learned">${isChecked(e, progress) ? '✓' : ''}</button></li>`,
-      )
-      .join('')}</ul>`;
+    <div id="words-body">${wordsBodyHtml()}</div>`;
+
+  const body = app.querySelector<HTMLElement>('#words-body')!;
+  const refresh = () => { body.innerHTML = wordsBodyHtml(); };
+  app.querySelector<HTMLInputElement>('#word-search')!.addEventListener('input', (ev) => {
+    wordsView.query = (ev.target as HTMLInputElement).value;
+    refresh();
+  });
+  app.querySelectorAll<HTMLButtonElement>('[data-filter]').forEach((b) =>
+    b.addEventListener('click', () => {
+      wordsView.filter = b.dataset.filter as typeof wordsView.filter;
+      app.querySelectorAll<HTMLButtonElement>('[data-filter]').forEach((x) => x.setAttribute('aria-checked', String(x === b)));
+      refresh();
+    }),
+  );
+  body.addEventListener('click', async (ev) => {
+    const head = (ev.target as HTMLElement).closest<HTMLElement>('[data-unit]');
+    if (head) {
+      const id = Number(head.dataset.unit);
+      if (wordsView.open.has(id)) wordsView.open.delete(id);
+      else wordsView.open.add(id);
+      refresh();
+      return;
+    }
+    const all = (ev.target as HTMLElement).closest<HTMLElement>('[data-markall]');
+    if (all) {
+      const ids = vocab.entries.filter((e) => e.unit === Number(all.dataset.markall)).map((e) => e.id);
+      const markOn = !ids.every((id) => progress.learned[id]);
+      let next = progress;
+      for (const id of ids) next = setLearned(next, id, markOn, new Date());
+      await commit(next);
+      const y = window.scrollY;
+      renderWords();
+      window.scrollTo(0, y);
+    }
+  });
+  if (followUnit) document.getElementById(`unit-${unitId}`)?.scrollIntoView({ block: 'start' });
 }
 
 function renderSettings() {

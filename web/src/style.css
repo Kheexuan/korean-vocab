@@ -186,3 +186,38 @@ mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1
 .dialogue .en { margin: 2px 0 0; color: var(--muted); font-size: .92rem; }
 .dialogue > .lvl { justify-self: end; }
 .locked { margin-top: 10px; font-size: .88rem; color: var(--muted); background: var(--bg); padding: 8px 12px; border-radius: 10px; }
+
+/* ── Words tab ── */
+.words-top { align-items: flex-end; }
+.words-top .sub { margin: 4px 0 0; font-size: .88rem; }
+.words-tools { position: sticky; top: 0; z-index: 2; background: var(--bg); padding: 4px 0 12px; display: grid; gap: 10px; }
+.words-tools input[type='search'] { width: 100%; font: inherit; padding: 11px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--ink); -webkit-appearance: none; appearance: none; }
+.words-tools input[type='search']:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+.segmented.small button { padding: 8px; font-size: .9rem; }
+
+.unit-sec { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); margin-bottom: 10px; overflow: hidden; }
+.unit-head { width: 100%; display: grid; grid-template-columns: 36px 1fr 20px; gap: 12px; align-items: center; padding: 14px 16px; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.unit-num { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; background: var(--bg); color: var(--ink); }
+.unit-num.done { background: var(--ok); color: #fff; }
+.unit-info { display: grid; gap: 2px; min-width: 0; }
+.unit-info .unit-title { font-weight: 700; }
+.unit-meta { font-size: .82rem; color: var(--muted); }
+.unit-info .bar { margin: 4px 0 0; height: 6px; }
+.chev { font-size: 1.5rem; color: var(--muted); transition: transform .15s; justify-self: end; }
+.unit-sec.open .chev { transform: rotate(90deg); }
+.unit-body { padding: 0 16px 16px; }
+.unit-body .unit-goal { font-size: .88rem; color: var(--muted); margin: 0 0 10px; }
+.unit-body .word-list { border-radius: 12px; margin-bottom: 12px; }
+.btn.small { padding: 9px 14px; font-size: .88rem; width: 100%; }
+
+/* Word rows: Korean on top, full meaning underneath (no cut-off) */
+.word-list li { display: flex; align-items: center; gap: 8px; }
+.word-list li a { flex: 1; display: grid; grid-template-columns: 1fr; gap: 2px; padding: 11px 0 11px 14px; min-width: 0; }
+.word-list .wl-ko { font-size: 1.12rem; }
+.word-list .wl-en { white-space: normal; overflow: visible; text-overflow: clip; font-size: .9rem; line-height: 1.35; }
+.word-list li.is-on .wl-ko { color: var(--ok); }
+.tick { width: 32px; height: 32px; margin-right: 12px; }
+.result-count { font-size: .85rem; margin: 0 0 8px; }
+.empty { color: var(--muted); text-align: center; padding: 20px 0; }
+.tier-head { font-size: .78rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); margin: 6px 2px 10px; display: flex; justify-content: space-between; gap: 8px; }
+.tier-head span { color: var(--muted); font-weight: 600; text-transform: none; letter-spacing: 0; }
