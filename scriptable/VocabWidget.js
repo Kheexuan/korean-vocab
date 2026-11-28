@@ -158,8 +158,14 @@ function buildLockScreen(entry, family) {
     t.centerAlignText();
     w.addSpacer();
   } else {
-    addText(w, `${entry.lemma}  ${entry.rom}`, 16, { bold: true, lines: 1, scale: 0.5 });
-    addText(w, entry.senses.map((s) => s.gloss[0]).join(' · '), 13, { lines: 2 });
+    // Rectangular Lock Screen widget: iOS gives about 3 short lines, so use all three —
+    // word + meaning, a short Korean example, and its English translation.
+    // The shortest example fits best; its meaning is the one shown on line 1.
+    const pairs = entry.senses.flatMap((s) => s.examples.map((ex) => ({ s, ex })));
+    const { s, ex } = pairs.reduce((a, b) => (b.ex.ko.length < a.ex.ko.length ? b : a));
+    addText(w, `${entry.lemma}  ${s.gloss[0]}`, 15, { bold: true, lines: 1, scale: 0.6 });
+    addText(w, ex.ko, 13, { lines: 1, scale: 0.6 });
+    addText(w, ex.en, 11, { lines: 1, scale: 0.6 });
   }
   return w;
 }

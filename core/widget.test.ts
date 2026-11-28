@@ -79,6 +79,12 @@ describe('Scriptable widget', () => {
       expect(joined).toContain(entry.lemma);
       expect(w.url).toBe(`https://example.test/app/#word=${entry.id}`);
       expect(w.refreshAfterDate.getTime()).toBeGreaterThan(Date.now());
+      if (family === 'accessoryRectangular') {
+        // Lock Screen: word + meaning on line 1, then a Korean example and its translation.
+        expect(env.texts).toHaveLength(3);
+        const examples = entry.senses.flatMap((s) => s.examples);
+        expect(examples.some((ex) => ex.ko === env.texts[1] && ex.en === env.texts[2])).toBe(true);
+      }
       if (['medium', 'large', 'extraLarge'].includes(family)) {
         expect(joined).toContain(entry.senses[0].gloss[0]);
         expect(joined).toContain(entry.senses[0].examples[0].ko);
