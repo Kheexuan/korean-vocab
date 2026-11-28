@@ -58,6 +58,21 @@ entries.forEach((e, i) => {
       if (prev) warn(xid, `same sentence also used in ${prev}`);
       else seenSentences.set(x.ko, xid);
     });
+    // Conversation examples: every meaning needs at least one short dialogue.
+    if (!Array.isArray(s.dialogues) || s.dialogues.length === 0) err(sid, 'needs at least 1 conversation (dialogues)');
+    (s.dialogues ?? []).forEach((d, di) => {
+      const did = `${sid}/d${di + 1}`;
+      if (!Array.isArray(d.lines) || d.lines.length < 2 || d.lines.length > 4) err(did, 'a conversation needs 2–4 lines');
+      if (!SPEECH.has(d.level)) err(did, `unknown speech level "${d.level}"`);
+      if (!d.form || !d.lines?.some((l) => l.ko.includes(d.form))) err(did, `form "${d.form}" does not appear in any line`);
+      (d.lines ?? []).forEach((l, li) => {
+        if (l.s !== (li % 2 === 0 ? 'A' : 'B')) err(did, 'speakers must alternate A, B, A …');
+        if (!l.ko || !HANGUL.test(l.ko)) err(did, `line ${li + 1}: Korean missing`);
+        if (!l.en || !l.en.trim()) err(did, `line ${li + 1}: English missing`);
+        if (!/[.?!…,]$/.test(l.ko.trim())) warn(did, `line ${li + 1} has no final punctuation`);
+        if (/당신/.test(l.ko)) warn(did, '당신 is rarely natural in conversation');
+      });
+    });
   });
 });
 
@@ -87,10 +102,14 @@ for (const [lemma, group] of byLemma) {
 // The word-by-word breakdown (data/breakdown.json) must match the current sentences.
 // If you edit a sentence, run:  py tools/breakdown.py
 const breakdown = JSON.parse(readFileSync(new URL('../data/breakdown.json', import.meta.url), 'utf8'));
+const sentencesOf = (e, s) => [
+  ...s.examples.map((x, n) => [`${e.id}:${s.id}:${n}`, x.ko]),
+  ...(s.dialogues ?? []).flatMap((d, di) => d.lines.map((l, li) => [`${e.id}:${s.id}:d${di}:${li}`, l.ko])),
+];
 for (const e of entries) {
   for (const s of e.senses) {
-    s.examples.forEach((x, n) => {
-      const key = `${e.id}:${s.id}:${n}`;
+    sentencesOf(e, s).forEach(([key, ko]) => {
+      const x = { ko };
       const words = breakdown[key];
       const expected = x.ko.split(' ').map((w) => w.replace(/[.?!,…—]+$/, '')).filter(Boolean);
       if (!words) err(key, 'no word-by-word breakdown — run: py tools/breakdown.py');

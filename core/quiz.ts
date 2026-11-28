@@ -63,11 +63,10 @@ export function buildQuestion(card: CardRef, pool: CardRef[], direction: Directi
   const label = (c: CardRef) => (direction === 'ko-en' ? glossText(c.sense.gloss) : c.entry.lemma);
   const answer = label(card);
 
-  // For Korean options only the spelling is shown, so a spelling is unusable if ANY word with
-  // that spelling, in ANY of its meanings, could also be right (일 'work' looks like 일 'one').
-  const id = (o: CardRef) => (direction === 'en-ko' ? o.entry.lemma : o.key);
-  const blocked = new Set(pool.filter((o) => conflicts(card, o)).map(id));
-  const usable = pool.filter((o) => !blocked.has(id(o)));
+  // An option is only its displayed text, so block a text if ANY card showing that text could
+  // also be right: 일 'work' looks like 일 'one'; 오다 and 내리다 share "(rain, snow) to fall".
+  const blocked = new Set(pool.filter((o) => conflicts(card, o)).map(label));
+  const usable = pool.filter((o) => !blocked.has(label(o)));
   // Prefer distractors with the same part of speech: they are harder and more useful.
   const candidates = shuffle(usable, rng).sort(
     (a, b) => Number(b.entry.pos === card.entry.pos) - Number(a.entry.pos === card.entry.pos),

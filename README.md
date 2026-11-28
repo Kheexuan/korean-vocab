@@ -2,16 +2,18 @@
 
 Learn the most common Korean words for conversation. There are two parts:
 
-- **The app** (a web app you add to your iPhone's home screen): browse words, see every meaning with example sentences, and take quizzes. Spaced repetition (FSRS) decides when each word comes back.
-- **The widget** (made with the free [Scriptable](https://apps.apple.com/app/scriptable/id1405459188) app): shows a Korean word, its English meanings and example sentences on your home screen or Lock Screen, and changes every hour.
+- **The app** (a web app you add to your iPhone's home screen): browse words, mark the ones you've learned, and quiz yourself on them. Spaced repetition (FSRS) decides when each word comes back.
+- **The widget** (made with the free [Scriptable](https://apps.apple.com/app/scriptable/id1405459188) app): shows a Korean word, its English meanings and example sentences on your home screen or Lock Screen. It asks for a new word every 3 minutes; iOS decides when it actually refreshes.
 
 Everything is free: no Apple Developer account, no App Store, no Mac.
 
 ## What's in it now
 
-- **100 Beginner words**, 150 meanings and 300 example sentences with English translations. They are ordered for conversation: polite phrases first, then the words you hear most in everyday speech.
+- **200 Beginner words** in 10 units: 271 meanings, 542 basic example sentences and 271 short conversations (2–4 lines between two people), all with English translations. They are ordered for conversation: polite phrases first, then the words you hear most in everyday speech.
+- **Word by word:** every sentence can be opened to show what each word and ending means (친구를 = 친구 "friend" + 를 "object marker").
+- **Mark as learned:** the quiz only asks about words you've marked. Marking a word also unlocks its conversation examples, and once you answer a meaning right a few times the quiz switches to asking it inside a conversation line.
 - Words spelled the same are kept apart. 배 is three separate words (belly, pear, boat), and 눈 is two (eye, snow). The quiz never counts a different meaning as wrong.
-- Three levels with goals: **Beginner** (1,835 words, TOPIK 2), **Intermediate** (5,690, TOPIK 3–4) and **Expert** (10,635, TOPIK 5–6). The first 100 words are in 5 units, each with a goal.
+- Three levels with goals: **Beginner** (1,835 words, TOPIK 2), **Intermediate** (5,690, TOPIK 3–4) and **Expert** (10,635, TOPIK 5–6). The first 200 words are in 10 units, each with a goal.
 - **All entries are drafts.** They need a native Korean speaker's approval before you can rely on them (see [Checking the words](#checking-the-words)).
 
 ## Put it on your iPhone (about 15 minutes, one time)

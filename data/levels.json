@@ -8,13 +8,34 @@
       "topik": "TOPIK I, level 2",
       "goal": "Introduce yourself, order food, shop, use transport, handle hospital, bank and station basics, and talk about your routine, hobbies and tastes.",
       "milestones": [
-        { "words": 100, "goal": "Greet people, introduce yourself, say thanks and sorry, ask basic questions (what, where, when, how much)." },
-        { "words": 250, "goal": "Order food and drinks, pay, and talk about what you like." },
-        { "words": 500, "goal": "Ask for directions, use the subway and bus, buy clothes." },
-        { "words": 735, "goal": "Answer short questions about your day (end of level 1)." },
-        { "words": 1000, "goal": "Survival conversation: roughly 78% of words in everyday speech are familiar." },
-        { "words": 1250, "goal": "Describe symptoms at a pharmacy or hospital, use the bank and post office." },
-        { "words": 1835, "goal": "Talk in short paragraphs about familiar topics; tell formal from casual speech (end of level 2)." }
+        {
+          "words": 100,
+          "goal": "Greet people, introduce yourself, say thanks and sorry, ask basic questions (what, where, when, how much)."
+        },
+        {
+          "words": 250,
+          "goal": "Order food and drinks, pay, and talk about what you like."
+        },
+        {
+          "words": 500,
+          "goal": "Ask for directions, use the subway and bus, buy clothes."
+        },
+        {
+          "words": 735,
+          "goal": "Answer short questions about your day (end of level 1)."
+        },
+        {
+          "words": 1000,
+          "goal": "Survival conversation: roughly 78% of words in everyday speech are familiar."
+        },
+        {
+          "words": 1250,
+          "goal": "Describe symptoms at a pharmacy or hospital, use the bank and post office."
+        },
+        {
+          "words": 1835,
+          "goal": "Talk in short paragraphs about familiar topics; tell formal from casual speech (end of level 2)."
+        }
       ]
     },
     {
@@ -25,8 +46,14 @@
       "topik": "TOPIK II, levels 3–4",
       "goal": "Hold fluent everyday conversations, tell stories about your experiences, give opinions on jobs, relationships and education, switch between 반말 and 존댓말, and read plain news.",
       "milestones": [
-        { "words": 3316, "goal": "About 90% of words in everyday speech are familiar." },
-        { "words": 5690, "goal": "Handle work meetings and small talk at company dinners (end of level 4)." }
+        {
+          "words": 3316,
+          "goal": "About 90% of words in everyday speech are familiar."
+        },
+        {
+          "words": 5690,
+          "goal": "Handle work meetings and small talk at company dinners (end of level 4)."
+        }
       ]
     },
     {
@@ -37,16 +64,77 @@
       "topik": "TOPIK II, levels 5–6",
       "goal": "Discuss and argue about politics, economics, science and your own field; give presentations and debate with evidence.",
       "milestones": [
-        { "words": 8055, "goal": "Follow most news and professional conversation (end of level 5)." },
-        { "words": 10635, "goal": "Near-native vocabulary for demanding topics (end of level 6)." }
+        {
+          "words": 8055,
+          "goal": "Follow most news and professional conversation (end of level 5)."
+        },
+        {
+          "words": 10635,
+          "goal": "Near-native vocabulary for demanding topics (end of level 6)."
+        }
       ]
     }
   ],
   "units": [
-    { "id": 1, "tier": "beginner", "title": "Greetings & polite phrases", "goal": "Say hello and goodbye, thank, apologise, get someone's attention, and introduce yourself." },
-    { "id": 2, "tier": "beginner", "title": "People, pointing & questions", "goal": "Talk about yourself and others, point at things and places, and ask who, what, where, when, why, how and how much." },
-    { "id": 3, "tier": "beginner", "title": "Core verbs & describing", "goal": "Use the verbs that appear in almost every conversation: do, have, see, know, go, come, eat, like." },
-    { "id": 4, "tier": "beginner", "title": "Daily life", "goal": "Talk about time, home, food, money and everyday actions." },
-    { "id": 5, "tier": "beginner", "title": "Little words & look-alikes", "goal": "Use the small words that make speech sound natural (not, can't, really, so, but) and tell apart words that are spelled the same." }
+    {
+      "id": 1,
+      "tier": "beginner",
+      "title": "Greetings & polite phrases",
+      "goal": "Say hello and goodbye, thank, apologise, get someone's attention, and introduce yourself."
+    },
+    {
+      "id": 2,
+      "tier": "beginner",
+      "title": "People, pointing & questions",
+      "goal": "Talk about yourself and others, point at things and places, and ask who, what, where, when, why, how and how much."
+    },
+    {
+      "id": 3,
+      "tier": "beginner",
+      "title": "Core verbs & describing",
+      "goal": "Use the verbs that appear in almost every conversation: do, have, see, know, go, come, eat, like."
+    },
+    {
+      "id": 4,
+      "tier": "beginner",
+      "title": "Daily life",
+      "goal": "Talk about time, home, food, money and everyday actions."
+    },
+    {
+      "id": 5,
+      "tier": "beginner",
+      "title": "Little words & look-alikes",
+      "goal": "Use the small words that make speech sound natural (not, can't, really, so, but) and tell apart words that are spelled the same."
+    },
+    {
+      "id": 6,
+      "tier": "beginner",
+      "title": "Time & numbers",
+      "goal": "Tell the time, count things and people, and talk about when things happen (already, still, later, next time)."
+    },
+    {
+      "id": 7,
+      "tier": "beginner",
+      "title": "Food, shopping & places",
+      "goal": "Order food, ask about prices, pay, and describe where places are (in front of, behind, next to)."
+    },
+    {
+      "id": 8,
+      "tier": "beginner",
+      "title": "Everyday verbs",
+      "goal": "Describe your daily routine: getting up, going out, taking transport, reading, writing, resting and having fun."
+    },
+    {
+      "id": 9,
+      "tier": "beginner",
+      "title": "Describing & feelings",
+      "goal": "Say how things are (easy, far, expensive) and how you feel (tired, sick, happy, curious)."
+    },
+    {
+      "id": 10,
+      "tier": "beginner",
+      "title": "People & conversation words",
+      "goal": "Talk about family and people, give opinions, ask questions, and use softeners like 혹시, 아마 and 사실."
+    }
   ]
 }

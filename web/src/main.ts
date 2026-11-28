@@ -1,8 +1,8 @@
 import './style.css';
 import { pickWord } from '../../core/pick';
 import { buildQuestion, glossText, type Direction, type Question } from '../../core/quiz';
-import { isLearned, isStarted, knownWordIds, planSession, Rating, review, type Progress } from '../../core/srs';
-import { allCards, type CardRef, type Entry, type Example, type Levels, type Vocab } from '../../core/types';
+import { isChecked, isMastered, isMature, knownWordIds, planSession, Rating, review, setLearned, type Progress } from '../../core/srs';
+import { allCards, dialogueExample, type CardRef, type Dialogue, type Entry, type Example, type Levels, type Vocab } from '../../core/types';
 import { loadProgress, normalise, requestPersistence, saveProgress } from './store';
 
 const app = document.getElementById('app')!;
@@ -63,9 +63,9 @@ function wordHeader(e: Entry, big = true): string {
 interface Part { f: string; g: string; id?: string }
 interface WordParts { w: string; p: Part[] }
 let breakdown: Record<string, WordParts[]> = {};
-const exampleKeys = new Map<Example, string>();
+const exampleKeys = new Map<object, string>();
 
-function breakdownHtml(ex: Example): string {
+function breakdownHtml(ex: object): string {
   const words = breakdown[exampleKeys.get(ex) ?? ''];
   if (!words?.length) return '';
   const part = (p: Part) => {
@@ -90,8 +90,32 @@ function exampleHtml(ex: Example): string {
     </li>`;
 }
 
-function sensesHtml(e: Entry, examplesPerSense = 99): string {
+function dialogueHtml(d: Dialogue): string {
+  return `
+    <li class="dialogue">${d.lines
+      .map(
+        (l) => `<div class="line">
+          <span class="who who-${l.s}">${l.s}</span>
+          <div class="line-body">
+            <p class="ko" lang="ko">${l.ko.includes(d.form) ? highlight({ ko: l.ko, en: l.en, form: d.form, level: d.level }) : esc(l.ko)} ${speakButton(l.ko)}</p>
+            <p class="en">${esc(l.en)}</p>
+            ${breakdownHtml(l)}
+          </div>
+        </div>`,
+      )
+      .join('')}
+      <span class="lvl">${LEVEL_LABEL[d.level] ?? d.level}</span>
+    </li>`;
+}
+
+function checkButton(e: Entry): string {
+  const on = isChecked(e, progress);
+  return `<button class="check ${on ? 'on' : ''}" data-check="${e.id}" aria-pressed="${on}">${on ? '✓ Learned' : '○ Mark as learned'}</button>`;
+}
+
+function sensesHtml(e: Entry, examplesPerSense = 99, withDialogues = false): string {
   const many = e.senses.length > 1;
+  const unlocked = isChecked(e, progress);
   return `<ol class="senses ${many ? 'numbered' : ''}">${e.senses
     .map(
       (s) => `
@@ -99,6 +123,13 @@ function sensesHtml(e: Entry, examplesPerSense = 99): string {
         <p class="gloss">${esc(glossText(s.gloss))}</p>
         ${s.note ? `<p class="note">${esc(s.note)}</p>` : ''}
         <ul class="examples">${s.examples.slice(0, examplesPerSense).map(exampleHtml).join('')}</ul>
+        ${
+          withDialogues && s.dialogues?.length
+            ? unlocked
+              ? `<p class="conv-title">In conversation</p><ul class="dialogues">${s.dialogues.map(dialogueHtml).join('')}</ul>`
+              : `<p class="locked">🔒 Mark this word as learned to unlock real conversation examples.</p>`
+            : ''
+        }
       </li>`,
     )
     .join('')}</ol>`;
@@ -131,8 +162,9 @@ function renderHome() {
   const total = session.due.length + session.fresh.length;
   const tier = levels.tiers[0];
   const tierEntries = vocab.entries.filter((e) => e.tier === tier.id);
-  const learned = tierEntries.filter((e) => isLearned(e, progress)).length;
-  const started = tierEntries.filter((e) => isStarted(e, progress)).length;
+  const learned = tierEntries.filter((e) => isChecked(e, progress)).length;
+  const mastered = tierEntries.filter((e) => isMastered(e, progress)).length;
+  const checkedTotal = Object.keys(progress.learned).length;
   const next = tier.milestones.find((m) => m.words > learned) ?? tier.milestones[tier.milestones.length - 1];
 
   app.innerHTML = `
@@ -142,16 +174,19 @@ function renderHome() {
       <p class="eyebrow">Word right now</p>
       ${wordHeader(word)}
       ${sensesHtml(word, 1)}
-      <a class="more" href="#word=${word.id}">All examples →</a>
+      <div class="row spread"><a class="more" href="#word=${word.id}">All examples →</a>${checkButton(word)}</div>
     </section>
 
     <section class="card">
       <h3>Practice</h3>
       ${
-        total
-          ? `<p>${session.due.length} review${session.due.length === 1 ? '' : 's'} due · ${session.fresh.length} new word meaning${session.fresh.length === 1 ? '' : 's'}</p>
-             <a class="btn primary" href="#quiz">Start quiz</a>`
-          : `<p>All done for today. New words unlock tomorrow.</p><a class="btn" href="#quiz=extra">Practise anyway</a>`
+        !checkedTotal
+          ? `<p>The quiz uses the words you've learned. Mark words as learned on their page or in the word list.</p>
+             <a class="btn primary" href="#words">Choose words</a>`
+          : total
+            ? `<p>${session.due.length} review${session.due.length === 1 ? '' : 's'} due · ${session.fresh.length} not quizzed yet · from your ${checkedTotal} learned word${checkedTotal === 1 ? '' : 's'}</p>
+               <a class="btn primary" href="#quiz">Start quiz</a>`
+            : `<p>All caught up on your ${checkedTotal} learned words. Come back later, or learn more words.</p><a class="btn" href="#quiz=extra">Practise anyway</a>`
       }
     </section>
 
@@ -159,7 +194,7 @@ function renderHome() {
       <h3>${esc(tier.name)} goal</h3>
       <p class="big-number">${learned} <span>/ ${tier.targetWords.toLocaleString()} words</span></p>
       ${bar(learned, tier.targetWords, `${tier.name} progress`)}
-      <p class="muted">${started} started · ${tierEntries.length} available so far · ${esc(tier.topik)}</p>
+      <p class="muted">${mastered} mastered in quizzes · ${tierEntries.length} available so far · ${esc(tier.topik)}</p>
       <p class="milestone"><strong>Next milestone: ${next.words.toLocaleString()} words.</strong> ${esc(next.goal)}</p>
     </section>
 
@@ -168,7 +203,7 @@ function renderHome() {
       <ul class="units">${levels.units
         .map((u) => {
           const es = vocab.entries.filter((e) => e.unit === u.id);
-          const done = es.filter((e) => isLearned(e, progress)).length;
+          const done = es.filter((e) => isChecked(e, progress)).length;
           return `<li><a href="#words=${u.id}">
             <span class="unit-title">${u.id}. ${esc(u.title)}</span>
             <span class="muted">${done}/${es.length}</span>
@@ -182,16 +217,16 @@ function renderHome() {
 function renderWord(id: string) {
   const e = vocab.entries.find((x) => x.id === id);
   if (!e) return renderNotFound();
-  const learned = isLearned(e, progress);
   app.innerHTML = `
     <header class="top"><a class="back" href="#words=${e.unit}">← Words</a></header>
     <section class="card">
       ${wordHeader(e)}
       ${e.note ? `<p class="note">${esc(e.note)}</p>` : ''}
-      ${sensesHtml(e)}
+      <div class="row">${checkButton(e)}</div>
+      ${sensesHtml(e, 99, true)}
       ${e.forms?.length ? `<p class="forms"><span class="muted">Forms you'll hear:</span> <span lang="ko">${e.forms.map(esc).join(', ')}</span></p>` : ''}
       ${relatedHtml(e)}
-      <p class="status">${learned ? '✓ Learned' : isStarted(e, progress) ? 'Learning' : 'Not started'}${e.review !== 'approved' ? ' · <span class="draft" title="Not yet checked by a native speaker">draft</span>' : ''}</p>
+      <p class="status">${isMastered(e, progress) ? 'Mastered in quizzes' : isChecked(e, progress) ? 'Learned — in your quiz' : 'Not learned yet'}${e.review !== 'approved' ? ' · <span class="draft" title="Not yet checked by a native speaker">draft</span>' : ''}</p>
     </section>`;
 }
 
@@ -205,12 +240,13 @@ function renderWords(unitId?: number) {
       ${levels.units.map((u) => `<a href="#words=${u.id}" class="${u.id === unit?.id ? 'on' : ''}">Unit ${u.id}</a>`).join('')}
     </div>
     ${unit ? `<p class="unit-goal-block">Goal: ${esc(unit.goal)}</p>` : ''}
+    <p class="muted hint">Tap the circle to mark a word as learned. The quiz only asks about words you've marked.</p>
     <ul class="word-list">${list
       .map(
         (e) => `<li><a href="#word=${e.id}">
           <span class="wl-ko" lang="ko">${esc(e.lemma)}${e.homograph ? `<sup>${e.homograph}</sup>` : ''}</span>
-          <span class="wl-en">${esc(e.senses.map((s) => s.gloss[0]).join('; '))}</span>
-          <span class="wl-state">${isLearned(e, progress) ? '✓' : isStarted(e, progress) ? '•' : ''}</span></a></li>`,
+          <span class="wl-en">${esc(e.senses.map((s) => s.gloss[0]).join('; '))}</span></a>
+          <button class="tick ${isChecked(e, progress) ? 'on' : ''}" data-check="${e.id}" aria-pressed="${isChecked(e, progress)}" aria-label="Mark ${esc(e.lemma)} as learned">${isChecked(e, progress) ? '✓' : ''}</button></li>`,
       )
       .join('')}</ul>`;
 }
@@ -221,10 +257,10 @@ function renderSettings() {
   app.innerHTML = `
     <header class="top"><h1>Settings</h1></header>
     <section class="card">
-      <h3>New words per day</h3>
-      <p class="muted">Each meaning of a word counts separately. At ${progress.settings.newPerDay} a day, the current ${cards.length} meanings take about ${Math.ceil(cards.length / progress.settings.newPerDay)} days.</p>
-      <div class="segmented" role="radiogroup">${[5, 10, 15, 20]
-        .map((n) => `<button role="radio" aria-checked="${progress.settings.newPerDay === n}" data-new="${n}">${n}</button>`)
+      <h3>Questions per quiz</h3>
+      <p class="muted">The quiz asks about the words you've marked as learned — each meaning separately — and brings back the ones you're about to forget.</p>
+      <div class="segmented" role="radiogroup">${[10, 20, 30, 50]
+        .map((n) => `<button role="radio" aria-checked="${progress.settings.quizSize === n}" data-size="${n}">${n}</button>`)
         .join('')}</div>
     </section>
     <section class="card">
@@ -249,9 +285,9 @@ function renderSettings() {
       <p class="muted">${vocab.entries.filter((e) => e.review === 'approved').length} of ${vocab.entries.length} entries have been approved by a native speaker so far; the rest are marked draft. Data version ${esc(vocab.meta.version)}.</p>
     </section>`;
 
-  app.querySelectorAll<HTMLButtonElement>('[data-new]').forEach((b) =>
+  app.querySelectorAll<HTMLButtonElement>('[data-size]').forEach((b) =>
     b.addEventListener('click', async () => {
-      await commit({ ...progress, settings: { ...progress.settings, newPerDay: Number(b.dataset.new) } });
+      await commit({ ...progress, settings: { ...progress.settings, quizSize: Number(b.dataset.size) } });
       renderSettings();
     }),
   );
@@ -277,7 +313,7 @@ function renderSettings() {
   });
   app.querySelector('#reset')!.addEventListener('click', async () => {
     if (!confirm('Delete all your progress on this phone? This cannot be undone unless you exported a backup.')) return;
-    await commit({ version: 1, cards: {}, days: {}, settings: progress.settings });
+    await commit({ version: 1, cards: {}, days: {}, learned: {}, settings: progress.settings });
     renderSettings();
   });
 }
@@ -292,6 +328,8 @@ interface QuizState {
   queue: { card: CardRef; isNew: boolean; tries: number }[];
   current?: { card: CardRef; isNew: boolean; tries: number };
   question?: Question;
+  /** Set when the question uses a conversation example (for words you know well). */
+  dialogue?: Dialogue;
   stage: 'intro' | 'ask' | 'feedback' | 'done';
   chosen?: number;
   answered: number;
@@ -306,11 +344,11 @@ function startQuiz(extra: boolean) {
   const s = planSession(cards, progress, now);
   let items = [...s.due.map((card) => ({ card, isNew: false, tries: 0 })), ...s.fresh.map((card) => ({ card, isNew: true, tries: 0 }))];
   if (!items.length && extra) {
-    // Nothing due: practise the 10 started cards that are due soonest, without waiting.
+    // Nothing due: practise the learned words that are due soonest, without waiting.
     items = cards
-      .filter((c) => progress.cards[c.key])
+      .filter((c) => progress.learned[c.entry.id] && progress.cards[c.key])
       .sort((a, b) => +new Date(progress.cards[a.key].due) - +new Date(progress.cards[b.key].due))
-      .slice(0, 10)
+      .slice(0, progress.settings.quizSize)
       .map((card) => ({ card, isNew: false, tries: 0 }));
   }
   quiz = { queue: items, stage: 'ask', answered: 0, correct: 0, extra };
@@ -327,8 +365,12 @@ function nextQuestion() {
   quiz.current = item;
   const direction: Direction = item.isNew || Math.random() < 0.5 ? 'ko-en' : 'en-ko';
   quiz.question = buildQuestion(item.card, cards, direction);
+  // Words you already know well are asked inside a real conversation line instead of a basic sentence.
+  const dialogues = item.card.sense.dialogues ?? [];
+  quiz.dialogue = isMature(item.card.key, progress) && dialogues.length ? dialogues[Math.floor(Math.random() * dialogues.length)] : undefined;
+  if (quiz.dialogue) quiz.question.context = dialogueExample(quiz.dialogue);
   quiz.chosen = undefined;
-  quiz.stage = item.isNew && item.tries === 0 ? 'intro' : 'ask';
+  quiz.stage = 'ask';
   renderQuiz();
 }
 
@@ -385,7 +427,7 @@ function renderQuiz() {
 
   const koPrompt = q.direction === 'ko-en';
   const prompt = koPrompt
-    ? `<p class="eyebrow">What does this mean here?</p>
+    ? `<p class="eyebrow">${quiz.dialogue ? 'In conversation — what does this mean here?' : 'What does this mean here?'}</p>
        <h2 class="lemma" lang="ko">${esc(entry.lemma)}</h2>
        <p class="context ko" lang="ko">${highlight(q.context)}</p>`
     : `<p class="eyebrow">Which Korean word fits?</p>
@@ -409,7 +451,7 @@ function renderQuiz() {
               <p class="verdict">${right ? '✓ Correct' : '✗ Not quite'}</p>
               ${wordHeader(entry, false)}
               <p class="gloss">${esc(glossText(sense.gloss))}</p>
-              <ul class="examples">${exampleHtml(q.context)}</ul>
+              ${quiz.dialogue ? `<p class="conv-title">The whole conversation</p><ul class="dialogues">${dialogueHtml(quiz.dialogue)}</ul>` : `<ul class="examples">${exampleHtml(q.context)}</ul>`}
               ${entry.senses.length > 1 ? `<p class="muted">This word has ${entry.senses.length} meanings. <a href="#word=${entry.id}" target="_self">See all</a></p>` : ''}
               <button class="btn primary" id="next">Next</button>
             </div>`
@@ -424,13 +466,13 @@ function renderQuiz() {
 
 // ---------- router ----------
 
-function route() {
+function route(resetScroll = true) {
   const hash = location.hash.slice(1) || 'home';
   const [name, arg] = hash.split('=');
   document.querySelectorAll<HTMLAnchorElement>('#tabs a').forEach((a) => a.classList.toggle('on', a.dataset.tab === name || (name === 'word' && a.dataset.tab === 'words')));
   document.body.classList.toggle('in-quiz', name === 'quiz');
   if (name !== 'quiz') quiz = null;
-  window.scrollTo(0, 0);
+  if (resetScroll) window.scrollTo(0, 0);
   switch (name) {
     case 'home': return renderHome();
     case 'word': return renderWord(arg);
@@ -441,7 +483,17 @@ function route() {
   }
 }
 
-document.addEventListener('click', (ev) => {
+document.addEventListener('click', async (ev) => {
+  const check = (ev.target as HTMLElement).closest<HTMLElement>('[data-check]');
+  if (check) {
+    ev.preventDefault();
+    const id = check.dataset.check!;
+    await commit(setLearned(progress, id, !progress.learned[id], new Date()));
+    const y = window.scrollY;
+    route(false);
+    window.scrollTo(0, y);
+    return;
+  }
   const btn = (ev.target as HTMLElement).closest<HTMLElement>('[data-say]');
   if (btn) {
     ev.preventDefault();
@@ -461,9 +513,13 @@ async function boot() {
   levels = l;
   progress = p;
   breakdown = b;
-  for (const e of vocab.entries) for (const s of e.senses) s.examples.forEach((ex, i) => exampleKeys.set(ex, `${e.id}:${s.id}:${i}`));
+  for (const e of vocab.entries)
+    for (const s of e.senses) {
+      s.examples.forEach((ex, i) => exampleKeys.set(ex, `${e.id}:${s.id}:${i}`));
+      s.dialogues?.forEach((d, di) => d.lines.forEach((l, li) => exampleKeys.set(l, `${e.id}:${s.id}:d${di}:${li}`)));
+    }
   cards = allCards(vocab.entries);
-  window.addEventListener('hashchange', route);
+  window.addEventListener('hashchange', () => route());
   route();
   persisted = await requestPersistence();
   // Refresh the "word right now" when the app comes back to the foreground.

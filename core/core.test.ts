@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { hashString, pickWord, slotKey } from './pick';
 import { buildQuestion, conflicts } from './quiz';
-import { emptyProgress, isLearned, planSession, Rating, review, State } from './srs';
+import { emptyProgress, isChecked, isMastered, isMature, knownWordIds, planSession, Rating, review, setLearned, State } from './srs';
 import { allCards, type Vocab } from './types';
 
 const vocab: Vocab = JSON.parse(readFileSync(new URL('../data/vocab.json', import.meta.url), 'utf8'));
@@ -64,15 +64,32 @@ describe('quiz distractors never include another correct answer', () => {
 describe('spaced repetition', () => {
   const now = new Date(2026, 10, 28, 9);
 
-  it('offers 10 new cards a day in course order, then none', () => {
+  it('quizzes only the words the learner checked off', () => {
     let p = emptyProgress();
-    const s = planSession(cards, p, now);
-    expect(s.due).toHaveLength(0);
-    expect(s.fresh.map((c) => c.entry.order)).toEqual([...s.fresh.map((c) => c.entry.order)].sort((a, b) => a - b));
-    expect(s.fresh).toHaveLength(10);
-    for (const c of s.fresh) p = review(p, c.key, Rating.Good, now);
     expect(planSession(cards, p, now).fresh).toHaveLength(0);
-    expect(p.days['2026-11-28']).toEqual({ new: 10, reviews: 0 });
+    const bae = vocab.entries.find((e) => e.lemma === '배' && e.homograph === 2)!;
+    const ne = vocab.entries.find((e) => e.lemma === '네')!;
+    p = setLearned(p, bae.id, true, now);
+    p = setLearned(p, ne.id, true, new Date(now.getTime() + 1000));
+    const s1 = planSession(cards, p, now);
+    // 배 (pear) has 1 meaning, 네 has 3: 4 cards, oldest check first.
+    expect(s1.fresh.map((c) => c.key)).toEqual([`${bae.id}:s1`, `${ne.id}:s1`, `${ne.id}:s2`, `${ne.id}:s3`]);
+    expect(isChecked(bae, p)).toBe(true);
+    expect(knownWordIds(vocab.entries, p)).toEqual(expect.arrayContaining([bae.id, ne.id]));
+    // Answering moves cards out of "not quizzed yet"; unchecking removes the word from the quiz.
+    for (const c of s1.fresh) p = review(p, c.key, Rating.Good, now);
+    expect(planSession(cards, p, now).fresh).toHaveLength(0);
+    p = setLearned(p, ne.id, false, now);
+    const muchLater = new Date(now.getTime() + 400 * 86400_000);
+    expect(planSession(cards, p, muchLater).due.map((c) => c.entry.id)).toEqual([bae.id]);
+  });
+
+  it('caps a quiz at the chosen size', () => {
+    let p = emptyProgress();
+    for (const e of vocab.entries.slice(0, 40)) p = setLearned(p, e.id, true, now);
+    p = { ...p, settings: { quizSize: 10 } };
+    const s1 = planSession(cards, p, now);
+    expect(s1.due.length + s1.fresh.length).toBe(10);
   });
 
   it('brings a forgotten card back soon and a known card back later', () => {
@@ -86,7 +103,7 @@ describe('spaced repetition', () => {
     expect(forgot.cards[key].lapses + forgot.cards[key].reps).toBeGreaterThan(p.cards[key].reps);
   });
 
-  it('counts a word as learned only when all its meanings reach Review', () => {
+  it('counts a word as mastered only when all its meanings reach Review', () => {
     const ne = vocab.entries.find((e) => e.lemma === '네')!;
     let p = emptyProgress();
     let t = now;
@@ -97,12 +114,20 @@ describe('spaced repetition', () => {
         t = new Date(p.cards[`${ne.id}:${s.id}`].due);
       }
     }
-    expect(isLearned(ne, p)).toBe(false);
+    expect(isMastered(ne, p)).toBe(false);
     const last = `${ne.id}:${ne.senses[2].id}`;
     for (let i = 0; i < 4 && p.cards[last]?.state !== State.Review; i++) {
       p = review(p, last, Rating.Good, t);
       t = new Date(p.cards[last].due);
     }
-    expect(isLearned(ne, p)).toBe(true);
+    expect(isMastered(ne, p)).toBe(true);
+  });
+
+  it('switches to conversation examples once a card is answered right twice', () => {
+    const key = cards[0].key;
+    let p = review(emptyProgress(), key, Rating.Good, now);
+    expect(isMature(key, p)).toBe(false);
+    for (let i = 0; i < 4; i++) p = review(p, key, Rating.Good, new Date(p.cards[key].due));
+    expect(isMature(key, p)).toBe(true);
   });
 });

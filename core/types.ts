@@ -12,11 +12,35 @@ export interface Example {
   compound?: boolean;
 }
 
+/** One line of a short conversation between two people (A and B). */
+export interface DialogueLine {
+  s: 'A' | 'B';
+  ko: string;
+  en: string;
+}
+
+/** A short real-life exchange (2–4 lines) that uses the word naturally. Harder than the basic examples. */
+export interface Dialogue {
+  lines: DialogueLine[];
+  /** The exact text of the word as it appears in one of the lines (used for highlighting). */
+  form: string;
+  level: SpeechLevel;
+}
+
 export interface Sense {
   id: string;
   gloss: string[];
   note?: string;
+  /** Basic one-sentence examples. */
   examples: Example[];
+  /** Conversation examples, unlocked once the word is checked off. */
+  dialogues?: Dialogue[];
+}
+
+/** The dialogue line that contains the word, as an Example (for quizzes and highlighting). */
+export function dialogueExample(d: Dialogue): Example {
+  const line = d.lines.find((l) => l.ko.includes(d.form)) ?? d.lines[0];
+  return { ko: line.ko, en: line.en, form: d.form, level: d.level };
 }
 
 export interface Entry {

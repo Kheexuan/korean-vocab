@@ -25,7 +25,7 @@ kiwi = Kiwi()
 TAGS = {
     "noun": {"NNG", "NNP", "NNB", "NR", "NP"},
     "pronoun": {"NP", "NNG", "NNB", "MM", "IC"},
-    "numeral": {"NR", "NNG", "NNB", "SN"},
+    "numeral": {"NR", "NNG", "NNB", "SN", "MM"},
     "verb": {"VV", "VA", "VX", "XSV", "NNG"},
     "adjective": {"VA", "VV", "VX", "VCN", "XSA", "NNG", "XR"},
     "adverb": {"MAG", "MAJ", "NNG", "MM"},
@@ -68,6 +68,9 @@ def contains(entry: dict, example: dict) -> bool:
         for a, b in zip(tokens, tokens[1:]):
             if a.form == base and b.form == "하":
                 return True
+    # Words Kiwi splits in two (선생님 → 선생 + 님).
+    if any(a.form + b.form == target for a, b in zip(tokens, tokens[1:])):
+        return True
     # Compounds Kiwi keeps whole (빵집, 어젯밤, 한국말) — accept if the stem is inside one morpheme.
     # Single syllables (이, 그, 배) would match almost anything, so they must match exactly.
     return len(target) >= 2 and any(target in f for f in forms)

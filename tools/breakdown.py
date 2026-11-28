@@ -42,7 +42,7 @@ for e in vocab["entries"]:
 # Tags that count as "the same word" as a dictionary entry of this part of speech.
 POS_TAGS = {
     "noun": {"NNG", "NNP", "NNB", "NR", "NP"}, "pronoun": {"NP", "NNG", "NNB", "MM", "IC"},
-    "numeral": {"NR", "NNB", "NNG"}, "verb": {"VV", "VX", "VA"}, "adjective": {"VA", "VV", "VX", "VCN"},
+    "numeral": {"NR", "NNB", "NNG", "MM"}, "verb": {"VV", "VX", "VA"}, "adjective": {"VA", "VV", "VX", "VCN"},
     "adverb": {"MAG", "MAJ", "NNG"}, "determiner": {"MM", "NP"}, "interjection": {"IC", "NP", "MAG"},
 }
 
@@ -100,7 +100,11 @@ def main():
     out = {}
     for e in vocab["entries"]:
         for s in e["senses"]:
-            for n, x in enumerate(s["examples"]):
+            sentences = [(f"{e['id']}:{s['id']}:{n}", x["ko"]) for n, x in enumerate(s["examples"])]
+            for di, d in enumerate(s.get("dialogues", [])):
+                sentences += [(f"{e['id']}:{s['id']}:d{di}:{li}", l["ko"]) for li, l in enumerate(d["lines"])]
+            for out_key, ko in sentences:
+                x = {"ko": ko}
                 words = []
                 for text, morphs in parts_of(x["ko"]):
                     if text in word_fix:
@@ -127,7 +131,7 @@ def main():
                                 part["id"] = fits[0]["id"]
                         parts.append(part)
                     words.append({"w": text, "p": parts})
-                out[f"{e['id']}:{s['id']}:{n}"] = words
+                out[out_key] = words
 
     if "--todo" in sys.argv or todo:
         for k, sample in todo.items():
@@ -136,8 +140,15 @@ def main():
         sys.exit(1 if todo else 0)
 
     (ROOT / "data" / "breakdown.json").write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    unused = set(lexicon) - {key(m) for e in vocab["entries"] for s in e["senses"] for x in s["examples"] for _, ms in parts_of(x["ko"]) for m in ms}
-    print(f"Wrote data/breakdown.json for {len(out)} examples ({len(lexicon)} lexicon entries, {len(unused)} unused)")
+    used = set()
+    for e in vocab["entries"]:
+        for s in e["senses"]:
+            texts = [x["ko"] for x in s["examples"]] + [l["ko"] for d in s.get("dialogues", []) for l in d["lines"]]
+            for t in texts:
+                for _, ms in parts_of(t):
+                    used |= {key(m) for m in ms}
+    unused = set(lexicon) - used
+    print(f"Wrote data/breakdown.json for {len(out)} sentences ({len(lexicon)} lexicon entries, {len(unused)} unused)")
 
 
 main()

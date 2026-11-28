@@ -27,10 +27,24 @@ export interface Progress {
   cards: Record<string, StoredCard>;
   /** Per local date (YYYY-MM-DD): how many new cards were introduced and reviews done. */
   days: Record<string, { new: number; reviews: number }>;
-  settings: { newPerDay: number };
+  /** Words the learner has checked off as learned: entry id → date checked (ISO). The quiz only uses these. */
+  learned: Record<string, string>;
+  settings: { quizSize: number };
 }
 
-export const emptyProgress = (): Progress => ({ version: 1, cards: {}, days: {}, settings: { newPerDay: 10 } });
+export const emptyProgress = (): Progress => ({ version: 1, cards: {}, days: {}, learned: {}, settings: { quizSize: 20 } });
+
+/** Checks a word off as learned, or un-checks it. Its review history is kept either way. */
+export function setLearned(progress: Progress, entryId: string, learned: boolean, now: Date): Progress {
+  const next = { ...progress.learned };
+  if (learned) next[entryId] = next[entryId] ?? now.toISOString();
+  else delete next[entryId];
+  return { ...progress, learned: next };
+}
+
+export function isChecked(entry: Entry, progress: Progress): boolean {
+  return Boolean(progress.learned[entry.id]);
+}
 
 export function toStored(c: Card): StoredCard {
   return {
@@ -78,19 +92,31 @@ export interface Session {
   fresh: CardRef[];
 }
 
-/** Cards due now (most overdue first) plus today's remaining allowance of new cards, in course order. */
+/**
+ * The quiz only uses words the learner checked off. Each meaning of a checked word is a card:
+ * cards due for review (most overdue first), then checked cards never quizzed yet (oldest check first),
+ * up to the quiz size.
+ */
 export function planSession(cards: CardRef[], progress: Progress, now: Date): Session {
-  const due = cards
+  const mine = cards.filter((c) => progress.learned[c.entry.id]);
+  const due = mine
     .filter((c) => progress.cards[c.key] && new Date(progress.cards[c.key].due) <= now)
     .sort((a, b) => +new Date(progress.cards[a.key].due) - +new Date(progress.cards[b.key].due));
-  const introducedToday = progress.days[dayKey(now)]?.new ?? 0;
-  const allowance = Math.max(0, progress.settings.newPerDay - introducedToday);
-  const fresh = cards.filter((c) => !progress.cards[c.key]).slice(0, allowance);
-  return { due, fresh };
+  const fresh = mine
+    .filter((c) => !progress.cards[c.key])
+    .sort((a, b) => progress.learned[a.entry.id].localeCompare(progress.learned[b.entry.id]) || a.entry.order - b.entry.order);
+  const size = progress.settings.quizSize;
+  return { due: due.slice(0, size), fresh: fresh.slice(0, Math.max(0, size - due.length)) };
 }
 
-/** A word counts as learned once every one of its meanings has graduated to the Review state. */
-export function isLearned(entry: Entry, progress: Progress): boolean {
+/** Cards that are well known: answered right repeatedly. The quiz then uses the harder conversation examples. */
+export function isMature(key: string, progress: Progress): boolean {
+  const c = progress.cards[key];
+  return Boolean(c && c.state === State.Review && c.reps - c.lapses >= 2);
+}
+
+/** A word counts as mastered once every one of its meanings has graduated to the Review state. */
+export function isMastered(entry: Entry, progress: Progress): boolean {
   return entry.senses.every((s) => progress.cards[cardKey(entry.id, s.id)]?.state === State.Review);
 }
 
@@ -100,5 +126,5 @@ export function isStarted(entry: Entry, progress: Progress): boolean {
 
 /** Ids of words the learner knows — the "known" set a future reader will use for highlighting. */
 export function knownWordIds(entries: Entry[], progress: Progress): string[] {
-  return entries.filter((e) => isLearned(e, progress)).map((e) => e.id);
+  return entries.filter((e) => isChecked(e, progress)).map((e) => e.id);
 }

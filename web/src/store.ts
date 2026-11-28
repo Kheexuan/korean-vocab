@@ -45,11 +45,15 @@ export function normalise(raw: unknown): Progress {
   if (!raw || typeof raw !== 'object') return base;
   const r = raw as Partial<Progress>;
   if (r.version !== 1 || typeof r.cards !== 'object') throw new Error('Not a progress file from this app.');
+  const cards = r.cards ?? {};
+  // Older saves had no "learned" list: treat words already being quizzed as learned.
+  const learned = r.learned ?? Object.fromEntries(Object.keys(cards).map((k) => [k.split(':')[0], cards[k].last_review ?? new Date().toISOString()]));
   return {
     version: 1,
-    cards: r.cards ?? {},
+    cards,
     days: r.days ?? {},
-    settings: { ...base.settings, ...(r.settings ?? {}) },
+    learned,
+    settings: { quizSize: r.settings?.quizSize ?? base.settings.quizSize },
   };
 }
 

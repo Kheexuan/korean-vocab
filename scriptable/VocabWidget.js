@@ -192,6 +192,46 @@ function buildLockScreen(entry, family) {
   return w;
 }
 
+// Full page shown when you tap ▶ in Scriptable: every meaning, every example and every
+// conversation, with translations. (A widget is too small for all of it.)
+function fullPageHtml(entry) {
+  const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+  const mark = (ko, form) => {
+    const i = ko.indexOf(form);
+    return i < 0 ? esc(ko) : esc(ko.slice(0, i)) + '<mark>' + esc(form) + '</mark>' + esc(ko.slice(i + form.length));
+  };
+  const senses = entry.senses.map((s, i) => `
+    <section>
+      <h2>${entry.senses.length > 1 ? (i + 1) + '. ' : ''}${esc(s.gloss.join(', '))}</h2>
+      ${s.note ? `<p class="note">${esc(s.note)}</p>` : ''}
+      ${s.examples.map((x) => `<div class="ex"><p class="ko">${mark(x.ko, x.form)}</p><p class="en">${esc(x.en)}</p></div>`).join('')}
+      ${(s.dialogues || []).map((d) => `
+        <div class="conv"><p class="label">In conversation</p>
+        ${d.lines.map((l) => `<div class="line"><b class="who ${l.s}">${l.s}</b><div><p class="ko">${mark(l.ko, d.form)}</p><p class="en">${esc(l.en)}</p></div></div>`).join('')}
+        </div>`).join('')}
+    </section>`).join('');
+  return `<!doctype html><html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root { color-scheme: light dark; }
+    body { font: 17px/1.5 -apple-system, sans-serif; margin: 0; padding: 20px 18px 40px; background: #fbf9f5; color: #1d1f24; }
+    @media (prefers-color-scheme: dark) { body { background: #1c1e24; color: #eceef2; } .en, .note, .rom { color: #9aa0ab !important; } .conv { border-color: #333 !important; } mark { background: #5a4b12 !important; } }
+    h1 { font-size: 44px; margin: 0; } .rom { color: #6b6f78; margin: 2px 0 14px; }
+    h2 { font-size: 19px; margin: 22px 0 6px; } .note { color: #6b6f78; font-size: 15px; margin: 0 0 6px; }
+    .ex { border-left: 3px solid #cd2e3a33; padding: 4px 10px; margin: 8px 0; }
+    .ko { margin: 0; font-size: 18px; } .en { margin: 2px 0 0; color: #6b6f78; font-size: 15px; }
+    mark { background: #fff1a8; color: inherit; border-radius: 3px; }
+    .conv { border: 1px solid #e6e1d8; border-radius: 12px; padding: 8px 12px; margin: 10px 0; }
+    .label { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: #cd2e3a; margin: 0 0 6px; }
+    .line { display: flex; gap: 8px; margin: 6px 0; } .who { flex: none; width: 22px; height: 22px; border-radius: 50%; color: #fff; font-size: 12px; display: grid; place-items: center; margin-top: 3px; }
+    .who.A { background: #0047a0; } .who.B { background: #cd2e3a; }
+    a { display: block; margin-top: 26px; color: #0047a0; font-weight: 600; }
+  </style></head><body>
+    <h1>${esc(entry.lemma)}</h1><p class="rom">${esc(entry.rom)}${entry.pron ? ' · [' + esc(entry.pron) + ']' : ''}</p>
+    ${senses}
+    <a href="${APP_URL}#word=${entry.id}">Open in the app for word-by-word meanings →</a>
+  </body></html>`;
+}
+
 function buildMessage(text) {
   const w = new ListWidget();
   w.backgroundColor = BG;
@@ -205,10 +245,11 @@ async function main() {
   const family = config.widgetFamily || 'large';
   const data = await loadVocab();
   let widget;
+  let entry = null;
   if (!data) {
     widget = buildMessage('Open the script in Scriptable and paste your DATA_URL and APP_URL at the top.');
   } else {
-    const entry = chooseEntry(data, new Date(), args.widgetParameter);
+    entry = chooseEntry(data, new Date(), args.widgetParameter);
     widget = family.startsWith('accessory') ? buildLockScreen(entry, family) : buildHome(entry, family);
   }
 
@@ -218,9 +259,13 @@ async function main() {
 
   if (config.runsInWidget) {
     Script.setWidget(widget);
+  } else if (entry) {
+    // Running inside the Scriptable app (▶): show everything for the current word.
+    const page = new WebView();
+    await page.loadHTML(fullPageHtml(entry));
+    await page.present(true);
   } else {
-    // Running inside the Scriptable app: show a preview.
-    await widget.presentLarge();
+    await widget.presentMedium();
   }
   Script.complete();
 }

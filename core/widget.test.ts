@@ -11,7 +11,8 @@ const vocab: Vocab = JSON.parse(readFileSync(new URL('../data/vocab.json', impor
 
 interface Node { kind: string; text?: string; children: Node[] }
 
-function makeEnv(family: string, opts: { online: boolean; dataUrl: string; param?: string; cache?: Map<string, string> }) {
+function makeEnv(family: string, opts: { online: boolean; dataUrl: string; param?: string; cache?: Map<string, string>; inApp?: boolean }) {
+  let html = '';
   const texts: string[] = [];
   const cache = opts.cache ?? new Map<string, string>();
   let shown: any = null;
@@ -30,6 +31,7 @@ function makeEnv(family: string, opts: { online: boolean; dataUrl: string; param
     backgroundColor: unknown;
     refreshAfterDate: Date | null = null;
     async presentLarge() { shown = this; }
+    async presentMedium() { shown = this; }
   }
   class Color { constructor(public hex: string) {} static dynamic(a: Color) { return a; } }
   const Font = { boldSystemFont: (n: number) => n, mediumSystemFont: (n: number) => n, systemFont: (n: number) => n };
@@ -50,14 +52,19 @@ function makeEnv(family: string, opts: { online: boolean; dataUrl: string; param
       fileExists: (p: string) => cache.has(p),
     }),
   };
+  class WebView {
+    async loadHTML(h: string) { html = h; }
+    async present() {}
+  }
   const Script = { setWidget: (w: unknown) => { shown = w; }, complete: () => {} };
-  const config = { widgetFamily: family, runsInWidget: true };
+  const config = { widgetFamily: family, runsInWidget: !opts.inApp };
   const args = { widgetParameter: opts.param ?? null };
   const code = source.replace(/const DATA_URL = '[^']*';/, `const DATA_URL = '${opts.dataUrl}';`).replace(/const APP_URL = '[^']*';/, "const APP_URL = 'https://example.test/app/';");
   const AsyncFunction = Object.getPrototypeOf(async () => {}).constructor;
-  const run = new AsyncFunction('ListWidget', 'Color', 'Font', 'Request', 'FileManager', 'Script', 'config', 'args', code);
+  const run = new AsyncFunction('ListWidget', 'Color', 'Font', 'Request', 'FileManager', 'Script', 'config', 'args', 'WebView', code);
   return {
-    run: () => run(ListWidget, Color, Font, Request, FileManager, Script, config, args),
+    run: () => run(ListWidget, Color, Font, Request, FileManager, Script, config, args, WebView),
+    html: () => html,
     texts,
     widget: () => shown,
     cache,
@@ -138,6 +145,20 @@ describe('Scriptable widget', () => {
       globalThis.Date = RealDate;
       Date.now = realNow;
     }
+  });
+
+  it('▶ in Scriptable shows every meaning, example and conversation line', async () => {
+    const env = makeEnv('large', { online: true, dataUrl: URL_OK, inApp: true });
+    await env.run();
+    const page = env.html();
+    const entry = pickWord(vocab.entries, new Date());
+    const plain = page.replace(/<\/?mark>/g, '');
+    for (const s of entry.senses) {
+      expect(plain).toContain(s.gloss[0].replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'));
+      for (const ex of s.examples) expect(plain).toContain(ex.ko);
+      for (const d of s.dialogues ?? []) for (const l of d.lines) expect(plain).toContain(l.ko);
+    }
+    expect(page).toContain(`#word=${entry.id}`);
   });
 
   it('uses the saved copy when offline', async () => {

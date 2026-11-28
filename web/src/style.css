@@ -162,3 +162,27 @@ mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 1
 .bd-part a { text-decoration: none; border-bottom: 1px dotted var(--blue); }
 .bd-g { color: var(--muted); }
 .bd-plus { color: var(--muted); padding: 0 2px; }
+
+/* Mark as learned */
+.check { font: inherit; font-weight: 600; font-size: .9rem; padding: 8px 14px; border-radius: 99px; border: 1.5px solid var(--line); background: var(--card); color: var(--ink); cursor: pointer; }
+.check.on { border-color: var(--ok); background: var(--ok-bg); color: var(--ok); }
+.row.spread { justify-content: space-between; align-items: center; margin-top: 10px; }
+.row.spread .more { margin-top: 0; }
+.word-list li { display: flex; align-items: center; }
+.word-list li a { flex: 1; grid-template-columns: minmax(84px, auto) 1fr; min-width: 0; }
+.tick { flex: none; width: 30px; height: 30px; margin-right: 14px; border-radius: 50%; border: 2px solid var(--line); background: transparent; color: var(--card); font-weight: 800; cursor: pointer; }
+.tick.on { background: var(--ok); border-color: var(--ok); }
+.hint { font-size: .85rem; margin: 0 0 10px; }
+
+/* Conversation examples */
+.conv-title { margin: 12px 0 4px; font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--accent); }
+.dialogues { list-style: none; padding: 0; margin: 0; }
+.dialogue { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; margin-bottom: 8px; display: grid; gap: 8px; }
+.dialogue .line { display: grid; grid-template-columns: 24px 1fr; gap: 8px; align-items: start; }
+.who { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-size: .72rem; font-weight: 800; color: #fff; margin-top: 3px; }
+.who-A { background: var(--blue); }
+.who-B { background: var(--accent); }
+.dialogue .ko { margin: 0; font-size: 1.05rem; }
+.dialogue .en { margin: 2px 0 0; color: var(--muted); font-size: .92rem; }
+.dialogue > .lvl { justify-self: end; }
+.locked { margin-top: 10px; font-size: .88rem; color: var(--muted); background: var(--bg); padding: 8px 12px; border-radius: 10px; }
