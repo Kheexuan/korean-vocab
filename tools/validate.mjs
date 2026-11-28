@@ -49,6 +49,7 @@ entries.forEach((e, i) => {
       if (!x.ko || !HANGUL.test(x.ko)) err(xid, 'Korean sentence missing');
       if (!x.en || !x.en.trim()) err(xid, 'English translation missing');
       if (!x.form || !x.ko?.includes(x.form)) err(xid, `form "${x.form}" does not appear in "${x.ko}"`);
+      else if (x.ko.indexOf(x.form) !== x.ko.lastIndexOf(x.form)) warn(xid, `"${x.form}" appears more than once — the highlight may land on the wrong one`);
       if (!SPEECH.has(x.level)) err(xid, `unknown speech level "${x.level}"`);
       if (!/[.?!…]$/.test(x.ko?.trim() ?? '')) warn(xid, 'Korean sentence has no final punctuation');
       if (e.tier === 'beginner' && [...(x.ko ?? '')].length > 30) warn(xid, 'long sentence for a beginner');
