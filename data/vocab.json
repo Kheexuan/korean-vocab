@@ -2,7 +2,7 @@
   "meta": {
     "version": "0.1.0",
     "language": "ko",
-    "title": "Korean core vocabulary — Beginner, first 1300",
+    "title": "Korean core vocabulary — Beginner, first 1400",
     "description": "Ordered for conversation: survival phrases first, then the most frequent spoken words. Each entry is one word; words spelled the same but with different meanings are separate entries linked by 'related'.",
     "license": "Original glosses and example sentences written for this project. To be verified against NIKL's Basic Korean Dictionary (한국어기초사전, krdict.korean.go.kr) — used for checking only, no dictionary text copied — and approved by a native speaker.",
     "reviewStatus": "All entries are 'draft' until a native Korean speaker approves them.",
@@ -25716,7 +25716,11 @@
           ]
         }
       ],
-      "review": "draft"
+      "review": "draft",
+      "homograph": 1,
+      "related": [
+        "w1318"
+      ]
     },
     {
       "id": "w420",
@@ -73095,6 +73099,5346 @@
                 }
               ],
               "form": "괴로워요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1301",
+      "order": 1301,
+      "unit": 66,
+      "tier": "beginner",
+      "lemma": "비빔밥",
+      "pos": "noun",
+      "rom": "bibimbap",
+      "pron": "비빔빱",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "bibimbap (mixed rice)"
+          ],
+          "examples": [
+            {
+              "ko": "비빔밥은 잘 비벼서 먹어야 맛있어요.",
+              "en": "Bibimbap tastes best when you mix it well.",
+              "form": "비빔밥",
+              "level": "haeyo"
+            },
+            {
+              "ko": "돌솥 비빔밥이 제일 맛있어요.",
+              "en": "Stone-pot bibimbap is the best.",
+              "form": "비빔밥",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "매운 거 못 먹어요.",
+                  "en": "I can't eat spicy food."
+                },
+                {
+                  "s": "B",
+                  "ko": "그럼 비빔밥 시키고 고추장은 조금만 넣으세요.",
+                  "en": "Then order bibimbap and add just a little gochujang."
+                }
+              ],
+              "form": "비빔밥",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1302",
+      "order": 1302,
+      "unit": 66,
+      "tier": "beginner",
+      "lemma": "불고기",
+      "pos": "noun",
+      "rom": "bulgogi",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "bulgogi (marinated beef)"
+          ],
+          "examples": [
+            {
+              "ko": "불고기는 달고 짭짤해요.",
+              "en": "Bulgogi is sweet and savoury.",
+              "form": "불고기",
+              "level": "haeyo"
+            },
+            {
+              "ko": "외국 친구한테 불고기를 만들어 줬어요.",
+              "en": "I made bulgogi for a foreign friend.",
+              "form": "불고기",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "처음 한국 음식 먹는 친구한테 뭐 추천해요?",
+                  "en": "What do you recommend for a friend trying Korean food for the first time?"
+                },
+                {
+                  "s": "B",
+                  "ko": "불고기요. 안 매워서 누구나 좋아해요.",
+                  "en": "Bulgogi. It's not spicy, so everyone likes it."
+                }
+              ],
+              "form": "불고기",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1303",
+      "order": 1303,
+      "unit": 66,
+      "tier": "beginner",
+      "lemma": "김밥",
+      "pos": "noun",
+      "rom": "gimbap",
+      "pron": "김빱",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "gimbap (seaweed rice roll)"
+          ],
+          "examples": [
+            {
+              "ko": "소풍 갈 때 김밥을 싸요.",
+              "en": "We make gimbap for picnics.",
+              "form": "김밥",
+              "level": "haeyo"
+            },
+            {
+              "ko": "김밥 한 줄에 삼천 원이에요.",
+              "en": "One roll of gimbap is 3,000 won.",
+              "form": "김밥",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "시간 없는데 아침 뭐 먹지?",
+                  "en": "No time — what should I have for breakfast?"
+                },
+                {
+                  "s": "B",
+                  "ko": "편의점에서 삼각김밥 사 먹어요.",
+                  "en": "Grab a triangle gimbap from the convenience store."
+                }
+              ],
+              "form": "김밥",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1304",
+      "order": 1304,
+      "unit": 66,
+      "tier": "beginner",
+      "lemma": "떡볶이",
+      "pos": "noun",
+      "rom": "tteokbokki",
+      "pron": "떡뽀끼",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "tteokbokki (spicy rice cakes)"
+          ],
+          "examples": [
+            {
+              "ko": "떡볶이가 너무 매워요.",
+              "en": "The tteokbokki is too spicy.",
+              "form": "떡볶이",
+              "level": "haeyo"
+            },
+            {
+              "ko": "학교 앞에서 떡볶이를 사 먹었어요.",
+              "en": "I bought tteokbokki in front of the school.",
+              "form": "떡볶이",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "스트레스 받을 때 뭐 먹어요?",
+                  "en": "What do you eat when stressed?"
+                },
+                {
+                  "s": "B",
+                  "ko": "엄청 매운 떡볶이요. 먹고 나면 기분이 좋아져요.",
+                  "en": "Super-spicy tteokbokki. I feel better afterwards."
+                }
+              ],
+              "form": "떡볶이",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1305",
+      "order": 1305,
+      "unit": 66,
+      "tier": "beginner",
+      "lemma": "삼겹살",
+      "pos": "noun",
+      "rom": "samgyeopsal",
+      "pron": "삼겹쌀",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "samgyeopsal (grilled pork belly)"
+          ],
+          "examples": [
+            {
+              "ko": "삼겹살에 소주 한잔해요.",
+              "en": "Let's have pork belly and a glass of soju.",
+              "form": "삼겹살",
+              "level": "haeyo"
+            },
+            {
+              "ko": "삼겹살은 상추에 싸서 먹어요.",
+              "en": "You wrap pork belly in lettuce.",
+              "form": "삼겹살",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "회식 메뉴 뭐예요?",
+                  "en": "What's on the menu for the team dinner?"
+                },
+                {
+                  "s": "B",
+                  "ko": "또 삼겹살이래요. 옷에 냄새 배겠네요.",
+                  "en": "Pork belly again. Our clothes are going to smell."
+                }
+              ],
+              "form": "삼겹살",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1306",
+      "order": 1306,
+      "unit": 66,
+      "tier": "beginner",
+      "lemma": "냉면",
+      "pos": "noun",
+      "rom": "naengmyeon",
+      "hanja": "冷麪",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "naengmyeon (cold noodles)"
+          ],
+          "examples": [
+            {
+              "ko": "여름에는 냉면이 최고예요.",
+              "en": "Cold noodles are the best in summer.",
+              "form": "냉면",
+              "level": "haeyo"
+            },
+            {
+              "ko": "냉면에 식초를 넣었어요.",
+              "en": "I put vinegar in my cold noodles.",
+              "form": "냉면",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "물냉면 드릴까요, 비빔냉면 드릴까요?",
+                  "en": "Cold broth noodles or spicy mixed noodles?"
+                },
+                {
+                  "s": "B",
+                  "ko": "물냉면 주세요. 면은 잘라 주세요.",
+                  "en": "Cold broth, please. And cut the noodles."
+                }
+              ],
+              "form": "냉면",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1307",
+      "order": 1307,
+      "unit": 66,
+      "tier": "beginner",
+      "lemma": "된장찌개",
+      "pos": "noun",
+      "rom": "doenjangjjigae",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "doenjang-jjigae (soybean paste stew)"
+          ],
+          "examples": [
+            {
+              "ko": "엄마가 끓인 된장찌개가 먹고 싶어요.",
+              "en": "I want my mum's soybean paste stew.",
+              "form": "된장찌개",
+              "level": "haeyo"
+            },
+            {
+              "ko": "된장찌개에 두부를 넣었어요.",
+              "en": "I put tofu in the soybean paste stew.",
+              "form": "된장찌개",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "외국에 살 때 뭐가 제일 그리웠어요?",
+                  "en": "What did you miss most living abroad?"
+                },
+                {
+                  "s": "B",
+                  "ko": "집에서 먹던 된장찌개요.",
+                  "en": "The soybean paste stew we had at home."
+                }
+              ],
+              "form": "된장찌개",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1308",
+      "order": 1308,
+      "unit": 66,
+      "tier": "beginner",
+      "lemma": "김치찌개",
+      "pos": "noun",
+      "rom": "gimchijjigae",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "kimchi-jjigae (kimchi stew)"
+          ],
+          "examples": [
+            {
+              "ko": "김치찌개는 신 김치로 끓여야 맛있어요.",
+              "en": "Kimchi stew tastes best made with sour kimchi.",
+              "form": "김치찌개",
+              "level": "haeyo"
+            },
+            {
+              "ko": "점심에 김치찌개를 먹었어요.",
+              "en": "I had kimchi stew for lunch.",
+              "form": "김치찌개",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "자취할 때 제일 많이 만드는 요리가 뭐예요?",
+                  "en": "What do you cook most living on your own?"
+                },
+                {
+                  "s": "B",
+                  "ko": "김치찌개요. 김치만 있으면 금방 만들어요.",
+                  "en": "Kimchi stew. As long as you have kimchi, it's quick."
+                }
+              ],
+              "form": "김치찌개",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1309",
+      "order": 1309,
+      "unit": 66,
+      "tier": "beginner",
+      "lemma": "치킨",
+      "pos": "noun",
+      "rom": "chikin",
+      "note": "치맥 = fried chicken and beer.",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "fried chicken"
+          ],
+          "examples": [
+            {
+              "ko": "치킨을 배달시켰어요.",
+              "en": "I ordered fried chicken for delivery.",
+              "form": "치킨",
+              "level": "haeyo"
+            },
+            {
+              "ko": "양념 치킨이 더 좋아요.",
+              "en": "I prefer seasoned chicken.",
+              "form": "치킨",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "오늘 축구 경기 보면서 뭐 먹을까요?",
+                  "en": "What shall we eat while watching the football tonight?"
+                },
+                {
+                  "s": "B",
+                  "ko": "당연히 치킨이죠. 반반으로 시켜요.",
+                  "en": "Fried chicken, obviously. Half and half."
+                }
+              ],
+              "form": "치킨",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1310",
+      "order": 1310,
+      "unit": 66,
+      "tier": "beginner",
+      "lemma": "순두부",
+      "pos": "noun",
+      "rom": "sundubu",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "soft tofu",
+            "sundubu stew"
+          ],
+          "examples": [
+            {
+              "ko": "순두부찌개가 매워요.",
+              "en": "The soft tofu stew is spicy.",
+              "form": "순두부찌개",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "순두부에 계란을 넣어 주세요.",
+              "en": "Please put an egg in the soft tofu stew.",
+              "form": "순두부",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "추운 날 뭐 먹고 싶어요?",
+                  "en": "What do you fancy on a cold day?"
+                },
+                {
+                  "s": "B",
+                  "ko": "뜨거운 순두부찌개요. 밥 한 공기랑요.",
+                  "en": "Piping hot soft tofu stew with a bowl of rice."
+                }
+              ],
+              "form": "순두부",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1311",
+      "order": 1311,
+      "unit": 66,
+      "tier": "beginner",
+      "lemma": "갈비",
+      "pos": "noun",
+      "rom": "galbi",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "galbi (ribs, usually grilled)"
+          ],
+          "examples": [
+            {
+              "ko": "소갈비가 비싸요.",
+              "en": "Beef ribs are expensive.",
+              "form": "소갈비",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "명절에 갈비찜을 먹어요.",
+              "en": "We eat braised ribs at the holidays.",
+              "form": "갈비찜",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "부모님 모시고 어디 갈까요?",
+                  "en": "Where should we take our parents?"
+                },
+                {
+                  "s": "B",
+                  "ko": "갈비집 어때요? 아버지가 좋아하세요.",
+                  "en": "How about a galbi restaurant? Dad loves it."
+                }
+              ],
+              "form": "갈비",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1312",
+      "order": 1312,
+      "unit": 66,
+      "tier": "beginner",
+      "lemma": "만두",
+      "pos": "noun",
+      "rom": "mandu",
+      "hanja": "饅頭",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "dumplings"
+          ],
+          "examples": [
+            {
+              "ko": "만두를 쪘어요.",
+              "en": "I steamed some dumplings.",
+              "form": "만두",
+              "level": "haeyo"
+            },
+            {
+              "ko": "김치만두가 맛있어요.",
+              "en": "Kimchi dumplings are tasty.",
+              "form": "김치만두",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "설날에 가족들이 같이 뭐 해요?",
+                  "en": "What does your family do together at New Year?"
+                },
+                {
+                  "s": "B",
+                  "ko": "다 같이 앉아서 만두를 빚어요.",
+                  "en": "We all sit down and make dumplings."
+                }
+              ],
+              "form": "만두",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1313",
+      "order": 1313,
+      "unit": 66,
+      "tier": "beginner",
+      "lemma": "잡채",
+      "pos": "noun",
+      "rom": "japchae",
+      "hanja": "雜菜",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "japchae (glass noodles with vegetables)"
+          ],
+          "examples": [
+            {
+              "ko": "생일에 엄마가 잡채를 해 주셨어요.",
+              "en": "Mum made japchae for my birthday.",
+              "form": "잡채",
+              "level": "haeyo"
+            },
+            {
+              "ko": "잡채는 만들기가 좀 복잡해요.",
+              "en": "Japchae is a bit fiddly to make.",
+              "form": "잡채",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "잔치 음식으로 뭐가 있어요?",
+                  "en": "What do you make for a party?"
+                },
+                {
+                  "s": "B",
+                  "ko": "잡채랑 전이 빠지면 안 돼요.",
+                  "en": "You can't leave out japchae and jeon."
+                }
+              ],
+              "form": "잡채",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1314",
+      "order": 1314,
+      "unit": 66,
+      "tier": "beginner",
+      "lemma": "국수",
+      "pos": "noun",
+      "rom": "guksu",
+      "pron": "국쑤",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "noodles"
+          ],
+          "examples": [
+            {
+              "ko": "결혼식에서 국수를 먹어요.",
+              "en": "People eat noodles at weddings.",
+              "form": "국수",
+              "level": "haeyo"
+            },
+            {
+              "ko": "비빔국수 하나 주세요.",
+              "en": "One spicy mixed noodles, please.",
+              "form": "비빔국수",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "언제 국수 먹여 줄 거야?",
+                  "en": "When are you going to feed us noodles?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아직 애인도 없어요. 결혼은 멀었어요.",
+                  "en": "I don't even have a partner. Marriage is a long way off."
+                }
+              ],
+              "form": "국수",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1315",
+      "order": 1315,
+      "unit": 66,
+      "tier": "beginner",
+      "lemma": "죽",
+      "pos": "noun",
+      "rom": "juk",
+      "hanja": "粥",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "rice porridge",
+            "juk"
+          ],
+          "examples": [
+            {
+              "ko": "아플 때 죽을 먹어요.",
+              "en": "I eat rice porridge when I'm sick.",
+              "form": "죽",
+              "level": "haeyo"
+            },
+            {
+              "ko": "전복죽이 몸에 좋아요.",
+              "en": "Abalone porridge is good for you.",
+              "form": "전복죽",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "배탈 났는데 뭐 먹으면 좋아요?",
+                  "en": "What should I eat with an upset stomach?"
+                },
+                {
+                  "s": "B",
+                  "ko": "죽 사다 줄게요. 따뜻한 거 먹어요.",
+                  "en": "I'll get you some porridge. Have something warm."
+                }
+              ],
+              "form": "죽",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1316",
+      "order": 1316,
+      "unit": 66,
+      "tier": "beginner",
+      "lemma": "삼계탕",
+      "pos": "noun",
+      "rom": "samgyetang",
+      "pron": "삼게탕",
+      "hanja": "蔘鷄湯",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "samgyetang (ginseng chicken soup)"
+          ],
+          "note": "Traditionally eaten on the hottest days of summer (복날).",
+          "examples": [
+            {
+              "ko": "복날에 삼계탕을 먹어요.",
+              "en": "We eat ginseng chicken soup on the hottest days.",
+              "form": "삼계탕",
+              "level": "haeyo"
+            },
+            {
+              "ko": "삼계탕에 인삼이 들어가요.",
+              "en": "Ginseng goes into samgyetang.",
+              "form": "삼계탕",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이렇게 더운데 뜨거운 걸 먹어요?",
+                  "en": "You're eating something hot in this heat?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 더울 때 삼계탕 먹으면 힘이 나요.",
+                  "en": "Yes, samgyetang in hot weather gives you energy."
+                }
+              ],
+              "form": "삼계탕",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1317",
+      "order": 1317,
+      "unit": 66,
+      "tier": "beginner",
+      "lemma": "볶음밥",
+      "pos": "noun",
+      "rom": "bokkeumbap",
+      "pron": "보끔밥",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "fried rice"
+          ],
+          "examples": [
+            {
+              "ko": "김치볶음밥을 만들었어요.",
+              "en": "I made kimchi fried rice.",
+              "form": "김치볶음밥",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "남은 소스에 밥을 볶아요. 볶음밥이 제일 맛있어요.",
+              "en": "You fry rice in the leftover sauce. The fried rice is the best part.",
+              "form": "볶음밥",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "닭갈비 다 먹었네요.",
+                  "en": "We've finished the dak-galbi."
+                },
+                {
+                  "s": "B",
+                  "ko": "여기 볶음밥 두 개 추가해 주세요!",
+                  "en": "Two portions of fried rice here, please!"
+                }
+              ],
+              "form": "볶음밥",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1318",
+      "order": 1318,
+      "unit": 66,
+      "tier": "beginner",
+      "lemma": "전",
+      "pos": "noun",
+      "rom": "jeon",
+      "hanja": "煎",
+      "note": "Homograph: 전 also means \"before\".",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "jeon (Korean pancake)"
+          ],
+          "note": "파전 = spring-onion pancake; 김치전 = kimchi pancake.",
+          "examples": [
+            {
+              "ko": "비 오는 날에는 파전이 먹고 싶어요.",
+              "en": "On rainy days I crave spring-onion pancakes.",
+              "form": "파전",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "명절에 전을 많이 부쳐요.",
+              "en": "We fry lots of pancakes at the holidays.",
+              "form": "전",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "비 오는데 막걸리 한잔 어때요?",
+                  "en": "It's raining — fancy some makgeolli?"
+                },
+                {
+                  "s": "B",
+                  "ko": "좋아요. 김치전이랑 같이 먹어요.",
+                  "en": "Sure. With kimchi pancakes."
+                }
+              ],
+              "form": "전",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft",
+      "homograph": 2,
+      "related": [
+        "w419"
+      ]
+    },
+    {
+      "id": "w1319",
+      "order": 1319,
+      "unit": 66,
+      "tier": "beginner",
+      "lemma": "떡",
+      "pos": "noun",
+      "rom": "tteok",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "tteok (rice cake)"
+          ],
+          "examples": [
+            {
+              "ko": "이사하고 이웃에게 떡을 돌렸어요.",
+              "en": "After moving, I gave rice cakes to the neighbours.",
+              "form": "떡",
+              "level": "haeyo"
+            },
+            {
+              "ko": "떡은 쫄깃해요.",
+              "en": "Rice cakes are chewy.",
+              "form": "떡",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 떡 누가 줬어요?",
+                  "en": "Who gave you these rice cakes?"
+                },
+                {
+                  "s": "B",
+                  "ko": "옆집 분이 개업했다고 주셨어요.",
+                  "en": "The neighbour gave them to celebrate opening their shop."
+                }
+              ],
+              "form": "떡",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1320",
+      "order": 1320,
+      "unit": 66,
+      "tier": "beginner",
+      "lemma": "호떡",
+      "pos": "noun",
+      "rom": "hotteok",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "hotteok (sweet filled pancake)"
+          ],
+          "note": "A winter street snack filled with brown sugar and nuts.",
+          "examples": [
+            {
+              "ko": "겨울에는 길에서 호떡을 팔아요.",
+              "en": "In winter they sell hotteok on the street.",
+              "form": "호떡",
+              "level": "haeyo"
+            },
+            {
+              "ko": "호떡 안에 설탕이 들어 있어요.",
+              "en": "There is sugar inside hotteok.",
+              "form": "호떡",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "조심해요! 호떡 안에 설탕 엄청 뜨거워요.",
+                  "en": "Careful! The sugar inside hotteok is boiling hot."
+                },
+                {
+                  "s": "B",
+                  "ko": "앗, 혀 데었어요.",
+                  "en": "Ow, I burned my tongue."
+                }
+              ],
+              "form": "호떡",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1321",
+      "order": 1321,
+      "unit": 67,
+      "tier": "beginner",
+      "lemma": "깨우다",
+      "pos": "verb",
+      "rom": "kkaeuda",
+      "forms": [
+        "깨워",
+        "깨웠어요",
+        "깨울게요"
+      ],
+      "note": "깨다 = to wake up (yourself); 깨우다 = to wake someone up.",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to wake (someone) up"
+          ],
+          "examples": [
+            {
+              "ko": "내일 일곱 시에 깨워 주세요.",
+              "en": "Please wake me up at seven tomorrow.",
+              "form": "깨워",
+              "level": "haeyo"
+            },
+            {
+              "ko": "알람 소리가 저를 깨웠어요.",
+              "en": "The alarm woke me up.",
+              "form": "깨웠어요",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "내일 첫차 타야 되는데 못 일어날까 봐 걱정이에요.",
+                  "en": "I need the first train tomorrow and I'm worried I won't get up."
+                },
+                {
+                  "s": "B",
+                  "ko": "걱정 마세요. 제가 다섯 시에 깨울게요.",
+                  "en": "Don't worry. I'll wake you at five."
+                }
+              ],
+              "form": "깨울게요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1322",
+      "order": 1322,
+      "unit": 67,
+      "tier": "beginner",
+      "lemma": "바라다",
+      "pos": "verb",
+      "rom": "barada",
+      "forms": [
+        "바라요",
+        "바랐어요",
+        "바랄게요"
+      ],
+      "note": "바래요 is common in speech but standard is 바라요.",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to hope",
+            "to wish"
+          ],
+          "examples": [
+            {
+              "ko": "행복하길 바라요.",
+              "en": "I hope you're happy.",
+              "form": "바라요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "좋은 결과가 있기를 바랄게요.",
+              "en": "I'll be hoping for a good result.",
+              "form": "바랄게요",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "내일 드디어 수술해요.",
+                  "en": "My operation is finally tomorrow."
+                },
+                {
+                  "s": "B",
+                  "ko": "잘 되길 바라요. 끝나면 연락 주세요.",
+                  "en": "I hope it goes well. Let me know when it's done."
+                }
+              ],
+              "form": "바라요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1323",
+      "order": 1323,
+      "unit": 67,
+      "tier": "beginner",
+      "lemma": "정하다",
+      "pos": "verb",
+      "rom": "jeonghada",
+      "hanja": "定",
+      "forms": [
+        "정했어요",
+        "정해요",
+        "정하지"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to decide",
+            "to set"
+          ],
+          "examples": [
+            {
+              "ko": "여행 날짜를 정했어요.",
+              "en": "We set the travel dates.",
+              "form": "정했어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "메뉴는 아직 못 정했어요.",
+              "en": "I haven't decided on the menu yet.",
+              "form": "정했어요",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "다음 모임 어디서 할까요?",
+                  "en": "Where shall we have the next meet-up?"
+                },
+                {
+                  "s": "B",
+                  "ko": "투표로 정해요. 단톡방에 올릴게요.",
+                  "en": "Let's vote on it. I'll post in the group chat."
+                }
+              ],
+              "form": "정해요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1324",
+      "order": 1324,
+      "unit": 67,
+      "tier": "beginner",
+      "lemma": "참다",
+      "pos": "verb",
+      "rom": "chamda",
+      "pron": "참따",
+      "forms": [
+        "참아요",
+        "참았어요",
+        "참을"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to hold back",
+            "to put up with",
+            "to endure"
+          ],
+          "examples": [
+            {
+              "ko": "웃음을 참았어요.",
+              "en": "I held back my laughter.",
+              "form": "참았어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "더 이상 못 참겠어요.",
+              "en": "I can't put up with it any more.",
+              "form": "참겠어요",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "배고파! 언제 도착해?",
+                  "en": "I'm starving! When do we get there?"
+                },
+                {
+                  "s": "B",
+                  "ko": "십 분만 참아. 거의 다 왔어.",
+                  "en": "Hold on ten minutes. We're nearly there."
+                }
+              ],
+              "form": "참아",
+              "level": "banmal"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1325",
+      "order": 1325,
+      "unit": 67,
+      "tier": "beginner",
+      "lemma": "들르다",
+      "pos": "verb",
+      "rom": "deulleuda",
+      "forms": [
+        "들러요",
+        "들렀어요",
+        "들를게요"
+      ],
+      "note": "으 drop: 들러요.",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to stop by",
+            "to drop in"
+          ],
+          "examples": [
+            {
+              "ko": "퇴근하고 마트에 들렀어요.",
+              "en": "I stopped by the supermarket after work.",
+              "form": "들렀어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "내일 사무실에 잠깐 들를게요.",
+              "en": "I'll drop by the office tomorrow.",
+              "form": "들를게요",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "집에 오는 길에 우유 좀 사 와요.",
+                  "en": "Get some milk on your way home."
+                },
+                {
+                  "s": "B",
+                  "ko": "알겠어요. 편의점에 들러서 갈게요.",
+                  "en": "Okay. I'll stop at the convenience store."
+                }
+              ],
+              "form": "들러서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1326",
+      "order": 1326,
+      "unit": 67,
+      "tier": "beginner",
+      "lemma": "서두르다",
+      "pos": "verb",
+      "rom": "seodureuda",
+      "forms": [
+        "서둘러요",
+        "서둘렀어요",
+        "서두르세요"
+      ],
+      "note": "르 irregular: 서둘러요.",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to hurry",
+            "to rush"
+          ],
+          "examples": [
+            {
+              "ko": "서두르세요. 기차가 곧 떠나요.",
+              "en": "Hurry. The train leaves soon.",
+              "form": "서두르세요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "서둘러서 실수했어요.",
+              "en": "I rushed and made a mistake.",
+              "form": "서둘러서",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "늦었어요! 빨리 가요!",
+                  "en": "We're late! Let's go!"
+                },
+                {
+                  "s": "B",
+                  "ko": "서두르지 마세요. 아직 시간 있어요.",
+                  "en": "Don't rush. We still have time."
+                }
+              ],
+              "form": "서두르지",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1327",
+      "order": 1327,
+      "unit": 67,
+      "tier": "beginner",
+      "lemma": "움직이다",
+      "pos": "verb",
+      "rom": "umjigida",
+      "forms": [
+        "움직여요",
+        "움직였어요",
+        "움직이지"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to move"
+          ],
+          "examples": [
+            {
+              "ko": "움직이지 마세요!",
+              "en": "Don't move!",
+              "form": "움직이지",
+              "level": "haeyo"
+            },
+            {
+              "ko": "하루 종일 앉아만 있으니까 좀 움직여야 돼요.",
+              "en": "I've been sitting all day, I need to move a bit.",
+              "form": "움직여야",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "사진 찍을게요. 하나, 둘...",
+                  "en": "I'll take the picture. One, two..."
+                },
+                {
+                  "s": "B",
+                  "ko": "잠깐만요! 아이가 계속 움직여요.",
+                  "en": "Wait! The kid keeps moving."
+                }
+              ],
+              "form": "움직여요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1328",
+      "order": 1328,
+      "unit": 67,
+      "tier": "beginner",
+      "lemma": "숨기다",
+      "pos": "verb",
+      "rom": "sumgida",
+      "forms": [
+        "숨겼어요",
+        "숨기지",
+        "숨길"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to hide (something)",
+            "to keep secret"
+          ],
+          "examples": [
+            {
+              "ko": "선물을 옷장에 숨겼어요.",
+              "en": "I hid the present in the wardrobe.",
+              "form": "숨겼어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "저한테 뭐 숨기는 거 있어요?",
+              "en": "Are you hiding something from me?",
+              "form": "숨기는",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "솔직하게 말해 주세요. 숨기지 말고요.",
+                  "en": "Tell me honestly. Don't hide anything."
+                },
+                {
+                  "s": "B",
+                  "ko": "사실은 어제 그 컵 제가 깼어요.",
+                  "en": "Actually, I broke that cup yesterday."
+                }
+              ],
+              "form": "숨기지",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1329",
+      "order": 1329,
+      "unit": 67,
+      "tier": "beginner",
+      "lemma": "즐기다",
+      "pos": "verb",
+      "rom": "jeulgida",
+      "forms": [
+        "즐겨요",
+        "즐겼어요",
+        "즐기세요"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to enjoy"
+          ],
+          "examples": [
+            {
+              "ko": "휴가를 즐기세요!",
+              "en": "Enjoy your holiday!",
+              "form": "즐기세요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "주말에는 여유를 즐겨요.",
+              "en": "At weekends I enjoy taking it easy.",
+              "form": "즐겨요",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "내일부터 일주일 동안 휴가예요.",
+                  "en": "I'm on holiday for a week from tomorrow."
+                },
+                {
+                  "s": "B",
+                  "ko": "부러워요. 일 생각하지 말고 푹 즐기세요.",
+                  "en": "Jealous. Don't think about work — really enjoy it."
+                }
+              ],
+              "form": "즐기세요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1330",
+      "order": 1330,
+      "unit": 67,
+      "tier": "beginner",
+      "lemma": "겪다",
+      "pos": "verb",
+      "rom": "gyeokda",
+      "pron": "격따",
+      "forms": [
+        "겪었어요",
+        "겪는",
+        "겪고"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to go through",
+            "to experience (difficulty)"
+          ],
+          "examples": [
+            {
+              "ko": "힘든 일을 많이 겪었어요.",
+              "en": "I've been through a lot of hard times.",
+              "form": "겪었어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "처음엔 누구나 문화 차이를 겪어요.",
+              "en": "Everyone experiences culture shock at first.",
+              "form": "겪어요",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "유학 생활 어땠어요?",
+                  "en": "How was studying abroad?"
+                },
+                {
+                  "s": "B",
+                  "ko": "처음에 말이 안 통해서 고생 많이 겪었어요.",
+                  "en": "I went through a lot at first because I couldn't communicate."
+                }
+              ],
+              "form": "겪었어요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1331",
+      "order": 1331,
+      "unit": 67,
+      "tier": "beginner",
+      "lemma": "키우다",
+      "pos": "verb",
+      "rom": "kiuda",
+      "forms": [
+        "키워요",
+        "키웠어요",
+        "키우고"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to raise",
+            "to grow",
+            "to keep (a pet)"
+          ],
+          "examples": [
+            {
+              "ko": "고양이를 두 마리 키워요.",
+              "en": "I have two cats.",
+              "form": "키워요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "베란다에서 토마토를 키우고 있어요.",
+              "en": "I'm growing tomatoes on the balcony.",
+              "form": "키우고",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "반려동물 키워요?",
+                  "en": "Do you have any pets?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 강아지 한 마리 키워요. 이름이 콩이에요.",
+                  "en": "Yes, a dog. Its name is Kong."
+                }
+              ],
+              "form": "키워요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1332",
+      "order": 1332,
+      "unit": 67,
+      "tier": "beginner",
+      "lemma": "자라다",
+      "pos": "verb",
+      "rom": "jarada",
+      "forms": [
+        "자랐어요",
+        "자라요",
+        "자란"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to grow (up)"
+          ],
+          "examples": [
+            {
+              "ko": "저는 부산에서 자랐어요.",
+              "en": "I grew up in Busan.",
+              "form": "자랐어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "아이들이 금방 자라요.",
+              "en": "Children grow up so fast.",
+              "form": "자라요",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "조카 사진이에요. 벌써 초등학생이에요.",
+                  "en": "Here's my nephew. He's already in primary school."
+                },
+                {
+                  "s": "B",
+                  "ko": "와, 정말 많이 자랐네요!",
+                  "en": "Wow, he's grown so much!"
+                }
+              ],
+              "form": "자랐네요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1333",
+      "order": 1333,
+      "unit": 67,
+      "tier": "beginner",
+      "lemma": "태어나다",
+      "pos": "verb",
+      "rom": "taeeonada",
+      "forms": [
+        "태어났어요",
+        "태어난"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be born"
+          ],
+          "examples": [
+            {
+              "ko": "저는 서울에서 태어났어요.",
+              "en": "I was born in Seoul.",
+              "form": "태어났어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "아기가 어제 태어났어요.",
+              "en": "The baby was born yesterday.",
+              "form": "태어났어요",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "어디에서 태어났어요?",
+                  "en": "Where were you born?"
+                },
+                {
+                  "s": "B",
+                  "ko": "캐나다에서 태어났는데 한국에서 자랐어요.",
+                  "en": "I was born in Canada but grew up in Korea."
+                }
+              ],
+              "form": "태어났어요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1334",
+      "order": 1334,
+      "unit": 67,
+      "tier": "beginner",
+      "lemma": "죽다",
+      "pos": "verb",
+      "rom": "jukda",
+      "pron": "죽따",
+      "forms": [
+        "죽었어요",
+        "죽겠어요",
+        "죽을"
+      ],
+      "note": "-아/어 죽겠다 = (so …) I could die: 배고파 죽겠어요. For people, 돌아가시다 is politer.",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to die"
+          ],
+          "examples": [
+            {
+              "ko": "화분 꽃이 다 죽었어요.",
+              "en": "All the flowers in the pot have died.",
+              "form": "죽었어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "배고파 죽겠어요.",
+              "en": "I'm starving to death.",
+              "form": "죽겠어요",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "오늘 진짜 더워 죽겠어요.",
+                  "en": "It's so hot today I could die."
+                },
+                {
+                  "s": "B",
+                  "ko": "시원한 거 마시러 가요.",
+                  "en": "Let's go get something cold to drink."
+                }
+              ],
+              "form": "죽겠어요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1335",
+      "order": 1335,
+      "unit": 67,
+      "tier": "beginner",
+      "lemma": "뛰다",
+      "pos": "verb",
+      "rom": "ttwida",
+      "forms": [
+        "뛰어요",
+        "뛰었어요",
+        "뛰지"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to run",
+            "to jump"
+          ],
+          "examples": [
+            {
+              "ko": "버스를 타려고 뛰었어요.",
+              "en": "I ran to catch the bus.",
+              "form": "뛰었어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "복도에서 뛰지 마세요.",
+              "en": "Don't run in the corridor.",
+              "form": "뛰지",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "버스 온다! 뛰어!",
+                  "en": "The bus is coming! Run!"
+                },
+                {
+                  "s": "B",
+                  "ko": "기다려! 같이 가!",
+                  "en": "Wait! Let's go together!"
+                }
+              ],
+              "form": "뛰어",
+              "level": "banmal"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1336",
+      "order": 1336,
+      "unit": 67,
+      "tier": "beginner",
+      "lemma": "떠나다",
+      "pos": "verb",
+      "rom": "tteonada",
+      "forms": [
+        "떠나요",
+        "떠났어요",
+        "떠날"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to leave",
+            "to depart"
+          ],
+          "examples": [
+            {
+              "ko": "내일 아침에 여행을 떠나요.",
+              "en": "We're leaving on our trip tomorrow morning.",
+              "form": "떠나요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "기차가 벌써 떠났어요.",
+              "en": "The train has already left.",
+              "form": "떠났어요",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "언제 한국을 떠날 거예요?",
+                  "en": "When are you leaving Korea?"
+                },
+                {
+                  "s": "B",
+                  "ko": "다음 달 말이요. 벌써 아쉬워요.",
+                  "en": "End of next month. I already feel sad."
+                }
+              ],
+              "form": "떠날",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1337",
+      "order": 1337,
+      "unit": 67,
+      "tier": "beginner",
+      "lemma": "남다",
+      "pos": "verb",
+      "rom": "namda",
+      "pron": "남따",
+      "forms": [
+        "남았어요",
+        "남은",
+        "남아"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to remain",
+            "to be left (over)"
+          ],
+          "examples": [
+            {
+              "ko": "시간이 십 분 남았어요.",
+              "en": "There are ten minutes left.",
+              "form": "남았어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "남은 음식은 냉장고에 넣으세요.",
+              "en": "Put the leftover food in the fridge.",
+              "form": "남은",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "돈 얼마 남았어요?",
+                  "en": "How much money is left?"
+                },
+                {
+                  "s": "B",
+                  "ko": "만 원밖에 안 남았어요. 월급날까지 아껴야 돼요.",
+                  "en": "Only 10,000 won. I need to save until payday."
+                }
+              ],
+              "form": "남았어요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1338",
+      "order": 1338,
+      "unit": 67,
+      "tier": "beginner",
+      "lemma": "남기다",
+      "pos": "verb",
+      "rom": "namgida",
+      "forms": [
+        "남겼어요",
+        "남기지",
+        "남길게요"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to leave (behind)",
+            "to leave (food) uneaten"
+          ],
+          "examples": [
+            {
+              "ko": "음식을 남기지 마세요.",
+              "en": "Don't leave any food.",
+              "form": "남기지",
+              "level": "haeyo"
+            },
+            {
+              "ko": "삐 소리가 나면 메시지를 남겨 주세요.",
+              "en": "Please leave a message after the beep.",
+              "form": "남겨",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 이렇게 많이 남겼어요? 맛없어요?",
+                  "en": "Why did you leave so much? Not good?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아니요, 맛있는데 양이 너무 많아요.",
+                  "en": "No, it's tasty, but the portion is huge."
+                }
+              ],
+              "form": "남겼어요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1339",
+      "order": 1339,
+      "unit": 67,
+      "tier": "beginner",
+      "lemma": "쌓이다",
+      "pos": "verb",
+      "rom": "ssaida",
+      "pron": "싸이다",
+      "forms": [
+        "쌓였어요",
+        "쌓여",
+        "쌓인"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to pile up",
+            "to build up"
+          ],
+          "examples": [
+            {
+              "ko": "눈이 많이 쌓였어요.",
+              "en": "A lot of snow has piled up.",
+              "form": "쌓였어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "스트레스가 많이 쌓였어요.",
+              "en": "A lot of stress has built up.",
+              "form": "쌓였어요",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "휴가 갔다 왔더니 어때요?",
+                  "en": "How is it after your holiday?"
+                },
+                {
+                  "s": "B",
+                  "ko": "메일이 이백 개나 쌓여 있어요.",
+                  "en": "Two hundred emails have piled up."
+                }
+              ],
+              "form": "쌓여",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1340",
+      "order": 1340,
+      "unit": 67,
+      "tier": "beginner",
+      "lemma": "따라가다",
+      "pos": "verb",
+      "rom": "ttaragada",
+      "forms": [
+        "따라가요",
+        "따라갔어요",
+        "따라가세요"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to follow",
+            "to go along with"
+          ],
+          "examples": [
+            {
+              "ko": "가이드를 따라가세요.",
+              "en": "Follow the guide.",
+              "form": "따라가세요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "친구를 따라서 동아리에 갔어요.",
+              "en": "I went along to the club with my friend.",
+              "form": "따라서",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "화장실이 어디예요?",
+                  "en": "Where is the toilet?"
+                },
+                {
+                  "s": "B",
+                  "ko": "이 복도를 따라가면 오른쪽에 있어요.",
+                  "en": "Follow this corridor and it's on the right."
+                }
+              ],
+              "form": "따라가면",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1341",
+      "order": 1341,
+      "unit": 68,
+      "tier": "beginner",
+      "lemma": "딱딱하다",
+      "pos": "adjective",
+      "rom": "ttakttakhada",
+      "pron": "딱따카다",
+      "forms": [
+        "딱딱해요",
+        "딱딱한"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be hard",
+            "to be stiff"
+          ],
+          "examples": [
+            {
+              "ko": "빵이 딱딱해졌어요.",
+              "en": "The bread has gone hard.",
+              "form": "딱딱해졌어요",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "분위기가 좀 딱딱해요.",
+              "en": "The atmosphere is a bit stiff.",
+              "form": "딱딱해요",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 의자 어때요?",
+                  "en": "How is this chair?"
+                },
+                {
+                  "s": "B",
+                  "ko": "너무 딱딱해서 오래 못 앉겠어요.",
+                  "en": "It's too hard to sit on for long."
+                }
+              ],
+              "form": "딱딱해서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1342",
+      "order": 1342,
+      "unit": 68,
+      "tier": "beginner",
+      "lemma": "부드럽다",
+      "pos": "adjective",
+      "rom": "budeureopda",
+      "pron": "부드럽따",
+      "forms": [
+        "부드러워요",
+        "부드러운"
+      ],
+      "note": "ㅂ irregular: 부드러워요.",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be soft",
+            "to be gentle",
+            "to be smooth"
+          ],
+          "examples": [
+            {
+              "ko": "이 고기는 정말 부드러워요.",
+              "en": "This meat is really tender.",
+              "form": "부드러워요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "목소리가 부드러워요.",
+              "en": "Their voice is gentle.",
+              "form": "부드러워요",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 수건 진짜 좋네요.",
+                  "en": "This towel is really nice."
+                },
+                {
+                  "s": "B",
+                  "ko": "그렇죠? 부드러운 게 마음에 들어요.",
+                  "en": "Right? I love how soft it is."
+                }
+              ],
+              "form": "부드러운",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1343",
+      "order": 1343,
+      "unit": 68,
+      "tier": "beginner",
+      "lemma": "차갑다",
+      "pos": "adjective",
+      "rom": "chagapda",
+      "pron": "차갑따",
+      "forms": [
+        "차가워요",
+        "차가운"
+      ],
+      "note": "ㅂ irregular: 차가워요.",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be cold (to the touch)",
+            "to be cold (personality)"
+          ],
+          "examples": [
+            {
+              "ko": "겨울 바닷물은 정말 차가워요.",
+              "en": "Sea water in winter is really cold.",
+              "form": "차가워요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "차가운 물 한 잔 주세요.",
+              "en": "A glass of cold water, please.",
+              "form": "차가운",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그 사람 좀 차가워 보이지 않아요?",
+                  "en": "Doesn't that person seem a bit cold?"
+                },
+                {
+                  "s": "B",
+                  "ko": "처음엔 그런데 친해지면 정말 따뜻해요.",
+                  "en": "At first, but once you get close they're really warm."
+                }
+              ],
+              "form": "차가워",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1344",
+      "order": 1344,
+      "unit": 68,
+      "tier": "beginner",
+      "lemma": "뜨겁다",
+      "pos": "adjective",
+      "rom": "tteugeopda",
+      "pron": "뜨겁따",
+      "forms": [
+        "뜨거워요",
+        "뜨거운"
+      ],
+      "note": "ㅂ irregular: 뜨거워요.",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be hot (to the touch)"
+          ],
+          "examples": [
+            {
+              "ko": "국이 뜨거우니까 조심하세요.",
+              "en": "The soup is hot, so be careful.",
+              "form": "뜨거우니까",
+              "level": "haeyo"
+            },
+            {
+              "ko": "뜨거운 커피 한 잔 주세요.",
+              "en": "A hot coffee, please.",
+              "form": "뜨거운",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "아! 냄비가 너무 뜨거워요!",
+                  "en": "Ow! The pot is so hot!"
+                },
+                {
+                  "s": "B",
+                  "ko": "장갑 끼고 잡으세요.",
+                  "en": "Hold it with oven gloves."
+                }
+              ],
+              "form": "뜨거워요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1345",
+      "order": 1345,
+      "unit": 68,
+      "tier": "beginner",
+      "lemma": "미지근하다",
+      "pos": "adjective",
+      "rom": "mijigeunhada",
+      "forms": [
+        "미지근해요",
+        "미지근한"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be lukewarm"
+          ],
+          "examples": [
+            {
+              "ko": "커피가 미지근해졌어요.",
+              "en": "The coffee has gone lukewarm.",
+              "form": "미지근해졌어요",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "미지근한 물로 씻으세요.",
+              "en": "Wash with lukewarm water.",
+              "form": "미지근한",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "맥주 시원해요?",
+                  "en": "Is the beer cold?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아니요, 미지근해요. 얼음 좀 주세요.",
+                  "en": "No, it's lukewarm. Can we have some ice?"
+                }
+              ],
+              "form": "미지근해요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1346",
+      "order": 1346,
+      "unit": 68,
+      "tier": "beginner",
+      "lemma": "두껍다",
+      "pos": "adjective",
+      "rom": "dukkeopda",
+      "pron": "두껍따",
+      "forms": [
+        "두꺼워요",
+        "두꺼운"
+      ],
+      "note": "ㅂ irregular: 두꺼워요.",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be thick"
+          ],
+          "examples": [
+            {
+              "ko": "이 책은 정말 두꺼워요.",
+              "en": "This book is really thick.",
+              "form": "두꺼워요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "두꺼운 옷을 입으세요.",
+              "en": "Wear warm, thick clothes.",
+              "form": "두꺼운",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "내일 영하 십 도래요.",
+                  "en": "They say it's minus ten tomorrow."
+                },
+                {
+                  "s": "B",
+                  "ko": "두꺼운 패딩 꺼내야겠네요.",
+                  "en": "Time to get out the thick padded jacket."
+                }
+              ],
+              "form": "두꺼운",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1347",
+      "order": 1347,
+      "unit": 68,
+      "tier": "beginner",
+      "lemma": "얇다",
+      "pos": "adjective",
+      "rom": "yalda",
+      "pron": "얄따",
+      "forms": [
+        "얇아요",
+        "얇은"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be thin (of flat things)"
+          ],
+          "examples": [
+            {
+              "ko": "이 옷은 너무 얇아요.",
+              "en": "These clothes are too thin.",
+              "form": "얇아요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "고기를 얇게 썰어 주세요.",
+              "en": "Please slice the meat thinly.",
+              "form": "얇게",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그 셔츠 입고 안 추워요?",
+                  "en": "Aren't you cold in that shirt?"
+                },
+                {
+                  "s": "B",
+                  "ko": "얇아서 좀 추워요. 겉옷을 가져올 걸 그랬어요.",
+                  "en": "It's thin, so a bit. I should have brought a jacket."
+                }
+              ],
+              "form": "얇아서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1348",
+      "order": 1348,
+      "unit": 68,
+      "tier": "beginner",
+      "lemma": "깊다",
+      "pos": "adjective",
+      "rom": "gipda",
+      "pron": "깁따",
+      "forms": [
+        "깊어요",
+        "깊은"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be deep"
+          ],
+          "examples": [
+            {
+              "ko": "여기는 물이 깊어요.",
+              "en": "The water is deep here.",
+              "form": "깊어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "깊은 대화를 나눴어요.",
+              "en": "We had a deep conversation.",
+              "form": "깊은",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 수영장 깊어요?",
+                  "en": "Is this pool deep?"
+                },
+                {
+                  "s": "B",
+                  "ko": "저쪽은 이 미터라서 깊어요. 이쪽에서 노세요.",
+                  "en": "That end is two metres deep. Swim on this side."
+                }
+              ],
+              "form": "깊어요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1349",
+      "order": 1349,
+      "unit": 68,
+      "tier": "beginner",
+      "lemma": "얕다",
+      "pos": "adjective",
+      "rom": "yatda",
+      "pron": "얃따",
+      "forms": [
+        "얕아요",
+        "얕은"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be shallow"
+          ],
+          "examples": [
+            {
+              "ko": "이 계곡은 물이 얕아요.",
+              "en": "The water in this stream is shallow.",
+              "form": "얕아요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "얕은 곳에서만 노세요.",
+              "en": "Only play in the shallow part.",
+              "form": "얕은",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "아이들 여기서 놀아도 돼요?",
+                  "en": "Can the kids play here?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 물이 얕아서 괜찮아요.",
+                  "en": "Yes, the water is shallow, so it's fine."
+                }
+              ],
+              "form": "얕아서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1350",
+      "order": 1350,
+      "unit": 68,
+      "tier": "beginner",
+      "lemma": "둥글다",
+      "pos": "adjective",
+      "rom": "dunggeulda",
+      "forms": [
+        "둥글어요",
+        "둥근"
+      ],
+      "note": "ㄹ drops before ㄴ: 둥근.",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be round"
+          ],
+          "examples": [
+            {
+              "ko": "보름달이 둥글어요.",
+              "en": "The full moon is round.",
+              "form": "둥글어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "둥근 테이블이 좋아요.",
+              "en": "I like round tables.",
+              "form": "둥근",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "어떤 안경이 어울려요?",
+                  "en": "Which glasses suit me?"
+                },
+                {
+                  "s": "B",
+                  "ko": "얼굴이 각졌으니까 둥근 안경이 잘 어울릴 거예요.",
+                  "en": "Your face is angular, so round glasses would suit you."
+                }
+              ],
+              "form": "둥근",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1351",
+      "order": 1351,
+      "unit": 68,
+      "tier": "beginner",
+      "lemma": "날카롭다",
+      "pos": "adjective",
+      "rom": "nalkaropda",
+      "pron": "날카롭따",
+      "forms": [
+        "날카로워요",
+        "날카로운"
+      ],
+      "note": "ㅂ irregular: 날카로워요.",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be sharp"
+          ],
+          "examples": [
+            {
+              "ko": "칼이 날카로우니까 조심하세요.",
+              "en": "The knife is sharp, so be careful.",
+              "form": "날카로우니까",
+              "level": "haeyo"
+            },
+            {
+              "ko": "날카로운 질문이었어요.",
+              "en": "That was a sharp question.",
+              "form": "날카로운",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "요즘 부장님 왜 이렇게 날카로워요?",
+                  "en": "Why is the manager so on edge lately?"
+                },
+                {
+                  "s": "B",
+                  "ko": "실적 때문에 스트레스 받으셔서 그래요.",
+                  "en": "They're stressed about the sales figures."
+                }
+              ],
+              "form": "날카로워요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1352",
+      "order": 1352,
+      "unit": 68,
+      "tier": "beginner",
+      "lemma": "진하다",
+      "pos": "adjective",
+      "rom": "jinhada",
+      "hanja": "津",
+      "forms": [
+        "진해요",
+        "진한"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be strong (taste, colour)",
+            "to be dark",
+            "to be thick"
+          ],
+          "examples": [
+            {
+              "ko": "커피가 너무 진해요.",
+              "en": "The coffee is too strong.",
+              "form": "진해요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "진한 파란색이 좋아요.",
+              "en": "I like dark blue.",
+              "form": "진한",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "아메리카노 어떻게 해 드릴까요?",
+                  "en": "How would you like your americano?"
+                },
+                {
+                  "s": "B",
+                  "ko": "샷 추가해서 진하게 해 주세요.",
+                  "en": "Strong, with an extra shot, please."
+                }
+              ],
+              "form": "진하게",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1353",
+      "order": 1353,
+      "unit": 68,
+      "tier": "beginner",
+      "lemma": "연하다",
+      "pos": "adjective",
+      "rom": "yeonhada",
+      "hanja": "軟",
+      "forms": [
+        "연해요",
+        "연한",
+        "연하게"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be weak (taste)",
+            "to be light (colour)",
+            "to be tender"
+          ],
+          "examples": [
+            {
+              "ko": "커피 연하게 주세요.",
+              "en": "A weak coffee, please.",
+              "form": "연하게",
+              "level": "haeyo"
+            },
+            {
+              "ko": "연한 분홍색 옷을 샀어요.",
+              "en": "I bought a light pink top.",
+              "form": "연한",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 고기 정말 연해요.",
+                  "en": "This meat is really tender."
+                },
+                {
+                  "s": "B",
+                  "ko": "그렇죠? 하루 동안 재워 놨어요.",
+                  "en": "Right? I marinated it for a day."
+                }
+              ],
+              "form": "연해요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1354",
+      "order": 1354,
+      "unit": 68,
+      "tier": "beginner",
+      "lemma": "굵다",
+      "pos": "adjective",
+      "rom": "gukda",
+      "pron": "국따",
+      "forms": [
+        "굵어요",
+        "굵은"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be thick (of long things)",
+            "to be deep (voice)"
+          ],
+          "examples": [
+            {
+              "ko": "이 국수는 면이 굵어요.",
+              "en": "These noodles are thick.",
+              "form": "굵어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "목소리가 굵어요.",
+              "en": "They have a deep voice.",
+              "form": "굵어요",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "비가 갑자기 많이 오네요.",
+                  "en": "It's suddenly pouring."
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 굵은 빗방울이 떨어져요. 우산 써요.",
+                  "en": "Yes, big fat raindrops. Use your umbrella."
+                }
+              ],
+              "form": "굵은",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1355",
+      "order": 1355,
+      "unit": 68,
+      "tier": "beginner",
+      "lemma": "가늘다",
+      "pos": "adjective",
+      "rom": "ganeulda",
+      "forms": [
+        "가늘어요",
+        "가는"
+      ],
+      "note": "ㄹ drops before ㄴ: 가는.",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be thin, slender (of long things)"
+          ],
+          "examples": [
+            {
+              "ko": "손가락이 가늘어요.",
+              "en": "They have slender fingers.",
+              "form": "가늘어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "파를 가늘게 썰어 주세요.",
+              "en": "Please slice the spring onion thinly.",
+              "form": "가늘게",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 실로 바느질할 수 있어요?",
+                  "en": "Can I sew with this thread?"
+                },
+                {
+                  "s": "B",
+                  "ko": "너무 가늘어요. 더 굵은 실 쓰세요.",
+                  "en": "It's too thin. Use a thicker one."
+                }
+              ],
+              "form": "가늘어요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1356",
+      "order": 1356,
+      "unit": 68,
+      "tier": "beginner",
+      "lemma": "단단하다",
+      "pos": "adjective",
+      "rom": "dandanhada",
+      "forms": [
+        "단단해요",
+        "단단한",
+        "단단히"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be firm",
+            "to be solid",
+            "to be sturdy"
+          ],
+          "examples": [
+            {
+              "ko": "이 복숭아는 아직 단단해요.",
+              "en": "This peach is still firm.",
+              "form": "단단해요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "상자를 단단히 묶었어요.",
+              "en": "I tied the box up firmly.",
+              "form": "단단히",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 가방 오래 쓸 수 있을까요?",
+                  "en": "Will this bag last long?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 단단해서 십 년도 쓸 수 있어요.",
+                  "en": "Yes, it's sturdy — it'll last ten years."
+                }
+              ],
+              "form": "단단해서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1357",
+      "order": 1357,
+      "unit": 68,
+      "tier": "beginner",
+      "lemma": "고소하다",
+      "pos": "adjective",
+      "rom": "gosohada",
+      "forms": [
+        "고소해요",
+        "고소한"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be nutty",
+            "to be savoury (toasted taste)"
+          ],
+          "note": "The pleasant taste of sesame oil, roasted nuts or toast.",
+          "examples": [
+            {
+              "ko": "참기름 냄새가 고소해요.",
+              "en": "The sesame oil smells nutty.",
+              "form": "고소해요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "고소한 우유를 좋아해요.",
+              "en": "I like rich, creamy milk.",
+              "form": "고소한",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 빵 무슨 맛이에요?",
+                  "en": "What does this bread taste like?"
+                },
+                {
+                  "s": "B",
+                  "ko": "견과류가 들어가서 고소해요.",
+                  "en": "It has nuts in it, so it's nutty."
+                }
+              ],
+              "form": "고소해요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1358",
+      "order": 1358,
+      "unit": 68,
+      "tier": "beginner",
+      "lemma": "느끼하다",
+      "pos": "adjective",
+      "rom": "neukkihada",
+      "forms": [
+        "느끼해요",
+        "느끼한"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be greasy",
+            "to be rich (too oily)"
+          ],
+          "note": "Also used for someone who is over-the-top smooth or cheesy.",
+          "examples": [
+            {
+              "ko": "피자가 좀 느끼해요.",
+              "en": "The pizza is a bit greasy.",
+              "form": "느끼해요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "느끼한 음식을 먹으면 김치가 생각나요.",
+              "en": "When I eat greasy food, I crave kimchi.",
+              "form": "느끼한",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "크림 파스타 맛있어요?",
+                  "en": "Is the cream pasta good?"
+                },
+                {
+                  "s": "B",
+                  "ko": "맛있는데 좀 느끼해서 피클이 필요해요.",
+                  "en": "It's tasty but a bit rich — I need some pickles."
+                }
+              ],
+              "form": "느끼해서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1359",
+      "order": 1359,
+      "unit": 68,
+      "tier": "beginner",
+      "lemma": "새콤하다",
+      "pos": "adjective",
+      "rom": "saekomhada",
+      "forms": [
+        "새콤해요",
+        "새콤한",
+        "새콤달콤"
+      ],
+      "note": "새콤달콤하다 = sweet and sour.",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be tangy",
+            "to be pleasantly sour"
+          ],
+          "examples": [
+            {
+              "ko": "레몬 소스가 새콤해요.",
+              "en": "The lemon sauce is tangy.",
+              "form": "새콤해요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "새콤달콤한 맛이 좋아요.",
+              "en": "I like the sweet and sour taste.",
+              "form": "새콤달콤한",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "여름에 입맛 없을 때 뭐 먹어요?",
+                  "en": "What do you eat in summer when you have no appetite?"
+                },
+                {
+                  "s": "B",
+                  "ko": "물냉면이요. 새콤해서 입맛이 돌아와요.",
+                  "en": "Cold noodles. The tang brings my appetite back."
+                }
+              ],
+              "form": "새콤해서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1360",
+      "order": 1360,
+      "unit": 68,
+      "tier": "beginner",
+      "lemma": "쫄깃하다",
+      "pos": "adjective",
+      "rom": "jjolgitada",
+      "pron": "쫄기타다",
+      "forms": [
+        "쫄깃해요",
+        "쫄깃한"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be chewy",
+            "to be springy"
+          ],
+          "note": "A prized texture in Korean food: rice cakes, noodles, squid.",
+          "examples": [
+            {
+              "ko": "면이 정말 쫄깃해요.",
+              "en": "The noodles are really chewy.",
+              "form": "쫄깃해요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "쫄깃한 떡을 좋아해요.",
+              "en": "I love chewy rice cakes.",
+              "form": "쫄깃한",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 집 칼국수 어때요?",
+                  "en": "How is the knife-cut noodle soup here?"
+                },
+                {
+                  "s": "B",
+                  "ko": "면을 직접 만들어서 엄청 쫄깃해요.",
+                  "en": "They make the noodles themselves, so they're super chewy."
+                }
+              ],
+              "form": "쫄깃해요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1361",
+      "order": 1361,
+      "unit": 69,
+      "tier": "beginner",
+      "lemma": "놀이공원",
+      "pos": "noun",
+      "rom": "noligongwon",
+      "pron": "노리공원",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "amusement park"
+          ],
+          "examples": [
+            {
+              "ko": "놀이공원에서 놀이기구를 탔어요.",
+              "en": "We went on rides at the amusement park.",
+              "form": "놀이공원",
+              "level": "haeyo"
+            },
+            {
+              "ko": "주말에는 놀이공원에 사람이 많아요.",
+              "en": "Amusement parks are crowded at weekends.",
+              "form": "놀이공원",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "롯데월드 가 봤어요?",
+                  "en": "Have you been to Lotte World?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 실내 놀이공원이라서 비 와도 괜찮아요.",
+                  "en": "Yes, it's an indoor amusement park, so rain doesn't matter."
+                }
+              ],
+              "form": "놀이공원",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1362",
+      "order": 1362,
+      "unit": 69,
+      "tier": "beginner",
+      "lemma": "동물원",
+      "pos": "noun",
+      "rom": "dongmurwon",
+      "hanja": "動物園",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "zoo"
+          ],
+          "examples": [
+            {
+              "ko": "아이들이랑 동물원에 갔어요.",
+              "en": "I went to the zoo with the kids.",
+              "form": "동물원",
+              "level": "haeyo"
+            },
+            {
+              "ko": "동물원에 판다가 있어요.",
+              "en": "There are pandas at the zoo.",
+              "form": "동물원",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "주말에 조카들이랑 뭐 해요?",
+                  "en": "What are you doing with your nieces and nephews this weekend?"
+                },
+                {
+                  "s": "B",
+                  "ko": "동물원 가기로 했어요. 기린 보고 싶대요.",
+                  "en": "We're going to the zoo. They want to see giraffes."
+                }
+              ],
+              "form": "동물원",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1363",
+      "order": 1363,
+      "unit": 69,
+      "tier": "beginner",
+      "lemma": "수족관",
+      "pos": "noun",
+      "rom": "sujokgwan",
+      "pron": "수족꽌",
+      "hanja": "水族館",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "aquarium"
+          ],
+          "examples": [
+            {
+              "ko": "수족관에서 상어를 봤어요.",
+              "en": "We saw sharks at the aquarium.",
+              "form": "수족관",
+              "level": "haeyo"
+            },
+            {
+              "ko": "비 오는 날에는 수족관이 좋아요.",
+              "en": "An aquarium is great on a rainy day.",
+              "form": "수족관",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "코엑스에 뭐가 있어요?",
+                  "en": "What is there at COEX?"
+                },
+                {
+                  "s": "B",
+                  "ko": "큰 수족관하고 도서관이 있어요.",
+                  "en": "There's a big aquarium and a library."
+                }
+              ],
+              "form": "수족관",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1364",
+      "order": 1364,
+      "unit": 69,
+      "tier": "beginner",
+      "lemma": "마트",
+      "pos": "noun",
+      "rom": "mateu",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "supermarket"
+          ],
+          "examples": [
+            {
+              "ko": "퇴근길에 마트에서 고기를 샀어요.",
+              "en": "I bought meat at the supermarket on the way home.",
+              "form": "마트",
+              "level": "haeyo"
+            },
+            {
+              "ko": "마트는 밤 열한 시까지 해요.",
+              "en": "The supermarket is open until 11 p.m.",
+              "form": "마트",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이번 주 일요일에 마트 쉬어요?",
+                  "en": "Is the supermarket closed this Sunday?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 둘째, 넷째 일요일은 쉬어요.",
+                  "en": "Yes, it closes on the second and fourth Sundays."
+                }
+              ],
+              "form": "마트",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1365",
+      "order": 1365,
+      "unit": 69,
+      "tier": "beginner",
+      "lemma": "미용실",
+      "pos": "noun",
+      "rom": "miyongsil",
+      "hanja": "美容室",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "hair salon"
+          ],
+          "examples": [
+            {
+              "ko": "미용실에서 머리를 잘랐어요.",
+              "en": "I had my hair cut at the salon.",
+              "form": "미용실",
+              "level": "haeyo"
+            },
+            {
+              "ko": "미용실을 예약했어요.",
+              "en": "I booked the hair salon.",
+              "form": "미용실",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "머리 했어요? 잘 어울려요.",
+                  "en": "Did you get your hair done? It suits you."
+                },
+                {
+                  "s": "B",
+                  "ko": "고마워요. 어제 미용실에서 파마했어요.",
+                  "en": "Thanks. I got a perm at the salon yesterday."
+                }
+              ],
+              "form": "미용실",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1366",
+      "order": 1366,
+      "unit": 69,
+      "tier": "beginner",
+      "lemma": "노래방",
+      "pos": "noun",
+      "rom": "noraebang",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "karaoke room (noraebang)"
+          ],
+          "examples": [
+            {
+              "ko": "회식 끝나고 노래방에 갔어요.",
+              "en": "After the team dinner we went to karaoke.",
+              "form": "노래방",
+              "level": "haeyo"
+            },
+            {
+              "ko": "노래방에서 두 시간 동안 노래했어요.",
+              "en": "We sang for two hours at karaoke.",
+              "form": "노래방",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "노래방 가면 무슨 노래 불러요?",
+                  "en": "What do you sing at karaoke?"
+                },
+                {
+                  "s": "B",
+                  "ko": "저는 무조건 발라드요. 근데 잘 못 불러요.",
+                  "en": "Always ballads. But I sing badly."
+                }
+              ],
+              "form": "노래방",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1367",
+      "order": 1367,
+      "unit": 69,
+      "tier": "beginner",
+      "lemma": "피시방",
+      "pos": "noun",
+      "rom": "pisibang",
+      "note": "Also written PC방.",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "internet café (PC bang)"
+          ],
+          "examples": [
+            {
+              "ko": "친구들이랑 피시방에서 게임했어요.",
+              "en": "I played games with friends at the PC bang.",
+              "form": "피시방",
+              "level": "haeyo"
+            },
+            {
+              "ko": "피시방은 한 시간에 천오백 원이에요.",
+              "en": "The PC bang costs 1,500 won an hour.",
+              "form": "피시방",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "동생 어디 갔어요?",
+                  "en": "Where did your brother go?"
+                },
+                {
+                  "s": "B",
+                  "ko": "또 피시방에 갔어요. 시험 기간인데요.",
+                  "en": "To the PC bang again. During exams."
+                }
+              ],
+              "form": "피시방",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1368",
+      "order": 1368,
+      "unit": 69,
+      "tier": "beginner",
+      "lemma": "찜질방",
+      "pos": "noun",
+      "rom": "jjimjilbang",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "jjimjilbang (Korean sauna and spa)"
+          ],
+          "note": "Open 24 hours; people wear matching clothes, eat boiled eggs and sometimes sleep there.",
+          "examples": [
+            {
+              "ko": "찜질방에서 계란을 먹었어요.",
+              "en": "We ate eggs at the jjimjilbang.",
+              "form": "찜질방",
+              "level": "haeyo"
+            },
+            {
+              "ko": "찜질방에서 하룻밤 잤어요.",
+              "en": "I spent a night at the jjimjilbang.",
+              "form": "찜질방",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "피곤할 때 뭐 해요?",
+                  "en": "What do you do when you're tired?"
+                },
+                {
+                  "s": "B",
+                  "ko": "찜질방 가서 땀 빼고 식혜 마셔요.",
+                  "en": "Go to the jjimjilbang, sweat it out and drink sikhye."
+                }
+              ],
+              "form": "찜질방",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1369",
+      "order": 1369,
+      "unit": 69,
+      "tier": "beginner",
+      "lemma": "목욕탕",
+      "pos": "noun",
+      "rom": "mogyoktang",
+      "pron": "모굑탕",
+      "hanja": "沐浴湯",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "public bath house"
+          ],
+          "examples": [
+            {
+              "ko": "주말마다 아빠랑 목욕탕에 가요.",
+              "en": "I go to the bath house with Dad every weekend.",
+              "form": "목욕탕",
+              "level": "haeyo"
+            },
+            {
+              "ko": "목욕탕에서 때를 밀었어요.",
+              "en": "I had a body scrub at the bath house.",
+              "form": "목욕탕",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "한국 목욕탕은 처음이라서 좀 긴장돼요.",
+                  "en": "It's my first time at a Korean bath house, so I'm a bit nervous."
+                },
+                {
+                  "s": "B",
+                  "ko": "괜찮아요. 들어가기 전에 꼭 샤워만 하세요.",
+                  "en": "It's fine. Just make sure to shower before going in."
+                }
+              ],
+              "form": "목욕탕",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1370",
+      "order": 1370,
+      "unit": 69,
+      "tier": "beginner",
+      "lemma": "빵집",
+      "pos": "noun",
+      "rom": "ppangjip",
+      "pron": "빵찝",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "bakery"
+          ],
+          "examples": [
+            {
+              "ko": "빵집에서 케이크를 샀어요.",
+              "en": "I bought a cake at the bakery.",
+              "form": "빵집",
+              "level": "haeyo"
+            },
+            {
+              "ko": "이 동네 빵집이 유명해요.",
+              "en": "This neighbourhood bakery is famous.",
+              "form": "빵집",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "대전에 가면 뭐 해야 돼요?",
+                  "en": "What should I do in Daejeon?"
+                },
+                {
+                  "s": "B",
+                  "ko": "성심당이라는 빵집에 꼭 가 보세요.",
+                  "en": "Be sure to visit a bakery called Sungsimdang."
+                }
+              ],
+              "form": "빵집",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1371",
+      "order": 1371,
+      "unit": 69,
+      "tier": "beginner",
+      "lemma": "꽃집",
+      "pos": "noun",
+      "rom": "kkotjip",
+      "pron": "꼳찝",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "flower shop",
+            "florist"
+          ],
+          "examples": [
+            {
+              "ko": "꽃집에서 장미를 샀어요.",
+              "en": "I bought roses at the florist.",
+              "form": "꽃집",
+              "level": "haeyo"
+            },
+            {
+              "ko": "졸업식 날에는 꽃집이 바빠요.",
+              "en": "Florists are busy on graduation day.",
+              "form": "꽃집",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "어버이날에 뭐 드릴 거예요?",
+                  "en": "What will you give on Parents' Day?"
+                },
+                {
+                  "s": "B",
+                  "ko": "꽃집에서 카네이션 사서 드리려고요.",
+                  "en": "I'll buy carnations from the florist."
+                }
+              ],
+              "form": "꽃집",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1372",
+      "order": 1372,
+      "unit": 69,
+      "tier": "beginner",
+      "lemma": "문구점",
+      "pos": "noun",
+      "rom": "mungujeom",
+      "hanja": "文具店",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "stationery shop"
+          ],
+          "examples": [
+            {
+              "ko": "문구점에서 공책을 샀어요.",
+              "en": "I bought notebooks at the stationery shop.",
+              "form": "문구점",
+              "level": "haeyo"
+            },
+            {
+              "ko": "학교 앞에 문구점이 있어요.",
+              "en": "There's a stationery shop in front of the school.",
+              "form": "문구점",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "포장지 어디서 사요?",
+                  "en": "Where can I buy wrapping paper?"
+                },
+                {
+                  "s": "B",
+                  "ko": "저기 문구점에 가면 있을 거예요.",
+                  "en": "The stationery shop over there should have it."
+                }
+              ],
+              "form": "문구점",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1373",
+      "order": 1373,
+      "unit": 69,
+      "tier": "beginner",
+      "lemma": "안경점",
+      "pos": "noun",
+      "rom": "angyeongjeom",
+      "hanja": "眼鏡店",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "optician",
+            "glasses shop"
+          ],
+          "examples": [
+            {
+              "ko": "안경점에서 시력 검사를 했어요.",
+              "en": "I had an eye test at the optician.",
+              "form": "안경점",
+              "level": "haeyo"
+            },
+            {
+              "ko": "한국 안경점은 안경을 빨리 만들어 줘요.",
+              "en": "Korean opticians make glasses fast.",
+              "form": "안경점",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "안경이 부러졌어요.",
+                  "en": "My glasses broke."
+                },
+                {
+                  "s": "B",
+                  "ko": "역 앞 안경점에 가면 삼십 분 만에 새로 맞출 수 있어요.",
+                  "en": "The optician by the station can make new ones in thirty minutes."
+                }
+              ],
+              "form": "안경점",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1374",
+      "order": 1374,
+      "unit": 69,
+      "tier": "beginner",
+      "lemma": "부동산",
+      "pos": "noun",
+      "rom": "budongsan",
+      "hanja": "不動産",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "estate agent",
+            "real estate"
+          ],
+          "examples": [
+            {
+              "ko": "부동산에서 집을 소개받았어요.",
+              "en": "The estate agent showed me some places.",
+              "form": "부동산",
+              "level": "haeyo"
+            },
+            {
+              "ko": "요즘 부동산 가격이 많이 올랐어요.",
+              "en": "Property prices have risen a lot lately.",
+              "form": "부동산",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "원룸 어떻게 구해요?",
+                  "en": "How do you find a studio flat?"
+                },
+                {
+                  "s": "B",
+                  "ko": "동네 부동산에 가거나 앱으로 찾아요.",
+                  "en": "Go to a local estate agent or look on an app."
+                }
+              ],
+              "form": "부동산",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1375",
+      "order": 1375,
+      "unit": 69,
+      "tier": "beginner",
+      "lemma": "주민센터",
+      "pos": "noun",
+      "rom": "juminsenteo",
+      "hanja": "住民",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "community service centre",
+            "local district office"
+          ],
+          "note": "Where you register addresses and get official documents.",
+          "examples": [
+            {
+              "ko": "주민센터에서 서류를 뗐어요.",
+              "en": "I got the documents from the community centre.",
+              "form": "주민센터",
+              "level": "haeyo"
+            },
+            {
+              "ko": "이사하면 주민센터에 신고해야 돼요.",
+              "en": "When you move, you must register at the community centre.",
+              "form": "주민센터",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "주소를 바꾸려면 어디로 가야 돼요?",
+                  "en": "Where do I go to change my address?"
+                },
+                {
+                  "s": "B",
+                  "ko": "가까운 주민센터에 신분증 가지고 가세요.",
+                  "en": "Take your ID to your nearest community centre."
+                }
+              ],
+              "form": "주민센터",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1376",
+      "order": 1376,
+      "unit": 69,
+      "tier": "beginner",
+      "lemma": "대사관",
+      "pos": "noun",
+      "rom": "daesagwan",
+      "hanja": "大使館",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "embassy"
+          ],
+          "examples": [
+            {
+              "ko": "여권을 잃어버려서 대사관에 갔어요.",
+              "en": "I lost my passport, so I went to the embassy.",
+              "form": "대사관",
+              "level": "haeyo"
+            },
+            {
+              "ko": "대사관에서 비자를 받았어요.",
+              "en": "I got my visa at the embassy.",
+              "form": "대사관",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "여권 잃어버리면 어떻게 해요?",
+                  "en": "What do you do if you lose your passport?"
+                },
+                {
+                  "s": "B",
+                  "ko": "먼저 경찰서에 신고하고 대사관에 연락하세요.",
+                  "en": "Report it to the police first, then contact your embassy."
+                }
+              ],
+              "form": "대사관",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1377",
+      "order": 1377,
+      "unit": 69,
+      "tier": "beginner",
+      "lemma": "광장",
+      "pos": "noun",
+      "rom": "gwangjang",
+      "hanja": "廣場",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "square",
+            "plaza"
+          ],
+          "examples": [
+            {
+              "ko": "광화문 광장에서 만나요.",
+              "en": "Let's meet at Gwanghwamun Square.",
+              "form": "광장",
+              "level": "haeyo"
+            },
+            {
+              "ko": "광장에서 공연이 있어요.",
+              "en": "There's a performance in the square.",
+              "form": "광장",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "월드컵 때 어디서 응원했어요?",
+                  "en": "Where did you cheer during the World Cup?"
+                },
+                {
+                  "s": "B",
+                  "ko": "시청 앞 광장에서요. 사람이 엄청 많았어요.",
+                  "en": "In the square in front of City Hall. It was packed."
+                }
+              ],
+              "form": "광장",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1378",
+      "order": 1378,
+      "unit": 69,
+      "tier": "beginner",
+      "lemma": "분식집",
+      "pos": "noun",
+      "rom": "bunsikjip",
+      "pron": "분식찝",
+      "hanja": "粉食",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "snack bar (cheap Korean eatery)"
+          ],
+          "note": "Serves tteokbokki, gimbap, ramyeon and other quick food.",
+          "examples": [
+            {
+              "ko": "분식집에서 라면을 먹었어요.",
+              "en": "I had ramyeon at the snack bar.",
+              "form": "분식집",
+              "level": "haeyo"
+            },
+            {
+              "ko": "학교 앞 분식집은 싸고 맛있어요.",
+              "en": "The snack bar by the school is cheap and good.",
+              "form": "분식집",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "점심 간단하게 먹을까요?",
+                  "en": "Shall we have a quick lunch?"
+                },
+                {
+                  "s": "B",
+                  "ko": "그래요. 분식집 가서 김밥이랑 떡볶이 먹어요.",
+                  "en": "Okay. Let's get gimbap and tteokbokki at the snack bar."
+                }
+              ],
+              "form": "분식집",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1379",
+      "order": 1379,
+      "unit": 69,
+      "tier": "beginner",
+      "lemma": "술집",
+      "pos": "noun",
+      "rom": "suljip",
+      "pron": "술찝",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "bar",
+            "pub"
+          ],
+          "examples": [
+            {
+              "ko": "회사 근처 술집에서 한잔했어요.",
+              "en": "We had a drink at a bar near the office.",
+              "form": "술집",
+              "level": "haeyo"
+            },
+            {
+              "ko": "이 동네에는 술집이 많아요.",
+              "en": "There are a lot of bars around here.",
+              "form": "술집",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 차 어디로 갈까요?",
+                  "en": "Where shall we go for round two?"
+                },
+                {
+                  "s": "B",
+                  "ko": "조용한 술집 가요. 얘기 좀 하게.",
+                  "en": "Let's go to a quiet bar so we can talk."
+                }
+              ],
+              "form": "술집",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1380",
+      "order": 1380,
+      "unit": 69,
+      "tier": "beginner",
+      "lemma": "한의원",
+      "pos": "noun",
+      "rom": "hanuiwon",
+      "pron": "하늬원",
+      "hanja": "韓醫院",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "Korean medicine clinic"
+          ],
+          "note": "Offers acupuncture and herbal medicine.",
+          "examples": [
+            {
+              "ko": "한의원에서 침을 맞았어요.",
+              "en": "I had acupuncture at the Korean medicine clinic.",
+              "form": "한의원",
+              "level": "haeyo"
+            },
+            {
+              "ko": "한의원에서 한약을 지었어요.",
+              "en": "I got herbal medicine made up at the clinic.",
+              "form": "한의원",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "허리가 계속 아파요.",
+                  "en": "My back keeps hurting."
+                },
+                {
+                  "s": "B",
+                  "ko": "한의원에서 침 맞아 보세요. 저는 효과 봤어요.",
+                  "en": "Try acupuncture at a Korean medicine clinic. It worked for me."
+                }
+              ],
+              "form": "한의원",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1381",
+      "order": 1381,
+      "unit": 70,
+      "tier": "beginner",
+      "lemma": "정장",
+      "pos": "noun",
+      "rom": "jeongjang",
+      "hanja": "正裝",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "suit",
+            "formal wear"
+          ],
+          "examples": [
+            {
+              "ko": "면접 때 정장을 입어요.",
+              "en": "You wear a suit to an interview.",
+              "form": "정장",
+              "level": "haeyo"
+            },
+            {
+              "ko": "정장 한 벌을 샀어요.",
+              "en": "I bought a suit.",
+              "form": "정장",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "결혼식에 뭐 입고 가요?",
+                  "en": "What are you wearing to the wedding?"
+                },
+                {
+                  "s": "B",
+                  "ko": "남색 정장 입으려고요.",
+                  "en": "I'm going to wear my navy suit."
+                }
+              ],
+              "form": "정장",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1382",
+      "order": 1382,
+      "unit": 70,
+      "tier": "beginner",
+      "lemma": "청바지",
+      "pos": "noun",
+      "rom": "cheongbaji",
+      "hanja": "靑",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "jeans"
+          ],
+          "examples": [
+            {
+              "ko": "청바지에 티셔츠를 입었어요.",
+              "en": "I wore jeans and a T-shirt.",
+              "form": "청바지",
+              "level": "haeyo"
+            },
+            {
+              "ko": "청바지가 좀 끼어요.",
+              "en": "These jeans are a bit tight.",
+              "form": "청바지",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "회사에 청바지 입고 가도 돼요?",
+                  "en": "Can you wear jeans to work?"
+                },
+                {
+                  "s": "B",
+                  "ko": "금요일에는 괜찮아요. 캐주얼 데이예요.",
+                  "en": "On Fridays, yes. It's casual day."
+                }
+              ],
+              "form": "청바지",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1383",
+      "order": 1383,
+      "unit": 70,
+      "tier": "beginner",
+      "lemma": "셔츠",
+      "pos": "noun",
+      "rom": "syeocheu",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "shirt"
+          ],
+          "examples": [
+            {
+              "ko": "흰 셔츠를 다렸어요.",
+              "en": "I ironed a white shirt.",
+              "form": "셔츠",
+              "level": "haeyo"
+            },
+            {
+              "ko": "셔츠 단추가 떨어졌어요.",
+              "en": "A button came off my shirt.",
+              "form": "셔츠",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 셔츠 어때요?",
+                  "en": "How about this shirt?"
+                },
+                {
+                  "s": "B",
+                  "ko": "색은 좋은데 좀 커 보여요. 한 치수 작은 거 입어 보세요.",
+                  "en": "Nice colour, but it looks big. Try a size smaller."
+                }
+              ],
+              "form": "셔츠",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1384",
+      "order": 1384,
+      "unit": 70,
+      "tier": "beginner",
+      "lemma": "블라우스",
+      "pos": "noun",
+      "rom": "beullauseu",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "blouse"
+          ],
+          "examples": [
+            {
+              "ko": "출근할 때 블라우스를 입어요.",
+              "en": "I wear a blouse to work.",
+              "form": "블라우스",
+              "level": "haeyo"
+            },
+            {
+              "ko": "이 블라우스는 손빨래해야 돼요.",
+              "en": "This blouse must be hand-washed.",
+              "form": "블라우스",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "블라우스 예쁘네요. 새로 샀어요?",
+                  "en": "Nice blouse. Is it new?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 세일해서 싸게 샀어요.",
+                  "en": "Yes, I got it cheap in a sale."
+                }
+              ],
+              "form": "블라우스",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1385",
+      "order": 1385,
+      "unit": 70,
+      "tier": "beginner",
+      "lemma": "원피스",
+      "pos": "noun",
+      "rom": "wonpiseu",
+      "note": "Konglish: from \"one-piece\".",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "dress"
+          ],
+          "examples": [
+            {
+              "ko": "꽃무늬 원피스를 입었어요.",
+              "en": "I wore a floral dress.",
+              "form": "원피스",
+              "level": "haeyo"
+            },
+            {
+              "ko": "여름에는 원피스가 시원해요.",
+              "en": "Dresses are cool in summer.",
+              "form": "원피스",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "친구 결혼식에 흰 원피스 입어도 돼요?",
+                  "en": "Can I wear a white dress to a friend's wedding?"
+                },
+                {
+                  "s": "B",
+                  "ko": "흰색은 신부 색이라서 피하는 게 좋아요.",
+                  "en": "White is the bride's colour, so better avoid it."
+                }
+              ],
+              "form": "원피스",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1386",
+      "order": 1386,
+      "unit": 70,
+      "tier": "beginner",
+      "lemma": "스웨터",
+      "pos": "noun",
+      "rom": "seuweteo",
+      "note": "Also 니트.",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "sweater",
+            "jumper"
+          ],
+          "examples": [
+            {
+              "ko": "두꺼운 스웨터를 입었어요.",
+              "en": "I put on a thick jumper.",
+              "form": "스웨터",
+              "level": "haeyo"
+            },
+            {
+              "ko": "할머니가 스웨터를 떠 주셨어요.",
+              "en": "Grandma knitted me a jumper.",
+              "form": "스웨터",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "스웨터가 줄어들었어요.",
+                  "en": "My jumper has shrunk."
+                },
+                {
+                  "s": "B",
+                  "ko": "뜨거운 물로 빨았어요? 찬물로 빨아야 돼요.",
+                  "en": "Did you wash it in hot water? You need cold water."
+                }
+              ],
+              "form": "스웨터",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1387",
+      "order": 1387,
+      "unit": 70,
+      "tier": "beginner",
+      "lemma": "패딩",
+      "pos": "noun",
+      "rom": "paeding",
+      "note": "Konglish: from \"padding\".",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "padded jacket",
+            "puffer coat"
+          ],
+          "examples": [
+            {
+              "ko": "겨울에는 롱패딩이 필수예요.",
+              "en": "A long puffer is a must in winter.",
+              "form": "롱패딩",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "패딩을 입으니까 하나도 안 추워요.",
+              "en": "With my puffer on I'm not cold at all.",
+              "form": "패딩",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "한국 겨울 얼마나 추워요?",
+                  "en": "How cold are Korean winters?"
+                },
+                {
+                  "s": "B",
+                  "ko": "영하 십 도까지 내려가요. 두꺼운 패딩 꼭 가져오세요.",
+                  "en": "Down to minus ten. Definitely bring a thick puffer."
+                }
+              ],
+              "form": "패딩",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1388",
+      "order": 1388,
+      "unit": 70,
+      "tier": "beginner",
+      "lemma": "반바지",
+      "pos": "noun",
+      "rom": "banbaji",
+      "hanja": "半",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "shorts"
+          ],
+          "examples": [
+            {
+              "ko": "더워서 반바지를 입었어요.",
+              "en": "It was hot, so I wore shorts.",
+              "form": "반바지",
+              "level": "haeyo"
+            },
+            {
+              "ko": "절에 반바지 입고 가면 안 돼요.",
+              "en": "You shouldn't wear shorts to a temple.",
+              "form": "반바지",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "등산할 때 반바지 입어도 돼요?",
+                  "en": "Can I wear shorts hiking?"
+                },
+                {
+                  "s": "B",
+                  "ko": "벌레가 많아서 긴 바지가 나아요.",
+                  "en": "There are lots of bugs, so long trousers are better."
+                }
+              ],
+              "form": "반바지",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1389",
+      "order": 1389,
+      "unit": 70,
+      "tier": "beginner",
+      "lemma": "운동화",
+      "pos": "noun",
+      "rom": "undonghwa",
+      "hanja": "運動靴",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "trainers",
+            "sneakers"
+          ],
+          "examples": [
+            {
+              "ko": "편한 운동화를 신으세요.",
+              "en": "Wear comfortable trainers.",
+              "form": "운동화",
+              "level": "haeyo"
+            },
+            {
+              "ko": "운동화를 빨았어요.",
+              "en": "I washed my trainers.",
+              "form": "운동화",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "내일 많이 걸어요?",
+                  "en": "Will we be walking a lot tomorrow?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 하루 종일 걸어야 돼요. 운동화 신고 오세요.",
+                  "en": "Yes, all day. Wear trainers."
+                }
+              ],
+              "form": "운동화",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1390",
+      "order": 1390,
+      "unit": 70,
+      "tier": "beginner",
+      "lemma": "구두",
+      "pos": "noun",
+      "rom": "gudu",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "dress shoes",
+            "leather shoes"
+          ],
+          "examples": [
+            {
+              "ko": "새 구두를 신었더니 발이 아파요.",
+              "en": "My feet hurt from my new shoes.",
+              "form": "구두",
+              "level": "haeyo"
+            },
+            {
+              "ko": "구두를 닦았어요.",
+              "en": "I polished my shoes.",
+              "form": "구두",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "면접 볼 때 운동화 신어도 돼요?",
+                  "en": "Can I wear trainers to an interview?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아니요, 정장에는 구두를 신으세요.",
+                  "en": "No, wear dress shoes with a suit."
+                }
+              ],
+              "form": "구두",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1391",
+      "order": 1391,
+      "unit": 70,
+      "tier": "beginner",
+      "lemma": "슬리퍼",
+      "pos": "noun",
+      "rom": "seullipeo",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "slippers",
+            "flip-flops"
+          ],
+          "examples": [
+            {
+              "ko": "집에서 슬리퍼를 신어요.",
+              "en": "I wear slippers at home.",
+              "form": "슬리퍼",
+              "level": "haeyo"
+            },
+            {
+              "ko": "슬리퍼 신고 편의점에 갔어요.",
+              "en": "I went to the convenience store in slippers.",
+              "form": "슬리퍼",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "화장실 갈 때 이 슬리퍼 신으세요.",
+                  "en": "Wear these slippers to the bathroom."
+                },
+                {
+                  "s": "B",
+                  "ko": "아, 한국은 화장실 슬리퍼가 따로 있네요.",
+                  "en": "Oh, in Korea there are separate bathroom slippers."
+                }
+              ],
+              "form": "슬리퍼",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1392",
+      "order": 1392,
+      "unit": 70,
+      "tier": "beginner",
+      "lemma": "장갑",
+      "pos": "noun",
+      "rom": "janggap",
+      "hanja": "掌匣",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "gloves"
+          ],
+          "examples": [
+            {
+              "ko": "추워서 장갑을 꼈어요.",
+              "en": "It was cold, so I put on gloves.",
+              "form": "장갑",
+              "level": "haeyo"
+            },
+            {
+              "ko": "장갑 한 짝을 잃어버렸어요.",
+              "en": "I lost one of my gloves.",
+              "form": "장갑",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "손이 얼 것 같아요.",
+                  "en": "My hands are going to freeze."
+                },
+                {
+                  "s": "B",
+                  "ko": "제 장갑 빌려 줄게요.",
+                  "en": "I'll lend you my gloves."
+                }
+              ],
+              "form": "장갑",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1393",
+      "order": 1393,
+      "unit": 70,
+      "tier": "beginner",
+      "lemma": "목도리",
+      "pos": "noun",
+      "rom": "mokdori",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "scarf (winter)"
+          ],
+          "examples": [
+            {
+              "ko": "목도리를 하고 나가세요.",
+              "en": "Wear a scarf when you go out.",
+              "form": "목도리",
+              "level": "haeyo"
+            },
+            {
+              "ko": "엄마가 목도리를 떠 주셨어요.",
+              "en": "Mum knitted me a scarf.",
+              "form": "목도리",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "감기 기운이 있어요.",
+                  "en": "I feel like I'm coming down with a cold."
+                },
+                {
+                  "s": "B",
+                  "ko": "목도리 꼭 하고 다니세요. 목을 따뜻하게 해야 돼요.",
+                  "en": "Keep a scarf on. You need to keep your throat warm."
+                }
+              ],
+              "form": "목도리",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1394",
+      "order": 1394,
+      "unit": 70,
+      "tier": "beginner",
+      "lemma": "넥타이",
+      "pos": "noun",
+      "rom": "nektai",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "necktie"
+          ],
+          "examples": [
+            {
+              "ko": "넥타이를 맸어요.",
+              "en": "I put on a tie.",
+              "form": "넥타이",
+              "level": "haeyo"
+            },
+            {
+              "ko": "아버지 생신 선물로 넥타이를 샀어요.",
+              "en": "I bought a tie for my father's birthday.",
+              "form": "넥타이",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "넥타이 어떻게 매요?",
+                  "en": "How do you tie a tie?"
+                },
+                {
+                  "s": "B",
+                  "ko": "이리 와 봐요. 제가 매 줄게요.",
+                  "en": "Come here. I'll do it for you."
+                }
+              ],
+              "form": "넥타이",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1395",
+      "order": 1395,
+      "unit": 70,
+      "tier": "beginner",
+      "lemma": "벨트",
+      "pos": "noun",
+      "rom": "belteu",
+      "note": "Also 허리띠.",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "belt"
+          ],
+          "examples": [
+            {
+              "ko": "바지가 커서 벨트를 했어요.",
+              "en": "The trousers were big, so I wore a belt.",
+              "form": "벨트",
+              "level": "haeyo"
+            },
+            {
+              "ko": "가죽 벨트를 샀어요.",
+              "en": "I bought a leather belt.",
+              "form": "벨트",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "살 빠졌어요? 바지가 커 보여요.",
+                  "en": "Have you lost weight? Your trousers look big."
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 그래서 벨트 구멍을 하나 더 뚫었어요.",
+                  "en": "Yes, so I made another hole in my belt."
+                }
+              ],
+              "form": "벨트",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1396",
+      "order": 1396,
+      "unit": 70,
+      "tier": "beginner",
+      "lemma": "반지",
+      "pos": "noun",
+      "rom": "banji",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "ring"
+          ],
+          "examples": [
+            {
+              "ko": "결혼반지를 꼈어요.",
+              "en": "I'm wearing my wedding ring.",
+              "form": "결혼반지",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "반지 사이즈를 줄였어요.",
+              "en": "I had my ring made a size smaller.",
+              "form": "반지",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그 반지 커플링이에요?",
+                  "en": "Is that a couple ring?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 백 일 기념으로 맞췄어요.",
+                  "en": "Yes, we had them made for our 100 days."
+                }
+              ],
+              "form": "반지",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1397",
+      "order": 1397,
+      "unit": 70,
+      "tier": "beginner",
+      "lemma": "화장품",
+      "pos": "noun",
+      "rom": "hwajangpum",
+      "hanja": "化粧品",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "cosmetics",
+            "make-up",
+            "skincare"
+          ],
+          "examples": [
+            {
+              "ko": "한국 화장품이 인기가 많아요.",
+              "en": "Korean cosmetics are very popular.",
+              "form": "화장품",
+              "level": "haeyo"
+            },
+            {
+              "ko": "면세점에서 화장품을 샀어요.",
+              "en": "I bought cosmetics at the duty-free shop.",
+              "form": "화장품",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "명동에서 뭐 살 거예요?",
+                  "en": "What will you buy in Myeongdong?"
+                },
+                {
+                  "s": "B",
+                  "ko": "친구들 선물로 화장품 많이 사려고요.",
+                  "en": "Lots of cosmetics as presents for friends."
+                }
+              ],
+              "form": "화장품",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1398",
+      "order": 1398,
+      "unit": 70,
+      "tier": "beginner",
+      "lemma": "향수",
+      "pos": "noun",
+      "rom": "hyangsu",
+      "hanja": "香水",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "perfume"
+          ],
+          "examples": [
+            {
+              "ko": "향수를 뿌렸어요.",
+              "en": "I put on some perfume.",
+              "form": "향수",
+              "level": "haeyo"
+            },
+            {
+              "ko": "이 향수 냄새가 좋아요.",
+              "en": "This perfume smells nice.",
+              "form": "향수",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "좋은 냄새 나요. 무슨 향수예요?",
+                  "en": "You smell nice. What perfume is it?"
+                },
+                {
+                  "s": "B",
+                  "ko": "생일 선물로 받은 거예요. 이름은 잘 모르겠어요.",
+                  "en": "It was a birthday present. I don't know the name."
+                }
+              ],
+              "form": "향수",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1399",
+      "order": 1399,
+      "unit": 70,
+      "tier": "beginner",
+      "lemma": "스타일",
+      "pos": "noun",
+      "rom": "seutail",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "style"
+          ],
+          "examples": [
+            {
+              "ko": "머리 스타일을 바꿨어요.",
+              "en": "I changed my hairstyle.",
+              "form": "스타일",
+              "level": "haeyo"
+            },
+            {
+              "ko": "그 사람은 제 스타일이 아니에요.",
+              "en": "They're not my type.",
+              "form": "스타일",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "어떤 스타일로 잘라 드릴까요?",
+                  "en": "How would you like it cut?"
+                },
+                {
+                  "s": "B",
+                  "ko": "이 사진처럼 짧게 해 주세요.",
+                  "en": "Short, like in this photo, please."
+                }
+              ],
+              "form": "스타일",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w1400",
+      "order": 1400,
+      "unit": 70,
+      "tier": "beginner",
+      "lemma": "유행",
+      "pos": "noun",
+      "rom": "yuhaeng",
+      "hanja": "流行",
+      "note": "유행하다 = to be in fashion; 유행이 지나다 = to go out of fashion.",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "fashion",
+            "trend"
+          ],
+          "examples": [
+            {
+              "ko": "요즘 이런 바지가 유행이에요.",
+              "en": "These trousers are in fashion now.",
+              "form": "유행",
+              "level": "haeyo"
+            },
+            {
+              "ko": "독감이 유행하고 있어요.",
+              "en": "The flu is going around.",
+              "form": "유행",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 재킷 너무 오래된 거 아니에요?",
+                  "en": "Isn't this jacket too old?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아니에요. 요즘 다시 유행이에요.",
+                  "en": "No. It's back in fashion now."
+                }
+              ],
+              "form": "유행",
               "level": "haeyo"
             }
           ]
