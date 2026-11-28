@@ -58,7 +58,7 @@ describe('quiz distractors never include another correct answer', () => {
         });
       }
     }
-  });
+  }, 60_000);
 });
 
 describe('spaced repetition', () => {

@@ -122,8 +122,8 @@ describe('Scriptable widget', () => {
     // Find an hour whose word has 3+ meanings, then freeze time there.
     const base = new Date();
     let date = base;
-    for (let h = 0; h < 2000; h++) {
-      date = new Date(base.getTime() + h * 3600_000);
+    for (let h = 0; h < 200_000; h++) {
+      date = new Date(base.getTime() + h * 180_000); // step one 3-minute slot
       if (pickWord(vocab.entries, date).senses.length >= 4) break;
     }
     const realNow = Date.now;
