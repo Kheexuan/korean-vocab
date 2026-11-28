@@ -7,5 +7,5 @@ export default defineConfig({
   publicDir: 'public',
   build: { outDir: '../dist', emptyOutDir: true },
   server: { host: true, port: 5173 },
-  test: { root: '.', include: ['core/**/*.test.ts'] },
+  test: { root: '.', include: ['core/**/*.test.ts', 'web/src/**/*.test.ts'] },
 } as any);

@@ -4,6 +4,7 @@ import { buildQuestion, glossText, type Direction, type Question } from '../../c
 import { isChecked, isMastered, isMature, knownWordIds, planSession, Rating, review, setLearned, streak, type Progress } from '../../core/srs';
 import { allCards, dialogueExample, type CardRef, type Dialogue, type Entry, type Example, type Levels, type Vocab } from '../../core/types';
 import { icon } from './icons';
+import { koreanVoices, onVoicesChanged, quality, speakKorean, voicesSupported } from './voice';
 import { loadProgress, normalise, requestPersistence, saveProgress } from './store';
 
 const app = document.getElementById('app')!;
@@ -38,13 +39,7 @@ function speakButton(text: string, big = false): string {
 }
 
 function speak(text: string) {
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = 'ko-KR';
-  const voice = speechSynthesis.getVoices().find((v) => v.lang.replace('_', '-').startsWith('ko'));
-  if (voice) u.voice = voice;
-  u.rate = 0.9;
-  speechSynthesis.cancel();
-  speechSynthesis.speak(u);
+  speakKorean(text, progress.settings);
 }
 
 function homographTag(e: Entry): string {
@@ -434,6 +429,25 @@ function renderWords(unitId?: number) {
   if (followUnit) document.getElementById(`unit-${unitId}`)?.scrollIntoView({ block: 'start' });
 }
 
+const RATES: [string, number][] = [['Slow', 0.7], ['Normal', 0.9], ['Fast', 1.05]];
+
+function voiceSettingsHtml(): string {
+  if (!voicesSupported()) return '<div class="row-stack"><p>This browser cannot speak Korean.</p></div>';
+  const voices = koreanVoices();
+  const current = voices.find((v) => v.voiceURI === progress.settings.voice) ?? voices[0];
+  const label = (v: SpeechSynthesisVoice) => `${v.name}${quality(v) === 'best' ? ' ★' : ''}`;
+  const rate = progress.settings.rate ?? 0.9;
+  const hasGood = voices.some((v) => quality(v) === 'best');
+  return `
+    <div class="row-stack">
+      <div class="row-text"><b>Voice</b><span>${voices.length ? `${voices.length} Korean voice${voices.length === 1 ? '' : 's'} on this phone · ★ = most natural` : 'No Korean voice found yet.'}</span></div>
+      ${voices.length ? `<select id="voice-pick" class="select">${voices.map((v) => `<option value="${esc(v.voiceURI)}" ${v === current ? 'selected' : ''}>${esc(label(v))}</option>`).join('')}</select>` : ''}
+      <div class="segmented" role="radiogroup" aria-label="Speed">${RATES.map(([n, r]) => `<button role="radio" aria-checked="${Math.abs(rate - r) < 0.01}" data-rate="${r}">${n}</button>`).join('')}</div>
+      <button class="btn block" id="voice-test">${icon.speaker()} Test voice</button>
+    </div>
+    ${hasGood ? '' : `<div class="row-stack"><p><b>Get a more natural voice (free):</b> on your iPhone open <b>Settings → Accessibility → Spoken Content → Voices → Korean</b>, download a voice marked <b>Enhanced</b> or <b>Premium</b> (for example Yuna), then reopen this app and pick it above.</p></div>`}`;
+}
+
 function renderSettings() {
   const dataUrl = new URL('vocab.json', location.href).href;
   const appUrl = location.href.split('#')[0];
@@ -452,6 +466,9 @@ function renderSettings() {
           .join('')}</div>
       </div>
     </div>
+
+    <p class="section-label">Pronunciation</p>
+    <div class="group">${voiceSettingsHtml()}</div>
 
     <p class="section-label">Home-screen widget</p>
     <div class="group">
@@ -473,6 +490,18 @@ function renderSettings() {
     </div>
     <p class="foot-note">Saved on this phone${persisted ? ' · protected storage' : ''} · data v${esc(vocab.meta.version)}</p>`;
 
+  app.querySelector<HTMLSelectElement>('#voice-pick')?.addEventListener('change', async (ev) => {
+    await commit({ ...progress, settings: { ...progress.settings, voice: (ev.target as HTMLSelectElement).value } });
+    speak('안녕하세요');
+  });
+  app.querySelectorAll<HTMLButtonElement>('[data-rate]').forEach((b) =>
+    b.addEventListener('click', async () => {
+      await commit({ ...progress, settings: { ...progress.settings, rate: Number(b.dataset.rate) } });
+      app.querySelectorAll<HTMLButtonElement>('[data-rate]').forEach((x) => x.setAttribute('aria-checked', String(x === b)));
+      speak('천천히 말해 주세요');
+    }),
+  );
+  app.querySelector('#voice-test')?.addEventListener('click', () => speak('안녕하세요, 만나서 반가워요.'));
   app.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((b) =>
     b.addEventListener('click', async () => {
       try {
@@ -708,6 +737,9 @@ async function boot() {
   // Tab bar icons.
   const tabIcons: Record<string, () => string> = { home: icon.home, words: icon.book, settings: icon.gear };
   document.querySelectorAll<HTMLAnchorElement>('#tabs a').forEach((a) => a.insertAdjacentHTML('afterbegin', tabIcons[a.dataset.tab!]?.() ?? ''));
+  onVoicesChanged(() => {
+    if (location.hash === '#settings') route(false);
+  });
   window.addEventListener('hashchange', () => route());
   route();
   persisted = await requestPersistence();

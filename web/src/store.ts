@@ -53,7 +53,7 @@ export function normalise(raw: unknown): Progress {
     cards,
     days: r.days ?? {},
     learned,
-    settings: { quizSize: r.settings?.quizSize ?? base.settings.quizSize },
+    settings: { ...base.settings, ...(r.settings ?? {}) },
   };
 }
 

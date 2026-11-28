@@ -297,3 +297,5 @@ button.row-item, label.row-item { cursor: pointer; }
 .copy-btn { border: 0; background: var(--blue-soft); color: var(--blue); font-weight: 700; font-size: 0.8rem; padding: 7px 12px; border-radius: 99px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; flex: none; }
 .copy-btn .icon { width: 14px; height: 14px; }
 .foot-note { text-align: center; color: var(--muted); font-size: 0.78rem; margin: 18px 0 0; }
+.select { width: 100%; font: inherit; padding: 11px 12px; border-radius: var(--r-md); border: 1px solid var(--line); background: var(--raise); color: var(--ink); }
+.row-stack p b { color: var(--ink); }
