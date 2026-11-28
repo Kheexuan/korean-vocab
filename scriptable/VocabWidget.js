@@ -88,9 +88,26 @@ function header(w, entry, size) {
   row.addSpacer();
 }
 
-function exampleBlock(w, ex, koSize, enSize) {
-  addText(w, ex.ko, koSize, { medium: true, lines: 2 });
-  addText(w, ex.en, enSize, { color: MUTED, lines: 2 });
+function exampleBlock(w, ex, koSize, enSize, lines = 2) {
+  addText(w, ex.ko, koSize, { medium: true, lines });
+  addText(w, ex.en, enSize, { color: MUTED, lines });
+}
+
+// The shortest example of the word (and the meaning it belongs to). The Lock Screen shows
+// this one, and the medium widget shows it first, so the same sentence appears everywhere.
+function shortestExample(entry) {
+  const pairs = entry.senses.flatMap((s) => s.examples.map((ex) => ({ s, ex })));
+  return pairs.reduce((a, b) => (b.ex.ko.length < a.ex.ko.length ? b : a));
+}
+
+// Font sizes for the large widget, smaller when a word has many meanings and examples
+// so that every example still fits (보다 has 4 meanings × 2 examples).
+function largeSizes(entry) {
+  const lines = entry.senses.length + 2 * entry.senses.reduce((n, s) => n + s.examples.length, 0);
+  if (lines <= 6) return { lemma: 40, gloss: 17, ko: 16, en: 14, gap: 6 };
+  if (lines <= 10) return { lemma: 36, gloss: 15, ko: 14, en: 12, gap: 4 };
+  if (lines <= 15) return { lemma: 30, gloss: 13, ko: 12, en: 11, gap: 3 };
+  return { lemma: 26, gloss: 12, ko: 11, en: 10, gap: 2 };
 }
 
 function buildHome(entry, family) {
@@ -118,30 +135,35 @@ function buildHome(entry, family) {
     const meanings = senses.map((s, i) => (senses.length > 1 ? `${i + 1}. ` : '') + glossText(s)).join('   ');
     addText(w, meanings, 14, { bold: true, lines: 2 });
     w.addSpacer(6);
-    exampleBlock(w, senses[0].examples[0], 14, 12);
+    // Same sentence as the Lock Screen first; a second one only for one-meaning words (room for it).
+    const { ex } = shortestExample(entry);
+    exampleBlock(w, ex, 13, 11, 1);
+    if (senses.length === 1) {
+      const other = senses[0].examples.find((x) => x !== ex);
+      if (other) {
+        w.addSpacer(3);
+        exampleBlock(w, other, 13, 11, 1);
+      }
+    }
     w.addSpacer();
     return w;
   }
 
-  // large / extraLarge: every meaning with examples
-  w.setPadding(16, 18, 16, 18);
-  addText(w, 'WORD OF THE HOUR', 10, { bold: true, color: RED });
-  w.addSpacer(4);
-  header(w, entry, 40);
-  if (entry.pron) addText(w, `[${entry.pron}]`, 12, { color: MUTED, lines: 1 });
-  w.addSpacer(8);
-  const maxSenses = family === 'extraLarge' ? 4 : 3;
-  const perSense = senses.length === 1 ? 2 : 1;
-  senses.slice(0, maxSenses).forEach((s, i) => {
-    addText(w, (senses.length > 1 ? `${i + 1}. ` : '') + glossText(s), 16, { bold: true, lines: 1 });
-    w.addSpacer(2);
-    s.examples.slice(0, perSense).forEach((ex) => {
-      exampleBlock(w, ex, 15, 13);
-      w.addSpacer(4);
+  // large / extraLarge (and the ▶ preview in Scriptable): every meaning with ALL its examples
+  const z = largeSizes(entry);
+  w.setPadding(14, 18, 14, 18);
+  header(w, entry, z.lemma);
+  if (entry.pron) addText(w, `[${entry.pron}]`, 11, { color: MUTED, lines: 1 });
+  w.addSpacer(z.gap + 2);
+  senses.forEach((s, i) => {
+    addText(w, (senses.length > 1 ? `${i + 1}. ` : '') + glossText(s), z.gloss, { bold: true, lines: 1 });
+    w.addSpacer(1);
+    s.examples.forEach((ex) => {
+      exampleBlock(w, ex, z.ko, z.en, 1);
+      w.addSpacer(z.gap / 2);
     });
-    w.addSpacer(6);
+    w.addSpacer(z.gap);
   });
-  if (senses.length > maxSenses) addText(w, `+${senses.length - maxSenses} more meaning(s) in the app`, 11, { color: MUTED });
   w.addSpacer();
   return w;
 }
@@ -159,10 +181,8 @@ function buildLockScreen(entry, family) {
     w.addSpacer();
   } else {
     // Rectangular Lock Screen widget: iOS gives about 3 short lines, so use all three —
-    // word + meaning, then the same example every other widget size shows first
-    // (meaning 1, example 1). Long sentences shrink to fit.
-    const s = entry.senses[0];
-    const ex = s.examples[0];
+    // word + meaning, then the word's shortest example (also shown in the home-screen widgets).
+    const { s, ex } = shortestExample(entry);
     addText(w, `${entry.lemma}  ${s.gloss[0]}`, 15, { bold: true, lines: 1, scale: 0.6 });
     addText(w, ex.ko, 13, { lines: 1, scale: 0.6 });
     addText(w, ex.en, 11, { lines: 1, scale: 0.6 });

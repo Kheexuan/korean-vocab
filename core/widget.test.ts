@@ -64,6 +64,11 @@ function makeEnv(family: string, opts: { online: boolean; dataUrl: string; param
   };
 }
 
+function shortest(entry: Vocab['entries'][number]) {
+  const pairs = entry.senses.flatMap((s) => s.examples.map((ex) => ({ s, ex })));
+  return pairs.reduce((a, b) => (b.ex.ko.length < a.ex.ko.length ? b : a));
+}
+
 const URL_OK = 'https://example.test/app/vocab.json';
 const FAMILIES = ['small', 'medium', 'large', 'extraLarge', 'accessoryRectangular', 'accessoryInline', 'accessoryCircular'];
 
@@ -80,27 +85,39 @@ describe('Scriptable widget', () => {
       expect(w.url).toBe(`https://example.test/app/#word=${entry.id}`);
       expect(w.refreshAfterDate.getTime()).toBeGreaterThan(Date.now());
       if (family === 'accessoryRectangular') {
-        // Lock Screen: word + meaning on line 1, then a Korean example and its translation.
-        // It must be the same example the home-screen widgets show first.
+        // Lock Screen: word + meaning on line 1, then the word's shortest example and its translation.
+        const short = shortest(entry);
         expect(env.texts).toHaveLength(3);
-        expect(env.texts[1]).toBe(entry.senses[0].examples[0].ko);
-        expect(env.texts[2]).toBe(entry.senses[0].examples[0].en);
+        expect(env.texts[0]).toContain(short.s.gloss[0]);
+        expect(env.texts[1]).toBe(short.ex.ko);
+        expect(env.texts[2]).toBe(short.ex.en);
       }
-      if (['medium', 'large', 'extraLarge'].includes(family)) {
+      if (family === 'medium') {
+        // Shows the same sentence as the Lock Screen.
         expect(joined).toContain(entry.senses[0].gloss[0]);
-        expect(joined).toContain(entry.senses[0].examples[0].ko);
-        expect(joined).toContain(entry.senses[0].examples[0].en);
+        expect(env.texts).toContain(shortest(entry).ex.ko);
+        expect(env.texts).toContain(shortest(entry).ex.en);
+      }
+      if (family === 'large' || family === 'extraLarge') {
+        // Every meaning and every example, so the Lock Screen sentence is always here too.
+        for (const s of entry.senses) {
+          expect(joined).toContain(s.gloss[0]);
+          for (const ex of s.examples) {
+            expect(env.texts).toContain(ex.ko);
+            expect(env.texts).toContain(ex.en);
+          }
+        }
       }
     });
   }
 
-  it('large widget shows every meaning (up to 3) with an example', async () => {
+  it('large widget shows every meaning and every example, even for 4-meaning words', async () => {
     // Find an hour whose word has 3+ meanings, then freeze time there.
     const base = new Date();
     let date = base;
     for (let h = 0; h < 2000; h++) {
       date = new Date(base.getTime() + h * 3600_000);
-      if (pickWord(vocab.entries, date).senses.length >= 3) break;
+      if (pickWord(vocab.entries, date).senses.length >= 4) break;
     }
     const realNow = Date.now;
     const RealDate = Date;
@@ -112,9 +129,10 @@ describe('Scriptable widget', () => {
       const env = makeEnv('large', { online: true, dataUrl: URL_OK });
       await env.run();
       const entry = pickWord(vocab.entries, date);
-      for (const s of entry.senses.slice(0, 3)) {
+      expect(entry.senses.length).toBeGreaterThanOrEqual(4);
+      for (const s of entry.senses) {
         expect(env.texts.some((t) => t.includes(s.gloss[0]))).toBe(true);
-        expect(env.texts).toContain(s.examples[0].ko);
+        for (const ex of s.examples) expect(env.texts).toContain(ex.ko);
       }
     } finally {
       globalThis.Date = RealDate;
