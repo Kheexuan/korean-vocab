@@ -9,7 +9,7 @@ Everything is free: no Apple Developer account, no App Store, no Mac.
 
 ## What's in it now
 
-- **The full Beginner list: 1,835 words** in 92 units, plus the start of the **Intermediate** list (400 words in units 93–112 so far). Beginner has 1,927 meanings, 3,854 example sentences and 1,927 short conversations (2–4 lines between two people), all with English translations. They are ordered for conversation: polite phrases first, then the words you hear most in everyday speech, then themes such as food, transport, work, health, feelings and set phrases.
+- **The full Beginner list: 1,835 words** in 92 units, plus the start of the **Intermediate** list (500 words in units 93–117 so far). Beginner has 1,927 meanings, 3,854 example sentences and 1,927 short conversations (2–4 lines between two people), all with English translations. They are ordered for conversation: polite phrases first, then the words you hear most in everyday speech, then themes such as food, transport, work, health, feelings and set phrases.
 - **Pronunciation:** tap the speaker to hear any word or sentence. Under Settings → Pronunciation you can pick the voice and speed; downloading an Enhanced or Premium Korean voice on the iPhone makes it sound much more natural.
 - **Word by word:** every sentence can be opened to show what each word and ending means (친구를 = 친구 "friend" + 를 "object marker").
 - **Mark as learned:** the quiz only asks about words you've marked. Marking a word also unlocks its conversation examples, and once you answer a meaning right a few times the quiz switches to asking it inside a conversation line.
