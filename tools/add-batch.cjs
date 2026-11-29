@@ -24,7 +24,8 @@ const unitIds = new Set(draft.units.map((u) => u.id));
 const kept = vocab.entries.filter((e) => !unitIds.has(e.unit));
 
 // Existing ids are kept; new words get the next free number.
-let nextNum = Math.max(0, ...vocab.entries.filter((e) => !unitIds.has(e.unit)).map((e) => Number(e.id.slice(1)))) + 1;
+// Ids already used by the replaced units count too, so a word added on a re-run never reuses one.
+let nextNum = Math.max(0, ...vocab.entries.map((e) => Number(e.id.slice(1)))) + 1;
 const replaced = vocab.entries.filter((e) => unitIds.has(e.unit));
 const oldIdFor = new Map(replaced.map((e) => [`${e.unit}|${e.lemma}|${e.senses[0].gloss[0]}`, e.id]));
 // Links from kept words to replaced ones are rebuilt below.

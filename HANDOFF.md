@@ -6,7 +6,7 @@ Read this first when starting new work on Korean Daily Words. The README has set
 
 - **Live:** https://kheexuan.github.io/korean-vocab/ (GitHub `Kheexuan/korean-vocab`, branch `main`). Every push deploys through GitHub Actions in about 1 minute.
 - **Content:** the Beginner tier is complete: 1,835 words in 92 units, 1,927 meanings, 3,854 example sentences, 1,927 short conversations, and a word-by-word breakdown of every sentence.
-- **Intermediate tier started:** units 93–122 (600 words, from life events & memories to everyday verbs 5). Total now 2,435 words, 2,530 meanings, 10,131 sentences with breakdowns. Next batch starts at unit 123.
+- **Intermediate tier started:** units 93–127 (700 words, from life events & memories to adverbs 4). Total now 2,535 words, 2,630 meanings, 10,531 sentences with breakdowns. Next batch starts at unit 128.
 - **Quality:** all checks pass (`npm run validate`, `py tools/check_morph.py`, `npm test`, 24 tests). A full read-through review was done (70 fixes). Every entry is still `"review": "draft"` because no native Korean speaker has checked it yet.
 - **Widget:** `scriptable/VocabWidget.js` is current. It hasn't changed since the user last pasted it into Scriptable.
 
@@ -45,7 +45,7 @@ Read this first when starting new work on Korean Daily Words. The README has set
 ## Possible next steps
 
 1. **Native-speaker review:** have a Korean speaker check the sentences, then set `"review": "approved"`. The app shows the approved count in Settings.
-2. **Intermediate tier:** in progress (units 93–122 done). The target is 5,690 words in total (TOPIK 3–4), with milestones in `data/levels.json`. Same batch pipeline; set `tier: 'intermediate'` on each unit. The Home screen still shows Beginner progress only.
+2. **Intermediate tier:** in progress (units 93–127 done). The target is 5,690 words in total (TOPIK 3–4), with milestones in `data/levels.json`. Same batch pipeline; set `tier: 'intermediate'` on each unit. The Home screen still shows Beginner progress only.
 3. **Reader improvements:** the Reader is built. Ideas: saved texts, a stronger analyser (a Kiwi WASM build) for rare endings, choosing the right meaning for homographs from context.
 4. **Small tidy-ups:** British and American spelling are mixed in units 1–45 (Mom/Mum, color/colour, movie/film).
 5. **Later:** a native App Store app (Expo) that reuses `data/` and `core/`, once paying for the Apple developer account is worth it.
