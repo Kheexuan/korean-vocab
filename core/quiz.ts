@@ -148,3 +148,18 @@ export function buildSentenceQuestion(card: CardRef, pool: CardRef[], context: E
   const options = shuffle([answer, ...distractors], rng);
   return { card, direction: 'sentence', prompt: context.ko, context, options, answerIndex: options.indexOf(answer) };
 }
+
+/** How a quiz question is asked: read the sentence, pick the Korean word, or hear the sentence only. */
+export type Mode = 'sentence' | 'en-ko' | 'listen';
+
+/**
+ * New words are always asked as a sentence to read. Words already quizzed are split evenly between
+ * reading and picking the Korean word; with listening on, about 1 in 4 is heard instead of read.
+ */
+export function pickMode(isNew: boolean, listening: boolean, rng: Rng = Math.random): Mode {
+  if (isNew) return 'sentence';
+  const r = rng();
+  if (listening && r < 0.25) return 'listen';
+  const rest = listening ? (r - 0.25) / 0.75 : r;
+  return rest < 0.5 ? 'sentence' : 'en-ko';
+}

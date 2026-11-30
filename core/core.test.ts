@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { hashString, pickWord, slotKey } from './pick';
-import { buildQuestion, buildSentenceQuestion, conflicts, unitTopics } from './quiz';
+import { buildQuestion, buildSentenceQuestion, conflicts, pickMode, unitTopics } from './quiz';
 import { emptyProgress, isChecked, isMastered, isMature, knownWordIds, planSession, Rating, review, setLearned, State } from './srs';
 import { allCards, dialogueExample, type Levels, type Vocab } from './types';
 
@@ -212,5 +212,33 @@ describe('streak', () => {
     p.days['2026-11-28'] = { new: 0, reviews: 1 };
     expect(streak(p, new Date(2026, 10, 28, 20))).toBe(4);
     expect(streak(p, new Date(2026, 10, 30, 9))).toBe(0);
+  });
+});
+
+describe('listening questions', () => {
+  const count = (isNew: boolean, listening: boolean) => {
+    const rng = seeded(7);
+    const n = { sentence: 0, 'en-ko': 0, listen: 0 };
+    for (let i = 0; i < 2000; i++) n[pickMode(isNew, listening, rng)]++;
+    return n;
+  };
+
+  it('never asks a new word by sound alone', () => {
+    expect(count(true, true)).toEqual({ sentence: 2000, 'en-ko': 0, listen: 0 });
+  });
+
+  it('asks no listening questions when listening is switched off', () => {
+    const n = count(false, false);
+    expect(n.listen).toBe(0);
+    expect(n.sentence).toBeGreaterThan(800);
+    expect(n['en-ko']).toBeGreaterThan(800);
+  });
+
+  it('makes about 1 in 4 review questions a listening question', () => {
+    const n = count(false, true);
+    expect(n.listen).toBeGreaterThan(400);
+    expect(n.listen).toBeLessThan(600);
+    expect(n.sentence).toBeGreaterThan(600);
+    expect(n['en-ko']).toBeGreaterThan(600);
   });
 });

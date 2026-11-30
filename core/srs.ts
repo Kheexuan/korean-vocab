@@ -29,7 +29,8 @@ export interface Progress {
   days: Record<string, { new: number; reviews: number }>;
   /** Words the learner has checked off as learned: entry id → date checked (ISO). The quiz only uses these. */
   learned: Record<string, string>;
-  settings: { quizSize: number; voice?: string; rate?: number };
+  /** `listening` is on unless set to false. */
+  settings: { quizSize: number; voice?: string; rate?: number; listening?: boolean };
   /** Grammar practice: point id → best score (out of 10) and when it was last practised (ISO). */
   grammar?: Record<string, { best: number; last: string }>;
 }

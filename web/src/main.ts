@@ -1,6 +1,6 @@
 import './style.css';
 import { pickWord } from '../../core/pick';
-import { buildQuestion, buildSentenceQuestion, glossText, unitTopics, type Direction, type Question, type Topics } from '../../core/quiz';
+import { buildQuestion, buildSentenceQuestion, glossText, pickMode, unitTopics, type Question, type Topics } from '../../core/quiz';
 import { isChecked, isMastered, isMature, knownWordIds, planSession, Rating, review, setLearned, streak, type Progress } from '../../core/srs';
 import { analyse, buildIndex, type ReaderIndex, type Token } from '../../core/reader';
 import { allCards, dialogueExample, type CardRef, type Dialogue, type Entry, type Example, type Levels, type Vocab } from '../../core/types';
@@ -568,6 +568,12 @@ function renderSettings() {
           .map((n) => `<button role="radio" aria-checked="${progress.settings.quizSize === n}" data-size="${n}">${n}</button>`)
           .join('')}</div>
       </div>
+      <div class="row-stack">
+        <div class="row-text"><b>Listening questions</b><span>About 1 in 4 questions plays a sentence for you to understand by ear. Turn off when you can't play sound.</span></div>
+        <div class="segmented" role="radiogroup" aria-label="Listening questions">${[true, false]
+          .map((on) => `<button role="radio" aria-checked="${(progress.settings.listening !== false) === on}" data-listen="${on}">${on ? 'On' : 'Off'}</button>`)
+          .join('')}</div>
+      </div>
     </div>
 
     <p class="section-label">Pronunciation</p>
@@ -618,6 +624,12 @@ function renderSettings() {
   app.querySelectorAll<HTMLButtonElement>('[data-size]').forEach((b) =>
     b.addEventListener('click', async () => {
       await commit({ ...progress, settings: { ...progress.settings, quizSize: Number(b.dataset.size) } });
+      renderSettings();
+    }),
+  );
+  app.querySelectorAll<HTMLButtonElement>('[data-listen]').forEach((b) =>
+    b.addEventListener('click', async () => {
+      await commit({ ...progress, settings: { ...progress.settings, listening: b.dataset.listen === 'true' } });
       renderSettings();
     }),
   );
@@ -1121,6 +1133,8 @@ interface QuizState {
   question?: Question;
   /** Set when the question uses a conversation example (for words you know well). */
   dialogue?: Dialogue;
+  /** Listening question: the sentence is only heard, and shown after answering. */
+  listen?: boolean;
   stage: 'intro' | 'ask' | 'feedback' | 'done';
   chosen?: number;
   answered: number;
@@ -1154,22 +1168,30 @@ function nextQuestion() {
     return renderQuiz();
   }
   quiz.current = item;
-  // Korean → English questions ask for the meaning of the whole sentence; English → Korean asks for the word.
-  const direction: Direction = item.isNew || Math.random() < 0.5 ? 'sentence' : 'en-ko';
+  // Korean → English questions ask for the meaning of the whole sentence; English → Korean asks for the word;
+  // listening questions play the sentence without showing it.
+  const mode = pickMode(item.isNew, listeningOn(), Math.random);
+  quiz.listen = mode === 'listen';
   // Words you already know well are asked inside a real conversation line instead of a basic sentence.
   const dialogues = item.card.sense.dialogues ?? [];
   quiz.dialogue = isMature(item.card.key, progress) && dialogues.length ? dialogues[Math.floor(Math.random() * dialogues.length)] : undefined;
-  if (direction === 'sentence') {
+  if (mode !== 'en-ko') {
     const examples = item.card.sense.examples;
     const context = quiz.dialogue ? dialogueExample(quiz.dialogue) : examples[Math.floor(Math.random() * examples.length)];
     quiz.question = buildSentenceQuestion(item.card, cards, context, Math.random, 4, topics, !!quiz.dialogue);
   } else {
-    quiz.question = buildQuestion(item.card, cards, direction, Math.random, 4, topics);
+    quiz.question = buildQuestion(item.card, cards, mode, Math.random, 4, topics);
     if (quiz.dialogue) quiz.question.context = dialogueExample(quiz.dialogue);
   }
   quiz.chosen = undefined;
   quiz.stage = 'ask';
   renderQuiz();
+  if (quiz.listen) speak(quiz.question.context.ko);
+}
+
+/** Listening questions need a Korean voice and can be switched off in Settings. */
+function listeningOn(): boolean {
+  return progress.settings.listening !== false && voicesSupported() && koreanVoices().length > 0;
 }
 
 async function answer(index: number) {
@@ -1212,8 +1234,14 @@ function renderQuiz() {
   const q = quiz.question!;
   const { entry, sense } = q.card;
   const koPrompt = q.direction !== 'en-ko';
-  const prompt =
-    q.direction === 'sentence'
+  const fb = quiz.stage === 'feedback';
+  const prompt = quiz.listen && !fb
+    ? `<p class="eyebrow">${quiz.dialogue ? 'Listen · what does this line mean?' : 'Listen · what does this sentence mean?'}</p>
+       <div class="listen-box">
+         <button class="btn primary listen-play" id="listen-play">${icon.speaker()} Play</button>
+         <button class="btn listen-slow" id="listen-slow">Slower</button>
+       </div>`
+    : q.direction === 'sentence'
       ? `<p class="eyebrow">${quiz.dialogue ? 'In conversation · what does this line mean?' : 'What does this sentence mean?'}</p>
        <h2 class="prompt-sentence" lang="ko">${highlight(q.context)}</h2>`
       : koPrompt
@@ -1224,7 +1252,6 @@ function renderQuiz() {
        <h2 class="prompt-en">${esc(q.prompt)}</h2>
        <p class="context">${esc(q.context.en)}</p>`;
 
-  const fb = quiz.stage === 'feedback';
   const right = fb && quiz.chosen === q.answerIndex;
   app.innerHTML = `${head}
     <section class="card q-card">
@@ -1251,6 +1278,8 @@ function renderQuiz() {
 
   app.querySelectorAll<HTMLButtonElement>('.option').forEach((b) => b.addEventListener('click', () => answer(Number(b.dataset.i))));
   app.querySelector('#next')?.addEventListener('click', nextQuestion);
+  app.querySelector('#listen-play')?.addEventListener('click', () => speak(q.context.ko));
+  app.querySelector('#listen-slow')?.addEventListener('click', () => speakKorean(q.context.ko, { ...progress.settings, rate: 0.6 }));
   if (fb && !koPrompt && right) speak(entry.lemma);
 }
 
