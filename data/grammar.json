@@ -1,0 +1,1890 @@
+{
+ "version": 1,
+ "points": [
+  {
+   "id": "topic-subject",
+   "title": "은/는 and 이/가",
+   "pattern": "Noun + 은/는 (topic) · Noun + 이/가 (subject)",
+   "meaning": "은/는 marks what you are talking about (\"as for …\"). 이/가 marks who or what does something or is described, often new or important information.",
+   "explain": [
+    "은/는 sets the topic: 저는 학생이에요 = \"As for me, I'm a student.\" It is also used for contrast: coffee yes, tea no.",
+    "이/가 points at the subject, especially when it is new information or answers \"who?\" or \"what?\". Question words take it: 누가 (who), 뭐가 (what).",
+    "With 있다/없다 (there is / isn't) and describing words, the thing that exists or is described usually takes 이/가: 시간이 없어요 (I don't have time)."
+   ],
+   "forms": [
+    {
+     "when": "After a consonant",
+     "add": "은 · 이",
+     "eg": "책은 · 책이"
+    },
+    {
+     "when": "After a vowel",
+     "add": "는 · 가",
+     "eg": "저는 · 친구가"
+    },
+    {
+     "when": "Special: I / who",
+     "add": "제가 · 누가",
+     "eg": "저 + 가 → 제가, 누구 + 가 → 누가"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "저는 학생이에요.",
+     "en": "I'm a student."
+    },
+    {
+     "ko": "누가 왔어요?",
+     "en": "Who came?"
+    },
+    {
+     "ko": "오늘은 시간이 없어요.",
+     "en": "I don't have time today."
+    },
+    {
+     "ko": "커피는 좋아하지만 차는 안 좋아해요.",
+     "en": "I like coffee, but I don't like tea."
+    }
+   ],
+   "tags": [
+    {
+     "f": "은",
+     "g": "topic marker"
+    },
+    {
+     "f": "는",
+     "g": "topic marker"
+    },
+    {
+     "f": "이",
+     "g": "subject marker"
+    },
+    {
+     "f": "가",
+     "g": "subject marker"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "저는 한국 사람이에요.",
+     "q": "What does 는 do in 저는?",
+     "options": [
+      "Marks 'I' as the topic: as for me",
+      "Marks 'I' as the object",
+      "Means 'and'",
+      "Means 'also'"
+     ],
+     "answer": 0,
+     "why": "은/는 marks the topic of the sentence: \"As for me, I'm Korean.\""
+    },
+    {
+     "ko": "누가 전화했어요?",
+     "q": "Why is it 누가 here?",
+     "options": [
+      "Question words like \"who\" take 이/가",
+      "누구 is the object",
+      "Because the sentence is past tense",
+      "Because it is casual speech"
+     ],
+     "answer": 0,
+     "why": "Question words such as 누가 and 뭐가 take the subject marker 이/가."
+    },
+    {
+     "ko": "동생이 집에 있어요.",
+     "q": "What does it mean?",
+     "options": [
+      "My younger sibling is at home.",
+      "I'm at my younger sibling's home.",
+      "My younger sibling has a house.",
+      "Is my younger sibling at home?"
+     ],
+     "answer": 0,
+     "why": "동생이 is the subject (이), 집에 is the place (에), and 있어요 is \"is (there)\"."
+    },
+    {
+     "ko": "고기는 먹어요. 생선은 안 먹어요.",
+     "q": "What do 는 and 은 add here?",
+     "options": [
+      "A contrast: meat yes, fish no",
+      "That it happened in the past",
+      "That it is a question",
+      "That someone else eats them"
+     ],
+     "answer": 0,
+     "why": "은/는 on two things side by side shows contrast."
+    },
+    {
+     "ko": "비가 와요.",
+     "q": "In 비가 와요 (\"It's raining\"), what does 가 mark?",
+     "options": [
+      "비 (rain) as the subject — the thing that comes",
+      "The place",
+      "The time",
+      "The object"
+     ],
+     "answer": 0,
+     "why": "Korean says \"rain comes\": 비 is the subject, so it takes 가."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "제 이름___ 민수예요.",
+     "en": "My name is Minsu.",
+     "options": [
+      "은",
+      "는",
+      "를",
+      "에"
+     ],
+     "answer": 0,
+     "why": "이름 ends in a consonant (ㅁ), so the topic marker is 은."
+    },
+    {
+     "kind": "choose",
+     "ko": "누___ 이 케이크를 만들었어요?",
+     "en": "Who made this cake?",
+     "options": [
+      "가",
+      "는",
+      "를",
+      "도"
+     ],
+     "answer": 0,
+     "why": "\"Who\" as a subject is always 누가."
+    },
+    {
+     "kind": "choose",
+     "ko": "저___ 회사원이에요.",
+     "en": "I'm an office worker.",
+     "options": [
+      "는",
+      "은",
+      "를",
+      "에서"
+     ],
+     "answer": 0,
+     "why": "저 ends in a vowel, so the topic marker is 는."
+    },
+    {
+     "kind": "build",
+     "en": "I'm a student.",
+     "answer": [
+      "저는",
+      "학생이에요."
+     ],
+     "extra": [
+      "저를"
+     ],
+     "why": "저는 = as for me; 를 would make \"me\" an object."
+    },
+    {
+     "kind": "build",
+     "en": "Who is coming today?",
+     "answer": [
+      "오늘",
+      "누가",
+      "와요?"
+     ],
+     "alt": [
+      [
+       "누가",
+       "오늘",
+       "와요?"
+      ]
+     ],
+     "extra": [
+      "누는"
+     ],
+     "why": "\"Who\" as a subject is 누가. Time words like 오늘 can go first or after it."
+    }
+   ]
+  },
+  {
+   "id": "object",
+   "title": "을/를",
+   "pattern": "Noun + 을/를 + verb",
+   "meaning": "Marks the object: the thing the action is done to.",
+   "explain": [
+    "을/를 goes after the thing that is eaten, watched, bought and so on: 밥을 먹어요 (I eat a meal).",
+    "Verbs made with 하다 take an object too: 한국어를 공부해요 (I study Korean).",
+    "In casual speech it is often dropped: 밥 먹었어? (Have you eaten?). You will still hear it in careful or polite speech."
+   ],
+   "forms": [
+    {
+     "when": "After a consonant",
+     "add": "을",
+     "eg": "밥을 · 책을"
+    },
+    {
+     "when": "After a vowel",
+     "add": "를",
+     "eg": "커피를 · 영화를"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "저는 커피를 마셔요.",
+     "en": "I drink coffee."
+    },
+    {
+     "ko": "어제 영화를 봤어요.",
+     "en": "I watched a film yesterday."
+    },
+    {
+     "ko": "한국어를 공부해요.",
+     "en": "I study Korean."
+    },
+    {
+     "ko": "친구를 기다리고 있어요.",
+     "en": "I'm waiting for a friend."
+    }
+   ],
+   "tags": [
+    {
+     "f": "을",
+     "g": "object marker"
+    },
+    {
+     "f": "를",
+     "g": "object marker"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "사과를 샀어요.",
+     "q": "What was bought?",
+     "options": [
+      "Apples",
+      "Nothing — 사과 is the buyer",
+      "A shop",
+      "It doesn't say"
+     ],
+     "answer": 0,
+     "why": "을/를 marks the thing the action is done to: the apples were bought."
+    },
+    {
+     "ko": "동생이 책을 읽어요.",
+     "q": "Who is reading, and what?",
+     "options": [
+      "The younger sibling is reading a book",
+      "The book is being read to the sibling",
+      "I'm reading my sibling's book",
+      "The sibling is buying a book"
+     ],
+     "answer": 0,
+     "why": "동생이 = subject (who), 책을 = object (what)."
+    },
+    {
+     "ko": "물을 주세요.",
+     "q": "What does 을 tell you?",
+     "options": [
+      "Water is the thing being given",
+      "Water is the place",
+      "Water is being contrasted",
+      "It means 'and'"
+     ],
+     "answer": 0,
+     "why": "물을 is the object of 주세요 (please give): \"Water, please.\""
+    },
+    {
+     "ko": "밥 먹었어?",
+     "q": "Where has the object marker gone?",
+     "options": [
+      "It has been dropped, which is common in casual speech",
+      "It is hidden inside 먹었어",
+      "밥 never takes 을",
+      "It turned into 이"
+     ],
+     "answer": 0,
+     "why": "Casual speech often leaves out 을/를 when the meaning is clear."
+    },
+    {
+     "ko": "음악을 들어요.",
+     "q": "What does it mean?",
+     "options": [
+      "I listen to music.",
+      "Music is playing.",
+      "I play music.",
+      "The music is loud."
+     ],
+     "answer": 0,
+     "why": "음악을 = music (object), 들어요 = listen."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "점심___ 먹었어요?",
+     "en": "Did you have lunch?",
+     "options": [
+      "을",
+      "를",
+      "이",
+      "에"
+     ],
+     "answer": 0,
+     "why": "점심 ends in a consonant (ㅁ), so the object marker is 을."
+    },
+    {
+     "kind": "choose",
+     "ko": "커피___ 좋아해요.",
+     "en": "I like coffee.",
+     "options": [
+      "를",
+      "을",
+      "에서",
+      "에"
+     ],
+     "answer": 0,
+     "why": "커피 ends in a vowel, so the object marker is 를."
+    },
+    {
+     "kind": "choose",
+     "ko": "영화___ 봤어요.",
+     "en": "I watched a film.",
+     "options": [
+      "를",
+      "을",
+      "에",
+      "가"
+     ],
+     "answer": 0,
+     "why": "영화 ends in a vowel, so it takes 를."
+    },
+    {
+     "kind": "build",
+     "en": "I'm learning Korean.",
+     "answer": [
+      "한국어를",
+      "배워요."
+     ],
+     "extra": [
+      "한국어가"
+     ],
+     "why": "한국어 is what is being learned, so it takes 를."
+    },
+    {
+     "kind": "build",
+     "en": "I read a book yesterday.",
+     "answer": [
+      "어제",
+      "책을",
+      "읽었어요."
+     ],
+     "alt": [
+      [
+       "책을",
+       "어제",
+       "읽었어요."
+      ]
+     ],
+     "extra": [
+      "책이"
+     ],
+     "why": "책 is what was read, so it takes 을."
+    }
+   ]
+  },
+  {
+   "id": "e-eseo",
+   "title": "에 and 에서",
+   "pattern": "Place/time + 에 · Place + 에서",
+   "meaning": "에: where you go, where something is, or a time. 에서: where an action happens, or \"from\".",
+   "explain": [
+    "Use 에 with going and coming (가다, 오다), with being somewhere (있다, 없다), and with times: 학교에 가요, 집에 있어요, 세 시에 만나요.",
+    "Use 에서 for the place where you do something: 카페에서 공부해요 (I study at a café).",
+    "에서 also means \"from\" a place: 서울에서 왔어요 (I came from Seoul).",
+    "Both attach to any noun in the same way: there is no consonant/vowel change."
+   ],
+   "forms": [
+    {
+     "when": "Any noun",
+     "add": "에 · 에서",
+     "eg": "집에 · 집에서"
+    },
+    {
+     "when": "Times (not 오늘, 내일, 어제)",
+     "add": "에",
+     "eg": "세 시에 · 주말에"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "내일 부산에 가요.",
+     "en": "I'm going to Busan tomorrow."
+    },
+    {
+     "ko": "지금 집에 있어요.",
+     "en": "I'm at home now."
+    },
+    {
+     "ko": "도서관에서 공부해요.",
+     "en": "I study at the library."
+    },
+    {
+     "ko": "일곱 시에 일어나요.",
+     "en": "I get up at seven."
+    }
+   ],
+   "tags": [
+    {
+     "f": "에",
+     "g": "at, in, to"
+    },
+    {
+     "f": "에서",
+     "g": "where something happens"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "카페에서 친구를 만났어요.",
+     "q": "What does 에서 tell you?",
+     "options": [
+      "The café is where the meeting happened",
+      "The café is where someone is going",
+      "The café is the object",
+      "It is the time of the meeting"
+     ],
+     "answer": 0,
+     "why": "에서 marks where an action happens."
+    },
+    {
+     "ko": "주말에 뭐 해요?",
+     "q": "What does 에 mark in 주말에?",
+     "options": [
+      "A time: at the weekend",
+      "A place you go to",
+      "Where an action happens",
+      "The object"
+     ],
+     "answer": 0,
+     "why": "에 also marks times: 주말에 = at the weekend."
+    },
+    {
+     "ko": "회사에 가요.",
+     "q": "What does it mean?",
+     "options": [
+      "I'm going to the office.",
+      "I work at the office.",
+      "I'm coming from the office.",
+      "The office is closed."
+     ],
+     "answer": 0,
+     "why": "에 with 가다 = going to a place."
+    },
+    {
+     "ko": "어디에서 왔어요?",
+     "q": "What does it mean?",
+     "options": [
+      "Where are you from? (Where did you come from?)",
+      "Where are you going?",
+      "Where do you live?",
+      "Where is it?"
+     ],
+     "answer": 0,
+     "why": "에서 can mean \"from\": 어디에서 왔어요 = where did you come from?"
+    },
+    {
+     "ko": "고양이가 방에 있어요.",
+     "q": "Why 에 and not 에서?",
+     "options": [
+      "있다 (to be somewhere) takes 에",
+      "방 ends in a consonant",
+      "The cat is doing an action",
+      "It is a question"
+     ],
+     "answer": 0,
+     "why": "Being somewhere (있다) takes 에; doing something somewhere takes 에서."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "학교___ 가요.",
+     "en": "I go to school.",
+     "options": [
+      "에",
+      "에서",
+      "의"
+     ],
+     "answer": 0,
+     "why": "Going to a place takes 에."
+    },
+    {
+     "kind": "choose",
+     "ko": "식당___ 저녁을 먹었어요.",
+     "en": "I had dinner at a restaurant.",
+     "options": [
+      "에서",
+      "에",
+      "의"
+     ],
+     "answer": 0,
+     "why": "Eating is an action, and the restaurant is where it happened, so 에서."
+    },
+    {
+     "kind": "choose",
+     "ko": "세 시___ 만나요.",
+     "en": "Let's meet at three.",
+     "options": [
+      "에",
+      "에서",
+      "의"
+     ],
+     "answer": 0,
+     "why": "Times take 에."
+    },
+    {
+     "kind": "build",
+     "en": "I work at a bank.",
+     "answer": [
+      "은행에서",
+      "일해요."
+     ],
+     "extra": [
+      "은행에"
+     ],
+     "why": "Working is an action, so the place takes 에서."
+    },
+    {
+     "kind": "build",
+     "en": "The bag is in the car.",
+     "answer": [
+      "가방이",
+      "차에",
+      "있어요."
+     ],
+     "alt": [
+      [
+       "차에",
+       "가방이",
+       "있어요."
+      ]
+     ],
+     "extra": [
+      "차에서"
+     ],
+     "why": "Being somewhere (있다) takes 에."
+    }
+   ]
+  },
+  {
+   "id": "ayo-eoyo",
+   "title": "-아요/-어요",
+   "pattern": "Verb stem + 아요/어요",
+   "meaning": "The everyday polite ending. One form works for statements, questions and \"let's\"; your tone does the rest.",
+   "explain": [
+    "Take the stem (the dictionary form without 다) and add 아요 or 어요.",
+    "If the last vowel of the stem is ㅏ or ㅗ, add 아요: 앉다 → 앉아요. Otherwise add 어요: 먹다 → 먹어요.",
+    "Vowels often merge: 가 + 아요 → 가요, 오 + 아요 → 와요, 마시 + 어요 → 마셔요.",
+    "하다 verbs become 해요: 공부하다 → 공부해요.",
+    "Raise your voice at the end to make it a question: 가요? = Are you going?"
+   ],
+   "forms": [
+    {
+     "when": "Last vowel ㅏ or ㅗ",
+     "add": "-아요",
+     "eg": "앉다 → 앉아요 · 오다 → 와요"
+    },
+    {
+     "when": "Any other vowel",
+     "add": "-어요",
+     "eg": "먹다 → 먹어요 · 마시다 → 마셔요"
+    },
+    {
+     "when": "하다 verbs",
+     "add": "해요",
+     "eg": "일하다 → 일해요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "지금 뭐 해요?",
+     "en": "What are you doing now?"
+    },
+    {
+     "ko": "저는 매일 운동해요.",
+     "en": "I exercise every day."
+    },
+    {
+     "ko": "이 김치 정말 맛있어요.",
+     "en": "This kimchi is really tasty."
+    },
+    {
+     "ko": "같이 가요!",
+     "en": "Let's go together!"
+    }
+   ],
+   "tags": [
+    {
+     "f": "-어요",
+     "g": "polite ending"
+    },
+    {
+     "f": "-아요",
+     "g": "polite ending"
+    }
+   ],
+   "exclude": [
+    {
+     "f": "-었",
+     "g": "past tense"
+    },
+    {
+     "f": "-았",
+     "g": "past tense"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "어디 가요?",
+     "q": "What does it mean?",
+     "options": [
+      "Where are you going?",
+      "I'm going somewhere.",
+      "Go away!",
+      "Where did you go?"
+     ],
+     "answer": 0,
+     "why": "Same ending as a statement; the question word and rising tone make it a question."
+    },
+    {
+     "ko": "같이 먹어요.",
+     "q": "What can this mean?",
+     "options": [
+      "Let's eat together (or: We eat together).",
+      "Did you eat together?",
+      "I ate alone.",
+      "Don't eat together."
+     ],
+     "answer": 0,
+     "why": "-아요/어요 can also be a friendly suggestion: \"let's\"."
+    },
+    {
+     "ko": "날씨가 좋아요.",
+     "q": "What does -아요 add?",
+     "options": [
+      "It makes the sentence polite",
+      "It makes it past tense",
+      "It turns it into \"because\"",
+      "It means \"if\""
+     ],
+     "answer": 0,
+     "why": "-아요/어요 is the everyday polite ending."
+    },
+    {
+     "ko": "보다 → 봐요",
+     "q": "Why does 보다 become 봐요?",
+     "options": [
+      "보 has ㅗ, so it takes 아요, and 보 + 아요 merges into 봐요",
+      "It is an irregular verb",
+      "That is how 하다 verbs change",
+      "봐 is a different verb"
+     ],
+     "answer": 0,
+     "why": "ㅗ + 아 merge into 와: 보아요 → 봐요."
+    },
+    {
+     "ko": "공부해요.",
+     "q": "What is the dictionary form?",
+     "options": [
+      "공부하다",
+      "공부해다",
+      "공부요다",
+      "공부하요"
+     ],
+     "answer": 0,
+     "why": "해요 comes from 하다."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "저는 아침에 빵을 ___.",
+     "en": "I eat bread in the morning.",
+     "options": [
+      "먹어요",
+      "먹아요",
+      "먹요",
+      "먹해요"
+     ],
+     "answer": 0,
+     "why": "먹 has ㅓ, so it takes 어요."
+    },
+    {
+     "kind": "choose",
+     "ko": "지금 집에 ___.",
+     "en": "I'm going home now.",
+     "options": [
+      "가요",
+      "가어요",
+      "갔요",
+      "가해요"
+     ],
+     "answer": 0,
+     "why": "가 + 아요 merges into 가요."
+    },
+    {
+     "kind": "choose",
+     "ko": "주말에 뭐 ___?",
+     "en": "What do you do at the weekend?",
+     "options": [
+      "해요",
+      "하요",
+      "해어요",
+      "하어요"
+     ],
+     "answer": 0,
+     "why": "하다 always becomes 해요."
+    },
+    {
+     "kind": "choose",
+     "ko": "물을 ___.",
+     "en": "I drink water.",
+     "options": [
+      "마셔요",
+      "마시아요",
+      "마시요",
+      "마셔어요"
+     ],
+     "answer": 0,
+     "why": "마시 + 어요 merges into 마셔요."
+    },
+    {
+     "kind": "build",
+     "en": "I watch a film at home.",
+     "answer": [
+      "집에서",
+      "영화를",
+      "봐요."
+     ],
+     "alt": [
+      [
+       "영화를",
+       "집에서",
+       "봐요."
+      ]
+     ],
+     "extra": [
+      "보요."
+     ],
+     "why": "보 + 아요 → 봐요. Watching is an action, so home takes 에서."
+    }
+   ]
+  },
+  {
+   "id": "past",
+   "title": "-았어요/-었어요",
+   "pattern": "Verb stem + 았/었 + 어요",
+   "meaning": "Past tense: did, was.",
+   "explain": [
+    "Add 았 or 었 to the stem, then 어요: 았어요 / 었어요.",
+    "The same vowel rule as the polite ending: ㅏ or ㅗ takes 았어요 (가다 → 갔어요, 보다 → 봤어요); everything else takes 었어요 (먹다 → 먹었어요).",
+    "하다 verbs become 했어요: 공부하다 → 공부했어요.",
+    "With nouns, 이에요/예요 becomes 이었어요/였어요: 학생이었어요 (I was a student)."
+   ],
+   "forms": [
+    {
+     "when": "Last vowel ㅏ or ㅗ",
+     "add": "-았어요",
+     "eg": "가다 → 갔어요 · 보다 → 봤어요"
+    },
+    {
+     "when": "Any other vowel",
+     "add": "-었어요",
+     "eg": "먹다 → 먹었어요 · 마시다 → 마셨어요"
+    },
+    {
+     "when": "하다 verbs",
+     "add": "했어요",
+     "eg": "일하다 → 일했어요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "어제 친구를 만났어요.",
+     "en": "I met a friend yesterday."
+    },
+    {
+     "ko": "점심 먹었어요?",
+     "en": "Did you have lunch?"
+    },
+    {
+     "ko": "주말에 집에서 쉬었어요.",
+     "en": "I rested at home at the weekend."
+    },
+    {
+     "ko": "영화가 재미있었어요.",
+     "en": "The film was fun."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-었",
+     "g": "past tense"
+    },
+    {
+     "f": "-았",
+     "g": "past tense"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "비가 왔어요.",
+     "q": "What does it mean?",
+     "options": [
+      "It rained.",
+      "It's raining now.",
+      "It will rain.",
+      "Is it raining?"
+     ],
+     "answer": 0,
+     "why": "왔어요 is the past of 와요 (comes)."
+    },
+    {
+     "ko": "숙제 했어요?",
+     "q": "What does it mean?",
+     "options": [
+      "Did you do your homework?",
+      "Are you doing your homework?",
+      "Do your homework!",
+      "I'll do my homework."
+     ],
+     "answer": 0,
+     "why": "했어요 = did; the rising tone makes it a question."
+    },
+    {
+     "ko": "가요 · 갔어요",
+     "q": "What's the difference?",
+     "options": [
+      "가요 = go/going; 갔어요 = went",
+      "가요 = went; 갔어요 = go",
+      "가요 is casual; 갔어요 is polite",
+      "No difference"
+     ],
+     "answer": 0,
+     "why": "았/었 adds the past tense."
+    },
+    {
+     "ko": "그 식당은 비쌌어요.",
+     "q": "What does it mean?",
+     "options": [
+      "That restaurant was expensive.",
+      "That restaurant is expensive.",
+      "That restaurant will be expensive.",
+      "That restaurant was cheap."
+     ],
+     "answer": 0,
+     "why": "Describing words take the past tense too: 비싸다 → 비쌌어요."
+    },
+    {
+     "ko": "저는 선생님이었어요.",
+     "q": "What does it mean?",
+     "options": [
+      "I was a teacher.",
+      "I'm a teacher.",
+      "I want to be a teacher.",
+      "My teacher was there."
+     ],
+     "answer": 0,
+     "why": "이에요 (is) → 이었어요 (was)."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "어제 책을 ___.",
+     "en": "I read a book yesterday.",
+     "options": [
+      "읽었어요",
+      "읽았어요",
+      "읽어요",
+      "읽을게요"
+     ],
+     "answer": 0,
+     "why": "읽 has ㅣ, so it takes 었어요."
+    },
+    {
+     "kind": "choose",
+     "ko": "지난주에 부산에 ___.",
+     "en": "I went to Busan last week.",
+     "options": [
+      "갔어요",
+      "가었어요",
+      "가요",
+      "갈게요"
+     ],
+     "answer": 0,
+     "why": "가 + 았어요 merges into 갔어요."
+    },
+    {
+     "kind": "choose",
+     "ko": "어제 뭐 ___?",
+     "en": "What did you do yesterday?",
+     "options": [
+      "했어요",
+      "해요",
+      "하었어요",
+      "할게요"
+     ],
+     "answer": 0,
+     "why": "하다 → 했어요 in the past."
+    },
+    {
+     "kind": "choose",
+     "ko": "날씨가 정말 ___.",
+     "en": "The weather was really nice.",
+     "options": [
+      "좋았어요",
+      "좋었어요",
+      "좋아요",
+      "좋을게요"
+     ],
+     "answer": 0,
+     "why": "좋 has ㅗ, so it takes 았어요."
+    },
+    {
+     "kind": "build",
+     "en": "I met a friend at the café.",
+     "answer": [
+      "카페에서",
+      "친구를",
+      "만났어요."
+     ],
+     "alt": [
+      [
+       "친구를",
+       "카페에서",
+       "만났어요."
+      ]
+     ],
+     "extra": [
+      "만나요."
+     ],
+     "why": "만나 + 았어요 → 만났어요 (met)."
+    }
+   ]
+  },
+  {
+   "id": "go",
+   "title": "-고",
+   "pattern": "Verb/describing word stem + 고",
+   "meaning": "\"And\": joins two actions or descriptions, or puts actions in order (\"and then\").",
+   "explain": [
+    "Add -고 straight to the stem, with no vowel change: 먹다 → 먹고, 가다 → 가고.",
+    "Put the tense on the last verb only: 밥을 먹고 커피를 마셨어요 (I ate and had a coffee — both in the past).",
+    "It can list facts (cheap and tasty) or put actions in order (I showered, then went out).",
+    "-고 싶다 (want to) and -고 있다 (be doing) are separate patterns built on it."
+   ],
+   "forms": [
+    {
+     "when": "Any verb or describing word",
+     "add": "-고",
+     "eg": "싸다 → 싸고 · 씻다 → 씻고"
+    },
+    {
+     "when": "Nouns",
+     "add": "-이고 / -고",
+     "eg": "학생이고 · 의사고"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "이 식당은 싸고 맛있어요.",
+     "en": "This restaurant is cheap and tasty."
+    },
+    {
+     "ko": "샤워하고 나갔어요.",
+     "en": "I had a shower and went out."
+    },
+    {
+     "ko": "동생은 회사원이고 저는 학생이에요.",
+     "en": "My younger sibling is an office worker and I'm a student."
+    },
+    {
+     "ko": "숙제하고 잘게요.",
+     "en": "I'll do my homework and then sleep."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-고",
+     "g": "and"
+    }
+   ],
+   "avoid": [
+    "고 싶",
+    "고 있",
+    "지 말고"
+   ],
+   "understand": [
+    {
+     "ko": "방이 넓고 깨끗해요.",
+     "q": "What does -고 do here?",
+     "options": [
+      "Joins two descriptions: big and clean",
+      "Means \"because\"",
+      "Means \"if\"",
+      "Makes it past tense"
+     ],
+     "answer": 0,
+     "why": "-고 = and."
+    },
+    {
+     "ko": "밥을 먹고 학교에 갔어요.",
+     "q": "What does it mean?",
+     "options": [
+      "I ate and then went to school.",
+      "I'll eat and go to school.",
+      "I went to school to eat.",
+      "Because I ate, I went to school."
+     ],
+     "answer": 0,
+     "why": "-고 puts the actions in order; 갔어요 makes both past."
+    },
+    {
+     "ko": "손을 씻고 먹어요.",
+     "q": "What comes first?",
+     "options": [
+      "Washing hands",
+      "Eating",
+      "It doesn't say"
+     ],
+     "answer": 0,
+     "why": "With actions, -고 means \"and then\": wash, then eat."
+    },
+    {
+     "ko": "저는 커피를 마시고 친구는 차를 마셔요.",
+     "q": "What does it mean?",
+     "options": [
+      "I drink coffee and my friend drinks tea.",
+      "I drink coffee because my friend drinks tea.",
+      "If I drink coffee, my friend drinks tea.",
+      "I drank coffee with my friend."
+     ],
+     "answer": 0,
+     "why": "-고 joins two facts."
+    },
+    {
+     "ko": "숙제하고 잤어요.",
+     "q": "Which verb carries the past tense?",
+     "options": [
+      "Only the last one, 잤어요 — it covers both",
+      "숙제하고",
+      "Neither",
+      "Both are marked separately"
+     ],
+     "answer": 0,
+     "why": "The tense goes on the last verb and covers the whole sentence."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "이 옷은 싸___ 예뻐요.",
+     "en": "These clothes are cheap and pretty.",
+     "options": [
+      "고",
+      "면",
+      "지"
+     ],
+     "answer": 0,
+     "why": "-고 = and."
+    },
+    {
+     "kind": "choose",
+     "ko": "어제 영화를 보___ 저녁을 먹었어요.",
+     "en": "Yesterday I watched a film and then had dinner.",
+     "options": [
+      "고",
+      "면",
+      "지"
+     ],
+     "answer": 0,
+     "why": "-고 puts two actions in order."
+    },
+    {
+     "kind": "choose",
+     "ko": "저는 학생이___ 동생은 회사원이에요.",
+     "en": "I'm a student and my younger sibling is an office worker.",
+     "options": [
+      "고",
+      "면",
+      "지"
+     ],
+     "answer": 0,
+     "why": "Nouns take 이고: 학생이고 = (I'm) a student and …"
+    },
+    {
+     "kind": "build",
+     "en": "I'll have a shower and go to bed.",
+     "answer": [
+      "샤워하고",
+      "잘게요."
+     ],
+     "extra": [
+      "샤워했고"
+     ],
+     "why": "No past tense on the -고 verb; the last verb sets the time."
+    },
+    {
+     "kind": "build",
+     "en": "The weather is clear and warm.",
+     "answer": [
+      "날씨가",
+      "맑고",
+      "따뜻해요."
+     ],
+     "extra": [
+      "맑았고"
+     ],
+     "why": "-고 joins two descriptions."
+    }
+   ]
+  },
+  {
+   "id": "aseo",
+   "title": "-아서/-어서",
+   "pattern": "Verb/describing word stem + 아서/어서",
+   "meaning": "\"So, because\" (a reason). Also \"and then\" when the second action follows on from the first.",
+   "explain": [
+    "The same vowel rule as -아요/어요: drop 요 and add 서. 가요 → 가서, 먹어요 → 먹어서, 해요 → 해서.",
+    "Reason: 비가 와서 집에 있었어요 (It rained, so I stayed home).",
+    "Never put past tense on the -아서 verb: say 와서, not 왔어서. The last verb carries the tense.",
+    "Not for \"let's\" or requests: for \"it's cold, so let's go in\", Korean uses -(으)니까 instead.",
+    "Sequence: 시장에 가서 과일을 샀어요 (I went to the market and bought fruit there)."
+   ],
+   "forms": [
+    {
+     "when": "Last vowel ㅏ or ㅗ",
+     "add": "-아서",
+     "eg": "가다 → 가서 · 오다 → 와서"
+    },
+    {
+     "when": "Any other vowel",
+     "add": "-어서",
+     "eg": "먹다 → 먹어서 · 늦다 → 늦어서"
+    },
+    {
+     "when": "하다",
+     "add": "해서",
+     "eg": "피곤하다 → 피곤해서"
+    },
+    {
+     "when": "Nouns",
+     "add": "-이라서 / -라서",
+     "eg": "학생이라서 · 친구라서"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "비가 와서 집에 있었어요.",
+     "en": "It rained, so I stayed home."
+    },
+    {
+     "ko": "배가 고파서 라면을 먹었어요.",
+     "en": "I was hungry, so I had ramyeon."
+    },
+    {
+     "ko": "늦어서 죄송해요.",
+     "en": "I'm sorry I'm late."
+    },
+    {
+     "ko": "시장에 가서 과일을 샀어요.",
+     "en": "I went to the market and bought fruit."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-어서",
+     "g": "because"
+    },
+    {
+     "f": "-아서",
+     "g": "because"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "비가 와서 집에 있었어요.",
+     "q": "Why did the speaker stay home?",
+     "options": [
+      "Because it rained",
+      "So that it would rain",
+      "After it stopped raining",
+      "Even though it rained"
+     ],
+     "answer": 0,
+     "why": "-아서 gives the reason."
+    },
+    {
+     "ko": "피곤해서 일찍 잤어요.",
+     "q": "What does it mean?",
+     "options": [
+      "I was tired, so I went to bed early.",
+      "I went to bed early, so I'm not tired.",
+      "If I'm tired, I go to bed early.",
+      "I was tired but went to bed late."
+     ],
+     "answer": 0,
+     "why": "피곤하다 → 피곤해서 = because (I was) tired."
+    },
+    {
+     "ko": "늦어서 미안해요.",
+     "q": "What does it mean?",
+     "options": [
+      "Sorry I'm late.",
+      "Sorry, but I'll be late.",
+      "Please don't be late."
+     ],
+     "answer": 0,
+     "why": "늦어서 = because I'm late."
+    },
+    {
+     "ko": "도서관에 가서 공부했어요.",
+     "q": "Where did the studying happen?",
+     "options": [
+      "At the library — the speaker went there and studied",
+      "On the way to the library",
+      "At home, because the library was closed"
+     ],
+     "answer": 0,
+     "why": "In a sequence, -아서 links the place you go to with what you do there."
+    },
+    {
+     "ko": "와서 · 왔어서",
+     "q": "Which one is correct before another verb?",
+     "options": [
+      "와서 — the tense goes on the last verb",
+      "왔어서",
+      "Both are fine"
+     ],
+     "answer": 0,
+     "why": "Never add 았/었 before -아서."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "비가 ___ 우산을 샀어요.",
+     "en": "It was raining, so I bought an umbrella.",
+     "options": [
+      "와서",
+      "왔어서",
+      "오면",
+      "오지"
+     ],
+     "answer": 0,
+     "why": "오 + 아서 merges into 와서; no past tense before -서."
+    },
+    {
+     "kind": "choose",
+     "ko": "배가 ___ 밥을 먹었어요.",
+     "en": "I was hungry, so I ate.",
+     "options": [
+      "고파서",
+      "고프서",
+      "고팠어서",
+      "고프면"
+     ],
+     "answer": 0,
+     "why": "고프다 drops its ㅡ: 고프 + 아서 → 고파서."
+    },
+    {
+     "kind": "choose",
+     "ko": "시간이 ___ 못 갔어요.",
+     "en": "I didn't have time, so I couldn't go.",
+     "options": [
+      "없어서",
+      "없아서",
+      "없었어서",
+      "없으면"
+     ],
+     "answer": 0,
+     "why": "없 has ㅓ, so it takes 어서."
+    },
+    {
+     "kind": "build",
+     "en": "I went to the market and bought fruit.",
+     "answer": [
+      "시장에",
+      "가서",
+      "과일을",
+      "샀어요."
+     ],
+     "extra": [
+      "갔어서"
+     ],
+     "why": "가서 = went there and …; the tense goes on 샀어요."
+    },
+    {
+     "kind": "build",
+     "en": "I'm sorry I'm late.",
+     "answer": [
+      "늦어서",
+      "죄송해요."
+     ],
+     "extra": [
+      "늦었어서"
+     ],
+     "why": "No past tense before -서: 늦어서."
+    }
+   ]
+  },
+  {
+   "id": "myeon",
+   "title": "-(으)면",
+   "pattern": "Verb/describing word stem + (으)면",
+   "meaning": "\"If\" or \"when\": a condition, then what happens.",
+   "explain": [
+    "After a vowel or ㄹ, add -면: 가다 → 가면, 살다 → 살면. After any other consonant, add -으면: 먹다 → 먹으면.",
+    "The second half says what happens then: 시간이 있으면 같이 가요 (If you have time, let's go together).",
+    "It also covers \"when\" for something expected: 도착하면 전화해 주세요 (Please call me when you arrive)."
+   ],
+   "forms": [
+    {
+     "when": "After a vowel or ㄹ",
+     "add": "-면",
+     "eg": "가다 → 가면 · 살다 → 살면"
+    },
+    {
+     "when": "After a consonant",
+     "add": "-으면",
+     "eg": "먹다 → 먹으면 · 있다 → 있으면"
+    },
+    {
+     "when": "하다",
+     "add": "하면",
+     "eg": "공부하다 → 공부하면"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "시간이 있으면 연락하세요.",
+     "en": "If you have time, get in touch."
+    },
+    {
+     "ko": "비가 오면 집에 있을게요.",
+     "en": "If it rains, I'll stay home."
+    },
+    {
+     "ko": "많이 먹으면 배가 아파요.",
+     "en": "If I eat a lot, my stomach hurts."
+    },
+    {
+     "ko": "도착하면 전화해 주세요.",
+     "en": "Please call me when you arrive."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-면",
+     "g": "if"
+    },
+    {
+     "f": "-으면",
+     "g": "if"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "비가 오면 안 가요.",
+     "q": "What does it mean?",
+     "options": [
+      "If it rains, I'm not going.",
+      "It's raining, so I'm not going.",
+      "It rained and I didn't go.",
+      "Even if it rains, I'm going."
+     ],
+     "answer": 0,
+     "why": "-면 sets a condition."
+    },
+    {
+     "ko": "도착하면 연락할게요.",
+     "q": "When will the speaker get in touch?",
+     "options": [
+      "When they arrive",
+      "Before they arrive",
+      "They already did"
+     ],
+     "answer": 0,
+     "why": "-면 = when (something expected happens)."
+    },
+    {
+     "ko": "돈이 있으면 여행하고 싶어요.",
+     "q": "What does -으면 add?",
+     "options": [
+      "A condition: if I have money",
+      "A reason: because I have money",
+      "A time in the past"
+     ],
+     "answer": 0,
+     "why": "있 ends in a consonant, so 으면."
+    },
+    {
+     "ko": "가면 · 먹으면",
+     "q": "Why 먹으면 but 가면?",
+     "options": [
+      "먹 ends in a consonant, so it needs 으",
+      "먹다 is irregular",
+      "가면 is past tense"
+     ],
+     "answer": 0,
+     "why": "으 is added after a consonant to make it easier to say."
+    },
+    {
+     "ko": "모르면 물어보세요.",
+     "q": "What does it mean?",
+     "options": [
+      "If you don't know, ask.",
+      "I didn't know, so I asked.",
+      "Don't ask if you know."
+     ],
+     "answer": 0,
+     "why": "모르다 → 모르면 = if (you) don't know."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "시간이 ___ 같이 영화 봐요.",
+     "en": "If you have time, let's watch a film together.",
+     "options": [
+      "있으면",
+      "있면",
+      "있어서",
+      "있고"
+     ],
+     "answer": 0,
+     "why": "있 ends in a consonant, so 으면."
+    },
+    {
+     "kind": "choose",
+     "ko": "한국에 ___ 김치를 많이 먹고 싶어요.",
+     "en": "If I go to Korea, I want to eat lots of kimchi.",
+     "options": [
+      "가면",
+      "가으면",
+      "가서"
+     ],
+     "answer": 0,
+     "why": "가 ends in a vowel, so just 면."
+    },
+    {
+     "kind": "choose",
+     "ko": "많이 ___ 배가 아파요.",
+     "en": "If I eat a lot, my stomach hurts.",
+     "options": [
+      "먹으면",
+      "먹면",
+      "먹고"
+     ],
+     "answer": 0,
+     "why": "먹 ends in a consonant, so 으면."
+    },
+    {
+     "kind": "build",
+     "en": "If it's cold, wear a coat.",
+     "answer": [
+      "추우면",
+      "코트를",
+      "입으세요."
+     ],
+     "extra": [
+      "춥으면"
+     ],
+     "why": "춥다 is irregular: its ㅂ becomes 우, so 추우면."
+    },
+    {
+     "kind": "build",
+     "en": "Please call me when you arrive.",
+     "answer": [
+      "도착하면",
+      "전화해",
+      "주세요."
+     ],
+     "extra": [
+      "도착하으면"
+     ],
+     "why": "하다 verbs end in a vowel: 하면."
+    }
+   ]
+  },
+  {
+   "id": "lgeyo",
+   "title": "-(으)ㄹ게요",
+   "pattern": "Verb stem + (으)ㄹ게요",
+   "meaning": "\"I'll …\": a promise or a decision you make, usually in reply to the other person.",
+   "explain": [
+    "After a vowel, add -ㄹ게요: 가다 → 갈게요. After a consonant, add -을게요: 먹다 → 먹을게요. Stems ending in ㄹ just add 게요: 만들다 → 만들게요.",
+    "Only for what you yourself will do: 제가 할게요 (I'll do it). It is not used for questions or for other people.",
+    "Casual form: drop 요 — 갈게, 먹을게."
+   ],
+   "forms": [
+    {
+     "when": "After a vowel",
+     "add": "-ㄹ게요",
+     "eg": "가다 → 갈게요 · 하다 → 할게요"
+    },
+    {
+     "when": "After a consonant",
+     "add": "-을게요",
+     "eg": "먹다 → 먹을게요 · 읽다 → 읽을게요"
+    },
+    {
+     "when": "After ㄹ",
+     "add": "-게요",
+     "eg": "만들다 → 만들게요 · 열다 → 열게요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "제가 할게요.",
+     "en": "I'll do it."
+    },
+    {
+     "ko": "내일 전화할게요.",
+     "en": "I'll call you tomorrow."
+    },
+    {
+     "ko": "이거 먹을게요.",
+     "en": "I'll have this one."
+    },
+    {
+     "ko": "문 열게요.",
+     "en": "I'll open the door."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-ㄹ게요",
+     "g": "I'll"
+    },
+    {
+     "f": "-을게요",
+     "g": "I'll"
+    },
+    {
+     "f": "-ㄹ게",
+     "g": "I'll"
+    },
+    {
+     "f": "-을게",
+     "g": "I'll"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "제가 갈게요.",
+     "q": "Who is going?",
+     "options": [
+      "The speaker: I'll go",
+      "The listener",
+      "Someone else"
+     ],
+     "answer": 0,
+     "why": "-ㄹ게요 is only for what the speaker will do."
+    },
+    {
+     "ko": "이따가 전화할게요.",
+     "q": "What is the speaker doing?",
+     "options": [
+      "Promising to call later",
+      "Asking you to call",
+      "Saying they called earlier"
+     ],
+     "answer": 0,
+     "why": "-ㄹ게요 = I'll (a promise)."
+    },
+    {
+     "ko": "누가 설거지할래요? — 제가 할게요.",
+     "q": "What does the reply mean?",
+     "options": [
+      "I'll do it.",
+      "You do it.",
+      "I did it."
+     ],
+     "answer": 0,
+     "why": "제가 할게요 = I'll do it."
+    },
+    {
+     "ko": "먹을게요 · 갈게요",
+     "q": "Why 먹을게요 but 갈게요?",
+     "options": [
+      "먹 ends in a consonant, so it takes 을",
+      "갈게요 is casual",
+      "먹다 is irregular"
+     ],
+     "answer": 0,
+     "why": "After a consonant, add 을."
+    },
+    {
+     "ko": "알겠어요. 내일까지 보낼게요.",
+     "q": "What does it mean?",
+     "options": [
+      "Got it. I'll send it by tomorrow.",
+      "Got it. Please send it by tomorrow.",
+      "Got it. I sent it yesterday."
+     ],
+     "answer": 0,
+     "why": "보내다 → 보낼게요 = I'll send."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "제가 문을 ___.",
+     "en": "I'll open the door.",
+     "options": [
+      "열게요",
+      "열을게요",
+      "열어서",
+      "열면"
+     ],
+     "answer": 0,
+     "why": "열다 ends in ㄹ, so just 게요."
+    },
+    {
+     "kind": "choose",
+     "ko": "오늘은 제가 ___.",
+     "en": "I'll pay today.",
+     "options": [
+      "계산할게요",
+      "계산하을게요",
+      "계산했어요",
+      "계산하면"
+     ],
+     "answer": 0,
+     "why": "하 ends in a vowel: 할게요."
+    },
+    {
+     "kind": "choose",
+     "ko": "이 책은 내일 ___.",
+     "en": "I'll read this book tomorrow.",
+     "options": [
+      "읽을게요",
+      "읽게요",
+      "읽어서"
+     ],
+     "answer": 0,
+     "why": "읽 ends in a consonant, so 을게요."
+    },
+    {
+     "kind": "build",
+     "en": "I'll call you tomorrow.",
+     "answer": [
+      "내일",
+      "전화할게요."
+     ],
+     "extra": [
+      "전화했어요."
+     ],
+     "why": "전화하다 → 전화할게요 = I'll call."
+    },
+    {
+     "kind": "build",
+     "en": "I'll wait here.",
+     "answer": [
+      "여기서",
+      "기다릴게요."
+     ],
+     "extra": [
+      "기다리을게요."
+     ],
+     "why": "기다리 ends in a vowel: 기다릴게요."
+    }
+   ]
+  },
+  {
+   "id": "negation",
+   "title": "안 and -지 않다",
+   "pattern": "안 + verb · Verb stem + 지 않다",
+   "meaning": "\"Not\": two ways to make a verb or describing word negative.",
+   "explain": [
+    "Short form: put 안 before the verb: 안 가요 (I'm not going), 안 비싸요 (It isn't expensive).",
+    "Long form: add -지 않다 to the stem: 가지 않아요, 비싸지 않아요. It means the same and sounds a little more careful.",
+    "With noun + 하다 verbs, 안 goes just before 하다: 공부 안 해요, not 안 공부해요.",
+    "The tense goes at the end: 안 갔어요 / 가지 않았어요 (didn't go).",
+    "For \"can't\", use 못 instead of 안.",
+    "The same -지 makes polite \"don't\" requests with 말다: 가지 마세요 (Please don't go)."
+   ],
+   "forms": [
+    {
+     "when": "Short form",
+     "add": "안 + verb",
+     "eg": "먹어요 → 안 먹어요"
+    },
+    {
+     "when": "Long form",
+     "add": "stem + 지 않아요",
+     "eg": "먹다 → 먹지 않아요"
+    },
+    {
+     "when": "Noun + 하다",
+     "add": "noun + 안 해요",
+     "eg": "운동해요 → 운동 안 해요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "저는 고기를 안 먹어요.",
+     "en": "I don't eat meat."
+    },
+    {
+     "ko": "오늘은 별로 춥지 않아요.",
+     "en": "It isn't very cold today."
+    },
+    {
+     "ko": "어제 운동 안 했어요.",
+     "en": "I didn't exercise yesterday."
+    },
+    {
+     "ko": "그 식당은 비싸지 않았어요.",
+     "en": "That restaurant wasn't expensive."
+    }
+   ],
+   "tags": [
+    {
+     "f": "안",
+     "id": "w080"
+    },
+    {
+     "f": "-지",
+     "g": "not"
+    }
+   ],
+   "avoid": [
+    "지 마",
+    "지 말",
+    "지 않게"
+   ],
+   "understand": [
+    {
+     "ko": "저는 술을 안 마셔요.",
+     "q": "What does it mean?",
+     "options": [
+      "I don't drink alcohol.",
+      "I can't drink alcohol.",
+      "I drank alcohol.",
+      "Let's drink."
+     ],
+     "answer": 0,
+     "why": "안 = not."
+    },
+    {
+     "ko": "안 매워요 · 맵지 않아요",
+     "q": "What's the difference?",
+     "options": [
+      "The same meaning (it isn't spicy); the second sounds a little more careful",
+      "The first is past tense",
+      "The second means \"it can't be spicy\""
+     ],
+     "answer": 0,
+     "why": "Both make it negative."
+    },
+    {
+     "ko": "어제 학교에 안 갔어요.",
+     "q": "What does it mean?",
+     "options": [
+      "I didn't go to school yesterday.",
+      "I couldn't go to school yesterday.",
+      "I'm not going to school tomorrow."
+     ],
+     "answer": 0,
+     "why": "안 + past tense = didn't. \"Couldn't\" would be 못."
+    },
+    {
+     "ko": "공부 안 해요.",
+     "q": "Why is 안 in the middle?",
+     "options": [
+      "With noun + 하다 verbs, 안 goes just before 하다",
+      "It's a mistake: it should be 안 공부해요",
+      "안 always goes after a noun"
+     ],
+     "answer": 0,
+     "why": "공부하다 is noun + 하다, so 공부 안 해요."
+    },
+    {
+     "ko": "바쁘지 않아요.",
+     "q": "What does it mean?",
+     "options": [
+      "I'm not busy.",
+      "I'm busy.",
+      "I was busy.",
+      "Don't be busy."
+     ],
+     "answer": 0,
+     "why": "-지 않다 = not."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "저는 매운 음식을 ___ 먹어요.",
+     "en": "I don't eat spicy food.",
+     "options": [
+      "안",
+      "못",
+      "지"
+     ],
+     "answer": 0,
+     "why": "안 = don't (by choice); 못 would mean can't."
+    },
+    {
+     "kind": "choose",
+     "ko": "오늘은 ___.",
+     "en": "It isn't cold today.",
+     "options": [
+      "춥지 않아요",
+      "안 춥지 않아요",
+      "춥지 안아요"
+     ],
+     "answer": 0,
+     "why": "The long form is spelled 않아요 (with ㄶ), not 안아요."
+    },
+    {
+     "kind": "choose",
+     "ko": "어제 숙제를 ___.",
+     "en": "I didn't do my homework yesterday.",
+     "options": [
+      "안 했어요",
+      "했지 않아요",
+      "안 해요"
+     ],
+     "answer": 0,
+     "why": "The tense goes at the end: 안 했어요."
+    },
+    {
+     "kind": "build",
+     "en": "I don't exercise these days.",
+     "answer": [
+      "요즘",
+      "운동",
+      "안",
+      "해요."
+     ],
+     "extra": [
+      "안운동"
+     ],
+     "why": "With noun + 하다 verbs, 안 goes before 하다."
+    },
+    {
+     "kind": "build",
+     "en": "This coffee isn't sweet.",
+     "answer": [
+      "이",
+      "커피는",
+      "달지",
+      "않아요."
+     ],
+     "extra": [
+      "안아요."
+     ],
+     "why": "달다 → 달지 않아요."
+    }
+   ]
+  }
+ ]
+}

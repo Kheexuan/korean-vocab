@@ -12,6 +12,7 @@ Everything is free: no Apple Developer account, no App Store, no Mac.
 - **The full Beginner list: 1,835 words** in 92 units, plus the start of the **Intermediate** list (1,500 words in units 93–167 so far — enough to pass the 3,316-word milestone where about 90% of everyday speech is familiar). Beginner has 1,927 meanings, 3,854 example sentences and 1,927 short conversations (2–4 lines between two people), all with English translations. They are ordered for conversation: polite phrases first, then the words you hear most in everyday speech, then themes such as food, transport, work, health, feelings and set phrases.
 - **Pronunciation:** tap the speaker to hear any word or sentence. Under Settings → Pronunciation you can pick the voice and speed; downloading an Enhanced or Premium Korean voice on the iPhone makes it sound much more natural.
 - **Word by word:** every sentence can be opened to show what each word and ending means (친구를 = 친구 "friend" + 를 "object marker").
+- **Grammar (trial):** a Grammar tab with the 10 patterns that come up most in the app's sentences (은/는 vs 이/가, 을/를, 에 vs 에서, -아요/어요, past tense, -고, -아서/어서, -(으)면, -(으)ㄹ게요, 안 and -지 않다). Each has a short note, real sentences from the app, and 10 practice questions: 5 to understand it and 5 to use it (fill the gap, or build the sentence from tiles). Grammar pieces in the word-by-word breakdowns link to their note.
 - **Mark as learned:** the quiz only asks about words you've marked. Marking a word also unlocks its conversation examples, and once you answer a meaning right a few times the quiz switches to asking it inside a conversation line.
 - Words spelled the same are kept apart. 배 is three separate words (belly, pear, boat), and 눈 is two (eye, snow). The quiz never counts a different meaning as wrong.
 - Three levels with goals: **Beginner** (1,835 words, TOPIK 2), **Intermediate** (5,690, TOPIK 3–4) and **Expert** (10,635, TOPIK 5–6). Beginner is complete and Intermediate has started; every unit has a goal.
@@ -76,7 +77,8 @@ data/vocab.json      the words (the one file to edit to add words)
 data/levels.json     tiers, milestones and unit goals
 data/lexicon.json    English meanings for every word and ending used in the examples
 data/breakdown.json  word-by-word breakdown of each example (generated)
-core/                shared logic, no browser code: word picker, quiz, FSRS scheduling
+data/grammar.json    grammar notes and practice questions (edit by hand)
+core/                shared logic, no browser code: word picker, quiz, FSRS scheduling, grammar
 web/                 the app
 scriptable/          the widget script
 tools/               data checks and helpers
@@ -103,4 +105,5 @@ Words are added a unit at a time from a draft file. The format is described at t
 ## Later
 
 - **Real App Store app:** when you're ready to pay Apple's $99 a year, build an Expo app that reuses `data/` and `core/`, with a native widget.
+- **More grammar:** if the trial works well, add more patterns and bring grammar into the spaced-repetition quiz.
 - **Reader improvements:** the Read tab is built (`core/reader.ts`). Next could be saved texts and a stronger analyser for rare verb endings.

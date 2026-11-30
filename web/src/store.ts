@@ -54,6 +54,7 @@ export function normalise(raw: unknown): Progress {
     days: r.days ?? {},
     learned,
     settings: { ...base.settings, ...(r.settings ?? {}) },
+    grammar: r.grammar ?? {},
   };
 }
 

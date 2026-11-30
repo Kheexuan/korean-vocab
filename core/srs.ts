@@ -30,6 +30,8 @@ export interface Progress {
   /** Words the learner has checked off as learned: entry id → date checked (ISO). The quiz only uses these. */
   learned: Record<string, string>;
   settings: { quizSize: number; voice?: string; rate?: number };
+  /** Grammar practice: point id → best score (out of 10) and when it was last practised (ISO). */
+  grammar?: Record<string, { best: number; last: string }>;
 }
 
 export const emptyProgress = (): Progress => ({ version: 1, cards: {}, days: {}, learned: {}, settings: { quizSize: 20 } });

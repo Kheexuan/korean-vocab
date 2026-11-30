@@ -7,7 +7,7 @@ Read this first when starting new work on Korean Daily Words. The README has set
 - **Live:** https://kheexuan.github.io/korean-vocab/ (GitHub `Kheexuan/korean-vocab`, branch `main`). Every push deploys through GitHub Actions in about 1 minute.
 - **Content:** the Beginner tier is complete: 1,835 words in 92 units, 1,927 meanings, 3,854 example sentences, 1,927 short conversations, and a word-by-word breakdown of every sentence.
 - **Intermediate tier started:** units 93–167 (1,500 words, from life events & memories to core everyday words that were still missing, words for discussing ideas and plans, and everyday food, household and town words). Total now 3,335 words, 3,431 meanings, 13,735 sentences with breakdowns — past the 3,316-word milestone (about 90% of everyday speech familiar, an estimate). Units 138–167 were chosen by counting the most frequent words the example sentences used without an entry. Next batch starts at unit 168.
-- **Quality:** all checks pass (`npm run validate`, `py tools/check_morph.py`, `npm test`, 24 tests). A full read-through review was done (70 fixes). Every entry is still `"review": "draft"` because no native Korean speaker has checked it yet.
+- **Quality:** all checks pass (`npm run validate`, `py tools/check_morph.py`, `npm test`, 46 tests). A full read-through review was done (70 fixes). Every entry is still `"review": "draft"` because no native Korean speaker has checked it yet.
 - **Widget:** `scriptable/VocabWidget.js` is current. It hasn't changed since the user last pasted it into Scriptable.
 
 ## Features already built
@@ -19,6 +19,7 @@ Read this first when starting new work on Korean Daily Words. The README has set
 - Pronunciation uses the Web Speech API. Voice and speed are set in Settings; iPhone Enhanced/Premium voices are recommended.
 - Scriptable widget: home screen sizes and the Lock Screen. It picks a new word every 3 minutes; tapping it opens the word in the app.
 - Reader tab (`core/reader.ts`): paste Korean text and each word is coloured learned / to learn / not in the app, with a tap-to-see sheet and a "words to learn" list. Matching uses exact word shapes from the examples and breakdown first, then particle stripping, then ending rules (marked as guesses, dotted underline).
+- Grammar tab (trial, 2026-11-30; design in `docs/superpowers/specs/2026-11-30-grammar-trial-design.md`): 10 points in `data/grammar.json`, logic in `core/grammar.ts`. Each point has a note, forms, hand-written examples, real app sentences (found through the breakdown tags, learned words first), and 10 practice questions (5 understand, 5 make: fill-the-gap or build-from-tiles). Best score per point is saved as `progress.grammar`. Breakdown parts matching a point's `tags` link to `#grammar=<id>` (in word pages and the Reader sheet). To add a point: add it to `data/grammar.json` with `tags` that match `data/breakdown.json` parts; the tests check answers, tiles and tag coverage.
 - Quiz: Korean → English questions ask for the whole sentence's meaning; wrong options come from words on the same topic.
 
 ## How to add or change words
@@ -46,9 +47,10 @@ Read this first when starting new work on Korean Daily Words. The README has set
 
 1. **Native-speaker review:** have a Korean speaker check the sentences, then set `"review": "approved"`. The app shows the approved count in Settings.
 2. **Intermediate tier:** in progress (units 93–167 done; 90% milestone passed). The target is 5,690 words in total (TOPIK 3–4), with milestones in `data/levels.json`. Same batch pipeline; set `tier: 'intermediate'` on each unit. The Home screen still shows Beginner progress only.
-3. **Reader improvements:** the Reader is built. Ideas: saved texts, a stronger analyser (a Kiwi WASM build) for rare endings, choosing the right meaning for homographs from context.
-4. **Small tidy-ups:** British and American spelling are mixed in units 1–45 (Mom/Mum, color/colour, movie/film).
-5. **Later:** a native App Store app (Expo) that reuses `data/` and `core/`, once paying for the Apple developer account is worth it.
+3. **Grammar:** a 10-point trial is built. Wait for the learner's feedback before adding more. Ideas: more points (-(으)니까, -고 싶다, -고 있다, -(으)ㄹ 거예요, -지만, -는데, describing a noun with -(으)ㄴ/-는), spaced review of grammar questions, a grammar point per unit.
+4. **Reader improvements:** the Reader is built. Ideas: saved texts, a stronger analyser (a Kiwi WASM build) for rare endings, choosing the right meaning for homographs from context.
+5. **Small tidy-ups:** British and American spelling are mixed in units 1–45 (Mom/Mum, color/colour, movie/film).
+6. **Later:** a native App Store app (Expo) that reuses `data/` and `core/`, once paying for the Apple developer account is worth it.
 
 ## Lessons from the first session (what went wrong — don't repeat)
 

@@ -60,7 +60,7 @@ describe('quiz distractors never include another correct answer', () => {
         });
       }
     }
-  }, 60_000);
+  }, 180_000); // checks every card against every other: grows with the word list
 });
 
 describe('quiz distractors are close in meaning', () => {
