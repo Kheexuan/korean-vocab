@@ -2,7 +2,7 @@
   "meta": {
     "version": "0.1.0",
     "language": "ko",
-    "title": "Korean core vocabulary — 5790 words",
+    "title": "Korean core vocabulary — 5890 words",
     "description": "Ordered for conversation: survival phrases first, then the most frequent spoken words. Each entry is one word; words spelled the same but with different meanings are separate entries linked by 'related'.",
     "license": "Original glosses and example sentences written for this project. To be verified against NIKL's Basic Korean Dictionary (한국어기초사전, krdict.korean.go.kr) — used for checking only, no dictionary text copied — and approved by a native speaker.",
     "reviewStatus": "All entries are 'draft' until a native Korean speaker approves them.",
@@ -311616,6 +311616,5251 @@
                 }
               ],
               "form": "함축하고",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5791",
+      "order": 5791,
+      "unit": 291,
+      "tier": "expert",
+      "lemma": "온실가스",
+      "pos": "noun",
+      "rom": "onsilgaseu",
+      "pron": "온실까스",
+      "hanja": "溫室-",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "greenhouse gas"
+          ],
+          "examples": [
+            {
+              "ko": "온실가스를 줄이려면 석탄 사용을 줄여야 해요.",
+              "en": "To cut greenhouse gases, we need to use less coal.",
+              "form": "온실가스",
+              "level": "haeyo"
+            },
+            {
+              "ko": "자동차는 온실가스를 많이 배출해요.",
+              "en": "Cars give off a lot of greenhouse gas.",
+              "form": "온실가스",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "지구가 왜 점점 더워져요?",
+                  "en": "Why is the earth getting hotter and hotter?"
+                },
+                {
+                  "s": "B",
+                  "ko": "온실가스가 열을 가두기 때문이에요.",
+                  "en": "Because greenhouse gases trap heat."
+                }
+              ],
+              "form": "온실가스",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5792",
+      "order": 5792,
+      "unit": 291,
+      "tier": "expert",
+      "lemma": "고갈",
+      "pos": "noun",
+      "rom": "gogal",
+      "hanja": "枯渴",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "depletion, running out (of resources)"
+          ],
+          "note": "고갈되다 = to run out, run dry",
+          "examples": [
+            {
+              "ko": "석유는 언젠가 고갈될 자원이에요.",
+              "en": "Oil is a resource that will run out one day.",
+              "form": "고갈",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "지하수 고갈이 심각한 문제예요.",
+              "en": "Groundwater depletion is a serious problem.",
+              "form": "고갈",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "물을 정말 아껴 써야 해요?",
+                  "en": "Do we really need to save water?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 이 지역은 수자원 고갈이 걱정이에요.",
+                  "en": "Yes, running out of water is a worry in this area."
+                }
+              ],
+              "form": "고갈",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5793",
+      "order": 5793,
+      "unit": 291,
+      "tier": "expert",
+      "lemma": "폐기물",
+      "pos": "noun",
+      "rom": "pyegimul",
+      "hanja": "廢棄物",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "waste (material)"
+          ],
+          "examples": [
+            {
+              "ko": "공장에서 나온 폐기물을 강에 버리면 안 돼요.",
+              "en": "Waste from factories mustn't be dumped in rivers.",
+              "form": "폐기물",
+              "level": "haeyo"
+            },
+            {
+              "ko": "음식물 폐기물을 줄이는 방법을 찾고 있어요.",
+              "en": "We're looking for ways to reduce food waste.",
+              "form": "폐기물",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 폐기물은 어떻게 처리해요?",
+                  "en": "How is this waste dealt with?"
+                },
+                {
+                  "s": "B",
+                  "ko": "종류별로 나눠서 재활용하거나 태워요.",
+                  "en": "It's sorted by type, then recycled or burned."
+                }
+              ],
+              "form": "폐기물",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5794",
+      "order": 5794,
+      "unit": 291,
+      "tier": "expert",
+      "lemma": "매립",
+      "pos": "noun",
+      "rom": "maerip",
+      "hanja": "埋立",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "landfill, burying (waste)"
+          ],
+          "note": "매립지 = landfill site",
+          "examples": [
+            {
+              "ko": "쓰레기 매립 대신 재활용을 늘려야 해요.",
+              "en": "We should recycle more instead of using landfill.",
+              "form": "매립",
+              "level": "haeyo"
+            },
+            {
+              "ko": "그 매립지는 곧 공원으로 바뀔 거예요.",
+              "en": "That landfill site will soon become a park.",
+              "form": "매립",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "쓰레기를 땅에 묻으면 문제가 있어요?",
+                  "en": "Is there a problem with burying rubbish?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 매립을 하면 땅과 물이 오염될 수 있어요.",
+                  "en": "Yes, landfill can pollute the soil and water."
+                }
+              ],
+              "form": "매립",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5795",
+      "order": 5795,
+      "unit": 291,
+      "tier": "expert",
+      "lemma": "소각",
+      "pos": "noun",
+      "rom": "sogak",
+      "hanja": "燒却",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "incineration, burning (waste)"
+          ],
+          "note": "소각장 = incinerator",
+          "examples": [
+            {
+              "ko": "플라스틱 소각은 유해 물질을 만들어요.",
+              "en": "Burning plastic produces harmful substances.",
+              "form": "소각",
+              "level": "haeyo"
+            },
+            {
+              "ko": "주민들이 소각장 건설에 반대했어요.",
+              "en": "Residents opposed building an incinerator.",
+              "form": "소각",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "태우는 게 묻는 것보다 나아요?",
+                  "en": "Is burning better than burying?"
+                },
+                {
+                  "s": "B",
+                  "ko": "소각도 공기를 오염시켜서 둘 다 문제가 있어요.",
+                  "en": "Incineration pollutes the air too, so both have problems."
+                }
+              ],
+              "form": "소각",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5796",
+      "order": 5796,
+      "unit": 291,
+      "tier": "expert",
+      "lemma": "산림",
+      "pos": "noun",
+      "rom": "sallim",
+      "pron": "살림",
+      "hanja": "山林",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "forest(s), woodland"
+          ],
+          "examples": [
+            {
+              "ko": "산림을 보호하기 위해 나무를 심었어요.",
+              "en": "We planted trees to protect the forests.",
+              "form": "산림",
+              "level": "haeyo"
+            },
+            {
+              "ko": "산불로 넓은 산림이 사라졌어요.",
+              "en": "A wildfire destroyed a large area of forest.",
+              "form": "산림",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "한국은 산림이 많아요?",
+                  "en": "Does Korea have a lot of forest?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 국토의 절반 이상이 산림이에요.",
+                  "en": "Yes, more than half the land is forest."
+                }
+              ],
+              "form": "산림",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5797",
+      "order": 5797,
+      "unit": 291,
+      "tier": "expert",
+      "lemma": "훼손하다",
+      "pos": "verb",
+      "rom": "hwesonhada",
+      "hanja": "毁損",
+      "forms": [
+        "훼손했어요",
+        "훼손하고",
+        "훼손하면",
+        "훼손하지"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to damage, spoil (nature, property, a reputation)"
+          ],
+          "examples": [
+            {
+              "ko": "등산객들이 쓰레기를 버려서 산을 훼손하고 있어요.",
+              "en": "Hikers are spoiling the mountain by dropping litter.",
+              "form": "훼손하고",
+              "level": "haeyo"
+            },
+            {
+              "ko": "문화재를 훼손하면 처벌을 받아요.",
+              "en": "You are punished if you damage cultural heritage.",
+              "form": "훼손하면",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "여기에 길을 새로 만든대요.",
+                  "en": "They say they're building a new road here."
+                },
+                {
+                  "s": "B",
+                  "ko": "숲을 훼손하지 않았으면 좋겠어요.",
+                  "en": "I hope they don't damage the forest."
+                }
+              ],
+              "form": "훼손하지",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5798",
+      "order": 5798,
+      "unit": 291,
+      "tier": "expert",
+      "lemma": "복원하다",
+      "pos": "verb",
+      "rom": "bogwonhada",
+      "pron": "보권하다",
+      "hanja": "復元",
+      "forms": [
+        "복원했어요",
+        "복원하는"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to restore (to its original state)"
+          ],
+          "examples": [
+            {
+              "ko": "오래된 궁궐을 원래 모습으로 복원했어요.",
+              "en": "They restored the old palace to how it used to look.",
+              "form": "복원했어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "강을 복원하는 데 10년이 걸렸어요.",
+              "en": "It took ten years to restore the river.",
+              "form": "복원하는",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 습지가 예전에는 쓰레기장이었어요?",
+                  "en": "Was this wetland once a rubbish dump?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 시에서 몇 년 동안 복원했어요.",
+                  "en": "Yes, the city spent several years restoring it."
+                }
+              ],
+              "form": "복원했어요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5799",
+      "order": 5799,
+      "unit": 291,
+      "tier": "expert",
+      "lemma": "해수면",
+      "pos": "noun",
+      "rom": "haesumyeon",
+      "hanja": "海水面",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "sea level"
+          ],
+          "examples": [
+            {
+              "ko": "해수면이 높아지면 섬이 물에 잠길 수 있어요.",
+              "en": "If sea levels rise, islands could end up underwater.",
+              "form": "해수면",
+              "level": "haeyo"
+            },
+            {
+              "ko": "과학자들은 해수면 상승을 걱정하고 있어요.",
+              "en": "Scientists are worried about rising sea levels.",
+              "form": "해수면",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "빙하가 녹으면 어떻게 돼요?",
+                  "en": "What happens when glaciers melt?"
+                },
+                {
+                  "s": "B",
+                  "ko": "해수면이 올라가서 바닷가 도시가 위험해져요.",
+                  "en": "Sea levels rise and coastal cities are put at risk."
+                }
+              ],
+              "form": "해수면",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5800",
+      "order": 5800,
+      "unit": 291,
+      "tier": "expert",
+      "lemma": "사막화",
+      "pos": "noun",
+      "rom": "samakhwa",
+      "pron": "사마콰",
+      "hanja": "沙漠化",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "desertification"
+          ],
+          "examples": [
+            {
+              "ko": "사막화 때문에 농사를 지을 땅이 줄고 있어요.",
+              "en": "Desertification is reducing the land that can be farmed.",
+              "form": "사막화",
+              "level": "haeyo"
+            },
+            {
+              "ko": "나무를 심는 것이 사막화를 막는 방법 중 하나예요.",
+              "en": "Planting trees is one way to stop desertification.",
+              "form": "사막화",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "황사가 왜 점점 심해져요?",
+                  "en": "Why is the yellow dust getting worse?"
+                },
+                {
+                  "s": "B",
+                  "ko": "사막화가 원인 중 하나예요.",
+                  "en": "Desertification is one of the causes."
+                }
+              ],
+              "form": "사막화",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5801",
+      "order": 5801,
+      "unit": 291,
+      "tier": "expert",
+      "lemma": "녹지",
+      "pos": "noun",
+      "rom": "nokji",
+      "pron": "녹찌",
+      "hanja": "綠地",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "green space"
+          ],
+          "examples": [
+            {
+              "ko": "도시에 녹지가 더 필요해요.",
+              "en": "Cities need more green space.",
+              "form": "녹지",
+              "level": "haeyo"
+            },
+            {
+              "ko": "이 아파트 단지는 녹지가 넓어서 좋아요.",
+              "en": "This apartment complex is nice because it has lots of green space.",
+              "form": "녹지",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "여기 공장이 있던 자리 아니에요?",
+                  "en": "Isn't this where the factory used to be?"
+                },
+                {
+                  "s": "B",
+                  "ko": "맞아요. 지금은 시민들을 위한 녹지가 됐어요.",
+                  "en": "That's right. Now it's a green space for residents."
+                }
+              ],
+              "form": "녹지",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5802",
+      "order": 5802,
+      "unit": 291,
+      "tier": "expert",
+      "lemma": "오존층",
+      "pos": "noun",
+      "rom": "ojoncheung",
+      "hanja": "-層",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "ozone layer"
+          ],
+          "examples": [
+            {
+              "ko": "오존층은 자외선을 막아 줘요.",
+              "en": "The ozone layer blocks ultraviolet rays.",
+              "form": "오존층",
+              "level": "haeyo"
+            },
+            {
+              "ko": "오존층이 파괴되면 피부암이 늘 수 있어요.",
+              "en": "If the ozone layer is damaged, skin cancer can increase.",
+              "form": "오존층",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그 스프레이는 왜 못 쓰게 됐어요?",
+                  "en": "Why was that spray banned?"
+                },
+                {
+                  "s": "B",
+                  "ko": "오존층을 파괴하는 물질이 들어 있었거든요.",
+                  "en": "It contained chemicals that damage the ozone layer."
+                }
+              ],
+              "form": "오존층",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5803",
+      "order": 5803,
+      "unit": 291,
+      "tier": "expert",
+      "lemma": "방사능",
+      "pos": "noun",
+      "rom": "bangsaneung",
+      "hanja": "放射能",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "radioactivity, radiation"
+          ],
+          "examples": [
+            {
+              "ko": "사고 후에 그 지역의 방사능 수치를 매일 확인했어요.",
+              "en": "After the accident, radiation levels in the area were checked every day.",
+              "form": "방사능",
+              "level": "haeyo"
+            },
+            {
+              "ko": "방사능에 오래 노출되면 건강에 해로워요.",
+              "en": "Long exposure to radiation is harmful to your health.",
+              "form": "방사능",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 생선은 안전해요?",
+                  "en": "Is this fish safe?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 방사능 검사를 통과한 거예요.",
+                  "en": "Yes, it passed a radiation test."
+                }
+              ],
+              "form": "방사능",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5804",
+      "order": 5804,
+      "unit": 291,
+      "tier": "expert",
+      "lemma": "유해하다",
+      "pos": "adjective",
+      "rom": "yuhaehada",
+      "hanja": "有害",
+      "forms": [
+        "유해해요",
+        "유해한"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be harmful"
+          ],
+          "examples": [
+            {
+              "ko": "담배 연기는 아이들에게 특히 유해해요.",
+              "en": "Cigarette smoke is especially harmful to children.",
+              "form": "유해해요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "강물에서 유해한 화학 물질이 발견됐어요.",
+              "en": "Harmful chemicals were found in the river.",
+              "form": "유해한",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 장난감은 왜 안 팔아요?",
+                  "en": "Why aren't they selling this toy?"
+                },
+                {
+                  "s": "B",
+                  "ko": "유해한 성분이 나와서 회수됐대요.",
+                  "en": "Apparently it was recalled because harmful ingredients were found."
+                }
+              ],
+              "form": "유해한",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5805",
+      "order": 5805,
+      "unit": 291,
+      "tier": "expert",
+      "lemma": "배기가스",
+      "pos": "noun",
+      "rom": "baegigaseu",
+      "pron": "배기까스",
+      "hanja": "排氣-",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "exhaust (fumes)"
+          ],
+          "examples": [
+            {
+              "ko": "도로 옆은 배기가스 때문에 공기가 나빠요.",
+              "en": "The air is bad beside the road because of the exhaust fumes.",
+              "form": "배기가스",
+              "level": "haeyo"
+            },
+            {
+              "ko": "전기차는 배기가스가 나오지 않아요.",
+              "en": "Electric cars produce no exhaust.",
+              "form": "배기가스",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "창문 좀 닫을까요?",
+                  "en": "Shall I close the window?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 차 배기가스 냄새가 들어와요.",
+                  "en": "Yes, the smell of car exhaust is coming in."
+                }
+              ],
+              "form": "배기가스",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5806",
+      "order": 5806,
+      "unit": 291,
+      "tier": "expert",
+      "lemma": "수질",
+      "pos": "noun",
+      "rom": "sujil",
+      "hanja": "水質",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "water quality"
+          ],
+          "examples": [
+            {
+              "ko": "이 강은 수질이 많이 좋아졌어요.",
+              "en": "The water quality of this river has improved a lot.",
+              "form": "수질",
+              "level": "haeyo"
+            },
+            {
+              "ko": "정부가 정기적으로 수질 검사를 해요.",
+              "en": "The government tests the water quality regularly.",
+              "form": "수질",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "수돗물을 그냥 마셔도 돼요?",
+                  "en": "Is it OK to drink tap water?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 수질 기준이 엄격해서 괜찮아요.",
+                  "en": "Yes, the water quality standards are strict, so it's fine."
+                }
+              ],
+              "form": "수질",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5807",
+      "order": 5807,
+      "unit": 291,
+      "tier": "expert",
+      "lemma": "토양",
+      "pos": "noun",
+      "rom": "toyang",
+      "hanja": "土壤",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "soil"
+          ],
+          "examples": [
+            {
+              "ko": "토양이 오염되면 농작물도 위험해요.",
+              "en": "If the soil is polluted, crops are at risk too.",
+              "form": "토양",
+              "level": "haeyo"
+            },
+            {
+              "ko": "이 지역은 토양이 비옥해서 농사가 잘돼요.",
+              "en": "Farming does well here because the soil is fertile.",
+              "form": "토양",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 이 땅에는 아무것도 안 자라요?",
+                  "en": "Why doesn't anything grow on this land?"
+                },
+                {
+                  "s": "B",
+                  "ko": "예전 공장 때문에 토양이 오염됐대요.",
+                  "en": "Apparently the soil was polluted by an old factory."
+                }
+              ],
+              "form": "토양",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5808",
+      "order": 5808,
+      "unit": 291,
+      "tier": "expert",
+      "lemma": "정화하다",
+      "pos": "verb",
+      "rom": "jeonghwahada",
+      "hanja": "淨化",
+      "forms": [
+        "정화해요",
+        "정화하는",
+        "정화하려고"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to purify, clean (up)"
+          ],
+          "examples": [
+            {
+              "ko": "이 식물은 실내 공기를 정화해요.",
+              "en": "This plant purifies indoor air.",
+              "form": "정화해요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "강물을 정화하는 시설을 새로 지었어요.",
+              "en": "They built a new facility to clean the river water.",
+              "form": "정화하는",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "공기청정기를 샀어요?",
+                  "en": "Did you buy an air purifier?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 미세먼지가 심해서 공기를 정화하려고요.",
+                  "en": "Yes, the fine dust is bad, so I want to clean the air."
+                }
+              ],
+              "form": "정화하려고",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5809",
+      "order": 5809,
+      "unit": 291,
+      "tier": "expert",
+      "lemma": "난개발",
+      "pos": "noun",
+      "rom": "nangaebal",
+      "hanja": "亂開發",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "reckless development, overdevelopment"
+          ],
+          "examples": [
+            {
+              "ko": "난개발로 산이 많이 깎였어요.",
+              "en": "Reckless development has cut away much of the mountain.",
+              "form": "난개발",
+              "level": "haeyo"
+            },
+            {
+              "ko": "주민들은 난개발을 막아 달라고 요청했어요.",
+              "en": "Residents asked for the overdevelopment to be stopped.",
+              "form": "난개발",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 동네에 건물이 너무 많아졌어요.",
+                  "en": "There are far too many buildings in this area now."
+                },
+                {
+                  "s": "B",
+                  "ko": "맞아요. 계획 없는 난개발 때문이에요.",
+                  "en": "Right. It's because of unplanned development."
+                }
+              ],
+              "form": "난개발",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5810",
+      "order": 5810,
+      "unit": 291,
+      "tier": "expert",
+      "lemma": "보호구역",
+      "pos": "noun",
+      "rom": "bohoguyeok",
+      "hanja": "保護區域",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "protected area, reserve"
+          ],
+          "examples": [
+            {
+              "ko": "이곳은 야생 동물 보호구역이에요.",
+              "en": "This is a wildlife reserve.",
+              "form": "보호구역",
+              "level": "haeyo"
+            },
+            {
+              "ko": "보호구역에서는 낚시를 할 수 없어요.",
+              "en": "You can't fish in the protected area.",
+              "form": "보호구역",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "여기서 캠핑해도 돼요?",
+                  "en": "Can we camp here?"
+                },
+                {
+                  "s": "B",
+                  "ko": "안 돼요. 자연 보호구역이라서 출입이 제한돼요.",
+                  "en": "No. It's a nature reserve, so access is restricted."
+                }
+              ],
+              "form": "보호구역",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5811",
+      "order": 5811,
+      "unit": 292,
+      "tier": "expert",
+      "lemma": "면역",
+      "pos": "noun",
+      "rom": "myeonyeok",
+      "pron": "며녁",
+      "hanja": "免疫",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "immunity (the body's defences)"
+          ],
+          "note": "면역력 = how strong your immunity is",
+          "examples": [
+            {
+              "ko": "이 백신은 면역을 오래 유지해 줘요.",
+              "en": "This vaccine gives long-lasting immunity.",
+              "form": "면역",
+              "level": "haeyo"
+            },
+            {
+              "ko": "한 번 걸리면 면역이 생기는 병도 있어요.",
+              "en": "With some illnesses, you become immune once you have had them.",
+              "form": "면역",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 이렇게 자주 감기에 걸리지요?",
+                  "en": "Why do I keep catching colds?"
+                },
+                {
+                  "s": "B",
+                  "ko": "면역 체계가 약해졌을 수도 있어요.",
+                  "en": "Your immune system might have got weaker."
+                }
+              ],
+              "form": "면역",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5812",
+      "order": 5812,
+      "unit": 292,
+      "tier": "expert",
+      "lemma": "전염병",
+      "pos": "noun",
+      "rom": "jeonyeombyeong",
+      "pron": "저념뼝",
+      "hanja": "傳染病",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "infectious disease, epidemic"
+          ],
+          "examples": [
+            {
+              "ko": "전염병이 돌아서 학교가 문을 닫았어요.",
+              "en": "Schools closed because an infectious disease was going round.",
+              "form": "전염병",
+              "level": "haeyo"
+            },
+            {
+              "ko": "손을 자주 씻으면 전염병을 예방할 수 있어요.",
+              "en": "Washing your hands often can prevent infectious diseases.",
+              "form": "전염병",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 다들 마스크를 써요?",
+                  "en": "Why is everyone wearing a mask?"
+                },
+                {
+                  "s": "B",
+                  "ko": "요즘 전염병이 유행이라서요.",
+                  "en": "Because there's an infectious disease going round at the moment."
+                }
+              ],
+              "form": "전염병",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5813",
+      "order": 5813,
+      "unit": 292,
+      "tier": "expert",
+      "lemma": "만성",
+      "pos": "noun",
+      "rom": "manseong",
+      "hanja": "慢性",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "chronic (illness)"
+          ],
+          "note": "만성 질환 = chronic illness",
+          "examples": [
+            {
+              "ko": "만성 피로 때문에 아무것도 하기 싫어요.",
+              "en": "I don't want to do anything because of chronic fatigue.",
+              "form": "만성",
+              "level": "haeyo"
+            },
+            {
+              "ko": "허리 통증이 만성이 됐어요.",
+              "en": "My back pain has become chronic.",
+              "form": "만성",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "두통이 언제부터 있었어요?",
+                  "en": "How long have you had the headaches?"
+                },
+                {
+                  "s": "B",
+                  "ko": "몇 년 됐어요. 만성 두통이에요.",
+                  "en": "For a few years. They're chronic."
+                }
+              ],
+              "form": "만성",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5814",
+      "order": 5814,
+      "unit": 292,
+      "tier": "expert",
+      "lemma": "급성",
+      "pos": "noun",
+      "rom": "geupseong",
+      "pron": "급썽",
+      "hanja": "急性",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "acute (illness), sudden-onset"
+          ],
+          "examples": [
+            {
+              "ko": "급성 장염으로 병원에 입원했어요.",
+              "en": "I was admitted to hospital with acute gastroenteritis.",
+              "form": "급성",
+              "level": "haeyo"
+            },
+            {
+              "ko": "급성 통증은 보통 갑자기 시작돼요.",
+              "en": "Acute pain usually starts suddenly.",
+              "form": "급성",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "어제 왜 결근했어요?",
+                  "en": "Why were you off work yesterday?"
+                },
+                {
+                  "s": "B",
+                  "ko": "급성 위염 때문에 응급실에 갔어요.",
+                  "en": "I went to A&E with acute gastritis."
+                }
+              ],
+              "form": "급성",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5815",
+      "order": 5815,
+      "unit": 292,
+      "tier": "expert",
+      "lemma": "합병증",
+      "pos": "noun",
+      "rom": "hapbyeongjeung",
+      "pron": "합뼝쯩",
+      "hanja": "合倂症",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "complication (of an illness)"
+          ],
+          "examples": [
+            {
+              "ko": "당뇨는 합병증이 더 무서워요.",
+              "en": "With diabetes, the complications are the scarier part.",
+              "form": "합병증",
+              "level": "haeyo"
+            },
+            {
+              "ko": "수술 후에 합병증이 생길 수 있어요.",
+              "en": "Complications can occur after surgery.",
+              "form": "합병증",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "감기인데 병원에 가야 돼요?",
+                  "en": "It's only a cold. Do I need to see a doctor?"
+                },
+                {
+                  "s": "B",
+                  "ko": "연세가 많으시면 합병증이 생길 수 있으니까 가 보세요.",
+                  "en": "At your age complications can develop, so do go."
+                }
+              ],
+              "form": "합병증",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5816",
+      "order": 5816,
+      "unit": 292,
+      "tier": "expert",
+      "lemma": "재활",
+      "pos": "noun",
+      "rom": "jaehwal",
+      "hanja": "再活",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "rehabilitation, rehab"
+          ],
+          "examples": [
+            {
+              "ko": "다리 수술 후에 석 달 동안 재활 치료를 받았어요.",
+              "en": "After my leg operation I had three months of rehab.",
+              "form": "재활",
+              "level": "haeyo"
+            },
+            {
+              "ko": "그 선수는 재활에 성공해서 경기에 돌아왔어요.",
+              "en": "The athlete made it through rehab and returned to play.",
+              "form": "재활",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "언제 다시 축구할 수 있어요?",
+                  "en": "When can you play football again?"
+                },
+                {
+                  "s": "B",
+                  "ko": "재활이 끝나야 알 수 있어요.",
+                  "en": "I'll know once rehab is over."
+                }
+              ],
+              "form": "재활",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5817",
+      "order": 5817,
+      "unit": 292,
+      "tier": "expert",
+      "lemma": "질환",
+      "pos": "noun",
+      "rom": "jilhwan",
+      "pron": "지롼",
+      "hanja": "疾患",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "disease, (medical) condition"
+          ],
+          "examples": [
+            {
+              "ko": "심장 질환이 있으면 운동을 조심해야 해요.",
+              "en": "If you have a heart condition, you need to be careful with exercise.",
+              "form": "질환",
+              "level": "haeyo"
+            },
+            {
+              "ko": "피부 질환은 스트레스 때문에 심해질 수 있어요.",
+              "en": "Skin conditions can get worse with stress.",
+              "form": "질환",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "가족 중에 앓고 있는 질환이 있어요?",
+                  "en": "Does anyone in your family have a medical condition?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 아버지가 당뇨가 있으세요.",
+                  "en": "Yes, my father has diabetes."
+                }
+              ],
+              "form": "질환",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5818",
+      "order": 5818,
+      "unit": 292,
+      "tier": "expert",
+      "lemma": "유전",
+      "pos": "noun",
+      "rom": "yujeon",
+      "hanja": "遺傳",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "heredity, genes, being inherited"
+          ],
+          "note": "유전되다 = to be inherited",
+          "examples": [
+            {
+              "ko": "키는 유전의 영향을 많이 받아요.",
+              "en": "Height is strongly affected by genes.",
+              "form": "유전",
+              "level": "haeyo"
+            },
+            {
+              "ko": "이 병은 유전이 아니라 환경 때문이에요.",
+              "en": "This disease isn't hereditary; it's caused by the environment.",
+              "form": "유전",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "두 분 다 안경을 쓰시네요.",
+                  "en": "You both wear glasses."
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 눈이 나쁜 건 유전이에요.",
+                  "en": "Yes, bad eyesight runs in the family."
+                }
+              ],
+              "form": "유전",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5819",
+      "order": 5819,
+      "unit": 292,
+      "tier": "expert",
+      "lemma": "치료제",
+      "pos": "noun",
+      "rom": "chiryoje",
+      "hanja": "治療劑",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "cure, treatment (drug)"
+          ],
+          "examples": [
+            {
+              "ko": "아직 이 병의 치료제가 없어요.",
+              "en": "There's no cure for this disease yet.",
+              "form": "치료제",
+              "level": "haeyo"
+            },
+            {
+              "ko": "새로운 치료제가 개발 중이에요.",
+              "en": "A new treatment is being developed.",
+              "form": "치료제",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그 병은 고칠 수 있어요?",
+                  "en": "Can that disease be cured?"
+                },
+                {
+                  "s": "B",
+                  "ko": "치료제가 나와서 이제는 고칠 수 있어요.",
+                  "en": "A treatment has come out, so it can be cured now."
+                }
+              ],
+              "form": "치료제",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5820",
+      "order": 5820,
+      "unit": 292,
+      "tier": "expert",
+      "lemma": "임상",
+      "pos": "noun",
+      "rom": "imsang",
+      "hanja": "臨床",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "clinical (trial, practice)"
+          ],
+          "note": "임상 시험 = clinical trial",
+          "examples": [
+            {
+              "ko": "그 약은 지금 임상 시험 중이에요.",
+              "en": "That drug is in clinical trials now.",
+              "form": "임상",
+              "level": "haeyo"
+            },
+            {
+              "ko": "임상 경험이 많은 의사를 찾고 있어요.",
+              "en": "We're looking for a doctor with plenty of clinical experience.",
+              "form": "임상",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그 약은 언제 나와요?",
+                  "en": "When will that medicine come out?"
+                },
+                {
+                  "s": "B",
+                  "ko": "임상 결과가 좋으면 내년에 나올 거예요.",
+                  "en": "If the clinical results are good, it will come out next year."
+                }
+              ],
+              "form": "임상",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5821",
+      "order": 5821,
+      "unit": 292,
+      "tier": "expert",
+      "lemma": "완치",
+      "pos": "noun",
+      "rom": "wanchi",
+      "hanja": "完治",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "complete recovery, full cure"
+          ],
+          "note": "완치되다 = to be fully cured",
+          "examples": [
+            {
+              "ko": "그 병은 일찍 발견하면 완치가 가능해요.",
+              "en": "If that illness is caught early, a full cure is possible.",
+              "form": "완치",
+              "level": "haeyo"
+            },
+            {
+              "ko": "치료를 받고 완치 판정을 받았어요.",
+              "en": "After treatment I was declared fully cured.",
+              "form": "완치",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "할머니 건강은 어떠세요?",
+                  "en": "How is your grandma's health?"
+                },
+                {
+                  "s": "B",
+                  "ko": "다행히 완치 판정을 받으셨어요.",
+                  "en": "Luckily she has been declared fully recovered."
+                }
+              ],
+              "form": "완치",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5822",
+      "order": 5822,
+      "unit": 292,
+      "tier": "expert",
+      "lemma": "악화되다",
+      "pos": "verb",
+      "rom": "akwadoeda",
+      "pron": "아콰되다",
+      "hanja": "惡化",
+      "forms": [
+        "악화됐어요",
+        "악화되고",
+        "악화돼서"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to get worse, deteriorate"
+          ],
+          "examples": [
+            {
+              "ko": "날씨가 추워지면서 증상이 악화됐어요.",
+              "en": "The symptoms got worse as the weather turned cold.",
+              "form": "악화됐어요",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "두 나라의 관계가 점점 악화되고 있어요.",
+              "en": "Relations between the two countries are getting worse.",
+              "form": "악화되고",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "어머니 상태가 어떠세요?",
+                  "en": "How is your mother's condition?"
+                },
+                {
+                  "s": "B",
+                  "ko": "어젯밤에 갑자기 악화돼서 걱정이에요.",
+                  "en": "It suddenly got worse last night, so I'm worried."
+                }
+              ],
+              "form": "악화돼서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5823",
+      "order": 5823,
+      "unit": 292,
+      "tier": "expert",
+      "lemma": "호전되다",
+      "pos": "verb",
+      "rom": "hojeondoeda",
+      "hanja": "好轉",
+      "forms": [
+        "호전됐어요",
+        "호전되고",
+        "호전돼서"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to improve, take a turn for the better"
+          ],
+          "examples": [
+            {
+              "ko": "약을 먹고 나서 증상이 많이 호전됐어요.",
+              "en": "My symptoms improved a lot after taking the medicine.",
+              "form": "호전됐어요",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "경기가 조금씩 호전되고 있어요.",
+              "en": "The economy is gradually improving.",
+              "form": "호전되고",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "아버님은 좀 괜찮으세요?",
+                  "en": "Is your father any better?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 많이 호전돼서 다음 주에 퇴원하세요.",
+                  "en": "Yes, he's much better, so he's leaving hospital next week."
+                }
+              ],
+              "form": "호전돼서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5824",
+      "order": 5824,
+      "unit": 292,
+      "tier": "expert",
+      "lemma": "의료비",
+      "pos": "noun",
+      "rom": "uiryobi",
+      "hanja": "醫療費",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "medical costs, medical bills"
+          ],
+          "examples": [
+            {
+              "ko": "나이가 들수록 의료비가 많이 들어요.",
+              "en": "Medical costs go up as you get older.",
+              "form": "의료비",
+              "level": "haeyo"
+            },
+            {
+              "ko": "보험이 있어서 의료비 부담이 줄었어요.",
+              "en": "Having insurance has reduced the burden of medical bills.",
+              "form": "의료비",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "외국에서 아프면 어떡해요?",
+                  "en": "What if I get ill abroad?"
+                },
+                {
+                  "s": "B",
+                  "ko": "의료비가 비싸니까 여행자 보험에 꼭 가입하세요.",
+                  "en": "Medical costs are high, so make sure you get travel insurance."
+                }
+              ],
+              "form": "의료비",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5825",
+      "order": 5825,
+      "unit": 292,
+      "tier": "expert",
+      "lemma": "세균",
+      "pos": "noun",
+      "rom": "segyun",
+      "hanja": "細菌",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "bacteria, germs"
+          ],
+          "examples": [
+            {
+              "ko": "손에는 세균이 많으니까 자주 씻으세요.",
+              "en": "There are lots of germs on your hands, so wash them often.",
+              "form": "세균",
+              "level": "haeyo"
+            },
+            {
+              "ko": "세균이 번식하지 않게 음식을 냉장고에 넣으세요.",
+              "en": "Put food in the fridge so bacteria don't grow.",
+              "form": "세균",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 행주는 언제 바꿨어요?",
+                  "en": "When did you last change this dishcloth?"
+                },
+                {
+                  "s": "B",
+                  "ko": "오래됐어요. 세균이 많겠네요.",
+                  "en": "Ages ago. It must be full of germs."
+                }
+              ],
+              "form": "세균",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5826",
+      "order": 5826,
+      "unit": 292,
+      "tier": "expert",
+      "lemma": "항생제",
+      "pos": "noun",
+      "rom": "hangsaengje",
+      "hanja": "抗生劑",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "antibiotic(s)"
+          ],
+          "examples": [
+            {
+              "ko": "의사가 항생제를 처방해 줬어요.",
+              "en": "The doctor prescribed antibiotics.",
+              "form": "항생제",
+              "level": "haeyo"
+            },
+            {
+              "ko": "항생제는 감기 바이러스에는 효과가 없어요.",
+              "en": "Antibiotics don't work on cold viruses.",
+              "form": "항생제",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "좀 나아졌는데 약을 그만 먹어도 될까요?",
+                  "en": "I feel a bit better. Can I stop taking the medicine?"
+                },
+                {
+                  "s": "B",
+                  "ko": "항생제는 끝까지 다 드셔야 해요.",
+                  "en": "You must finish the whole course of antibiotics."
+                }
+              ],
+              "form": "항생제",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5827",
+      "order": 5827,
+      "unit": 292,
+      "tier": "expert",
+      "lemma": "중환자",
+      "pos": "noun",
+      "rom": "junghwanja",
+      "hanja": "重患者",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "seriously ill patient"
+          ],
+          "note": "중환자실 = intensive care unit (ICU)",
+          "examples": [
+            {
+              "ko": "사고 피해자는 중환자실로 옮겨졌어요.",
+              "en": "The accident victim was moved to intensive care.",
+              "form": "중환자",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "이 병원은 중환자를 돌보는 간호사가 부족해요.",
+              "en": "This hospital is short of nurses to care for seriously ill patients.",
+              "form": "중환자",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "지금 면회할 수 있어요?",
+                  "en": "Can we visit now?"
+                },
+                {
+                  "s": "B",
+                  "ko": "중환자는 하루에 두 번만 면회가 돼요.",
+                  "en": "Seriously ill patients can only have visitors twice a day."
+                }
+              ],
+              "form": "중환자",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5828",
+      "order": 5828,
+      "unit": 292,
+      "tier": "expert",
+      "lemma": "투병",
+      "pos": "noun",
+      "rom": "tubyeong",
+      "hanja": "鬪病",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "fighting an illness"
+          ],
+          "note": "투병 중 = battling an illness",
+          "examples": [
+            {
+              "ko": "그 배우는 오랜 투병 끝에 건강을 되찾았어요.",
+              "en": "The actor regained their health after a long fight with illness.",
+              "form": "투병",
+              "level": "haeyo"
+            },
+            {
+              "ko": "투병 중인 친구를 응원하러 갔어요.",
+              "en": "I went to cheer up a friend who is battling an illness.",
+              "form": "투병",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그분 요즘 안 보이시네요.",
+                  "en": "I haven't seen them around lately."
+                },
+                {
+                  "s": "B",
+                  "ko": "암으로 투병 중이세요.",
+                  "en": "They're fighting cancer."
+                }
+              ],
+              "form": "투병",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5829",
+      "order": 5829,
+      "unit": 292,
+      "tier": "expert",
+      "lemma": "발병",
+      "pos": "noun",
+      "rom": "balbyeong",
+      "pron": "발뼝",
+      "hanja": "發病",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "onset (of a disease), falling ill"
+          ],
+          "examples": [
+            {
+              "ko": "이 병은 보통 40대에 발병해요.",
+              "en": "This disease usually starts in people's forties.",
+              "form": "발병",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "스트레스가 발병 원인 중 하나예요.",
+              "en": "Stress is one of the causes of the illness.",
+              "form": "발병",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "언제부터 아프셨어요?",
+                  "en": "When did you start feeling ill?"
+                },
+                {
+                  "s": "B",
+                  "ko": "처음 발병한 건 작년 겨울이었어요.",
+                  "en": "It first started last winter."
+                }
+              ],
+              "form": "발병",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5830",
+      "order": 5830,
+      "unit": 292,
+      "tier": "expert",
+      "lemma": "고혈압",
+      "pos": "noun",
+      "rom": "gohyeorap",
+      "pron": "고혀랍",
+      "hanja": "高血壓",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "high blood pressure"
+          ],
+          "examples": [
+            {
+              "ko": "짜게 먹으면 고혈압이 생기기 쉬워요.",
+              "en": "Eating salty food makes high blood pressure more likely.",
+              "form": "고혈압",
+              "level": "haeyo"
+            },
+            {
+              "ko": "고혈압 약을 매일 먹어야 해요.",
+              "en": "I have to take blood pressure medication every day.",
+              "form": "고혈압",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 커피를 안 드세요?",
+                  "en": "Why don't you drink coffee?"
+                },
+                {
+                  "s": "B",
+                  "ko": "고혈압이 있어서 줄이고 있어요.",
+                  "en": "I have high blood pressure, so I'm cutting down."
+                }
+              ],
+              "form": "고혈압",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5831",
+      "order": 5831,
+      "unit": 293,
+      "tier": "expert",
+      "lemma": "특종",
+      "pos": "noun",
+      "rom": "teukjong",
+      "pron": "특쫑",
+      "hanja": "特種",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "scoop, exclusive (story)"
+          ],
+          "examples": [
+            {
+              "ko": "그 기자는 큰 특종을 터뜨렸어요.",
+              "en": "That reporter broke a big scoop.",
+              "form": "특종",
+              "level": "haeyo"
+            },
+            {
+              "ko": "이 신문이 처음으로 그 사건을 특종으로 보도했어요.",
+              "en": "This paper was the first to report the incident, as an exclusive.",
+              "form": "특종",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "어떻게 이 소식을 제일 먼저 알았어요?",
+                  "en": "How did you get this news first?"
+                },
+                {
+                  "s": "B",
+                  "ko": "제보를 받아서 특종을 잡았어요.",
+                  "en": "We got a tip-off and landed the scoop."
+                }
+              ],
+              "form": "특종",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5832",
+      "order": 5832,
+      "unit": 293,
+      "tier": "expert",
+      "lemma": "논평",
+      "pos": "noun",
+      "rom": "nonpyeong",
+      "hanja": "論評",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "commentary, comment (on events)"
+          ],
+          "examples": [
+            {
+              "ko": "정부는 그 일에 대해 논평을 거부했어요.",
+              "en": "The government declined to comment on the matter.",
+              "form": "논평",
+              "level": "haeyo"
+            },
+            {
+              "ko": "신문에 경제 전문가의 논평이 실렸어요.",
+              "en": "An economist's commentary was published in the paper.",
+              "form": "논평",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 사건에 대해 어떻게 생각하세요?",
+                  "en": "What do you think about this incident?"
+                },
+                {
+                  "s": "B",
+                  "ko": "죄송하지만 아직은 논평할 수 없어요.",
+                  "en": "Sorry, I can't comment yet."
+                }
+              ],
+              "form": "논평",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5833",
+      "order": 5833,
+      "unit": 293,
+      "tier": "expert",
+      "lemma": "매체",
+      "pos": "noun",
+      "rom": "maeche",
+      "hanja": "媒體",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "medium, (news) media outlet"
+          ],
+          "examples": [
+            {
+              "ko": "요즘 젊은 사람들은 주로 온라인 매체로 뉴스를 봐요.",
+              "en": "These days young people mostly get their news from online media.",
+              "form": "매체",
+              "level": "haeyo"
+            },
+            {
+              "ko": "여러 매체가 같은 내용을 보도했어요.",
+              "en": "Several media outlets reported the same thing.",
+              "form": "매체",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "광고는 어디에 내는 게 좋을까요?",
+                  "en": "Where should we advertise?"
+                },
+                {
+                  "s": "B",
+                  "ko": "고객 나이에 맞는 매체를 골라야 해요.",
+                  "en": "We should pick the media that suit our customers' age."
+                }
+              ],
+              "form": "매체",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5834",
+      "order": 5834,
+      "unit": 293,
+      "tier": "expert",
+      "lemma": "검열",
+      "pos": "noun",
+      "rom": "geomyeol",
+      "pron": "거멸",
+      "hanja": "檢閱",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "censorship"
+          ],
+          "examples": [
+            {
+              "ko": "그 나라는 언론 검열이 심해요.",
+              "en": "Press censorship is heavy in that country.",
+              "form": "검열",
+              "level": "haeyo"
+            },
+            {
+              "ko": "그 영화는 검열 때문에 일부 장면이 잘렸어요.",
+              "en": "Some scenes in that film were cut by the censors.",
+              "form": "검열",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 이 책을 그 나라에서는 못 사요?",
+                  "en": "Why can't you buy this book in that country?"
+                },
+                {
+                  "s": "B",
+                  "ko": "정부 검열을 통과하지 못했대요.",
+                  "en": "Apparently it didn't get past the government censors."
+                }
+              ],
+              "form": "검열",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5835",
+      "order": 5835,
+      "unit": 293,
+      "tier": "expert",
+      "lemma": "공정성",
+      "pos": "noun",
+      "rom": "gongjeongseong",
+      "pron": "공정썽",
+      "hanja": "公正性",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "fairness, impartiality"
+          ],
+          "examples": [
+            {
+              "ko": "언론은 공정성을 지켜야 해요.",
+              "en": "The press must stay impartial.",
+              "form": "공정성",
+              "level": "haeyo"
+            },
+            {
+              "ko": "심사의 공정성에 문제가 제기됐어요.",
+              "en": "Questions were raised about the fairness of the judging.",
+              "form": "공정성",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그 방송은 한쪽 이야기만 하는 것 같아요.",
+                  "en": "That programme seems to give only one side."
+                },
+                {
+                  "s": "B",
+                  "ko": "맞아요. 공정성이 부족해 보여요.",
+                  "en": "Agreed. It seems to lack impartiality."
+                }
+              ],
+              "form": "공정성",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5836",
+      "order": 5836,
+      "unit": 293,
+      "tier": "expert",
+      "lemma": "신뢰도",
+      "pos": "noun",
+      "rom": "silloedo",
+      "pron": "실뢰도",
+      "hanja": "信賴度",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "credibility, reliability"
+          ],
+          "examples": [
+            {
+              "ko": "가짜 뉴스 때문에 언론의 신뢰도가 떨어졌어요.",
+              "en": "Fake news has damaged the credibility of the media.",
+              "form": "신뢰도",
+              "level": "haeyo"
+            },
+            {
+              "ko": "이 조사 결과는 신뢰도가 높아요.",
+              "en": "These survey results are highly reliable.",
+              "form": "신뢰도",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 사이트 정보를 믿어도 될까요?",
+                  "en": "Can I trust the information on this site?"
+                },
+                {
+                  "s": "B",
+                  "ko": "출처가 없어서 신뢰도가 낮아요.",
+                  "en": "There are no sources, so it isn't very reliable."
+                }
+              ],
+              "form": "신뢰도",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5837",
+      "order": 5837,
+      "unit": 293,
+      "tier": "expert",
+      "lemma": "왜곡하다",
+      "pos": "verb",
+      "rom": "waegokada",
+      "pron": "왜고카다",
+      "hanja": "歪曲",
+      "forms": [
+        "왜곡했어요",
+        "왜곡하면",
+        "왜곡해요",
+        "왜곡한"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to distort, twist (facts, words)"
+          ],
+          "examples": [
+            {
+              "ko": "그 기사는 사실을 왜곡했어요.",
+              "en": "That article distorted the facts.",
+              "form": "왜곡했어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "역사를 왜곡하면 안 돼요.",
+              "en": "History must not be distorted.",
+              "form": "왜곡하면",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "제 말을 왜 그렇게 왜곡해요?",
+                  "en": "Why are you twisting my words like that?"
+                },
+                {
+                  "s": "B",
+                  "ko": "왜곡한 게 아니라 제가 이해한 대로 말한 거예요.",
+                  "en": "I'm not twisting them. I said it the way I understood it."
+                }
+              ],
+              "form": "왜곡해요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5838",
+      "order": 5838,
+      "unit": 293,
+      "tier": "expert",
+      "lemma": "폭로하다",
+      "pos": "verb",
+      "rom": "pongnohada",
+      "pron": "퐁노하다",
+      "hanja": "暴露",
+      "forms": [
+        "폭로했어요",
+        "폭로하려고",
+        "폭로했대요"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to expose, reveal (wrongdoing)"
+          ],
+          "examples": [
+            {
+              "ko": "한 직원이 회사의 비리를 폭로했어요.",
+              "en": "An employee exposed corruption at the company.",
+              "form": "폭로했어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "기자들이 숨겨진 진실을 폭로하려고 노력했어요.",
+              "en": "The journalists worked hard to expose the hidden truth.",
+              "form": "폭로하려고",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그 사실이 어떻게 알려졌어요?",
+                  "en": "How did that come out?"
+                },
+                {
+                  "s": "B",
+                  "ko": "내부 직원이 언론에 폭로했대요.",
+                  "en": "Apparently someone on the inside told the press."
+                }
+              ],
+              "form": "폭로했대요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5839",
+      "order": 5839,
+      "unit": 293,
+      "tier": "expert",
+      "lemma": "앵커",
+      "pos": "noun",
+      "rom": "aengkeo",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "news anchor, newsreader"
+          ],
+          "examples": [
+            {
+              "ko": "그 앵커는 차분한 목소리로 유명해요.",
+              "en": "That newsreader is known for their calm voice.",
+              "form": "앵커",
+              "level": "haeyo"
+            },
+            {
+              "ko": "저녁 뉴스 앵커가 새로 바뀌었어요.",
+              "en": "The evening news has a new anchor.",
+              "form": "앵커",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "꿈이 뭐예요?",
+                  "en": "What's your dream?"
+                },
+                {
+                  "s": "B",
+                  "ko": "뉴스 앵커가 되고 싶어요.",
+                  "en": "I want to be a news anchor."
+                }
+              ],
+              "form": "앵커",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5840",
+      "order": 5840,
+      "unit": 293,
+      "tier": "expert",
+      "lemma": "속보",
+      "pos": "noun",
+      "rom": "sokbo",
+      "pron": "속뽀",
+      "hanja": "速報",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "breaking news"
+          ],
+          "examples": [
+            {
+              "ko": "방금 속보가 나왔어요.",
+              "en": "Breaking news has just come in.",
+              "form": "속보",
+              "level": "haeyo"
+            },
+            {
+              "ko": "지진 속보를 보고 가족에게 전화했어요.",
+              "en": "I saw the breaking news about the earthquake and called my family.",
+              "form": "속보",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 갑자기 드라마가 끊겼어요?",
+                  "en": "Why did the drama suddenly cut off?"
+                },
+                {
+                  "s": "B",
+                  "ko": "속보 때문에 뉴스로 바뀌었어요.",
+                  "en": "It switched to the news for breaking news."
+                }
+              ],
+              "form": "속보",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5841",
+      "order": 5841,
+      "unit": 293,
+      "tier": "expert",
+      "lemma": "출처",
+      "pos": "noun",
+      "rom": "chulcheo",
+      "hanja": "出處",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "source (of information)"
+          ],
+          "examples": [
+            {
+              "ko": "글을 쓸 때는 출처를 꼭 밝혀야 해요.",
+              "en": "When you write, you must always give your sources.",
+              "form": "출처",
+              "level": "haeyo"
+            },
+            {
+              "ko": "출처가 확실하지 않은 소문은 믿지 마세요.",
+              "en": "Don't believe rumours whose source isn't clear.",
+              "form": "출처",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 사진 어디서 가져왔어요?",
+                  "en": "Where did you get this photo?"
+                },
+                {
+                  "s": "B",
+                  "ko": "인터넷에서요. 출처를 적어 둘게요.",
+                  "en": "Online. I'll note down the source."
+                }
+              ],
+              "form": "출처",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5842",
+      "order": 5842,
+      "unit": 293,
+      "tier": "expert",
+      "lemma": "인용하다",
+      "pos": "verb",
+      "rom": "inyonghada",
+      "pron": "이뇽하다",
+      "hanja": "引用",
+      "forms": [
+        "인용했어요",
+        "인용할",
+        "인용한"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to quote, cite"
+          ],
+          "examples": [
+            {
+              "ko": "발표에서 유명한 학자의 말을 인용했어요.",
+              "en": "In the presentation I quoted a well-known scholar.",
+              "form": "인용했어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "다른 사람의 글을 인용할 때는 따옴표를 쓰세요.",
+              "en": "Use quotation marks when you quote someone else's writing.",
+              "form": "인용할",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 문장은 직접 쓴 거예요?",
+                  "en": "Did you write this sentence yourself?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아니요, 신문 기사에서 인용한 거예요.",
+                  "en": "No, I quoted it from a newspaper article."
+                }
+              ],
+              "form": "인용한",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5843",
+      "order": 5843,
+      "unit": 293,
+      "tier": "expert",
+      "lemma": "언론사",
+      "pos": "noun",
+      "rom": "eollonsa",
+      "pron": "얼론사",
+      "hanja": "言論社",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "news organisation, media company"
+          ],
+          "examples": [
+            {
+              "ko": "여러 언론사 기자들이 현장에 모였어요.",
+              "en": "Reporters from several news organisations gathered at the scene.",
+              "form": "언론사",
+              "level": "haeyo"
+            },
+            {
+              "ko": "졸업 후에 언론사에 들어가고 싶어요.",
+              "en": "After graduating I want to join a news organisation.",
+              "form": "언론사",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "어디에서 일하세요?",
+                  "en": "Where do you work?"
+                },
+                {
+                  "s": "B",
+                  "ko": "작은 언론사에서 기자로 일해요.",
+                  "en": "I work as a reporter at a small news outlet."
+                }
+              ],
+              "form": "언론사",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5844",
+      "order": 5844,
+      "unit": 293,
+      "tier": "expert",
+      "lemma": "방송사",
+      "pos": "noun",
+      "rom": "bangsongsa",
+      "hanja": "放送社",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "broadcaster, TV or radio company"
+          ],
+          "examples": [
+            {
+              "ko": "방송사마다 선거 결과 예측이 달랐어요.",
+              "en": "Each broadcaster predicted a different election result.",
+              "form": "방송사",
+              "level": "haeyo"
+            },
+            {
+              "ko": "그 가수는 큰 방송사의 음악 프로그램에 나왔어요.",
+              "en": "The singer appeared on a major broadcaster's music show.",
+              "form": "방송사",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 프로그램은 어느 방송사에서 해요?",
+                  "en": "Which channel is this programme on?"
+                },
+                {
+                  "s": "B",
+                  "ko": "공영 방송사에서 해요.",
+                  "en": "It's on the public broadcaster."
+                }
+              ],
+              "form": "방송사",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5845",
+      "order": 5845,
+      "unit": 293,
+      "tier": "expert",
+      "lemma": "기고하다",
+      "pos": "verb",
+      "rom": "gigohada",
+      "hanja": "寄稿",
+      "forms": [
+        "기고해요",
+        "기고했어요",
+        "기고한"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to contribute (an article), write for (a paper)"
+          ],
+          "examples": [
+            {
+              "ko": "그 교수는 신문에 자주 글을 기고해요.",
+              "en": "That professor often writes for the newspaper.",
+              "form": "기고해요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "잡지에 여행에 관한 글을 기고했어요.",
+              "en": "I contributed a travel piece to a magazine.",
+              "form": "기고했어요",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 칼럼 누가 썼어요?",
+                  "en": "Who wrote this column?"
+                },
+                {
+                  "s": "B",
+                  "ko": "외부 전문가가 기고한 글이에요.",
+                  "en": "It's a piece contributed by an outside expert."
+                }
+              ],
+              "form": "기고한",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5846",
+      "order": 5846,
+      "unit": 293,
+      "tier": "expert",
+      "lemma": "논란",
+      "pos": "noun",
+      "rom": "nollan",
+      "pron": "놀란",
+      "hanja": "論難",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "controversy, dispute"
+          ],
+          "examples": [
+            {
+              "ko": "그 정책은 큰 논란을 일으켰어요.",
+              "en": "That policy caused a big controversy.",
+              "form": "논란",
+              "level": "haeyo"
+            },
+            {
+              "ko": "논란이 된 광고는 결국 내려졌어요.",
+              "en": "The controversial advert was eventually taken down.",
+              "form": "논란",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그 연예인이 왜 사과했어요?",
+                  "en": "Why did that celebrity apologise?"
+                },
+                {
+                  "s": "B",
+                  "ko": "SNS에 쓴 글이 논란이 됐거든요.",
+                  "en": "Something they posted on social media caused a controversy."
+                }
+              ],
+              "form": "논란",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5847",
+      "order": 5847,
+      "unit": 293,
+      "tier": "expert",
+      "lemma": "오보",
+      "pos": "noun",
+      "rom": "obo",
+      "hanja": "誤報",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "false report, inaccurate news"
+          ],
+          "examples": [
+            {
+              "ko": "신문사가 오보에 대해 사과했어요.",
+              "en": "The newspaper apologised for the inaccurate report.",
+              "form": "오보",
+              "level": "haeyo"
+            },
+            {
+              "ko": "그 소식은 오보로 밝혀졌어요.",
+              "en": "That news turned out to be false.",
+              "form": "오보",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그 가수가 은퇴한대요!",
+                  "en": "They say that singer is retiring!"
+                },
+                {
+                  "s": "B",
+                  "ko": "그거 오보래요. 소속사가 부인했어요.",
+                  "en": "Apparently that was a false report. The agency denied it."
+                }
+              ],
+              "form": "오보",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5848",
+      "order": 5848,
+      "unit": 293,
+      "tier": "expert",
+      "lemma": "익명",
+      "pos": "noun",
+      "rom": "ingmyeong",
+      "pron": "잉명",
+      "hanja": "匿名",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "anonymity, being anonymous"
+          ],
+          "examples": [
+            {
+              "ko": "익명으로 기부한 사람이 있어요.",
+              "en": "Someone made an anonymous donation.",
+              "form": "익명",
+              "level": "haeyo"
+            },
+            {
+              "ko": "인터뷰한 직원은 익명을 요청했어요.",
+              "en": "The employee interviewed asked to stay anonymous.",
+              "form": "익명",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 글은 누가 썼어요?",
+                  "en": "Who wrote this post?"
+                },
+                {
+                  "s": "B",
+                  "ko": "익명이라서 아무도 몰라요.",
+                  "en": "It's anonymous, so nobody knows."
+                }
+              ],
+              "form": "익명",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5849",
+      "order": 5849,
+      "unit": 293,
+      "tier": "expert",
+      "lemma": "제보",
+      "pos": "noun",
+      "rom": "jebo",
+      "hanja": "提報",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "tip-off, report (to the press or police)"
+          ],
+          "examples": [
+            {
+              "ko": "시청자의 제보로 사건이 알려졌어요.",
+              "en": "The incident came to light through a viewer's tip-off.",
+              "form": "제보",
+              "level": "haeyo"
+            },
+            {
+              "ko": "사고를 목격하신 분은 제보 부탁드립니다.",
+              "en": "If you saw the accident, please let us know.",
+              "form": "제보",
+              "level": "hapsyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 영상은 어떻게 구했어요?",
+                  "en": "How did you get this video?"
+                },
+                {
+                  "s": "B",
+                  "ko": "한 시청자가 제보해 줬어요.",
+                  "en": "A viewer sent it in."
+                }
+              ],
+              "form": "제보",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5850",
+      "order": 5850,
+      "unit": 293,
+      "tier": "expert",
+      "lemma": "유포하다",
+      "pos": "verb",
+      "rom": "yupohada",
+      "hanja": "流布",
+      "forms": [
+        "유포하면",
+        "유포했어요",
+        "유포한"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to spread, circulate (rumours, files)"
+          ],
+          "examples": [
+            {
+              "ko": "가짜 뉴스를 유포하면 처벌받을 수 있어요.",
+              "en": "You can be punished for spreading fake news.",
+              "form": "유포하면",
+              "level": "haeyo"
+            },
+            {
+              "ko": "누군가 제 사진을 허락 없이 유포했어요.",
+              "en": "Someone spread my photo around without permission.",
+              "form": "유포했어요",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 소문은 누가 퍼뜨렸어요?",
+                  "en": "Who spread this rumour?"
+                },
+                {
+                  "s": "B",
+                  "ko": "처음 유포한 사람을 찾고 있어요.",
+                  "en": "We're looking for whoever first spread it."
+                }
+              ],
+              "form": "유포한",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5851",
+      "order": 5851,
+      "unit": 294,
+      "tier": "expert",
+      "lemma": "계승하다",
+      "pos": "verb",
+      "rom": "gyeseunghada",
+      "hanja": "繼承",
+      "forms": [
+        "계승하고",
+        "계승했어요",
+        "계승해"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to carry on, inherit (a tradition)"
+          ],
+          "examples": [
+            {
+              "ko": "젊은 사람들이 전통 음악을 계승하고 있어요.",
+              "en": "Young people are carrying on traditional music.",
+              "form": "계승하고",
+              "level": "haeyo"
+            },
+            {
+              "ko": "그 가게는 할아버지의 기술을 그대로 계승했어요.",
+              "en": "The shop has carried on the grandfather's craft just as it was.",
+              "form": "계승했어요",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 축제는 언제부터 있었어요?",
+                  "en": "How long has this festival been around?"
+                },
+                {
+                  "s": "B",
+                  "ko": "수백 년 동안 계승해 온 축제예요.",
+                  "en": "It's a festival that has been handed down for hundreds of years."
+                }
+              ],
+              "form": "계승해",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5852",
+      "order": 5852,
+      "unit": 294,
+      "tier": "expert",
+      "lemma": "문화유산",
+      "pos": "noun",
+      "rom": "munhwayusan",
+      "pron": "무놔유산",
+      "hanja": "文化遺産",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "cultural heritage"
+          ],
+          "examples": [
+            {
+              "ko": "경주에는 문화유산이 정말 많아요.",
+              "en": "Gyeongju has a great deal of cultural heritage.",
+              "form": "문화유산",
+              "level": "haeyo"
+            },
+            {
+              "ko": "문화유산을 지키는 것은 모두의 책임이에요.",
+              "en": "Protecting cultural heritage is everyone's responsibility.",
+              "form": "문화유산",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 절은 왜 이렇게 유명해요?",
+                  "en": "Why is this temple so famous?"
+                },
+                {
+                  "s": "B",
+                  "ko": "세계 문화유산으로 지정됐거든요.",
+                  "en": "It's been made a World Heritage Site."
+                }
+              ],
+              "form": "문화유산",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5853",
+      "order": 5853,
+      "unit": 294,
+      "tier": "expert",
+      "lemma": "무형",
+      "pos": "noun",
+      "rom": "muhyeong",
+      "hanja": "無形",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "intangible (having no physical form)"
+          ],
+          "note": "무형 문화재 = intangible cultural heritage",
+          "examples": [
+            {
+              "ko": "판소리는 유네스코 무형 문화유산이에요.",
+              "en": "Pansori is on UNESCO's intangible cultural heritage list.",
+              "form": "무형",
+              "level": "haeyo"
+            },
+            {
+              "ko": "무형의 가치도 돈만큼 중요해요.",
+              "en": "Intangible values matter as much as money.",
+              "form": "무형",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "무형 문화재가 뭐예요?",
+                  "en": "What is intangible cultural heritage?"
+                },
+                {
+                  "s": "B",
+                  "ko": "춤이나 노래, 기술처럼 형태가 없는 문화예요.",
+                  "en": "Culture with no physical form, like dances, songs and crafts."
+                }
+              ],
+              "form": "무형",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5854",
+      "order": 5854,
+      "unit": 294,
+      "tier": "expert",
+      "lemma": "창작",
+      "pos": "noun",
+      "rom": "changjak",
+      "hanja": "創作",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "creation, creative work"
+          ],
+          "examples": [
+            {
+              "ko": "그 작가는 요즘 창작에 집중하고 있어요.",
+              "en": "The writer is focusing on creative work these days.",
+              "form": "창작",
+              "level": "haeyo"
+            },
+            {
+              "ko": "이 작품은 실화가 아니라 창작이에요.",
+              "en": "This work isn't a true story; it's made up.",
+              "form": "창작",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 노래 직접 만들었어요?",
+                  "en": "Did you write this song yourself?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 제 첫 창작곡이에요.",
+                  "en": "Yes, it's my first original song."
+                }
+              ],
+              "form": "창작",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5855",
+      "order": 5855,
+      "unit": 294,
+      "tier": "expert",
+      "lemma": "비평가",
+      "pos": "noun",
+      "rom": "bipyeongga",
+      "pron": "비평까",
+      "hanja": "批評家",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "critic"
+          ],
+          "examples": [
+            {
+              "ko": "비평가들은 그 영화를 높이 평가했어요.",
+              "en": "Critics rated the film highly.",
+              "form": "비평가",
+              "level": "haeyo"
+            },
+            {
+              "ko": "미술 비평가가 되려면 많은 작품을 봐야 해요.",
+              "en": "To become an art critic, you need to see many works.",
+              "form": "비평가",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 소설 평이 어때요?",
+                  "en": "How are the reviews for this novel?"
+                },
+                {
+                  "s": "B",
+                  "ko": "비평가들 사이에서도 의견이 갈려요.",
+                  "en": "Even the critics are divided."
+                }
+              ],
+              "form": "비평가",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5856",
+      "order": 5856,
+      "unit": 294,
+      "tier": "expert",
+      "lemma": "은유",
+      "pos": "noun",
+      "rom": "eunyu",
+      "hanja": "隱喩",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "metaphor"
+          ],
+          "examples": [
+            {
+              "ko": "\"인생은 여행이다\"는 은유의 한 예예요.",
+              "en": "\"Life is a journey\" is an example of a metaphor.",
+              "form": "은유",
+              "level": "haeyo"
+            },
+            {
+              "ko": "그 시인은 은유를 많이 사용해요.",
+              "en": "That poet uses a lot of metaphor.",
+              "form": "은유",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 가사는 무슨 뜻이에요?",
+                  "en": "What do these lyrics mean?"
+                },
+                {
+                  "s": "B",
+                  "ko": "사랑을 계절에 비유한 은유예요.",
+                  "en": "It's a metaphor comparing love to the seasons."
+                }
+              ],
+              "form": "은유",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5857",
+      "order": 5857,
+      "unit": 294,
+      "tier": "expert",
+      "lemma": "고전",
+      "pos": "noun",
+      "rom": "gojeon",
+      "hanja": "古典",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "classic (work)"
+          ],
+          "note": "고전 음악 = classical music",
+          "examples": [
+            {
+              "ko": "셰익스피어의 작품은 영원한 고전이에요.",
+              "en": "Shakespeare's works are timeless classics.",
+              "form": "고전",
+              "level": "haeyo"
+            },
+            {
+              "ko": "방학 동안 고전 소설을 몇 권 읽었어요.",
+              "en": "I read a few classic novels over the holidays.",
+              "form": "고전",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "무슨 영화 좋아해요?",
+                  "en": "What kind of films do you like?"
+                },
+                {
+                  "s": "B",
+                  "ko": "오래된 고전 영화를 좋아해요.",
+                  "en": "I like old classic films."
+                }
+              ],
+              "form": "고전",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5858",
+      "order": 5858,
+      "unit": 294,
+      "tier": "expert",
+      "lemma": "독창적",
+      "pos": "noun",
+      "rom": "dokchangjeok",
+      "hanja": "獨創的",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "original, creative"
+          ],
+          "note": "독창적인 생각 = an original idea",
+          "examples": [
+            {
+              "ko": "그 디자이너는 아이디어가 정말 독창적이에요.",
+              "en": "That designer's ideas are really original.",
+              "form": "독창적",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "독창적인 작품으로 상을 받았어요.",
+              "en": "They won a prize for an original work.",
+              "form": "독창적",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 건물 모양이 특이하네요.",
+                  "en": "This building has an unusual shape."
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 건축가의 독창적인 설계로 유명해요.",
+                  "en": "Yes, it's famous for the architect's original design."
+                }
+              ],
+              "form": "독창적",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5859",
+      "order": 5859,
+      "unit": 294,
+      "tier": "expert",
+      "lemma": "영감",
+      "pos": "noun",
+      "rom": "yeonggam",
+      "hanja": "靈感",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "inspiration"
+          ],
+          "examples": [
+            {
+              "ko": "그 작가는 여행에서 영감을 얻어요.",
+              "en": "The writer gets inspiration from travelling.",
+              "form": "영감",
+              "level": "haeyo"
+            },
+            {
+              "ko": "이 노래는 어머니에게서 영감을 받아 만들었어요.",
+              "en": "This song was inspired by my mother.",
+              "form": "영감",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "어떻게 이런 그림을 그렸어요?",
+                  "en": "How did you come up with a painting like this?"
+                },
+                {
+                  "s": "B",
+                  "ko": "바다를 보다가 영감이 떠올랐어요.",
+                  "en": "The inspiration came while I was looking at the sea."
+                }
+              ],
+              "form": "영감",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5860",
+      "order": 5860,
+      "unit": 294,
+      "tier": "expert",
+      "lemma": "풍자",
+      "pos": "noun",
+      "rom": "pungja",
+      "hanja": "諷刺",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "satire"
+          ],
+          "note": "풍자하다 = to satirise",
+          "examples": [
+            {
+              "ko": "그 코미디는 정치를 풍자해요.",
+              "en": "That comedy satirises politics.",
+              "form": "풍자",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "탈춤에는 양반에 대한 풍자가 담겨 있어요.",
+              "en": "Mask dances contain satire about the aristocracy.",
+              "form": "풍자",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 만화는 왜 인기가 많아요?",
+                  "en": "Why is this cartoon so popular?"
+                },
+                {
+                  "s": "B",
+                  "ko": "사회 문제를 재미있게 풍자하거든요.",
+                  "en": "It satirises social problems in a funny way."
+                }
+              ],
+              "form": "풍자",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5861",
+      "order": 5861,
+      "unit": 294,
+      "tier": "expert",
+      "lemma": "서사",
+      "pos": "noun",
+      "rom": "seosa",
+      "hanja": "敍事",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "narrative, storytelling"
+          ],
+          "examples": [
+            {
+              "ko": "이 드라마는 인물들의 서사가 탄탄해요.",
+              "en": "The characters in this drama have strong backstories.",
+              "form": "서사",
+              "level": "haeyo"
+            },
+            {
+              "ko": "그 영화는 웅장한 서사로 유명해요.",
+              "en": "That film is famous for its epic storytelling.",
+              "form": "서사",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그 영화 어땠어요?",
+                  "en": "How was the film?"
+                },
+                {
+                  "s": "B",
+                  "ko": "영상은 멋있었는데 서사가 좀 약했어요.",
+                  "en": "The visuals were great but the story was a bit weak."
+                }
+              ],
+              "form": "서사",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5862",
+      "order": 5862,
+      "unit": 294,
+      "tier": "expert",
+      "lemma": "걸작",
+      "pos": "noun",
+      "rom": "geoljak",
+      "pron": "걸짝",
+      "hanja": "傑作",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "masterpiece"
+          ],
+          "examples": [
+            {
+              "ko": "이 그림은 그 화가의 최고 걸작이에요.",
+              "en": "This painting is the artist's greatest masterpiece.",
+              "form": "걸작",
+              "level": "haeyo"
+            },
+            {
+              "ko": "많은 사람들이 그 소설을 걸작으로 꼽아요.",
+              "en": "Many people rank that novel as a masterpiece.",
+              "form": "걸작",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그 영화가 정말 그렇게 좋아요?",
+                  "en": "Is that film really that good?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 꼭 보세요. 걸작이에요.",
+                  "en": "Yes, you must see it. It's a masterpiece."
+                }
+              ],
+              "form": "걸작",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5863",
+      "order": 5863,
+      "unit": 294,
+      "tier": "expert",
+      "lemma": "소장하다",
+      "pos": "verb",
+      "rom": "sojanghada",
+      "hanja": "所藏",
+      "forms": [
+        "소장하고",
+        "소장했어요",
+        "소장하던"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to own, hold (in a collection)"
+          ],
+          "examples": [
+            {
+              "ko": "이 박물관은 고려청자를 많이 소장하고 있어요.",
+              "en": "This museum holds a large collection of Goryeo celadon.",
+              "form": "소장하고",
+              "level": "haeyo"
+            },
+            {
+              "ko": "그 작가의 첫 책을 꼭 소장하고 싶어요.",
+              "en": "I'd love to own a copy of that author's first book.",
+              "form": "소장하고",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 그림은 누구 거예요?",
+                  "en": "Whose painting is this?"
+                },
+                {
+                  "s": "B",
+                  "ko": "개인이 소장하던 작품을 기증한 거예요.",
+                  "en": "It was in a private collection and was donated."
+                }
+              ],
+              "form": "소장하던",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5864",
+      "order": 5864,
+      "unit": 294,
+      "tier": "expert",
+      "lemma": "대중문화",
+      "pos": "noun",
+      "rom": "daejungmunhwa",
+      "pron": "대중무놔",
+      "hanja": "大衆文化",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "popular culture, pop culture"
+          ],
+          "examples": [
+            {
+              "ko": "한국 대중문화가 전 세계에서 인기를 끌고 있어요.",
+              "en": "Korean pop culture is popular around the world.",
+              "form": "대중문화",
+              "level": "haeyo"
+            },
+            {
+              "ko": "대중문화는 젊은 세대의 생각에 큰 영향을 줘요.",
+              "en": "Pop culture has a big influence on young people's thinking.",
+              "form": "대중문화",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "한국어는 왜 배우기 시작했어요?",
+                  "en": "Why did you start learning Korean?"
+                },
+                {
+                  "s": "B",
+                  "ko": "한국 대중문화에 관심이 생겨서요.",
+                  "en": "Because I got interested in Korean pop culture."
+                }
+              ],
+              "form": "대중문화",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5865",
+      "order": 5865,
+      "unit": 294,
+      "tier": "expert",
+      "lemma": "한류",
+      "pos": "noun",
+      "rom": "hallyu",
+      "pron": "할류",
+      "hanja": "韓流",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "the Korean Wave"
+          ],
+          "examples": [
+            {
+              "ko": "한류 덕분에 한국을 찾는 관광객이 늘었어요.",
+              "en": "Thanks to the Korean Wave, more tourists are visiting Korea.",
+              "form": "한류",
+              "level": "haeyo"
+            },
+            {
+              "ko": "케이팝과 드라마가 한류를 이끌었어요.",
+              "en": "K-pop and dramas led the Korean Wave.",
+              "form": "한류",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "외국에서도 한국 드라마를 많이 봐요?",
+                  "en": "Do people abroad watch Korean dramas a lot?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 한류 때문에 정말 많이 봐요.",
+                  "en": "Yes, loads, because of the Korean Wave."
+                }
+              ],
+              "form": "한류",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5866",
+      "order": 5866,
+      "unit": 294,
+      "tier": "expert",
+      "lemma": "문학",
+      "pos": "noun",
+      "rom": "munhak",
+      "pron": "무낙",
+      "hanja": "文學",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "literature"
+          ],
+          "examples": [
+            {
+              "ko": "저는 대학교에서 문학을 공부했어요.",
+              "en": "I studied literature at university.",
+              "form": "문학",
+              "level": "haeyo"
+            },
+            {
+              "ko": "한국 문학 작품을 원어로 읽고 싶어요.",
+              "en": "I want to read Korean literature in the original.",
+              "form": "문학",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "어떤 책을 좋아하세요?",
+                  "en": "What books do you like?"
+                },
+                {
+                  "s": "B",
+                  "ko": "소설이나 시 같은 문학 작품을 좋아해요.",
+                  "en": "I like literature, such as novels and poetry."
+                }
+              ],
+              "form": "문학",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5867",
+      "order": 5867,
+      "unit": 294,
+      "tier": "expert",
+      "lemma": "시인",
+      "pos": "noun",
+      "rom": "siin",
+      "hanja": "詩人",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "poet"
+          ],
+          "examples": [
+            {
+              "ko": "윤동주는 한국 사람들이 사랑하는 시인이에요.",
+              "en": "Yun Dong-ju is a poet loved by Koreans.",
+              "form": "시인",
+              "level": "haeyo"
+            },
+            {
+              "ko": "그 시인의 시는 짧지만 깊어요.",
+              "en": "That poet's poems are short but deep.",
+              "form": "시인",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "어렸을 때 꿈이 뭐였어요?",
+                  "en": "What did you dream of being as a child?"
+                },
+                {
+                  "s": "B",
+                  "ko": "시인이 되고 싶었어요.",
+                  "en": "I wanted to be a poet."
+                }
+              ],
+              "form": "시인",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5868",
+      "order": 5868,
+      "unit": 294,
+      "tier": "expert",
+      "lemma": "소설가",
+      "pos": "noun",
+      "rom": "soseolga",
+      "hanja": "小說家",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "novelist"
+          ],
+          "examples": [
+            {
+              "ko": "그 소설가는 새 책을 쓰려고 시골로 이사했어요.",
+              "en": "The novelist moved to the countryside to write a new book.",
+              "form": "소설가",
+              "level": "haeyo"
+            },
+            {
+              "ko": "제가 제일 좋아하는 소설가의 사인회에 갔어요.",
+              "en": "I went to a book signing by my favourite novelist.",
+              "form": "소설가",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "무슨 일을 하세요?",
+                  "en": "What do you do?"
+                },
+                {
+                  "s": "B",
+                  "ko": "소설가예요. 주로 추리 소설을 써요.",
+                  "en": "I'm a novelist. I mostly write crime novels."
+                }
+              ],
+              "form": "소설가",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5869",
+      "order": 5869,
+      "unit": 294,
+      "tier": "expert",
+      "lemma": "묘사하다",
+      "pos": "verb",
+      "rom": "myosahada",
+      "hanja": "描寫",
+      "forms": [
+        "묘사했어요",
+        "묘사해",
+        "묘사해서"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to describe, depict"
+          ],
+          "examples": [
+            {
+              "ko": "작가는 시골 풍경을 아름답게 묘사했어요.",
+              "en": "The writer depicted the countryside beautifully.",
+              "form": "묘사했어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "범인의 얼굴을 자세히 묘사해 주세요.",
+              "en": "Please describe the culprit's face in detail.",
+              "form": "묘사해",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그 영화는 전쟁을 어떻게 보여 줘요?",
+                  "en": "How does the film show the war?"
+                },
+                {
+                  "s": "B",
+                  "ko": "너무 현실적으로 묘사해서 보기 힘들었어요.",
+                  "en": "It depicts it so realistically that it was hard to watch."
+                }
+              ],
+              "form": "묘사해서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5870",
+      "order": 5870,
+      "unit": 294,
+      "tier": "expert",
+      "lemma": "연출",
+      "pos": "noun",
+      "rom": "yeonchul",
+      "hanja": "演出",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "directing, direction (of a play or film); staging"
+          ],
+          "examples": [
+            {
+              "ko": "이 연극은 연출이 정말 뛰어나요.",
+              "en": "The direction of this play is outstanding.",
+              "form": "연출",
+              "level": "haeyo"
+            },
+            {
+              "ko": "그 감독은 처음으로 뮤지컬 연출을 맡았어요.",
+              "en": "The director took on staging a musical for the first time.",
+              "form": "연출",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "배우들 연기 어땠어요?",
+                  "en": "How was the acting?"
+                },
+                {
+                  "s": "B",
+                  "ko": "연기도 좋았지만 연출이 더 인상적이었어요.",
+                  "en": "The acting was good, but the direction was even more impressive."
+                }
+              ],
+              "form": "연출",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5871",
+      "order": 5871,
+      "unit": 295,
+      "tier": "expert",
+      "lemma": "식민지",
+      "pos": "noun",
+      "rom": "singminji",
+      "pron": "싱민지",
+      "hanja": "植民地",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "colony"
+          ],
+          "examples": [
+            {
+              "ko": "한국은 1910년부터 1945년까지 일본의 식민지였어요.",
+              "en": "Korea was a Japanese colony from 1910 to 1945.",
+              "form": "식민지",
+              "level": "haeyo"
+            },
+            {
+              "ko": "많은 식민지가 20세기에 독립했어요.",
+              "en": "Many colonies became independent in the 20th century.",
+              "form": "식민지",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 건물은 언제 지어졌어요?",
+                  "en": "When was this building built?"
+                },
+                {
+                  "s": "B",
+                  "ko": "식민지 시대에 지어진 거예요.",
+                  "en": "It was built during the colonial period."
+                }
+              ],
+              "form": "식민지",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5872",
+      "order": 5872,
+      "unit": 295,
+      "tier": "expert",
+      "lemma": "혁명",
+      "pos": "noun",
+      "rom": "hyeongmyeong",
+      "pron": "형명",
+      "hanja": "革命",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "revolution"
+          ],
+          "examples": [
+            {
+              "ko": "산업 혁명은 사람들의 삶을 완전히 바꿨어요.",
+              "en": "The Industrial Revolution completely changed people's lives.",
+              "form": "혁명",
+              "level": "haeyo"
+            },
+            {
+              "ko": "스마트폰은 통신의 혁명이었어요.",
+              "en": "The smartphone was a revolution in communication.",
+              "form": "혁명",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "프랑스 혁명은 언제 일어났어요?",
+                  "en": "When did the French Revolution happen?"
+                },
+                {
+                  "s": "B",
+                  "ko": "1789년에 시작됐어요.",
+                  "en": "It began in 1789."
+                }
+              ],
+              "form": "혁명",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5873",
+      "order": 5873,
+      "unit": 295,
+      "tier": "expert",
+      "lemma": "민주화",
+      "pos": "noun",
+      "rom": "minjuhwa",
+      "hanja": "民主化",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "democratisation"
+          ],
+          "examples": [
+            {
+              "ko": "한국은 1980년대에 민주화를 이루었어요.",
+              "en": "Korea became a democracy in the 1980s.",
+              "form": "민주화",
+              "level": "haeyo"
+            },
+            {
+              "ko": "많은 시민이 민주화 운동에 참여했어요.",
+              "en": "Many citizens took part in the democracy movement.",
+              "form": "민주화",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "광주에 가면 어디를 가 봐야 해요?",
+                  "en": "Where should I go in Gwangju?"
+                },
+                {
+                  "s": "B",
+                  "ko": "민주화 운동 기념 공원에 꼭 가 보세요.",
+                  "en": "Make sure you visit the memorial park for the democracy movement."
+                }
+              ],
+              "form": "민주화",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5874",
+      "order": 5874,
+      "unit": 295,
+      "tier": "expert",
+      "lemma": "근대화",
+      "pos": "noun",
+      "rom": "geundaehwa",
+      "hanja": "近代化",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "modernisation"
+          ],
+          "examples": [
+            {
+              "ko": "근대화 과정에서 전통문화가 많이 사라졌어요.",
+              "en": "A lot of traditional culture disappeared during modernisation.",
+              "form": "근대화",
+              "level": "haeyo"
+            },
+            {
+              "ko": "그 나라는 짧은 시간에 근대화에 성공했어요.",
+              "en": "That country modernised in a short time.",
+              "form": "근대화",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 거리는 옛날 모습이 많이 남아 있네요.",
+                  "en": "A lot of the old look remains on this street."
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 근대화 이전의 건물들이에요.",
+                  "en": "Yes, these buildings are from before modernisation."
+                }
+              ],
+              "form": "근대화",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5875",
+      "order": 5875,
+      "unit": 295,
+      "tier": "expert",
+      "lemma": "산업화",
+      "pos": "noun",
+      "rom": "saneophwa",
+      "pron": "사너퐈",
+      "hanja": "産業化",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "industrialisation"
+          ],
+          "examples": [
+            {
+              "ko": "산업화로 많은 사람들이 도시로 이사했어요.",
+              "en": "Industrialisation drove many people to move to the cities.",
+              "form": "산업화",
+              "level": "haeyo"
+            },
+            {
+              "ko": "급격한 산업화는 환경 문제를 낳았어요.",
+              "en": "Rapid industrialisation created environmental problems.",
+              "form": "산업화",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "부모님 세대는 어떻게 사셨어요?",
+                  "en": "How did your parents' generation live?"
+                },
+                {
+                  "s": "B",
+                  "ko": "산업화 시대라서 정말 열심히 일하셨대요.",
+                  "en": "It was the age of industrialisation, so apparently they worked really hard."
+                }
+              ],
+              "form": "산업화",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5876",
+      "order": 5876,
+      "unit": 295,
+      "tier": "expert",
+      "lemma": "문명",
+      "pos": "noun",
+      "rom": "munmyeong",
+      "hanja": "文明",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "civilisation"
+          ],
+          "examples": [
+            {
+              "ko": "이집트는 고대 문명의 발상지예요.",
+              "en": "Egypt is a cradle of ancient civilisation.",
+              "form": "문명",
+              "level": "haeyo"
+            },
+            {
+              "ko": "문명이 발전하면서 도시가 생겼어요.",
+              "en": "As civilisation developed, cities appeared.",
+              "form": "문명",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 박물관에는 뭐가 있어요?",
+                  "en": "What's in this museum?"
+                },
+                {
+                  "s": "B",
+                  "ko": "세계 여러 문명의 유물이 있어요.",
+                  "en": "Artefacts from civilisations around the world."
+                }
+              ],
+              "form": "문명",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5877",
+      "order": 5877,
+      "unit": 295,
+      "tier": "expert",
+      "lemma": "침략",
+      "pos": "noun",
+      "rom": "chimnyak",
+      "pron": "침냑",
+      "hanja": "侵略",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "invasion"
+          ],
+          "examples": [
+            {
+              "ko": "그 성은 외적의 침략을 막기 위해 지었어요.",
+              "en": "The fortress was built to keep out foreign invaders.",
+              "form": "침략",
+              "level": "haeyo"
+            },
+            {
+              "ko": "그 나라는 여러 번 침략을 당했어요.",
+              "en": "That country was invaded many times.",
+              "form": "침략",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 이렇게 높은 성벽을 쌓았어요?",
+                  "en": "Why did they build such high walls?"
+                },
+                {
+                  "s": "B",
+                  "ko": "침략을 막으려고요.",
+                  "en": "To hold off invasions."
+                }
+              ],
+              "form": "침략",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5878",
+      "order": 5878,
+      "unit": 295,
+      "tier": "expert",
+      "lemma": "분단",
+      "pos": "noun",
+      "rom": "bundan",
+      "hanja": "分斷",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "division (of a country)"
+          ],
+          "examples": [
+            {
+              "ko": "한반도는 1945년에 분단됐어요.",
+              "en": "The Korean Peninsula was divided in 1945.",
+              "form": "분단",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "분단 때문에 헤어진 가족이 많아요.",
+              "en": "Many families were separated by the division.",
+              "form": "분단",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이산가족이 뭐예요?",
+                  "en": "What are separated families?"
+                },
+                {
+                  "s": "B",
+                  "ko": "분단으로 남과 북에 흩어진 가족이에요.",
+                  "en": "Families split between the South and the North by the division."
+                }
+              ],
+              "form": "분단",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5879",
+      "order": 5879,
+      "unit": 295,
+      "tier": "expert",
+      "lemma": "통일",
+      "pos": "noun",
+      "rom": "tongil",
+      "hanja": "統一",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "unification, reunification"
+          ],
+          "examples": [
+            {
+              "ko": "많은 사람들이 평화적인 통일을 바라요.",
+              "en": "Many people hope for peaceful reunification.",
+              "form": "통일",
+              "level": "haeyo"
+            },
+            {
+              "ko": "독일은 1990년에 통일됐어요.",
+              "en": "Germany was reunified in 1990.",
+              "form": "통일",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "통일이 되면 뭘 하고 싶어요?",
+                  "en": "What would you like to do if reunification happens?"
+                },
+                {
+                  "s": "B",
+                  "ko": "기차를 타고 북쪽까지 여행하고 싶어요.",
+                  "en": "I'd like to travel north by train."
+                }
+              ],
+              "form": "통일",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5880",
+      "order": 5880,
+      "unit": 295,
+      "tier": "expert",
+      "lemma": "고대",
+      "pos": "noun",
+      "rom": "godae",
+      "hanja": "古代",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "ancient times, antiquity"
+          ],
+          "examples": [
+            {
+              "ko": "고대 그리스의 철학은 지금도 연구되고 있어요.",
+              "en": "Ancient Greek philosophy is still studied today.",
+              "form": "고대",
+              "level": "haeyo"
+            },
+            {
+              "ko": "이 지역에서 고대 도시의 흔적이 발견됐어요.",
+              "en": "Traces of an ancient city were found in this area.",
+              "form": "고대",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 도자기는 얼마나 오래됐어요?",
+                  "en": "How old is this pottery?"
+                },
+                {
+                  "s": "B",
+                  "ko": "고대 것으로 보여요.",
+                  "en": "It seems to be from ancient times."
+                }
+              ],
+              "form": "고대",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5881",
+      "order": 5881,
+      "unit": 295,
+      "tier": "expert",
+      "lemma": "중세",
+      "pos": "noun",
+      "rom": "jungse",
+      "hanja": "中世",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "the Middle Ages, medieval times"
+          ],
+          "examples": [
+            {
+              "ko": "이 성은 중세에 지어졌어요.",
+              "en": "This castle was built in the Middle Ages.",
+              "form": "중세",
+              "level": "haeyo"
+            },
+            {
+              "ko": "중세 유럽에서는 교회의 힘이 강했어요.",
+              "en": "In medieval Europe the Church was very powerful.",
+              "form": "중세",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 마을은 분위기가 특이하네요.",
+                  "en": "This village has an unusual feel."
+                },
+                {
+                  "s": "B",
+                  "ko": "중세 건물이 그대로 남아 있어서 그래요.",
+                  "en": "That's because its medieval buildings are still standing."
+                }
+              ],
+              "form": "중세",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5882",
+      "order": 5882,
+      "unit": 295,
+      "tier": "expert",
+      "lemma": "근대",
+      "pos": "noun",
+      "rom": "geundae",
+      "hanja": "近代",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "the modern era (roughly the 19th to early 20th century)"
+          ],
+          "examples": [
+            {
+              "ko": "이 건물은 한국 근대 건축의 대표작이에요.",
+              "en": "This building is a leading example of modern-era Korean architecture.",
+              "form": "근대",
+              "level": "haeyo"
+            },
+            {
+              "ko": "근대에 들어서 학교가 많이 생겼어요.",
+              "en": "Many schools were founded in the modern era.",
+              "form": "근대",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 박물관은 어느 시대를 다뤄요?",
+                  "en": "Which period does this museum cover?"
+                },
+                {
+                  "s": "B",
+                  "ko": "조선 말부터 근대까지 다뤄요.",
+                  "en": "From the end of Joseon to the modern era."
+                }
+              ],
+              "form": "근대",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5883",
+      "order": 5883,
+      "unit": 295,
+      "tier": "expert",
+      "lemma": "선조",
+      "pos": "noun",
+      "rom": "seonjo",
+      "hanja": "先祖",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "forebears, ancestors"
+          ],
+          "examples": [
+            {
+              "ko": "우리 선조들은 자연을 소중히 여겼어요.",
+              "en": "Our forebears valued nature.",
+              "form": "선조",
+              "level": "haeyo"
+            },
+            {
+              "ko": "한글은 선조들이 남긴 큰 유산이에요.",
+              "en": "Hangeul is a great legacy left by our ancestors.",
+              "form": "선조",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "설날에 왜 차례를 지내요?",
+                  "en": "Why do you hold ancestral rites at Seollal?"
+                },
+                {
+                  "s": "B",
+                  "ko": "선조들께 감사하는 마음을 전하려고요.",
+                  "en": "To show our gratitude to our ancestors."
+                }
+              ],
+              "form": "선조",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5884",
+      "order": 5884,
+      "unit": 295,
+      "tier": "expert",
+      "lemma": "왕",
+      "pos": "noun",
+      "rom": "wang",
+      "hanja": "王",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "king"
+          ],
+          "examples": [
+            {
+              "ko": "이 궁궐에는 옛날에 왕이 살았어요.",
+              "en": "Kings once lived in this palace.",
+              "form": "왕",
+              "level": "haeyo"
+            },
+            {
+              "ko": "그 왕은 백성에게 존경을 받았어요.",
+              "en": "That king was respected by the people.",
+              "form": "왕",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 드라마는 무슨 이야기예요?",
+                  "en": "What's this drama about?"
+                },
+                {
+                  "s": "B",
+                  "ko": "조선 시대 어린 왕의 이야기예요.",
+                  "en": "It's about a young king in the Joseon era."
+                }
+              ],
+              "form": "왕",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5885",
+      "order": 5885,
+      "unit": 295,
+      "tier": "expert",
+      "lemma": "백성",
+      "pos": "noun",
+      "rom": "baekseong",
+      "pron": "백썽",
+      "hanja": "百姓",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "the people, subjects (of a king)"
+          ],
+          "examples": [
+            {
+              "ko": "세종대왕은 백성을 위해 한글을 만들었어요.",
+              "en": "King Sejong created Hangeul for the common people.",
+              "form": "백성",
+              "level": "haeyo"
+            },
+            {
+              "ko": "왕은 백성의 어려움을 들으려고 했어요.",
+              "en": "The king tried to listen to the people's hardships.",
+              "form": "백성",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "옛날에는 글을 읽을 수 있는 사람이 적었어요?",
+                  "en": "Were there few people who could read in the past?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 대부분의 백성은 한자를 몰랐어요.",
+                  "en": "Yes, most ordinary people did not know Chinese characters."
+                }
+              ],
+              "form": "백성",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5886",
+      "order": 5886,
+      "unit": 295,
+      "tier": "expert",
+      "lemma": "해방",
+      "pos": "noun",
+      "rom": "haebang",
+      "hanja": "解放",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "liberation"
+          ],
+          "examples": [
+            {
+              "ko": "해방 후에 많은 사람들이 고향으로 돌아왔어요.",
+              "en": "After liberation many people returned to their home towns.",
+              "form": "해방",
+              "level": "haeyo"
+            },
+            {
+              "ko": "그 운동은 여성 해방을 주장했어요.",
+              "en": "The movement called for women's liberation.",
+              "form": "해방",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "할머니는 언제 태어나셨어요?",
+                  "en": "When was your grandma born?"
+                },
+                {
+                  "s": "B",
+                  "ko": "해방되던 해에 태어나셨어요.",
+                  "en": "She was born the year of liberation."
+                }
+              ],
+              "form": "해방",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5887",
+      "order": 5887,
+      "unit": 295,
+      "tier": "expert",
+      "lemma": "광복",
+      "pos": "noun",
+      "rom": "gwangbok",
+      "hanja": "光復",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "liberation (of Korea, 15 August 1945)"
+          ],
+          "note": "광복절 = Liberation Day (15 August)",
+          "examples": [
+            {
+              "ko": "8월 15일은 광복을 기념하는 날이에요.",
+              "en": "15 August is the day that marks liberation.",
+              "form": "광복",
+              "level": "haeyo"
+            },
+            {
+              "ko": "광복 이후 한국은 새 나라를 세웠어요.",
+              "en": "After liberation Korea founded a new state.",
+              "form": "광복",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "광복을 기념하는 날에는 뭐 해요?",
+                  "en": "What do you do on the day that marks liberation?"
+                },
+                {
+                  "s": "B",
+                  "ko": "집에 태극기를 달아요.",
+                  "en": "We hang the national flag at home."
+                }
+              ],
+              "form": "광복",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5888",
+      "order": 5888,
+      "unit": 295,
+      "tier": "expert",
+      "lemma": "정복하다",
+      "pos": "verb",
+      "rom": "jeongbokada",
+      "pron": "정보카다",
+      "hanja": "征服",
+      "forms": [
+        "정복했어요",
+        "정복하고",
+        "정복할"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to conquer"
+          ],
+          "examples": [
+            {
+              "ko": "그 왕은 이웃 나라들을 정복했어요.",
+              "en": "That king conquered the neighbouring countries.",
+              "form": "정복했어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "언젠가 에베레스트산을 정복하고 싶어요.",
+              "en": "One day I'd like to conquer Everest.",
+              "form": "정복하고",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "한국어 공부는 잘돼요?",
+                  "en": "How is your Korean going?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 올해 안에 문법을 정복할 거예요.",
+                  "en": "Well, I'm going to conquer the grammar this year."
+                }
+              ],
+              "form": "정복할",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5889",
+      "order": 5889,
+      "unit": 295,
+      "tier": "expert",
+      "lemma": "멸망하다",
+      "pos": "verb",
+      "rom": "myeolmanghada",
+      "hanja": "滅亡",
+      "forms": [
+        "멸망했어요",
+        "멸망하는",
+        "멸망하고"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to fall, perish (a state, dynasty)"
+          ],
+          "examples": [
+            {
+              "ko": "로마 제국은 결국 멸망했어요.",
+              "en": "The Roman Empire eventually fell.",
+              "form": "멸망했어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "나라가 멸망하는 이유는 여러 가지가 있어요.",
+              "en": "States fall for many different reasons.",
+              "form": "멸망하는",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "고려는 언제 끝났어요?",
+                  "en": "When did Goryeo end?"
+                },
+                {
+                  "s": "B",
+                  "ko": "1392년에 멸망하고 조선이 세워졌어요.",
+                  "en": "It fell in 1392, and Joseon was founded."
+                }
+              ],
+              "form": "멸망하고",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w5890",
+      "order": 5890,
+      "unit": 295,
+      "tier": "expert",
+      "lemma": "건국",
+      "pos": "noun",
+      "rom": "geonguk",
+      "hanja": "建國",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "founding (of a state)"
+          ],
+          "examples": [
+            {
+              "ko": "그 나라는 올해 건국 100주년을 맞았어요.",
+              "en": "That country marked 100 years since its founding this year.",
+              "form": "건국",
+              "level": "haeyo"
+            },
+            {
+              "ko": "건국 신화에는 그 나라의 가치관이 담겨 있어요.",
+              "en": "A nation's founding myth reflects its values.",
+              "form": "건국",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "단군이 누구예요?",
+                  "en": "Who is Dangun?"
+                },
+                {
+                  "s": "B",
+                  "ko": "한국의 건국 신화에 나오는 인물이에요.",
+                  "en": "A figure from Korea's founding myth."
+                }
+              ],
+              "form": "건국",
               "level": "haeyo"
             }
           ]
