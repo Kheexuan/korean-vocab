@@ -465,3 +465,7 @@ button.row-item, label.row-item { cursor: pointer; }
 .st-open span { color: var(--muted); font-size: 0.82rem; }
 .st-up { font-style: normal; color: var(--ok); font-weight: 700; }
 .saved-badge { color: var(--ok); pointer-events: none; }
+
+/* Reader: meaning picked from context */
+.rs-best { border-color: var(--ok); }
+.rs-best-tag { margin-bottom: 6px; }

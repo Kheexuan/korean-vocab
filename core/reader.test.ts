@@ -69,6 +69,27 @@ describe('reader', () => {
     expect(lemma).toBeNull();
   });
 
+  it('picks the meaning of a word spelled the same from the words around it', () => {
+    const gloss = (text: string, word: string) => {
+      const t = analyse(text, index).find((x) => x.text === word)!;
+      return [vocab.entries.find((e) => e.id === t.ids[0])!.senses[0].gloss[0], t.byContext];
+    };
+    expect(gloss('겨울이라 눈이 많이 와서 길이 미끄러워요.', '눈이')).toEqual(['snow', true]);
+    expect(gloss('눈이 아파서 안과에 갔어요.', '눈이')).toEqual(['eye', true]);
+    expect(gloss('배가 고파서 밥을 먹었어요.', '배가')).toEqual(['stomach', true]);
+    expect(gloss('배를 타고 섬에 갔어요.', '배를')).toEqual(['boat', true]);
+    expect(gloss('차를 운전해서 회사에 가요.', '차를')).toEqual(['car', true]);
+    expect(gloss('한강 다리를 건너서 집에 가요.', '다리를')).toEqual(['bridge', true]);
+    expect(gloss('다리가 아파서 못 걸어요.', '다리가')).toEqual(['leg', true]);
+  });
+
+  it('always offers every meaning of a shared spelling, once each', () => {
+    const t = analyse('과일 가게에서 배를 샀어요.', index).find((x) => x.text === '배를')!;
+    const lemmas = t.ids.map(lemmaOf);
+    expect(lemmas.filter((l) => l === '배')).toHaveLength(3);
+    expect(new Set(t.ids).size).toBe(t.ids.length);
+  });
+
   it('matches phrases with a space as one word', () => {
     const phrase = vocab.entries.find((e) => e.lemma.includes(' '))!;
     const toks = analyse(`네, ${phrase.lemma}.`, index).filter((t) => t.kind === 'word');

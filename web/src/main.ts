@@ -761,7 +761,9 @@ type WordStatus = 'known' | 'todo' | 'unknown';
 
 function tokenStatus(t: Token): WordStatus {
   if (!t.ids.length) return 'unknown';
-  return t.ids.some((id) => { const e = entryById!.get(id); return e && isChecked(e, progress); }) ? 'known' : 'todo';
+  // When the words around it picked the meaning, only that meaning counts.
+  const ids = t.byContext ? t.ids.slice(0, 1) : t.ids;
+  return ids.some((id) => { const e = entryById!.get(id); return e && isChecked(e, progress); }) ? 'known' : 'todo';
 }
 
 function readerSheet(t: Token): string {
@@ -781,11 +783,16 @@ function readerSheet(t: Token): string {
       </div>
       ${parts}
       ${!t.sure && entries.length ? '<p class="rs-note">Best guess from the word ending, so it may be a different word.</p>' : ''}
-      ${entries.length > 1 ? '<p class="rs-note">This spelling has more than one meaning. Pick the one that fits.</p>' : ''}
+      ${
+        entries.length > 1
+          ? `<p class="rs-note">${t.byContext ? 'This spelling has more than one meaning. The first one fits the words around it best.' : 'This spelling has more than one meaning. Pick the one that fits.'}</p>`
+          : ''
+      }
       ${entries
         .map(
-          (e) => `
-        <div class="rs-entry">
+          (e, ei) => `
+        <div class="rs-entry ${t.byContext && ei === 0 ? 'rs-best' : ''}">
+          ${t.byContext && ei === 0 ? '<span class="badge ok rs-best-tag">Best fit here</span>' : ''}
           <div class="rs-entry-top">
             <a href="#word=${e.id}" class="rs-lemma" lang="ko">${esc(e.lemma)}${homographTag(e)}</a>
             <span class="chip pos">${esc(POS_LABEL[e.pos] ?? e.pos)}</span>

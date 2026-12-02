@@ -23,6 +23,13 @@ export interface ReaderIndex {
   phrases: Map<string, string[]>;
   /** Particle → its meaning, taken from the breakdown. */
   particles: Map<string, string>;
+  /**
+   * For entries that share a spelling with another entry: the other entries their own example
+   * sentences use, with counts (눈 "snow" → 오다, 쌓이다 …; 눈 "eye" → 아프다, 감다 …).
+   */
+  contexts: Map<string, Map<string, number>>;
+  /** Entry → the other entries with the same spelling (눈 eye ↔ 눈 snow). */
+  siblings: Map<string, string[]>;
 }
 
 export interface Token {
@@ -35,6 +42,8 @@ export interface Token {
   parts?: Part[];
   /** False when the match comes from the guessing rules. */
   sure: boolean;
+  /** Set when the spelling has several meanings and the words around it picked the first one. */
+  byContext?: boolean;
 }
 
 // Particles and other endings that attach to nouns, longest first so 에서 wins over 서.
@@ -88,7 +97,57 @@ export function buildIndex(entries: Entry[], breakdown: Breakdown = {}): ReaderI
       });
     }
   }
-  return { surfaces, lemmas, phrases, particles };
+  // Context for words spelled the same: which other words each one's own sentences use.
+  const shared = new Set([...lemmas.values()].filter((ids) => ids.length > 1).flat());
+  const contexts = new Map<string, Map<string, number>>();
+  for (const [key, words] of Object.entries(breakdown)) {
+    const owner = key.split(':')[0];
+    if (!shared.has(owner)) continue;
+    const bag = contexts.get(owner) ?? new Map<string, number>();
+    for (const { p } of words) for (const part of p) if (part.id && part.id !== owner) bag.set(part.id, (bag.get(part.id) ?? 0) + 1);
+    contexts.set(owner, bag);
+  }
+  const siblings = new Map<string, string[]>();
+  for (const ids of lemmas.values()) if (ids.length > 1) for (const id of ids) siblings.set(id, ids.filter((x) => x !== id));
+  return { surfaces, lemmas, phrases, particles, contexts, siblings };
+}
+
+/**
+ * Words with several meanings (눈 eye / snow): puts first the meaning whose own example sentences
+ * use the most of the words around it (up to `window` words either side, in the same sentence).
+ * Ties keep the order.
+ */
+export function rankByContext(tokens: Token[], index: ReaderIndex, window = 8): Token[] {
+  const words: Token[] = [];
+  const sentenceOf: number[] = [];
+  let sentence = 0;
+  for (const t of tokens) {
+    if (t.kind === 'word') {
+      words.push(t);
+      sentenceOf.push(sentence);
+    } else if (/[.!?。\n]/.test(t.text)) sentence++;
+  }
+  // A word shape seen with only one meaning (차를 in a tea sentence) can still be the other one.
+  for (const t of words) {
+    const extra = t.ids.flatMap((id) => index.siblings.get(id) ?? []).filter((id) => !t.ids.includes(id));
+    if (extra.length) t.ids = [...new Set([...t.ids, ...extra])];
+  }
+  words.forEach((t, wi) => {
+    if (t.ids.length < 2) return;
+    const near = words
+      .slice(Math.max(0, wi - window), wi + window + 1)
+      .filter((x) => x !== t && sentenceOf[words.indexOf(x)] === sentenceOf[wi])
+      .flatMap((x) => x.ids);
+    const score = (id: string) => near.reduce((n, other) => n + (index.contexts.get(id)?.get(other) ?? 0), 0);
+    const scored = t.ids.map((id, i) => ({ id, i, s: score(id) })).sort((a, b) => b.s - a.s || a.i - b.i);
+    if (scored[0].s > (scored[1]?.s ?? 0)) {
+      t.ids = scored.map((x) => x.id);
+      t.byContext = true;
+      // Parts taken from a sentence with the other meaning would contradict the choice.
+      if (t.parts?.some((p) => p.id && p.id !== t.ids[0] && t.ids.includes(p.id))) t.parts = undefined;
+    }
+  });
+  return tokens;
 }
 
 // ---------- Hangul helpers ----------
@@ -241,5 +300,5 @@ export function analyse(text: string, index: ReaderIndex): Token[] {
     pos = w.start + w.text.length;
   }
   other(text.length);
-  return tokens;
+  return rankByContext(tokens, index);
 }
