@@ -9077,6 +9077,12 @@
      ],
      "why": "Intention: -겠습니다."
     }
+   ],
+   "exclude": [
+    {
+     "f": "-겠",
+     "g": "(-아/어야겠다)"
+    }
    ]
   },
   {
@@ -16936,6 +16942,1863 @@
       "많도록"
      ],
      "why": "많다 + 던데."
+    }
+   ]
+  },
+  {
+   "id": "aya-getda",
+   "title": "-아/어야겠다",
+   "pattern": "Verb stem + 아/어야겠다",
+   "meaning": "I'd better, I'll have to (a decision you reach as you speak).",
+   "explain": [
+    "It joins -아/어야 (have to) with -겠- (intention): 가야겠어요 = I'd better go, I'll have to go.",
+    "It sounds like a decision made on the spot, often after noticing something: 비가 오네요. 우산을 가져가야겠어요.",
+    "It is about the speaker. For telling someone else what they must do, use -아/어야 해요 or -는 게 좋겠어요.",
+    "Casual: -아/어야겠다 (가야겠다). Negative decision: 안 -아/어야겠다 or -지 말아야겠다 (먹지 말아야겠어요)."
+   ],
+   "forms": [
+    {
+     "when": "ㅏ/ㅗ stem",
+     "add": "-아야겠다",
+     "eg": "가야겠어요 · 봐야겠어요"
+    },
+    {
+     "when": "Other stems",
+     "add": "-어야겠다",
+     "eg": "먹어야겠어요 · 쉬어야겠어요"
+    },
+    {
+     "when": "하다",
+     "add": "해야겠다",
+     "eg": "공부해야겠어요"
+    },
+    {
+     "when": "Not to",
+     "add": "-지 말아야겠다",
+     "eg": "늦게 자지 말아야겠어요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "벌써 열 시네요. 이제 가야겠어요.",
+     "en": "It's already ten. I'd better go now."
+    },
+    {
+     "ko": "배가 아파서 병원에 가 봐야겠어요.",
+     "en": "My stomach hurts, so I'd better see a doctor."
+    },
+    {
+     "ko": "내일 시험이니까 오늘은 일찍 자야겠다.",
+     "en": "There's a test tomorrow, so I'd better sleep early tonight."
+    },
+    {
+     "ko": "커피를 너무 많이 마셨어요. 좀 줄여야겠어요.",
+     "en": "I've drunk too much coffee. I'll have to cut down."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-겠",
+     "g": "(-아/어야겠다)"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "우산이 없네요. 하나 사야겠어요.",
+     "q": "What has the speaker decided?",
+     "options": [
+      "To buy an umbrella",
+      "To borrow an umbrella",
+      "Not to go out"
+     ],
+     "answer": 0,
+     "why": "사야겠어요 = I'd better buy one."
+    },
+    {
+     "ko": "살이 쪘어요. 운동을 시작해야겠어요.",
+     "q": "What is the speaker going to do?",
+     "options": [
+      "Start exercising",
+      "Eat more",
+      "Buy new clothes"
+     ],
+     "answer": 0,
+     "why": "-아/어야겠다 = a decision: I'll have to start."
+    },
+    {
+     "ko": "너무 피곤해서 오늘은 좀 쉬어야겠어요.",
+     "q": "Why will the speaker rest?",
+     "options": [
+      "They are very tired",
+      "They are bored",
+      "They have finished work"
+     ],
+     "answer": 0,
+     "why": "쉬어야겠어요 = I'd better rest."
+    },
+    {
+     "ko": "이 옷은 너무 작아서 바꿔야겠어요.",
+     "q": "What does the speaker plan to do with the clothes?",
+     "options": [
+      "Exchange them",
+      "Keep them",
+      "Give them away"
+     ],
+     "answer": 0,
+     "why": "바꿔야겠어요 = I'll have to exchange it."
+    },
+    {
+     "ko": "늦게 자서 피곤하네요. 오늘은 일찍 자야겠어요.",
+     "q": "When will the speaker go to bed tonight?",
+     "options": [
+      "Early",
+      "Late",
+      "Not at all"
+     ],
+     "answer": 0,
+     "why": "자야겠어요 = I'd better sleep (early)."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "비가 와요. 우산을 가져가___.",
+     "en": "It's raining. I'd better take an umbrella.",
+     "options": [
+      "야겠어요",
+      "자마자요",
+      "느라고요",
+      "도록요"
+     ],
+     "answer": 0,
+     "why": "A decision on the spot: -아/어야겠어요."
+    },
+    {
+     "kind": "choose",
+     "ko": "시간이 없어요. 택시를 타___.",
+     "en": "There's no time. I'll have to take a taxi.",
+     "options": [
+      "야겠어요",
+      "을 뻔했어요",
+      "는 척해요",
+      "던데요"
+     ],
+     "answer": 0,
+     "why": "타다 → 타야겠어요."
+    },
+    {
+     "kind": "choose",
+     "ko": "너무 많이 먹었어요. 내일부터 다이어트를 ___야겠어요.",
+     "en": "I've eaten too much. I'll have to diet from tomorrow.",
+     "options": [
+      "해",
+      "하",
+      "한",
+      "할"
+     ],
+     "answer": 0,
+     "why": "하다 → 해야겠어요."
+    },
+    {
+     "kind": "build",
+     "en": "I'd better go home now.",
+     "answer": [
+      "이제",
+      "집에",
+      "가야겠어요."
+     ],
+     "extra": [
+      "가겠어요야."
+     ],
+     "why": "가다 + 아야겠다 → 가야겠어요."
+    },
+    {
+     "kind": "build",
+     "en": "My phone is broken. I'll have to buy a new one.",
+     "answer": [
+      "휴대폰이",
+      "고장 났어요.",
+      "새로",
+      "사야겠어요."
+     ],
+     "extra": [
+      "사도록"
+     ],
+     "why": "사다 → 사야겠어요."
+    }
+   ]
+  },
+  {
+   "id": "l-tenikka",
+   "title": "-(으)ㄹ 테니까",
+   "pattern": "Stem + (으)ㄹ 테니까",
+   "meaning": "Since I'll … / since it will probably …, (so) … (a promise or guess, then a suggestion).",
+   "explain": [
+    "With 제가/내가 it is a promise: 제가 청소할 테니까 쉬세요 (I'll clean, so you rest).",
+    "With other subjects it is a guess: 길이 막힐 테니까 일찍 출발해요 (The roads will probably be busy, so let's leave early).",
+    "The second half is usually a suggestion or request (-세요, -아요, -자). 테니까 is 터 + 이니까.",
+    "Past guess: -았/었을 테니까 (they'll have arrived by now): 벌써 도착했을 테니까 전화해 봐요."
+   ],
+   "forms": [
+    {
+     "when": "Vowel stem",
+     "add": "-ㄹ 테니까",
+     "eg": "갈 테니까 · 할 테니까"
+    },
+    {
+     "when": "Consonant stem",
+     "add": "-을 테니까",
+     "eg": "먹을 테니까 · 있을 테니까"
+    },
+    {
+     "when": "Past guess",
+     "add": "-았/었을 테니까",
+     "eg": "끝났을 테니까"
+    },
+    {
+     "when": "Shorter",
+     "add": "-ㄹ 테니",
+     "eg": "바쁠 테니 나중에 연락해요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "제가 설거지할 테니까 쉬세요.",
+     "en": "I'll do the washing-up, so you rest."
+    },
+    {
+     "ko": "주말이라 사람이 많을 테니까 예약하고 가요.",
+     "en": "It'll be busy at the weekend, so let's book before we go."
+    },
+    {
+     "ko": "제가 금방 갈 테니까 조금만 기다려 주세요.",
+     "en": "I'll be there soon, so please wait a moment."
+    },
+    {
+     "ko": "지금쯤 회의가 끝났을 테니까 전화해 보세요.",
+     "en": "The meeting will have finished by now, so try calling."
+    }
+   ],
+   "tags": [
+    {
+     "f": "터",
+     "g": "(-ㄹ 테니까)"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "제가 운전할 테니까 주무세요.",
+     "q": "What is the speaker offering?",
+     "options": [
+      "To drive so the other can sleep",
+      "To sleep while the other drives",
+      "To take a taxi"
+     ],
+     "answer": 0,
+     "why": "제가 … ㄹ 테니까 = I'll …, so …."
+    },
+    {
+     "ko": "밖이 추울 테니까 따뜻하게 입어요.",
+     "q": "Why dress warmly?",
+     "options": [
+      "It will probably be cold out",
+      "It is snowing now",
+      "The heating is broken"
+     ],
+     "answer": 0,
+     "why": "A guess: 추울 테니까 = since it'll be cold."
+    },
+    {
+     "ko": "제가 표를 살 테니까 자리 좀 맡아 주세요.",
+     "q": "Who will buy the tickets?",
+     "options": [
+      "The speaker",
+      "The listener",
+      "Nobody"
+     ],
+     "answer": 0,
+     "why": "제가 살 테니까 = I'll buy them."
+    },
+    {
+     "ko": "지금은 바쁠 테니까 나중에 전화하세요.",
+     "q": "Why call later?",
+     "options": [
+      "The person is probably busy now",
+      "The phone is broken",
+      "It is too late"
+     ],
+     "answer": 0,
+     "why": "바쁠 테니까 = they'll probably be busy."
+    },
+    {
+     "ko": "벌써 도착했을 테니까 문자 보내 봐요.",
+     "q": "What does the speaker think?",
+     "options": [
+      "They have probably arrived already",
+      "They have not left yet",
+      "They are lost"
+     ],
+     "answer": 0,
+     "why": "-았을 테니까 = they will have …."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "제가 커피를 ___ 테니까 앉아 계세요.",
+     "en": "I'll make the coffee, so stay sitting down.",
+     "options": [
+      "탈",
+      "타는",
+      "탄",
+      "타던"
+     ],
+     "answer": 0,
+     "why": "Promise: -ㄹ 테니까."
+    },
+    {
+     "kind": "choose",
+     "ko": "길이 막힐 ___ 일찍 출발해요.",
+     "en": "The roads will probably be busy, so let's leave early.",
+     "options": [
+      "테니까",
+      "김에",
+      "채로",
+      "대로"
+     ],
+     "answer": 0,
+     "why": "A guess + suggestion: 막힐 테니까."
+    },
+    {
+     "kind": "choose",
+     "ko": "음식이 많을 ___ 배고프게 오세요.",
+     "en": "There'll be lots of food, so come hungry.",
+     "options": [
+      "테니까",
+      "뻔해서",
+      "척해서",
+      "바람에"
+     ],
+     "answer": 0,
+     "why": "많다 → 많을 테니까."
+    },
+    {
+     "kind": "build",
+     "en": "I'll pay, so you order.",
+     "answer": [
+      "제가",
+      "계산할",
+      "테니까",
+      "주문하세요."
+     ],
+     "extra": [
+      "계산한"
+     ],
+     "why": "Promise: 계산할 테니까."
+    },
+    {
+     "kind": "build",
+     "en": "It'll be cold, so take a coat.",
+     "answer": [
+      "추울",
+      "테니까",
+      "코트를",
+      "가져가세요."
+     ],
+     "extra": [
+      "추운"
+     ],
+     "why": "춥다 → 추울 테니까."
+    }
+   ]
+  },
+  {
+   "id": "na-boda",
+   "title": "-나 보다 / -(으)ㄴ가 보다",
+   "pattern": "Verb + 나 보다 · Adjective + (으)ㄴ가 보다",
+   "meaning": "It seems, must be, I guess (a guess from what you see or hear).",
+   "explain": [
+    "Use it when you guess from evidence: 불이 꺼졌네요. 다 퇴근했나 봐요 (The lights are off. Everyone must have gone home).",
+    "Verbs (and 있다/없다) take -나 보다: 비가 오나 봐요. Adjectives take -(으)ㄴ가 보다: 바쁜가 봐요. In speech -나 보다 is also used after adjectives.",
+    "Past: -았/었나 보다: 많이 먹었나 봐요. Noun: N인가 보다: 학생인가 봐요.",
+    "It is a guess about other people or things, not about yourself (you know your own state)."
+   ],
+   "forms": [
+    {
+     "when": "Verb",
+     "add": "-나 보다",
+     "eg": "오나 봐요 · 자나 봐요"
+    },
+    {
+     "when": "Adjective",
+     "add": "-(으)ㄴ가 보다",
+     "eg": "바쁜가 봐요 · 좋은가 봐요"
+    },
+    {
+     "when": "Past",
+     "add": "-았/었나 보다",
+     "eg": "끝났나 봐요"
+    },
+    {
+     "when": "Noun",
+     "add": "N인가 보다",
+     "eg": "휴일인가 봐요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "사람들이 우산을 쓰고 있네요. 비가 오나 봐요.",
+     "en": "People have umbrellas up. It must be raining."
+    },
+    {
+     "ko": "그 식당은 늘 줄이 길어요. 맛있나 봐요.",
+     "en": "There is always a long queue at that restaurant. It must be good."
+    },
+    {
+     "ko": "친구가 전화를 안 받아요. 바쁜가 봐요.",
+     "en": "My friend isn't answering. They must be busy."
+    },
+    {
+     "ko": "가게 문이 닫혀 있어요. 오늘 쉬는 날인가 봐요.",
+     "en": "The shop is shut. It must be their day off."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-나",
+     "g": "보다"
+    },
+    {
+     "f": "-나",
+     "g": "(봐)"
+    },
+    {
+     "f": "-ㄴ가",
+     "g": "(-ㄴ가 보다)"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "눈이 빨개요. 어제 많이 울었나 봐요.",
+     "q": "What is the speaker doing?",
+     "options": [
+      "Guessing from red eyes",
+      "Remembering crying",
+      "Asking a question"
+     ],
+     "answer": 0,
+     "why": "-었나 봐요 = it seems they …ed."
+    },
+    {
+     "ko": "아이가 계속 하품을 하네요. 졸린가 봐요.",
+     "q": "What does the speaker think?",
+     "options": [
+      "The child seems sleepy",
+      "The child is hungry",
+      "The child is ill"
+     ],
+     "answer": 0,
+     "why": "졸린가 봐요 = must be sleepy."
+    },
+    {
+     "ko": "길이 젖었어요. 밤에 비가 왔나 봐요.",
+     "q": "How does the speaker know it rained?",
+     "options": [
+      "The road is wet",
+      "They heard the forecast",
+      "They saw the rain"
+     ],
+     "answer": 0,
+     "why": "A guess from evidence."
+    },
+    {
+     "ko": "전화를 안 받네요. 자나 봐요.",
+     "q": "What is the guess?",
+     "options": [
+      "They are probably asleep",
+      "They are definitely out",
+      "Their phone is lost"
+     ],
+     "answer": 0,
+     "why": "자나 봐요 = they must be sleeping."
+    },
+    {
+     "ko": "저 가게에 사람이 많네요. 세일인가 봐요.",
+     "q": "Why might the shop be busy?",
+     "options": [
+      "There may be a sale",
+      "It is closing for good",
+      "It is a new shop"
+     ],
+     "answer": 0,
+     "why": "N인가 봐요 = it seems to be N."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "밖이 시끄러워요. 무슨 일이 있___ 봐요.",
+     "en": "It's noisy outside. Something must be going on.",
+     "options": [
+      "나",
+      "을",
+      "던",
+      "자"
+     ],
+     "answer": 0,
+     "why": "있다 takes -나 보다."
+    },
+    {
+     "kind": "choose",
+     "ko": "얼굴이 빨개요. 더___ 봐요.",
+     "en": "Your face is red. You must be hot.",
+     "options": [
+      "운가",
+      "우나요",
+      "울까",
+      "웠던"
+     ],
+     "answer": 0,
+     "why": "덥다 → 더운가 봐요."
+    },
+    {
+     "kind": "choose",
+     "ko": "불이 꺼졌어요. 다 퇴근했___ 봐요.",
+     "en": "The lights are off. Everyone must have gone home.",
+     "options": [
+      "나",
+      "는",
+      "을",
+      "자"
+     ],
+     "answer": 0,
+     "why": "Past guess: -었나 봐요."
+    },
+    {
+     "kind": "build",
+     "en": "They aren't answering. They must be busy.",
+     "answer": [
+      "전화를",
+      "안",
+      "받아요.",
+      "바쁜가",
+      "봐요."
+     ],
+     "extra": [
+      "바쁘나가"
+     ],
+     "why": "바쁘다 → 바쁜가 봐요."
+    },
+    {
+     "kind": "build",
+     "en": "The ground is wet. It must have rained.",
+     "answer": [
+      "땅이",
+      "젖었어요.",
+      "비가",
+      "왔나",
+      "봐요."
+     ],
+     "extra": [
+      "왔는가요"
+     ],
+     "why": "Past guess: 왔나 봐요."
+    }
+   ]
+  },
+  {
+   "id": "daneun",
+   "title": "-다는 / -(이)라는",
+   "pattern": "Plain statement + 는 + noun",
+   "meaning": "That says …, the … that …, called … (reported content describing a noun).",
+   "explain": [
+    "It turns a reported statement into a description of a noun: 내일 비가 온다는 소식 (the news that it will rain tomorrow).",
+    "It is short for -다고 하는: 결혼한다는 이야기 = 결혼한다고 하는 이야기.",
+    "Verbs: -ㄴ/는다는 (간다는, 먹는다는). Adjectives and past: -다는 (좋다는, 갔다는). Nouns: -(이)라는 (학생이라는, 김민수라는 사람).",
+    "Common nouns after it: 이야기, 소식, 말, 생각, 뜻, 사실, 연락. N(이)라는 N also means \"a … called …\": 미소라는 카페."
+   ],
+   "forms": [
+    {
+     "when": "Verb (present)",
+     "add": "-ㄴ/는다는",
+     "eg": "이사한다는 소식 · 먹는다는 말"
+    },
+    {
+     "when": "Adjective",
+     "add": "-다는",
+     "eg": "맛있다는 식당"
+    },
+    {
+     "when": "Past",
+     "add": "-았/었다는",
+     "eg": "합격했다는 연락"
+    },
+    {
+     "when": "Noun",
+     "add": "-(이)라는",
+     "eg": "친구라는 사람 · 미소라는 카페"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "친구가 결혼한다는 소식을 들었어요.",
+     "en": "I heard the news that my friend is getting married."
+    },
+    {
+     "ko": "그 식당이 맛있다는 말이 많아요.",
+     "en": "Lots of people say that restaurant is good."
+    },
+    {
+     "ko": "시험에 합격했다는 연락을 받았어요.",
+     "en": "I got word that I had passed the exam."
+    },
+    {
+     "ko": "\"봄\"이라는 카페에서 만나요.",
+     "en": "Let's meet at a café called Bom."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-다는"
+    },
+    {
+     "f": "-ㄴ다는"
+    },
+    {
+     "f": "-는다는"
+    },
+    {
+     "f": "-라는"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "회사를 그만둔다는 이야기가 있어요.",
+     "q": "What is the story about?",
+     "options": [
+      "Someone quitting the company",
+      "Someone joining the company",
+      "A company party"
+     ],
+     "answer": 0,
+     "why": "그만둔다는 이야기 = the story that (they) are quitting."
+    },
+    {
+     "ko": "내일 눈이 온다는 예보를 봤어요.",
+     "q": "What did the forecast say?",
+     "options": [
+      "It will snow tomorrow",
+      "It snowed yesterday",
+      "It will be sunny"
+     ],
+     "answer": 0,
+     "why": "-ㄴ다는 예보 = a forecast that …."
+    },
+    {
+     "ko": "지민이라는 사람이 찾아왔어요.",
+     "q": "Who came?",
+     "options": [
+      "A person called Jimin",
+      "Jimin's friend",
+      "Nobody"
+     ],
+     "answer": 0,
+     "why": "N이라는 사람 = a person called N."
+    },
+    {
+     "ko": "그 영화가 재미없다는 평이 많아요.",
+     "q": "What do the reviews say?",
+     "options": [
+      "The film is boring",
+      "The film is a hit",
+      "The film is long"
+     ],
+     "answer": 0,
+     "why": "재미없다는 평 = reviews saying it is dull."
+    },
+    {
+     "ko": "늦는다는 문자가 왔어요.",
+     "q": "What did the text say?",
+     "options": [
+      "Someone will be late",
+      "Someone has arrived",
+      "Someone is ill"
+     ],
+     "answer": 0,
+     "why": "늦는다는 문자 = a text saying (they) will be late."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "동생이 대학에 합격했___ 소식을 들었어요.",
+     "en": "I heard the news that my younger sibling got into university.",
+     "options": [
+      "다는",
+      "라는",
+      "는다는",
+      "던"
+     ],
+     "answer": 0,
+     "why": "Past statement: -았/었다는."
+    },
+    {
+     "kind": "choose",
+     "ko": "\"하늘\"이___ 이름의 식당이에요.",
+     "en": "It's a restaurant called Haneul.",
+     "options": [
+      "라는",
+      "다는",
+      "ㄴ다는",
+      "는"
+     ],
+     "answer": 0,
+     "why": "Noun: N(이)라는."
+    },
+    {
+     "kind": "choose",
+     "ko": "내일 비가 온___ 말이 있어요.",
+     "en": "There's talk that it will rain tomorrow.",
+     "options": [
+      "다는",
+      "라는",
+      "았다는",
+      "던"
+     ],
+     "answer": 0,
+     "why": "오다 (verb, present) → 온다는."
+    },
+    {
+     "kind": "build",
+     "en": "I heard the news that they are moving.",
+     "answer": [
+      "이사한다는",
+      "소식을",
+      "들었어요."
+     ],
+     "extra": [
+      "이사하라는"
+     ],
+     "why": "Verb present: 이사한다는."
+    },
+    {
+     "kind": "build",
+     "en": "A person called Minho phoned.",
+     "answer": [
+      "민호라는",
+      "사람이",
+      "전화했어요."
+     ],
+     "extra": [
+      "민호다는"
+     ],
+     "why": "Noun: 민호라는."
+    }
+   ]
+  },
+  {
+   "id": "dani",
+   "title": "-다니 / -(이)라니",
+   "pattern": "Plain statement + 니",
+   "meaning": "(Surprise) … ?! / I can't believe that …",
+   "explain": [
+    "React to something surprising you have just heard or seen: 벌써 끝났다니! (It's over already?!).",
+    "Often followed by a comment: 시험에 떨어졌다니 믿을 수 없어요 (I can't believe you failed the exam).",
+    "Verbs: -ㄴ/는다니 (간다니, 먹는다니). Adjectives and past: -다니 (춥다니, 갔다니). Nouns: -(이)라니 (학생이라니).",
+    "With a reported command or suggestion: -(으)라니 (가라니?), -자니 (가자니?). Do not confuse with -다니까 (I told you)."
+   ],
+   "forms": [
+    {
+     "when": "Verb",
+     "add": "-ㄴ/는다니",
+     "eg": "이사 간다니 · 먹는다니"
+    },
+    {
+     "when": "Adjective",
+     "add": "-다니",
+     "eg": "이렇게 춥다니"
+    },
+    {
+     "when": "Past",
+     "add": "-았/었다니",
+     "eg": "벌써 끝났다니"
+    },
+    {
+     "when": "Noun",
+     "add": "-(이)라니",
+     "eg": "이게 공짜라니"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "벌써 열두 시라니, 시간이 정말 빠르네요.",
+     "en": "Twelve o'clock already? Time really flies."
+    },
+    {
+     "ko": "그 사람이 회사를 그만뒀다니 놀랐어요.",
+     "en": "I was surprised to hear they had quit."
+    },
+    {
+     "ko": "이렇게 비싸다니, 다른 데서 사야겠어요.",
+     "en": "This expensive? I'll have to buy it somewhere else."
+    },
+    {
+     "ko": "한 시간이나 기다렸다니 정말 미안해요.",
+     "en": "You waited a whole hour? I'm really sorry."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-다니"
+    },
+    {
+     "f": "-ㄴ다니"
+    },
+    {
+     "f": "-는다니"
+    },
+    {
+     "f": "-라니"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "벌써 다 먹었다니!",
+     "q": "How does the speaker feel?",
+     "options": [
+      "Surprised it has all been eaten",
+      "Hungry",
+      "Pleased to cook more"
+     ],
+     "answer": 0,
+     "why": "-다니 = surprise at what happened."
+    },
+    {
+     "ko": "내일 시험이라니, 몰랐어요.",
+     "q": "What has the speaker just found out?",
+     "options": [
+      "There's an exam tomorrow",
+      "The exam was cancelled",
+      "They passed the exam"
+     ],
+     "answer": 0,
+     "why": "N이라니 = surprise at a fact."
+    },
+    {
+     "ko": "그 가게가 문을 닫는다니 아쉬워요.",
+     "q": "Why does the speaker feel sorry?",
+     "options": [
+      "The shop is closing",
+      "The shop is too expensive",
+      "The shop moved nearby"
+     ],
+     "answer": 0,
+     "why": "닫는다니 아쉬워요 = sad to hear it is closing."
+    },
+    {
+     "ko": "이 가방이 만 원이라니 정말 싸네요.",
+     "q": "What surprises the speaker?",
+     "options": [
+      "How cheap the bag is",
+      "How heavy the bag is",
+      "That the bag is sold out"
+     ],
+     "answer": 0,
+     "why": "만 원이라니 = only ten thousand won?!"
+    },
+    {
+     "ko": "한국어를 일 년 만에 그렇게 잘하다니요!",
+     "q": "What is the speaker reacting to?",
+     "options": [
+      "How well someone speaks after a year",
+      "That someone gave up Korean",
+      "That a course is a year long"
+     ],
+     "answer": 0,
+     "why": "-다니요 = surprised admiration."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "벌써 겨울이___, 시간이 빠르네요.",
+     "en": "Winter already? Time flies.",
+     "options": [
+      "라니",
+      "다니",
+      "는다니",
+      "던데"
+     ],
+     "answer": 0,
+     "why": "Noun: N(이)라니."
+    },
+    {
+     "kind": "choose",
+     "ko": "그 사람이 결혼했___ 몰랐어요.",
+     "en": "They got married? I had no idea.",
+     "options": [
+      "다니",
+      "라니",
+      "도록",
+      "자마자"
+     ],
+     "answer": 0,
+     "why": "Past: -았/었다니."
+    },
+    {
+     "kind": "choose",
+     "ko": "이렇게 맛있___ 또 와야겠어요.",
+     "en": "This tasty? I'll have to come again.",
+     "options": [
+      "다니",
+      "라니",
+      "는다니",
+      "던"
+     ],
+     "answer": 0,
+     "why": "Adjective: -다니."
+    },
+    {
+     "kind": "build",
+     "en": "You're moving abroad? I'll miss you.",
+     "answer": [
+      "외국으로",
+      "이사 간다니",
+      "보고 싶을 거예요."
+     ],
+     "extra": [
+      "이사 가라니"
+     ],
+     "why": "Verb present: 간다니."
+    },
+    {
+     "kind": "build",
+     "en": "The meeting is cancelled? That's good news.",
+     "answer": [
+      "회의가",
+      "취소됐다니",
+      "다행이에요."
+     ],
+     "extra": [
+      "취소됐도록"
+     ],
+     "why": "Past: 취소됐다니."
+    }
+   ]
+  },
+  {
+   "id": "ppunida",
+   "title": "-(으)ㄹ 뿐이다 / N뿐",
+   "pattern": "Stem + (으)ㄹ 뿐이다 · Noun + 뿐",
+   "meaning": "Only, just, nothing more than.",
+   "explain": [
+    "-(으)ㄹ 뿐이다 says that is all there is to it: 친구일 뿐이에요 (We're just friends). 조금 피곤할 뿐이에요 (I'm only a bit tired).",
+    "Past: -았/었을 뿐이다: 제 일을 했을 뿐이에요 (I only did my job).",
+    "After nouns, 뿐 means \"only\": 너뿐이야 (only you), 한 명뿐이에요 (only one person). It often goes with 이다 or with 아니라 (not only).",
+    "-(으)ㄹ 뿐만 아니라 = not only … but also: 싸고 맛있을 뿐만 아니라 양도 많아요."
+   ],
+   "forms": [
+    {
+     "when": "Present",
+     "add": "-(으)ㄹ 뿐이다",
+     "eg": "볼 뿐이에요 · 작을 뿐이에요"
+    },
+    {
+     "when": "Past",
+     "add": "-았/었을 뿐이다",
+     "eg": "물어봤을 뿐이에요"
+    },
+    {
+     "when": "Noun",
+     "add": "N뿐",
+     "eg": "물뿐이에요 · 하나뿐"
+    },
+    {
+     "when": "Not only",
+     "add": "-(으)ㄹ 뿐만 아니라",
+     "eg": "쌀 뿐만 아니라"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "걱정하지 마세요. 조금 피곤할 뿐이에요.",
+     "en": "Don't worry. I'm just a little tired."
+    },
+    {
+     "ko": "저는 제 일을 했을 뿐이에요.",
+     "en": "I only did my job."
+    },
+    {
+     "ko": "냉장고에 물뿐이에요.",
+     "en": "There's nothing in the fridge but water."
+    },
+    {
+     "ko": "그 사람은 친구일 뿐이에요.",
+     "en": "They're just a friend."
+    }
+   ],
+   "tags": [
+    {
+     "f": "뿐"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "구경할 뿐이에요. 안 살 거예요.",
+     "q": "What is the speaker doing?",
+     "options": [
+      "Just looking",
+      "Buying something",
+      "Selling something"
+     ],
+     "answer": 0,
+     "why": "-ㄹ 뿐이에요 = only, just."
+    },
+    {
+     "ko": "제가 아는 사람은 민수뿐이에요.",
+     "q": "How many people does the speaker know?",
+     "options": [
+      "Only Minsu",
+      "Many people",
+      "Nobody"
+     ],
+     "answer": 0,
+     "why": "N뿐 = only N."
+    },
+    {
+     "ko": "저는 질문을 했을 뿐인데 화를 냈어요.",
+     "q": "What did the speaker do?",
+     "options": [
+      "Only asked a question",
+      "Shouted",
+      "Left early"
+     ],
+     "answer": 0,
+     "why": "-았을 뿐이다 = only did."
+    },
+    {
+     "ko": "비싸지 않아요. 조금 오래됐을 뿐이에요.",
+     "q": "What is the only problem?",
+     "options": [
+      "It's a bit old",
+      "It's expensive",
+      "It's broken"
+     ],
+     "answer": 0,
+     "why": "-을 뿐이다 limits it to that."
+    },
+    {
+     "ko": "이 가게는 쌀 뿐만 아니라 친절해요.",
+     "q": "What is true of the shop?",
+     "options": [
+      "Cheap and friendly",
+      "Cheap but rude",
+      "Expensive and friendly"
+     ],
+     "answer": 0,
+     "why": "-ㄹ 뿐만 아니라 = not only … but also."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "화난 게 아니라 조금 피곤___ 뿐이에요.",
+     "en": "I'm not angry, just a bit tired.",
+     "options": [
+      "할",
+      "한",
+      "하는",
+      "해서"
+     ],
+     "answer": 0,
+     "why": "-ㄹ 뿐이다 after the stem."
+    },
+    {
+     "kind": "choose",
+     "ko": "제가 믿는 사람은 당신___.",
+     "en": "You are the only one I trust.",
+     "options": [
+      "뿐이에요",
+      "만큼이에요",
+      "대로예요",
+      "채예요"
+     ],
+     "answer": 0,
+     "why": "N뿐이다 = only N."
+    },
+    {
+     "kind": "choose",
+     "ko": "저는 시키는 대로 했___ 뿐이에요.",
+     "en": "I only did as I was told.",
+     "options": [
+      "을",
+      "는",
+      "던",
+      "다"
+     ],
+     "answer": 0,
+     "why": "Past: -았/었을 뿐이다."
+    },
+    {
+     "kind": "build",
+     "en": "I'm just looking.",
+     "answer": [
+      "그냥",
+      "구경할",
+      "뿐이에요."
+     ],
+     "extra": [
+      "구경한"
+     ],
+     "why": "-ㄹ 뿐이에요."
+    },
+    {
+     "kind": "build",
+     "en": "There's only one left.",
+     "answer": [
+      "하나",
+      "남았을",
+      "뿐이에요."
+     ],
+     "extra": [
+      "남았는"
+     ],
+     "why": "Past: 남았을 뿐이에요."
+    }
+   ]
+  },
+  {
+   "id": "neun-daero",
+   "title": "-는 대로",
+   "pattern": "Verb stem + 는 대로",
+   "meaning": "As soon as; (do it) the way that, as.",
+   "explain": [
+    "\"As soon as\": 도착하는 대로 연락할게요 (I'll call as soon as I arrive). The second half is a promise, request or plan, not a past event.",
+    "\"The way that, as\": 들은 대로 (as I heard), 시키는 대로 (as you are told), 마음대로 (as you like).",
+    "For \"as\" about the past use -(으)ㄴ 대로: 배운 대로 해 보세요 (Do it the way you learnt).",
+    "With nouns, N대로 means \"according to N\": 계획대로 (as planned), 순서대로 (in order)."
+   ],
+   "forms": [
+    {
+     "when": "As soon as",
+     "add": "-는 대로",
+     "eg": "끝나는 대로 · 받는 대로"
+    },
+    {
+     "when": "The way (present)",
+     "add": "-는 대로",
+     "eg": "말하는 대로"
+    },
+    {
+     "when": "The way (past)",
+     "add": "-(으)ㄴ 대로",
+     "eg": "본 대로 · 배운 대로"
+    },
+    {
+     "when": "Noun",
+     "add": "N대로",
+     "eg": "계획대로 · 순서대로"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "회의가 끝나는 대로 전화 드릴게요.",
+     "en": "I'll call you as soon as the meeting is over."
+    },
+    {
+     "ko": "도착하는 대로 문자 보내 주세요.",
+     "en": "Please text me as soon as you arrive."
+    },
+    {
+     "ko": "선생님이 가르쳐 준 대로 해 봤어요.",
+     "en": "I tried it the way the teacher showed me."
+    },
+    {
+     "ko": "제가 말하는 대로 따라 하세요.",
+     "en": "Repeat after me, just as I say it."
+    }
+   ],
+   "tags": [
+    {
+     "f": "대로",
+     "g": "as, in the way that"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "결과가 나오는 대로 알려 드릴게요.",
+     "q": "When will the speaker tell you?",
+     "options": [
+      "As soon as the results come out",
+      "Before the results",
+      "Next year"
+     ],
+     "answer": 0,
+     "why": "-는 대로 = as soon as."
+    },
+    {
+     "ko": "들은 대로 말했을 뿐이에요.",
+     "q": "How did the speaker say it?",
+     "options": [
+      "Exactly as they heard it",
+      "With changes",
+      "In a different language"
+     ],
+     "answer": 0,
+     "why": "-은 대로 = the way that."
+    },
+    {
+     "ko": "일이 끝나는 대로 갈게요.",
+     "q": "When is the speaker coming?",
+     "options": [
+      "Straight after work",
+      "Before work",
+      "Tomorrow"
+     ],
+     "answer": 0,
+     "why": "끝나는 대로 = as soon as it ends."
+    },
+    {
+     "ko": "설명서에 나온 대로 조립했어요.",
+     "q": "How was it put together?",
+     "options": [
+      "Following the instructions",
+      "Without instructions",
+      "By a shop"
+     ],
+     "answer": 0,
+     "why": "나온 대로 = as shown."
+    },
+    {
+     "ko": "돈이 생기는 대로 갚을게요.",
+     "q": "When will the speaker pay back?",
+     "options": [
+      "As soon as they have money",
+      "Never",
+      "Before they get paid"
+     ],
+     "answer": 0,
+     "why": "생기는 대로 = as soon as (I) get it."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "집에 도착하___ 연락할게요.",
+     "en": "I'll be in touch as soon as I get home.",
+     "options": [
+      "는 대로",
+      "는 김에",
+      "ㄴ 채로",
+      "ㄹ 테니까"
+     ],
+     "answer": 0,
+     "why": "As soon as: -는 대로."
+    },
+    {
+     "kind": "choose",
+     "ko": "제가 쓴 ___ 따라 쓰세요.",
+     "en": "Copy it the way I wrote it.",
+     "options": [
+      "대로",
+      "김에",
+      "채로",
+      "만큼만"
+     ],
+     "answer": 0,
+     "why": "Past \"the way\": -(으)ㄴ 대로."
+    },
+    {
+     "kind": "choose",
+     "ko": "준비가 되___ 출발해요.",
+     "en": "Let's set off as soon as we're ready.",
+     "options": [
+      "는 대로",
+      "ㄴ 대로",
+      "던 대로",
+      "ㄹ 대로"
+     ],
+     "answer": 0,
+     "why": "As soon as: 되는 대로."
+    },
+    {
+     "kind": "build",
+     "en": "I'll reply as soon as I check.",
+     "answer": [
+      "확인하는",
+      "대로",
+      "답장할게요."
+     ],
+     "extra": [
+      "확인한다"
+     ],
+     "why": "As soon as: 확인하는 대로."
+    },
+    {
+     "kind": "build",
+     "en": "Do it the way you learnt.",
+     "answer": [
+      "배운",
+      "대로",
+      "해",
+      "보세요."
+     ],
+     "extra": [
+      "배우는다"
+     ],
+     "why": "Past \"the way\": 배운 대로."
+    }
+   ]
+  },
+  {
+   "id": "e-bihae",
+   "title": "-에 비해(서)",
+   "pattern": "Noun + 에 비해(서)",
+   "meaning": "Compared with, for (its size, price, age …).",
+   "explain": [
+    "It compares one thing with another: 작년에 비해 따뜻해요 (It's warmer compared with last year).",
+    "It can also mean \"for, considering\": 나이에 비해 젊어 보여요 (You look young for your age). 가격에 비해 맛있어요 (It's tasty for the price).",
+    "It is a little more formal than 보다; it often appears in news and reports: 지난달에 비해 3% 올랐습니다.",
+    "Forms: 에 비해, 에 비해서, 에 비하면 (if you compare with): 서울에 비하면 조용한 편이에요."
+   ],
+   "forms": [
+    {
+     "when": "Compared with",
+     "add": "N에 비해(서)",
+     "eg": "작년에 비해"
+    },
+    {
+     "when": "For, considering",
+     "add": "N에 비해",
+     "eg": "나이에 비해"
+    },
+    {
+     "when": "If you compare",
+     "add": "N에 비하면",
+     "eg": "서울에 비하면"
+    },
+    {
+     "when": "Clause",
+     "add": "-는 것에 비해",
+     "eg": "노력한 것에 비해"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "올해는 작년에 비해 눈이 많이 왔어요.",
+     "en": "It has snowed more this year than last year."
+    },
+    {
+     "ko": "이 식당은 가격에 비해 양이 많아요.",
+     "en": "This restaurant gives large portions for the price."
+    },
+    {
+     "ko": "동생은 나이에 비해 키가 커요.",
+     "en": "My younger sibling is tall for their age."
+    },
+    {
+     "ko": "서울에 비하면 이 도시는 조용한 편이에요.",
+     "en": "Compared with Seoul, this city is fairly quiet."
+    }
+   ],
+   "tags": [
+    {
+     "f": "비하다",
+     "g": "(-에 비해)"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "지난주에 비해 많이 따뜻해졌어요.",
+     "q": "What has changed?",
+     "options": [
+      "It's much warmer than last week",
+      "It's colder than last week",
+      "Nothing has changed"
+     ],
+     "answer": 0,
+     "why": "N에 비해 = compared with N."
+    },
+    {
+     "ko": "이 가방은 크기에 비해 가벼워요.",
+     "q": "What is true of the bag?",
+     "options": [
+      "It's light for its size",
+      "It's heavy for its size",
+      "It's very small"
+     ],
+     "answer": 0,
+     "why": "N에 비해 = for (its) N."
+    },
+    {
+     "ko": "할머니는 연세에 비해 건강하세요.",
+     "q": "What does the speaker say about the grandmother?",
+     "options": [
+      "Healthy for her age",
+      "Often ill",
+      "Very young"
+     ],
+     "answer": 0,
+     "why": "연세에 비해 = for her age."
+    },
+    {
+     "ko": "노력에 비해 결과가 아쉬워요.",
+     "q": "How does the speaker feel about the result?",
+     "options": [
+      "Disappointing given the effort",
+      "Better than expected",
+      "Exactly as planned"
+     ],
+     "answer": 0,
+     "why": "N에 비해 = considering N."
+    },
+    {
+     "ko": "시골에 비하면 도시는 너무 시끄러워요.",
+     "q": "Which place is noisier?",
+     "options": [
+      "The city",
+      "The countryside",
+      "Both are quiet"
+     ],
+     "answer": 0,
+     "why": "N에 비하면 = compared with N."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "작년___ 물가가 많이 올랐어요.",
+     "en": "Prices have gone up a lot compared with last year.",
+     "options": [
+      "에 비해",
+      "대로",
+      "김에",
+      "채로"
+     ],
+     "answer": 0,
+     "why": "Compared with: N에 비해."
+    },
+    {
+     "kind": "choose",
+     "ko": "이 차는 크기에 ___ 기름이 적게 들어요.",
+     "en": "This car uses little fuel for its size.",
+     "options": [
+      "비해",
+      "따라",
+      "대해",
+      "위해"
+     ],
+     "answer": 0,
+     "why": "For its size: 크기에 비해."
+    },
+    {
+     "kind": "choose",
+     "ko": "서울___ 부산이 따뜻한 편이에요.",
+     "en": "Busan is fairly warm compared with Seoul.",
+     "options": [
+      "에 비하면",
+      "에 대하면",
+      "에 따르면",
+      "에 위하면"
+     ],
+     "answer": 0,
+     "why": "If you compare with: 에 비하면."
+    },
+    {
+     "kind": "build",
+     "en": "It is tasty for the price.",
+     "answer": [
+      "가격에",
+      "비해",
+      "맛있어요."
+     ],
+     "extra": [
+      "가격을"
+     ],
+     "why": "For the price: 가격에 비해."
+    },
+    {
+     "kind": "build",
+     "en": "It is quieter than yesterday.",
+     "answer": [
+      "어제에",
+      "비해",
+      "조용해요."
+     ],
+     "extra": [
+      "어제를"
+     ],
+     "why": "Compared with: 어제에 비해."
+    }
+   ]
+  },
+  {
+   "id": "neun-gime",
+   "title": "-는 김에",
+   "pattern": "Verb stem + 는 김에 · Noun + 하는 김에",
+   "meaning": "While you are at it, since you are (doing) … anyway.",
+   "explain": [
+    "Use it when one action gives you the chance to do another: 마트에 가는 김에 우유도 사 올게요 (While I'm going to the shop, I'll get milk too).",
+    "Past: -(으)ㄴ 김에 when the first action is done: 일어난 김에 산책했어요 (Since I was up anyway, I went for a walk).",
+    "With 하다 nouns: 청소하는 김에, 이야기 나온 김에 (since it has come up).",
+    "The second action is usually extra, done \"while you are at it\": 나가는 김에 쓰레기 좀 버려 주세요."
+   ],
+   "forms": [
+    {
+     "when": "Present",
+     "add": "-는 김에",
+     "eg": "가는 김에 · 나가는 김에"
+    },
+    {
+     "when": "Past",
+     "add": "-(으)ㄴ 김에",
+     "eg": "온 김에 · 일어난 김에"
+    },
+    {
+     "when": "하다 nouns",
+     "add": "N하는 김에",
+     "eg": "청소하는 김에"
+    },
+    {
+     "when": "Set phrase",
+     "add": "말이 나온 김에",
+     "eg": "since we're on the subject"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "편의점에 가는 김에 물 좀 사다 주세요.",
+     "en": "While you are going to the shop, please get me some water."
+    },
+    {
+     "ko": "서울에 온 김에 친구도 만났어요.",
+     "en": "Since I was in Seoul anyway, I met a friend too."
+    },
+    {
+     "ko": "청소하는 김에 창문도 닦았어요.",
+     "en": "While I was cleaning, I wiped the windows too."
+    },
+    {
+     "ko": "말이 나온 김에 다음 회의 날짜도 정해요.",
+     "en": "Since it's come up, let's fix the next meeting date too."
+    }
+   ],
+   "tags": [
+    {
+     "f": "김",
+     "g": "(-는 김에)",
+     "id": "w3642"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "은행에 가는 김에 우체국에도 들를게요.",
+     "q": "What will the speaker do?",
+     "options": [
+      "Stop at the post office on the way to the bank",
+      "Go only to the bank",
+      "Skip the bank"
+     ],
+     "answer": 0,
+     "why": "-는 김에 = while (doing that) anyway."
+    },
+    {
+     "ko": "부산에 출장 간 김에 바다를 봤어요.",
+     "q": "Why did the speaker see the sea?",
+     "options": [
+      "They were in Busan on business anyway",
+      "They took a holiday",
+      "They live by the sea"
+     ],
+     "answer": 0,
+     "why": "-ㄴ 김에 = since (I) was there anyway."
+    },
+    {
+     "ko": "일어난 김에 아침을 만들었어요.",
+     "q": "Why did the speaker make breakfast?",
+     "options": [
+      "They were up anyway",
+      "They were very hungry",
+      "Guests were coming"
+     ],
+     "answer": 0,
+     "why": "일어난 김에 = since I was up."
+    },
+    {
+     "ko": "커피 타는 김에 제 것도 부탁해요.",
+     "q": "What is the speaker asking?",
+     "options": [
+      "To make them a coffee too",
+      "To stop drinking coffee",
+      "To buy coffee beans"
+     ],
+     "answer": 0,
+     "why": "-는 김에 + request."
+    },
+    {
+     "ko": "말 나온 김에 휴가 계획도 얘기해요.",
+     "q": "What does the speaker suggest?",
+     "options": [
+      "Talking about holiday plans since the topic came up",
+      "Changing the subject",
+      "Ending the meeting"
+     ],
+     "answer": 0,
+     "why": "말 나온 김에 = since it came up."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "시장에 가___ 과일도 사 올게요.",
+     "en": "I'll get some fruit too while I'm going to the market.",
+     "options": [
+      "는 김에",
+      "는 대로",
+      "ㄴ 채로",
+      "자마자"
+     ],
+     "answer": 0,
+     "why": "While (doing) anyway: -는 김에."
+    },
+    {
+     "kind": "choose",
+     "ko": "서울에 온 ___ 경복궁도 구경했어요.",
+     "en": "Since I was in Seoul anyway, I visited Gyeongbokgung too.",
+     "options": [
+      "김에",
+      "대로",
+      "바람에",
+      "척"
+     ],
+     "answer": 0,
+     "why": "Past: -(으)ㄴ 김에."
+    },
+    {
+     "kind": "choose",
+     "ko": "설거지하___ 컵도 씻어 주세요.",
+     "en": "While you are doing the washing-up, please wash the cups too.",
+     "options": [
+      "는 김에",
+      "는 척",
+      "느라",
+      "도록"
+     ],
+     "answer": 0,
+     "why": "하다 verb: 설거지하는 김에."
+    },
+    {
+     "kind": "build",
+     "en": "While you're going out, please take the rubbish.",
+     "answer": [
+      "나가는",
+      "김에",
+      "쓰레기 좀",
+      "버려 주세요."
+     ],
+     "extra": [
+      "나간다"
+     ],
+     "why": "나가다 → 나가는 김에."
+    },
+    {
+     "kind": "build",
+     "en": "Since I was up anyway, I went jogging.",
+     "answer": [
+      "일어난",
+      "김에",
+      "조깅을",
+      "했어요."
+     ],
+     "extra": [
+      "일어나는다"
+     ],
+     "why": "Past: 일어난 김에."
+    }
+   ]
+  },
+  {
+   "id": "n-chaero",
+   "title": "-(으)ㄴ 채로",
+   "pattern": "Verb stem + (으)ㄴ 채(로)",
+   "meaning": "With … still (on, open, in), in the state of having …",
+   "explain": [
+    "It describes doing something while a previous state continues: 신발을 신은 채로 들어왔어요 (They came in with their shoes still on).",
+    "It often points out something odd or careless: 불을 켠 채로 잤어요 (I slept with the light on).",
+    "Negative states: 안 -(으)ㄴ 채로 or -지 않은 채로: 아무것도 안 먹은 채로 일했어요.",
+    "로 can be dropped: 문을 연 채 나갔어요. -(으)ㄴ 채로 is for states left as they are; for two actions at once use -(으)면서."
+   ],
+   "forms": [
+    {
+     "when": "Vowel stem",
+     "add": "-ㄴ 채로",
+     "eg": "켠 채로 · 쓴 채로"
+    },
+    {
+     "when": "Consonant stem",
+     "add": "-은 채로",
+     "eg": "입은 채로 · 신은 채로"
+    },
+    {
+     "when": "Negative",
+     "add": "안 -(으)ㄴ 채로",
+     "eg": "안 씻은 채로"
+    },
+    {
+     "when": "Without 로",
+     "add": "-(으)ㄴ 채",
+     "eg": "문을 연 채"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "창문을 연 채로 잠이 들었어요.",
+     "en": "I fell asleep with the window open."
+    },
+    {
+     "ko": "신발을 신은 채로 들어오면 안 돼요.",
+     "en": "You mustn't come in with your shoes on."
+    },
+    {
+     "ko": "텔레비전을 켜 놓은 채로 나갔어요.",
+     "en": "I went out with the television left on."
+    },
+    {
+     "ko": "아침을 안 먹은 채로 출근했어요.",
+     "en": "I went to work without having eaten breakfast."
+    }
+   ],
+   "tags": [
+    {
+     "f": "채",
+     "g": "(-ㄴ 채로"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "안경을 쓴 채로 세수를 했어요.",
+     "q": "What happened?",
+     "options": [
+      "They washed their face with glasses on",
+      "They took their glasses off first",
+      "They broke their glasses"
+     ],
+     "answer": 0,
+     "why": "-ㄴ 채로 = with … still on."
+    },
+    {
+     "ko": "문을 잠그지 않은 채로 외출했어요.",
+     "q": "What did the speaker forget?",
+     "options": [
+      "To lock the door",
+      "To close the window",
+      "To take a key"
+     ],
+     "answer": 0,
+     "why": "않은 채로 = without having …."
+    },
+    {
+     "ko": "불을 켠 채로 잤어요.",
+     "q": "What was on while the speaker slept?",
+     "options": [
+      "The light",
+      "The heating",
+      "The television"
+     ],
+     "answer": 0,
+     "why": "켠 채로 = with … left on."
+    },
+    {
+     "ko": "코트를 입은 채로 앉았어요.",
+     "q": "What did the person do?",
+     "options": [
+      "Sat down with their coat on",
+      "Took off their coat",
+      "Hung up their coat"
+     ],
+     "answer": 0,
+     "why": "입은 채로 = still wearing."
+    },
+    {
+     "ko": "가방을 멘 채로 계속 서 있었어요.",
+     "q": "What was the person doing?",
+     "options": [
+      "Standing with their bag still on",
+      "Sitting down",
+      "Looking for their bag"
+     ],
+     "answer": 0,
+     "why": "멘 채로 = still carrying."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "모자를 쓴 ___ 사진을 찍었어요.",
+     "en": "I took the photo with my hat on.",
+     "options": [
+      "채로",
+      "김에",
+      "대로",
+      "바람에"
+     ],
+     "answer": 0,
+     "why": "With … still on: -ㄴ 채로."
+    },
+    {
+     "kind": "choose",
+     "ko": "물을 틀어 놓___ 채로 나갔어요.",
+     "en": "I went out with the tap left running.",
+     "options": [
+      "은",
+      "는",
+      "을",
+      "던"
+     ],
+     "answer": 0,
+     "why": "놓다 → 놓은 채로."
+    },
+    {
+     "kind": "choose",
+     "ko": "신발을 신___ 채로 들어오지 마세요.",
+     "en": "Don't come in with your shoes on.",
+     "options": [
+      "은",
+      "는",
+      "ㄹ",
+      "던"
+     ],
+     "answer": 0,
+     "why": "신다 → 신은 채로."
+    },
+    {
+     "kind": "build",
+     "en": "I fell asleep with the television on.",
+     "answer": [
+      "텔레비전을",
+      "켠",
+      "채로",
+      "잠들었어요."
+     ],
+     "extra": [
+      "켜는"
+     ],
+     "why": "켜다 → 켠 채로."
+    },
+    {
+     "kind": "build",
+     "en": "I went out without locking the door.",
+     "answer": [
+      "문을",
+      "안",
+      "잠근",
+      "채로",
+      "나갔어요."
+     ],
+     "extra": [
+      "잠글"
+     ],
+     "why": "잠그다 → 잠근 채로."
     }
    ]
   }

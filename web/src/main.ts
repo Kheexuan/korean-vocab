@@ -1038,7 +1038,8 @@ const GRAMMAR_SETS: [string, number, number][] = [
   ['Set 7 · Experience, intention and nuance', 60, 70],
   ['Set 8 · Linking, timing and reasons', 70, 80],
   ['Set 9 · Tendencies, decisions and causes', 80, 90],
-  ['More patterns', 90, Infinity],
+  ['Set 10 · Plans, guesses and reactions', 90, 100],
+  ['More patterns', 100, Infinity],
 ];
 
 function renderGrammarList() {

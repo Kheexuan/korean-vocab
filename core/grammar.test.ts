@@ -13,9 +13,9 @@ function seeded(seed: number) {
 }
 
 describe('grammar data', () => {
-  it('has 90 points with unique ids and full content', () => {
-    expect(points).toHaveLength(90);
-    expect(new Set(points.map((p) => p.id)).size).toBe(90);
+  it('has 100 points with unique ids and full content', () => {
+    expect(points).toHaveLength(100);
+    expect(new Set(points.map((p) => p.id)).size).toBe(100);
     for (const p of points) {
       expect(p.explain.length, p.id).toBeGreaterThan(0);
       expect(p.examples.length, p.id).toBeGreaterThanOrEqual(3);
@@ -127,6 +127,24 @@ describe('pointForPart', () => {
     expect(pointForPart({ f: '따르다', g: 'to pour', id: 'w1654' }, points)).toBeUndefined();
     expect(pointForPart({ f: '척', g: 'pretending (-는 척)' }, points)?.id).toBe('cheok');
     expect(pointForPart({ f: '-던데요', g: '… (I noticed), you know' }, points)?.id).toBe('deonde');
+  });
+
+  it('links the set 10 patterns and not their look-alikes', () => {
+    expect(pointForPart({ f: '-겠', g: "(-아/어야겠다) I'd better, I'll have to" }, points)?.id).toBe('aya-getda');
+    expect(pointForPart({ f: '-겠', g: "(알겠어요) I've got it / will" }, points)?.id).toBe('get');
+    expect(pointForPart({ f: '터', g: "(-ㄹ 테니까) since I'll …" }, points)?.id).toBe('l-tenikka');
+    expect(pointForPart({ f: '-나', g: '(-나 보다) it seems, must be' }, points)?.id).toBe('na-boda');
+    expect(pointForPart({ f: '-ㄴ가', g: '(-ㄴ가 보다) it seems' }, points)?.id).toBe('na-boda');
+    expect(pointForPart({ f: '-ㄴ가', g: '…? (soft question)' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '-다는', g: 'that says …, meaning …' }, points)?.id).toBe('daneun');
+    expect(pointForPart({ f: '-다니', g: '(surprise) that …' }, points)?.id).toBe('dani');
+    expect(pointForPart({ f: '-다니까요', g: 'I told you … (insisting)' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '뿐', g: 'only, just (-ㄹ 뿐이다)' }, points)?.id).toBe('ppunida');
+    expect(pointForPart({ f: '대로', g: 'as, in the way that' }, points)?.id).toBe('neun-daero');
+    expect(pointForPart({ f: '비하다', g: '(-에 비해) compared with, for (its size)' }, points)?.id).toBe('e-bihae');
+    expect(pointForPart({ f: '김', g: '(-는 김에) while you are at it', id: 'w3642' }, points)?.id).toBe('neun-gime');
+    expect(pointForPart({ f: '김', g: 'laver (dried seaweed)', id: 'w3642' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '채', g: 'as it is (-ㄴ 채로 = while still)' }, points)?.id).toBe('n-chaero');
   });
 });
 
