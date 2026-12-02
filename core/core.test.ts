@@ -101,6 +101,13 @@ describe('quiz distractors are close in meaning', () => {
 describe('sentence questions', () => {
   it('asks for the translation of the whole sentence, with 4 distinct options, for every card', () => {
     const rng = seeded(11);
+    // Which cards own each English sentence (built once: scanning every card per option is too slow).
+    const ownersOf = new Map<string, typeof cards>();
+    for (const c of cards) for (const e of [...c.sense.examples, ...(c.sense.dialogues ?? []).map(dialogueExample)]) {
+      const list = ownersOf.get(e.en) ?? [];
+      list.push(c);
+      ownersOf.set(e.en, list);
+    }
     for (const card of cards) {
       const contexts = [...card.sense.examples, ...(card.sense.dialogues ?? []).map(dialogueExample)];
       for (const ctx of contexts) {
@@ -113,7 +120,7 @@ describe('sentence questions', () => {
         // Wrong options never come from a word that could also be right (homographs, synonyms).
         q.options.forEach((opt, i) => {
           if (i === q.answerIndex) return;
-          const owners = cards.filter((c) => [...c.sense.examples, ...(c.sense.dialogues ?? []).map(dialogueExample)].some((e) => e.en === opt));
+          const owners = ownersOf.get(opt) ?? [];
           expect(owners.some((o) => !conflicts(card, o)), `${card.key}: "${opt}"`).toBe(true);
         });
       }
