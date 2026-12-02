@@ -98,6 +98,8 @@ SEEM_ENDINGS = ("나", "ㄴ가", "은가", "는가", "가")
 SEEM_GATDA = "(-ㄴ 것 같다) it seems, I think"
 # 나다 right after -고 (먹고 나서, 하고 나니까) means "after finishing", not "to come out".
 AFTER_NADA = "(-고 나서) after doing"
+# 되다 right after -게 (가게 되다, 알게 됐어요) means "end up, come to", not "to become".
+GE_DOEDA = "(-게 되다) end up, come to"
 
 
 def key(m) -> str:
@@ -147,6 +149,8 @@ def main():
                             gloss = SEEM_GATDA
                         if k in ("나다/VX", "나다/VV") and not context.get(x["ko"], {}).get(k) and prev and prev["tag"] == "EC" and prev["form"] == "고":
                             gloss = AFTER_NADA
+                        if k in ("되다/VV", "되다/VX") and not context.get(x["ko"], {}).get(k) and prev and prev["tag"] == "EC" and prev["form"] == "게":
+                            gloss = GE_DOEDA
                         if gloss is None:
                             todo.setdefault(k, x["ko"])
                             continue

@@ -7072,7 +7072,76 @@
     "신임/NNG": "newly appointed",
     "장관/NNG": "minister (in government)",
     "퇴직금/NNG": "severance pay, retirement payout",
-    "명예퇴직하다/VV": "to take voluntary early retirement"
+    "명예퇴직하다/VV": "to take voluntary early retirement",
+    "위헌/NNG": "unconstitutional",
+    "참정/NNG": "taking part in government (참정권 = the vote)",
+    "18/SN": "eighteen",
+    "피/XPN": "being … -ed (피선거권 = the right to be elected)",
+    "출마/NNG": "standing (for election)",
+    "구성하다/VV": "to form, make up",
+    "총리/NNG": "prime minister",
+    "재판소/NNG": "court (헌법재판소 = Constitutional Court)",
+    "국정/NNG": "state affairs",
+    "행정부/NNG": "the executive",
+    "삼권/NNG": "the three powers (삼권 분립 = separation of powers)",
+    "분립/NNG": "separation",
+    "수반/NNG": "head (of government)",
+    "대립하다/VV": "to clash, be at odds",
+    "실행하다/VV": "to carry out, implement",
+    "자치/NNG": "self-government",
+    "구청장/NNG": "head of a district office",
+    "취임하다/VV": "to take office",
+    "임명하다/VV": "to appoint",
+    "순방/NNG": "tour (of visits)",
+    "탈락하다/VV": "to be eliminated, miss out",
+    "출마하다/VV": "to run, stand (for office)",
+    "선언/NNG": "declaration, announcement",
+    "근소하다/VA": "to be slight, narrow (margin)",
+    "낙선하다/VV": "to lose an election",
+    "접전/NNG": "close contest",
+    "득표/NNG": "votes won",
+    "55/SN": "fifty-five",
+    "정권/NNG": "government, (political) power",
+    "이뤄지다/VV": "to be achieved, come about",
+    "폐지하다/VV": "to abolish, scrap",
+    "집권하다/VV": "to be in power",
+    "개편하다/VV": "to reorganise, reshuffle",
+    "후보자/NNG": "candidate, nominee",
+    "사퇴하다/VV": "to resign, withdraw",
+    "총장/NNG": "head, director-general (검찰총장 = prosecutor general)",
+    "임명되다/VV": "to be appointed",
+    "책임자/NNG": "person in charge",
+    "지휘하다/VV": "to direct, lead",
+    "여론/NNG": "public opinion",
+    "막상막하/NNP": "neck and neck",
+    "선출되다/VV": "to be elected",
+    "양당/NNG": "both parties",
+    "원내/NNG": "in parliament (원내대표 = floor leader)",
+    "보궐/NNG": "filling a vacancy (보궐선거 = by-election)",
+    "도지사/NNG": "provincial governor",
+    "앞두다/VV": "to have (something) coming up",
+    "현수막/NNG": "banner",
+    "TV/SL": "TV",
+    "부재자/NNG": "absentee",
+    "거부/NNG": "refusal (거부권 = veto)",
+    "행사하다/VV": "to exercise (a right)",
+    "상임/NNG": "permanent (member)",
+    "이사국/NNG": "member state (of a council)",
+    "시행/NNG": "enforcement, putting into effect",
+    "표결하다/VV": "to vote on",
+    "귀담다/VV": "(귀담아듣다) to listen carefully",
+    "즐거움/NNG": "joy, pleasure",
+    "폭/NNG": "range, width",
+    "측면/NNG": "side, aspect",
+    "형식/NNG": "form, format",
+    "섣불리/MAG": "rashly, hastily",
+    "퇴출되다/VV": "to be kicked out",
+    "생계/NNG": "living, livelihood",
+    "보도/NNG": "reporting, coverage",
+    "냉정하다/VA": "to be cool-headed, calm",
+    "문틈/NNG": "gap in a door",
+    "민망하다/VA": "to be embarrassing",
+    "금물/NNG": "a no-no, something to avoid"
   },
   "words": {
     "계세요": [
@@ -13379,7 +13448,7 @@
       {
         "f": "국무총리",
         "g": "prime minister",
-        "id": "w4463"
+        "id": "w7064"
       },
       {
         "f": "가",
@@ -15505,13 +15574,9 @@
     ],
     "사법부는": [
       {
-        "f": "사법",
-        "g": "judiciary, justice",
-        "id": "w5722"
-      },
-      {
-        "f": "부",
-        "g": "branch (of government)"
+        "f": "사법부",
+        "g": "the judiciary",
+        "id": "w7060"
       },
       {
         "f": "는",
@@ -21355,6 +21420,476 @@
       {
         "f": "-고",
         "g": "and; (with 싶다) want to"
+      }
+    ],
+    "기본권이에요": [
+      {
+        "f": "기본권",
+        "g": "basic (human) rights",
+        "id": "w7051"
+      },
+      {
+        "f": "이다",
+        "g": "to be (is, am, are)"
+      },
+      {
+        "f": "-에요",
+        "g": "is (polite)"
+      }
+    ],
+    "기본권을": [
+      {
+        "f": "기본권",
+        "g": "basic (human) rights",
+        "id": "w7051"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "참정권을": [
+      {
+        "f": "참정권",
+        "g": "right to take part in politics (vote, stand)",
+        "id": "w7052"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "참정권이": [
+      {
+        "f": "참정권",
+        "g": "right to take part in politics (vote, stand)",
+        "id": "w7052"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "피선거권이": [
+      {
+        "f": "피선거권",
+        "g": "right to stand for election",
+        "id": "w7053"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "피선거권은": [
+      {
+        "f": "피선거권",
+        "g": "right to stand for election",
+        "id": "w7053"
+      },
+      {
+        "f": "은",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "피선거권을": [
+      {
+        "f": "피선거권",
+        "g": "right to stand for election",
+        "id": "w7053"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "국정감사에서": [
+      {
+        "f": "국정감사",
+        "g": "parliamentary audit (of government)",
+        "id": "w7058"
+      },
+      {
+        "f": "에서",
+        "g": "at, in (where something happens); from"
+      }
+    ],
+    "국정감사": [
+      {
+        "f": "국정감사",
+        "g": "parliamentary audit (of government)",
+        "id": "w7058"
+      }
+    ],
+    "지방자치가": [
+      {
+        "f": "지방자치",
+        "g": "local self-government",
+        "id": "w7062"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "지방자치": [
+      {
+        "f": "지방자치",
+        "g": "local self-government",
+        "id": "w7062"
+      }
+    ],
+    "출구조사": [
+      {
+        "f": "출구조사",
+        "g": "exit poll",
+        "id": "w7070"
+      }
+    ],
+    "출구조사를": [
+      {
+        "f": "출구조사",
+        "g": "exit poll",
+        "id": "w7070"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "득표율": [
+      {
+        "f": "득표율",
+        "g": "share of the vote",
+        "id": "w7071"
+      }
+    ],
+    "득표율이": [
+      {
+        "f": "득표율",
+        "g": "share of the vote",
+        "id": "w7071"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "지지율이": [
+      {
+        "f": "지지율",
+        "g": "approval rating, (level of) support",
+        "id": "w7072"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "무소속으로": [
+      {
+        "f": "무소속",
+        "g": "independent (no party)",
+        "id": "w7073"
+      },
+      {
+        "f": "으로",
+        "g": "to, toward; by (means)"
+      }
+    ],
+    "무소속": [
+      {
+        "f": "무소속",
+        "g": "independent (no party)",
+        "id": "w7073"
+      }
+    ],
+    "무소속이": [
+      {
+        "f": "무소속",
+        "g": "independent (no party)",
+        "id": "w7073"
+      },
+      {
+        "f": "이",
+        "g": "(with 되다/아니다) marks what something becomes or isn't"
+      }
+    ],
+    "정권교체가": [
+      {
+        "f": "정권교체",
+        "g": "change of government",
+        "id": "w7074"
+      },
+      {
+        "f": "가",
+        "g": "(with 되다/아니다) marks what something becomes or isn't"
+      }
+    ],
+    "정권교체": [
+      {
+        "f": "정권교체",
+        "g": "change of government",
+        "id": "w7074"
+      }
+    ],
+    "대법원까지": [
+      {
+        "f": "대법원",
+        "g": "the Supreme Court",
+        "id": "w7078"
+      },
+      {
+        "f": "까지",
+        "g": "until, up to"
+      }
+    ],
+    "대법원": [
+      {
+        "f": "대법원",
+        "g": "the Supreme Court",
+        "id": "w7078"
+      }
+    ],
+    "헌법재판소가": [
+      {
+        "f": "헌법재판소",
+        "g": "the Constitutional Court",
+        "id": "w7079"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "헌법재판소": [
+      {
+        "f": "헌법재판소",
+        "g": "the Constitutional Court",
+        "id": "w7079"
+      }
+    ],
+    "헌법재판소에서": [
+      {
+        "f": "헌법재판소",
+        "g": "the Constitutional Court",
+        "id": "w7079"
+      },
+      {
+        "f": "에서",
+        "g": "at, in (where something happens); from"
+      }
+    ],
+    "검찰총장이": [
+      {
+        "f": "검찰총장",
+        "g": "prosecutor general",
+        "id": "w7080"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "검찰총장은": [
+      {
+        "f": "검찰총장",
+        "g": "prosecutor general",
+        "id": "w7080"
+      },
+      {
+        "f": "은",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "여론조사에서": [
+      {
+        "f": "여론조사",
+        "g": "opinion poll",
+        "id": "w7081"
+      },
+      {
+        "f": "에서",
+        "g": "at, in (where something happens); from"
+      }
+    ],
+    "여론조사": [
+      {
+        "f": "여론조사",
+        "g": "opinion poll",
+        "id": "w7081"
+      }
+    ],
+    "여론조사로": [
+      {
+        "f": "여론조사",
+        "g": "opinion poll",
+        "id": "w7081"
+      },
+      {
+        "f": "로",
+        "g": "by, with (means); toward; (-기로 하다) decide to"
+      }
+    ],
+    "당대표가": [
+      {
+        "f": "당대표",
+        "g": "party leader",
+        "id": "w7082"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "당대표는": [
+      {
+        "f": "당대표",
+        "g": "party leader",
+        "id": "w7082"
+      },
+      {
+        "f": "는",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "원내대표가": [
+      {
+        "f": "원내대표",
+        "g": "floor leader (in parliament)",
+        "id": "w7083"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "원내대표는": [
+      {
+        "f": "원내대표",
+        "g": "floor leader (in parliament)",
+        "id": "w7083"
+      },
+      {
+        "f": "는",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "보궐선거가": [
+      {
+        "f": "보궐선거",
+        "g": "by-election",
+        "id": "w7084"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "보궐선거는": [
+      {
+        "f": "보궐선거",
+        "g": "by-election",
+        "id": "w7084"
+      },
+      {
+        "f": "는",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "보궐선거를": [
+      {
+        "f": "보궐선거",
+        "g": "by-election",
+        "id": "w7084"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "지방선거에서": [
+      {
+        "f": "지방선거",
+        "g": "local election",
+        "id": "w7085"
+      },
+      {
+        "f": "에서",
+        "g": "at, in (where something happens); from"
+      }
+    ],
+    "지방선거": [
+      {
+        "f": "지방선거",
+        "g": "local election",
+        "id": "w7085"
+      }
+    ],
+    "지방선거는": [
+      {
+        "f": "지방선거",
+        "g": "local election",
+        "id": "w7085"
+      },
+      {
+        "f": "는",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "사전투표를": [
+      {
+        "f": "사전투표",
+        "g": "early voting",
+        "id": "w7088"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "사전투표": [
+      {
+        "f": "사전투표",
+        "g": "early voting",
+        "id": "w7088"
+      }
+    ],
+    "거부권을": [
+      {
+        "f": "거부권",
+        "g": "veto",
+        "id": "w7090"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "귀담아들었더니": [
+      {
+        "f": "귀담아듣다",
+        "g": "to listen carefully to, heed",
+        "id": "w7095"
+      },
+      {
+        "f": "-었",
+        "g": "past tense"
+      },
+      {
+        "f": "-더니",
+        "g": "(I did …) and then / so"
+      }
+    ],
+    "설레발은": [
+      {
+        "f": "설레발",
+        "g": "making a premature fuss",
+        "id": "w7126"
+      },
+      {
+        "f": "은",
+        "g": "topic marker (as for …)"
       }
     ]
   },
