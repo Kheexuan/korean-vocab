@@ -65,7 +65,7 @@ describe('reader', () => {
   });
 
   it("leaves words the app doesn't have unmatched", () => {
-    const [[, lemma]] = words('블록체인');
+    const [[, lemma]] = words('퀀텀');
     expect(lemma).toBeNull();
   });
 
