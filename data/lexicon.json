@@ -8044,7 +8044,30 @@
     "소수/NNG": "minority",
     "판결문/NNG": "written judgment",
     "타협/NNG": "compromise",
-    "격주/NNG": "every other week"
+    "격주/NNG": "every other week",
+    "즉석/NNG": "instant, on the spot",
+    "편식/NNG": "(간편식) food",
+    "손질되다/VV": "to be prepared, trimmed",
+    "못하다/VV": "to be bad at, unable to do",
+    "최소/NNG": "minimum",
+    "질서/NNG": "order (orderliness)",
+    "노쇼/NNG": "no-show",
+    "박하사탕/NNP": "mint sweet",
+    "과음하다/VV": "to drink too much",
+    "바/NNG": "bar",
+    "확정일자/NNP": "certified date (on a lease)",
+    "직거래/NNG": "direct deal (without an agent)",
+    "투/NNG": "two",
+    "룸/NNG": "room",
+    "퇴거하다/VV": "to move out",
+    "빌트/NNP": "(빌트인) built",
+    "가전/NNG": "home appliances",
+    "북향/NNG": "north-facing",
+    "뽁뽁이/NNP": "bubble wrap",
+    "제곱미터/NNB": "square metre",
+    "김치냉장고/NNP": "kimchi fridge",
+    "온수/NNG": "hot water",
+    "동/MM": "(동호수) block"
   },
   "words": {
     "계세요": [
@@ -30046,6 +30069,700 @@
       {
         "f": "-라니",
         "g": "(surprise) that (I am told to) …"
+      }
+    ],
+    "간편식": [
+      {
+        "f": "간편식",
+        "g": "ready meal",
+        "id": "w8233"
+      }
+    ],
+    "간편식을": [
+      {
+        "f": "간편식",
+        "g": "ready meal",
+        "id": "w8233"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "간편식이": [
+      {
+        "f": "간편식",
+        "g": "ready meal",
+        "id": "w8233"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "노쇼": [
+      {
+        "f": "노쇼",
+        "g": "no-show",
+        "id": "w8241"
+      }
+    ],
+    "노쇼가": [
+      {
+        "f": "노쇼",
+        "g": "no-show",
+        "id": "w8241"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "노쇼를": [
+      {
+        "f": "노쇼",
+        "g": "no-show",
+        "id": "w8241"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "동호수": [
+      {
+        "f": "동호수",
+        "g": "block and flat number",
+        "id": "w8270"
+      }
+    ],
+    "동호수를": [
+      {
+        "f": "동호수",
+        "g": "block and flat number",
+        "id": "w8270"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "동호수만": [
+      {
+        "f": "동호수",
+        "g": "block and flat number",
+        "id": "w8270"
+      },
+      {
+        "f": "만",
+        "g": "only"
+      }
+    ],
+    "밀키트": [
+      {
+        "f": "밀키트",
+        "g": "meal kit",
+        "id": "w8234"
+      }
+    ],
+    "밀키트는": [
+      {
+        "f": "밀키트",
+        "g": "meal kit",
+        "id": "w8234"
+      },
+      {
+        "f": "는",
+        "g": "topic marker"
+      }
+    ],
+    "밀키트로": [
+      {
+        "f": "밀키트",
+        "g": "meal kit",
+        "id": "w8234"
+      },
+      {
+        "f": "로",
+        "g": "with, by"
+      }
+    ],
+    "밀키트에는": [
+      {
+        "f": "밀키트",
+        "g": "meal kit",
+        "id": "w8234"
+      },
+      {
+        "f": "에는",
+        "g": "in (topic)"
+      }
+    ],
+    "빌트인": [
+      {
+        "f": "빌트인",
+        "g": "built-in",
+        "id": "w8261"
+      }
+    ],
+    "빌트인이라서": [
+      {
+        "f": "빌트인",
+        "g": "built-in",
+        "id": "w8261"
+      },
+      {
+        "f": "이라서",
+        "g": "because it is"
+      }
+    ],
+    "빌트인이에요": [
+      {
+        "f": "빌트인",
+        "g": "built-in",
+        "id": "w8261"
+      },
+      {
+        "f": "이에요",
+        "g": "is (polite)"
+      }
+    ],
+    "셀프바": [
+      {
+        "f": "셀프바",
+        "g": "self-service bar",
+        "id": "w8250"
+      }
+    ],
+    "셀프바에": [
+      {
+        "f": "셀프바",
+        "g": "self-service bar",
+        "id": "w8250"
+      },
+      {
+        "f": "에",
+        "g": "in, at"
+      }
+    ],
+    "셀프바에서": [
+      {
+        "f": "셀프바",
+        "g": "self-service bar",
+        "id": "w8250"
+      },
+      {
+        "f": "에서",
+        "g": "at, from"
+      }
+    ],
+    "줄서기": [
+      {
+        "f": "줄서기",
+        "g": "queuing",
+        "id": "w8240"
+      }
+    ],
+    "줄서기는": [
+      {
+        "f": "줄서기",
+        "g": "queuing",
+        "id": "w8240"
+      },
+      {
+        "f": "는",
+        "g": "topic marker"
+      }
+    ],
+    "줄서기를": [
+      {
+        "f": "줄서기",
+        "g": "queuing",
+        "id": "w8240"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "짐싸기": [
+      {
+        "f": "짐싸기",
+        "g": "packing",
+        "id": "w8251"
+      }
+    ],
+    "짐싸기가": [
+      {
+        "f": "짐싸기",
+        "g": "packing",
+        "id": "w8251"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "짐싸기를": [
+      {
+        "f": "짐싸기",
+        "g": "packing",
+        "id": "w8251"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "최소주문금액": [
+      {
+        "f": "최소주문금액",
+        "g": "minimum order",
+        "id": "w8237"
+      }
+    ],
+    "최소주문금액을": [
+      {
+        "f": "최소주문금액",
+        "g": "minimum order",
+        "id": "w8237"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "최소주문금액이": [
+      {
+        "f": "최소주문금액",
+        "g": "minimum order",
+        "id": "w8237"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "투룸": [
+      {
+        "f": "투룸",
+        "g": "two-room flat",
+        "id": "w8256"
+      }
+    ],
+    "투룸으로": [
+      {
+        "f": "투룸",
+        "g": "two-room flat",
+        "id": "w8256"
+      },
+      {
+        "f": "으로",
+        "g": "to, into"
+      }
+    ],
+    "투룸은": [
+      {
+        "f": "투룸",
+        "g": "two-room flat",
+        "id": "w8256"
+      },
+      {
+        "f": "은",
+        "g": "topic marker"
+      }
+    ],
+    "투룸을": [
+      {
+        "f": "투룸",
+        "g": "two-room flat",
+        "id": "w8256"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "혼술": [
+      {
+        "f": "혼술",
+        "g": "drinking alone",
+        "id": "w8246"
+      }
+    ],
+    "혼술을": [
+      {
+        "f": "혼술",
+        "g": "drinking alone",
+        "id": "w8246"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "확정일자": [
+      {
+        "f": "확정일자",
+        "g": "certified date",
+        "id": "w8253"
+      }
+    ],
+    "확정일자가": [
+      {
+        "f": "확정일자",
+        "g": "certified date",
+        "id": "w8253"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "확정일자도": [
+      {
+        "f": "확정일자",
+        "g": "certified date",
+        "id": "w8253"
+      },
+      {
+        "f": "도",
+        "g": "also, too"
+      }
+    ],
+    "확정일자를": [
+      {
+        "f": "확정일자",
+        "g": "certified date",
+        "id": "w8253"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "혼술하는": [
+      {
+        "f": "혼술",
+        "g": "drinking alone",
+        "id": "w8246"
+      },
+      {
+        "f": "하다",
+        "g": "to do (혼술하다 = to drink alone)"
+      },
+      {
+        "f": "-는",
+        "g": "that … (describes a noun)"
+      }
+    ],
+    "뽁뽁이를": [
+      {
+        "f": "뽁뽁이",
+        "g": "bubble wrap",
+        "id": "w7788"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "냉동식품을": [
+      {
+        "f": "냉동식품",
+        "g": "frozen food"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "냉동식품": [
+      {
+        "f": "냉동식품",
+        "g": "frozen food"
+      }
+    ],
+    "즉석식품만": [
+      {
+        "f": "즉석식품",
+        "g": "instant food, convenience food"
+      },
+      {
+        "f": "만",
+        "g": "only, just"
+      }
+    ],
+    "즉석식품을": [
+      {
+        "f": "즉석식품",
+        "g": "instant food, convenience food"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "배달음식을": [
+      {
+        "f": "배달음식",
+        "g": "takeaway (delivered), delivery food"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "배달음식": [
+      {
+        "f": "배달음식",
+        "g": "takeaway (delivered), delivery food"
+      }
+    ],
+    "배달음식이에요": [
+      {
+        "f": "배달음식",
+        "g": "takeaway (delivered), delivery food"
+      },
+      {
+        "f": "이다",
+        "g": "to be (is, am, are)"
+      },
+      {
+        "f": "-에요",
+        "g": "is (polite)"
+      }
+    ],
+    "배달비가": [
+      {
+        "f": "배달비",
+        "g": "delivery charge"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "예약금을": [
+      {
+        "f": "예약금",
+        "g": "booking deposit"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "코스요리를": [
+      {
+        "f": "코스요리",
+        "g": "set course (meal), tasting menu"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "코스요리는": [
+      {
+        "f": "코스요리",
+        "g": "set course (meal), tasting menu"
+      },
+      {
+        "f": "는",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "코스요리": [
+      {
+        "f": "코스요리",
+        "g": "set course (meal), tasting menu"
+      }
+    ],
+    "반찬가게에서": [
+      {
+        "f": "반찬가게",
+        "g": "side-dish shop (selling ready-made banchan)"
+      },
+      {
+        "f": "에서",
+        "g": "at, in (where something happens); from"
+      }
+    ],
+    "반찬가게": [
+      {
+        "f": "반찬가게",
+        "g": "side-dish shop (selling ready-made banchan)"
+      }
+    ],
+    "전입신고를": [
+      {
+        "f": "전입신고",
+        "g": "registering a new address (after moving)"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "전입신고는": [
+      {
+        "f": "전입신고",
+        "g": "registering a new address (after moving)"
+      },
+      {
+        "f": "는",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "계약기간은": [
+      {
+        "f": "계약기간",
+        "g": "contract period, length of the lease"
+      },
+      {
+        "f": "은",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "계약기간이": [
+      {
+        "f": "계약기간",
+        "g": "contract period, length of the lease"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "중개수수료를": [
+      {
+        "f": "중개수수료",
+        "g": "agent's fee (for a property deal)"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "중개수수료가": [
+      {
+        "f": "중개수수료",
+        "g": "agent's fee (for a property deal)"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "재계약을": [
+      {
+        "f": "재계약",
+        "g": "renewal of a contract, re-signing"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "집수리를": [
+      {
+        "f": "집수리",
+        "g": "home repairs"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "집수리": [
+      {
+        "f": "집수리",
+        "g": "home repairs"
+      }
+    ],
+    "분리수거장에": [
+      {
+        "f": "분리수거장",
+        "g": "recycling area (in a block of flats)"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      }
+    ],
+    "분리수거장은": [
+      {
+        "f": "분리수거장",
+        "g": "recycling area (in a block of flats)"
+      },
+      {
+        "f": "은",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "지하주차장에": [
+      {
+        "f": "지하주차장",
+        "g": "underground car park"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      }
+    ],
+    "지하주차장에서": [
+      {
+        "f": "지하주차장",
+        "g": "underground car park"
+      },
+      {
+        "f": "에서",
+        "g": "at, in (where something happens); from"
+      }
+    ],
+    "지하주차장이": [
+      {
+        "f": "지하주차장",
+        "g": "underground car park"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "재계약하기로": [
+      {
+        "f": "재계약",
+        "g": "renewal (of a contract)",
+        "id": "w8258"
+      },
+      {
+        "f": "하다",
+        "g": "to do (재계약하다 = to renew)"
+      },
+      {
+        "f": "-기",
+        "g": "-ing (makes a noun)"
+      },
+      {
+        "f": "로",
+        "g": "decide to (-기로 하다)"
+      }
+    ],
+    "재계약하면서": [
+      {
+        "f": "재계약",
+        "g": "renewal (of a contract)",
+        "id": "w8258"
+      },
+      {
+        "f": "하다",
+        "g": "to do (재계약하다 = to renew)"
+      },
+      {
+        "f": "-면서",
+        "g": "while; as"
       }
     ]
   },
