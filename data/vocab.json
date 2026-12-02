@@ -2,7 +2,7 @@
   "meta": {
     "version": "0.1.0",
     "language": "ko",
-    "title": "Korean core vocabulary — 8270 words",
+    "title": "Korean core vocabulary — 8310 words",
     "description": "Ordered for conversation: survival phrases first, then the most frequent spoken words. Each entry is one word; words spelled the same but with different meanings are separate entries linked by 'related'.",
     "license": "Original glosses and example sentences written for this project. To be verified against NIKL's Basic Korean Dictionary (한국어기초사전, krdict.korean.go.kr) — used for checking only, no dictionary text copied — and approved by a native speaker.",
     "reviewStatus": "All entries are 'draft' until a native Korean speaker approves them.",
@@ -440571,6 +440571,2061 @@
                 }
               ],
               "form": "동호수",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8271",
+      "order": 8271,
+      "unit": 415,
+      "tier": "expert",
+      "lemma": "자원봉사",
+      "pos": "noun",
+      "rom": "jawonbongsa",
+      "hanja": "自願奉仕",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "volunteering, voluntary work"
+          ],
+          "note": "자원봉사자 = volunteer",
+          "examples": [
+            {
+              "ko": "주말마다 도서관에서 자원봉사를 해요.",
+              "en": "I volunteer at the library every weekend.",
+              "form": "자원봉사",
+              "level": "haeyo"
+            },
+            {
+              "ko": "자원봉사 시간을 학교에 제출했어요.",
+              "en": "I handed in my volunteering hours to the school.",
+              "form": "자원봉사",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "자원봉사 해 본 적 있어요?",
+                  "en": "Have you ever done voluntary work?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 대학 다닐 때 해외 자원봉사를 다녀왔어요.",
+                  "en": "Yes, I volunteered abroad when I was at university."
+                }
+              ],
+              "form": "자원봉사",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8272",
+      "order": 8272,
+      "unit": 415,
+      "tier": "expert",
+      "lemma": "봉사단체",
+      "pos": "noun",
+      "rom": "bongsadanche",
+      "hanja": "奉仕團體",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "voluntary organisation, charity group"
+          ],
+          "examples": [
+            {
+              "ko": "봉사단체에 가입해서 어르신들을 도와요.",
+              "en": "I joined a voluntary group and help elderly people.",
+              "form": "봉사단체",
+              "level": "haeyo"
+            },
+            {
+              "ko": "지역 봉사단체가 김장 행사를 열었어요.",
+              "en": "A local voluntary group held a kimchi-making event.",
+              "form": "봉사단체",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "어떻게 봉사를 시작해요?",
+                  "en": "How do I start volunteering?"
+                },
+                {
+                  "s": "B",
+                  "ko": "가까운 봉사단체에 연락해 보는 게 좋아요.",
+                  "en": "It's best to contact a voluntary group near you."
+                }
+              ],
+              "form": "봉사단체",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8273",
+      "order": 8273,
+      "unit": 415,
+      "tier": "expert",
+      "lemma": "기부금",
+      "pos": "noun",
+      "rom": "gibugeum",
+      "hanja": "寄附金",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "donation (money)"
+          ],
+          "examples": [
+            {
+              "ko": "연말에 기부금을 냈어요.",
+              "en": "I made a donation at the end of the year.",
+              "form": "기부금",
+              "level": "haeyo"
+            },
+            {
+              "ko": "기부금은 세금 공제를 받을 수 있어요.",
+              "en": "You can get tax relief on donations.",
+              "form": "기부금",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "기부금이 어디에 쓰이는지 알 수 있어요?",
+                  "en": "Can you find out where donations are spent?"
+                },
+                {
+                  "s": "B",
+                  "ko": "홈페이지에 사용 내역이 공개돼 있어요.",
+                  "en": "How it is spent is published on the website."
+                }
+              ],
+              "form": "기부금",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8274",
+      "order": 8274,
+      "unit": 415,
+      "tier": "expert",
+      "lemma": "후원금",
+      "pos": "noun",
+      "rom": "huwongeum",
+      "hanja": "後援金",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "sponsorship money, regular donation"
+          ],
+          "examples": [
+            {
+              "ko": "매달 아동 단체에 후원금을 보내요.",
+              "en": "I send a regular donation to a children's charity every month.",
+              "form": "후원금",
+              "level": "haeyo"
+            },
+            {
+              "ko": "후원금 덕분에 학교를 지을 수 있었어요.",
+              "en": "Thanks to the donations, they were able to build a school.",
+              "form": "후원금",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "후원금은 얼마나 내요?",
+                  "en": "How much do you give?"
+                },
+                {
+                  "s": "B",
+                  "ko": "한 달에 만 원일 뿐이지만 꾸준히 내요.",
+                  "en": "Only ten thousand won a month, but I give it regularly."
+                }
+              ],
+              "form": "후원금",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8275",
+      "order": 8275,
+      "unit": 415,
+      "tier": "expert",
+      "lemma": "모금",
+      "pos": "noun",
+      "rom": "mogeum",
+      "hanja": "募金",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "fundraising, collecting donations"
+          ],
+          "note": "모금하다 = to raise funds",
+          "examples": [
+            {
+              "ko": "수재민을 돕기 위해 모금을 했어요.",
+              "en": "We raised money to help the flood victims.",
+              "form": "모금",
+              "level": "haeyo"
+            },
+            {
+              "ko": "길에서 모금함을 들고 서 있었어요.",
+              "en": "They stood in the street holding a collection box.",
+              "form": "모금",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "목표 금액이 모였어요?",
+                  "en": "Did you reach the target?"
+                },
+                {
+                  "s": "B",
+                  "ko": "모금을 시작한 지 일주일 만에 다 모였다니 놀랍죠?",
+                  "en": "Amazing that we raised it all within a week, isn't it?"
+                }
+              ],
+              "form": "모금",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8276",
+      "order": 8276,
+      "unit": 415,
+      "tier": "expert",
+      "lemma": "성금",
+      "pos": "noun",
+      "rom": "seonggeum",
+      "hanja": "誠金",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "relief fund donation, contribution"
+          ],
+          "note": "불우이웃돕기 성금 = donations for people in need",
+          "examples": [
+            {
+              "ko": "산불 피해 지역에 성금을 보냈어요.",
+              "en": "We sent money to the area hit by the wildfire.",
+              "form": "성금",
+              "level": "haeyo"
+            },
+            {
+              "ko": "국민들의 성금이 많이 모였어요.",
+              "en": "A lot of money was donated by the public.",
+              "form": "성금",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "뉴스에서 성금 얘기가 나왔어요.",
+                  "en": "The news mentioned donations."
+                },
+                {
+                  "s": "B",
+                  "ko": "지진 피해를 돕는 성금이래요. 저도 내야겠어요.",
+                  "en": "It's for the earthquake victims. I'll give something too."
+                }
+              ],
+              "form": "성금",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8277",
+      "order": 8277,
+      "unit": 415,
+      "tier": "expert",
+      "lemma": "재능기부",
+      "pos": "noun",
+      "rom": "jaeneunggibu",
+      "hanja": "才能寄附",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "donating your skills (volunteering a talent)"
+          ],
+          "examples": [
+            {
+              "ko": "디자이너가 재능기부로 포스터를 만들어 줬어요.",
+              "en": "A designer made the poster for free as a skills donation.",
+              "form": "재능기부",
+              "level": "haeyo"
+            },
+            {
+              "ko": "재능기부로 아이들에게 음악을 가르쳐요.",
+              "en": "I teach children music as a way of donating my skills.",
+              "form": "재능기부",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "돈은 없는데 돕고 싶어요.",
+                  "en": "I don't have money but I want to help."
+                },
+                {
+                  "s": "B",
+                  "ko": "그럼 재능기부를 해 보는 건 어때요?",
+                  "en": "Then why not donate your skills?"
+                }
+              ],
+              "form": "재능기부",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8278",
+      "order": 8278,
+      "unit": 415,
+      "tier": "expert",
+      "lemma": "연탄",
+      "pos": "noun",
+      "rom": "yeontan",
+      "hanja": "煉炭",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "coal briquette"
+          ],
+          "note": "연탄 봉사 = delivering briquettes to the needy",
+          "examples": [
+            {
+              "ko": "겨울에 연탄 나르는 봉사를 했어요.",
+              "en": "In winter we volunteered carrying coal briquettes.",
+              "form": "연탄",
+              "level": "haeyo"
+            },
+            {
+              "ko": "연탄으로 난방하는 집이 아직 있어요.",
+              "en": "Some homes are still heated with coal briquettes.",
+              "form": "연탄",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "얼굴에 검은 게 묻었어요.",
+                  "en": "You've got something black on your face."
+                },
+                {
+                  "s": "B",
+                  "ko": "연탄을 나르는 김에 묻었나 봐요.",
+                  "en": "It must be from carrying the briquettes."
+                }
+              ],
+              "form": "연탄",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8279",
+      "order": 8279,
+      "unit": 415,
+      "tier": "expert",
+      "lemma": "무료급식",
+      "pos": "noun",
+      "rom": "muryogeupsik",
+      "pron": "무료급씩",
+      "hanja": "無料給食",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "free meals (for people in need); free school meals"
+          ],
+          "examples": [
+            {
+              "ko": "무료급식소에서 점심을 나눠 드렸어요.",
+              "en": "We served lunch at the free meal centre.",
+              "form": "무료급식",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "무료급식 덕분에 학생들이 점심 걱정을 안 해요.",
+              "en": "Thanks to free meals, pupils don't worry about lunch.",
+              "form": "무료급식",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "무료급식소에서 봉사하면 뭘 해요?",
+                  "en": "What do you do volunteering at a free meal centre?"
+                },
+                {
+                  "s": "B",
+                  "ko": "배식을 하고 설거지를 할 뿐이지만 보람 있어요.",
+                  "en": "Just serving and washing up, but it's rewarding."
+                }
+              ],
+              "form": "무료급식",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8280",
+      "order": 8280,
+      "unit": 415,
+      "tier": "expert",
+      "lemma": "비영리",
+      "pos": "noun",
+      "rom": "biyeongni",
+      "pron": "비영니",
+      "hanja": "非營利",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "non-profit"
+          ],
+          "note": "비영리 단체 = non-profit organisation",
+          "examples": [
+            {
+              "ko": "비영리 단체에서 일하고 있어요.",
+              "en": "I work for a non-profit organisation.",
+              "form": "비영리",
+              "level": "haeyo"
+            },
+            {
+              "ko": "비영리 목적이라면 무료로 쓸 수 있어요.",
+              "en": "You can use it for free for non-profit purposes.",
+              "form": "비영리",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "월급은 어때요?",
+                  "en": "How's the pay?"
+                },
+                {
+                  "s": "B",
+                  "ko": "비영리 단체라서 기업에 비해 적지만 보람은 커요.",
+                  "en": "It's a non-profit, so lower than in companies, but very rewarding."
+                }
+              ],
+              "form": "비영리",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8281",
+      "order": 8281,
+      "unit": 415,
+      "tier": "expert",
+      "lemma": "시민단체",
+      "pos": "noun",
+      "rom": "simindanche",
+      "hanja": "市民團體",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "civic group, NGO"
+          ],
+          "examples": [
+            {
+              "ko": "시민단체들이 공원 개발에 반대했어요.",
+              "en": "Civic groups opposed the development of the park.",
+              "form": "시민단체",
+              "level": "haeyo"
+            },
+            {
+              "ko": "시민단체가 환경 보호 캠페인을 벌였어요.",
+              "en": "A civic group ran an environmental campaign.",
+              "form": "시민단체",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "누가 이 행사를 열었어요?",
+                  "en": "Who organised this event?"
+                },
+                {
+                  "s": "B",
+                  "ko": "지역 시민단체가 주최했대요.",
+                  "en": "A local civic group hosted it, apparently."
+                }
+              ],
+              "form": "시민단체",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8282",
+      "order": 8282,
+      "unit": 415,
+      "tier": "expert",
+      "lemma": "서명운동",
+      "pos": "noun",
+      "rom": "seomyeongundong",
+      "hanja": "署名運動",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "petition (campaign)"
+          ],
+          "examples": [
+            {
+              "ko": "학교 앞 횡단보도를 만들자는 서명운동을 했어요.",
+              "en": "We ran a petition for a crossing outside the school.",
+              "form": "서명운동",
+              "level": "haeyo"
+            },
+            {
+              "ko": "서명운동에 만 명이 참여했어요.",
+              "en": "Ten thousand people signed the petition.",
+              "form": "서명운동",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이거 무슨 서명이에요?",
+                  "en": "What is this signature for?"
+                },
+                {
+                  "s": "B",
+                  "ko": "동네 도서관을 지키자는 서명운동이에요.",
+                  "en": "It's a petition to save the local library."
+                }
+              ],
+              "form": "서명운동",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8283",
+      "order": 8283,
+      "unit": 415,
+      "tier": "expert",
+      "lemma": "홍보물",
+      "pos": "noun",
+      "rom": "hongbomul",
+      "hanja": "弘報物",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "publicity material, leaflets and posters"
+          ],
+          "examples": [
+            {
+              "ko": "행사 홍보물을 동네에 붙였어요.",
+              "en": "We put up publicity for the event around the area.",
+              "form": "홍보물",
+              "level": "haeyo"
+            },
+            {
+              "ko": "홍보물 디자인을 새로 바꿨어요.",
+              "en": "We redesigned the publicity material.",
+              "form": "홍보물",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "사람들이 행사를 어떻게 알아요?",
+                  "en": "How will people know about the event?"
+                },
+                {
+                  "s": "B",
+                  "ko": "홍보물을 돌리는 대로 연락이 올 거예요.",
+                  "en": "We'll hear from people as soon as we hand out the leaflets."
+                }
+              ],
+              "form": "홍보물",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8284",
+      "order": 8284,
+      "unit": 415,
+      "tier": "expert",
+      "lemma": "현수막",
+      "pos": "noun",
+      "rom": "hyeonsumak",
+      "hanja": "懸垂幕",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "banner (hung on a building or across a street)"
+          ],
+          "examples": [
+            {
+              "ko": "건물 앞에 축하 현수막이 걸렸어요.",
+              "en": "A congratulatory banner was hung in front of the building.",
+              "form": "현수막",
+              "level": "haeyo"
+            },
+            {
+              "ko": "선거 때는 길에 현수막이 많아요.",
+              "en": "There are lots of banners in the streets at election time.",
+              "form": "현수막",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "현수막에 뭐라고 쓸까요?",
+                  "en": "What shall we put on the banner?"
+                },
+                {
+                  "s": "B",
+                  "ko": "행사 이름이랑 날짜만 크게 쓰면 될 뿐이에요.",
+                  "en": "Just the event name and date in big letters."
+                }
+              ],
+              "form": "현수막",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8285",
+      "order": 8285,
+      "unit": 415,
+      "tier": "expert",
+      "lemma": "자선",
+      "pos": "noun",
+      "rom": "jaseon",
+      "hanja": "慈善",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "charity (giving)"
+          ],
+          "note": "자선 단체 = charity",
+          "examples": [
+            {
+              "ko": "자선 공연 수익금은 병원에 기부돼요.",
+              "en": "The proceeds of the charity concert go to the hospital.",
+              "form": "자선",
+              "level": "haeyo"
+            },
+            {
+              "ko": "그 가수는 자선 활동을 많이 해요.",
+              "en": "That singer does a lot of charity work.",
+              "form": "자선",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 티켓 왜 이렇게 비싸요?",
+                  "en": "Why is this ticket so expensive?"
+                },
+                {
+                  "s": "B",
+                  "ko": "자선 행사라서 수익을 기부한대요.",
+                  "en": "It's a charity event, so the profits go to good causes."
+                }
+              ],
+              "form": "자선",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8286",
+      "order": 8286,
+      "unit": 415,
+      "tier": "expert",
+      "lemma": "바자회",
+      "pos": "noun",
+      "rom": "bajahoe",
+      "hanja": "--會",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "jumble sale, charity bazaar"
+          ],
+          "examples": [
+            {
+              "ko": "학교 바자회에서 헌 책을 팔았어요.",
+              "en": "We sold old books at the school jumble sale.",
+              "form": "바자회",
+              "level": "haeyo"
+            },
+            {
+              "ko": "바자회 수익금으로 이웃을 도왔어요.",
+              "en": "We helped neighbours with the money from the bazaar.",
+              "form": "바자회",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "안 입는 옷 어떡하죠?",
+                  "en": "What shall I do with the clothes I no longer wear?"
+                },
+                {
+                  "s": "B",
+                  "ko": "바자회에 내놓는 김에 다른 물건도 정리해요.",
+                  "en": "Put them in the jumble sale and sort out other things while you're at it."
+                }
+              ],
+              "form": "바자회",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8287",
+      "order": 8287,
+      "unit": 415,
+      "tier": "expert",
+      "lemma": "나눔",
+      "pos": "noun",
+      "rom": "nanum",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "sharing, giving (to others)"
+          ],
+          "note": "나눔 행사 = giving event",
+          "examples": [
+            {
+              "ko": "나눔은 작은 것부터 시작돼요.",
+              "en": "Sharing starts with small things.",
+              "form": "나눔",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "동네 나눔 장터에서 장난감을 받았어요.",
+              "en": "I got toys at the neighbourhood swap market.",
+              "form": "나눔",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 의자 버릴 거예요?",
+                  "en": "Are you throwing this chair out?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아니요, 나눔으로 필요한 사람한테 줄 거예요.",
+                  "en": "No, I'm giving it away to someone who needs it."
+                }
+              ],
+              "form": "나눔",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8288",
+      "order": 8288,
+      "unit": 415,
+      "tier": "expert",
+      "lemma": "후원자",
+      "pos": "noun",
+      "rom": "huwonja",
+      "hanja": "後援者",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "sponsor, supporter, patron"
+          ],
+          "examples": [
+            {
+              "ko": "후원자들 덕분에 공연을 할 수 있었어요.",
+              "en": "Thanks to our supporters, we could put on the show.",
+              "form": "후원자",
+              "level": "haeyo"
+            },
+            {
+              "ko": "후원자에게 감사 편지를 보냈어요.",
+              "en": "We sent a thank-you letter to the sponsor.",
+              "form": "후원자",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "후원자가 몇 명이에요?",
+                  "en": "How many supporters are there?"
+                },
+                {
+                  "s": "B",
+                  "ko": "작년에 비해 두 배로 늘었어요.",
+                  "en": "Twice as many as last year."
+                }
+              ],
+              "form": "후원자",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8289",
+      "order": 8289,
+      "unit": 415,
+      "tier": "expert",
+      "lemma": "수혜자",
+      "pos": "noun",
+      "rom": "suhyeja",
+      "hanja": "受惠者",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "beneficiary, recipient (of aid)"
+          ],
+          "examples": [
+            {
+              "ko": "장학금 수혜자로 뽑혔어요.",
+              "en": "I was chosen to receive a scholarship.",
+              "form": "수혜자",
+              "level": "haeyo"
+            },
+            {
+              "ko": "정책의 수혜자가 누구인지 따져 봐야 해요.",
+              "en": "We need to look at who actually benefits from the policy.",
+              "form": "수혜자",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 제도는 누구를 위한 거예요?",
+                  "en": "Who is this scheme for?"
+                },
+                {
+                  "s": "B",
+                  "ko": "수혜자는 주로 어르신들일 거예요.",
+                  "en": "The beneficiaries will mainly be elderly people."
+                }
+              ],
+              "form": "수혜자",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8290",
+      "order": 8290,
+      "unit": 415,
+      "tier": "expert",
+      "lemma": "사회공헌",
+      "pos": "noun",
+      "rom": "sahoegongheon",
+      "hanja": "社會貢獻",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "social contribution, corporate social responsibility"
+          ],
+          "examples": [
+            {
+              "ko": "그 회사는 사회공헌 활동에 적극적이에요.",
+              "en": "That company is active in giving back to society.",
+              "form": "사회공헌",
+              "level": "haeyo"
+            },
+            {
+              "ko": "사회공헌 팀에서 봉사 프로그램을 운영해요.",
+              "en": "The social contribution team runs volunteering programmes.",
+              "form": "사회공헌",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "회사에서 왜 봉사를 가요?",
+                  "en": "Why does the company go volunteering?"
+                },
+                {
+                  "s": "B",
+                  "ko": "사회공헌 활동의 하나일 뿐이에요.",
+                  "en": "It's just one of their social contribution activities."
+                }
+              ],
+              "form": "사회공헌",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8291",
+      "order": 8291,
+      "unit": 416,
+      "tier": "expert",
+      "lemma": "날치기",
+      "pos": "noun",
+      "rom": "nalchigi",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "bag snatching, snatch theft; snatcher"
+          ],
+          "examples": [
+            {
+              "ko": "오토바이를 탄 날치기가 가방을 채 갔어요.",
+              "en": "A snatcher on a motorbike grabbed the bag.",
+              "form": "날치기",
+              "level": "haeyo"
+            },
+            {
+              "ko": "밤길에 날치기를 조심하세요.",
+              "en": "Watch out for bag snatchers on the streets at night.",
+              "form": "날치기",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "가방을 왜 꼭 껴안고 다녀요?",
+                  "en": "Why do you hold your bag so tightly?"
+                },
+                {
+                  "s": "B",
+                  "ko": "지난번에 날치기를 당할 뻔했거든요.",
+                  "en": "Because someone nearly snatched it last time."
+                }
+              ],
+              "form": "날치기",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8292",
+      "order": 8292,
+      "unit": 416,
+      "tier": "expert",
+      "lemma": "좀도둑",
+      "pos": "noun",
+      "rom": "jomdoduk",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "petty thief, sneak thief"
+          ],
+          "examples": [
+            {
+              "ko": "좀도둑이 편의점에서 과자를 훔쳤어요.",
+              "en": "A petty thief stole snacks from the convenience store.",
+              "form": "좀도둑",
+              "level": "haeyo"
+            },
+            {
+              "ko": "요즘 동네에 좀도둑이 많대요.",
+              "en": "Apparently there are a lot of petty thieves around here lately.",
+              "form": "좀도둑",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "택배가 또 없어졌어요.",
+                  "en": "A parcel has gone missing again."
+                },
+                {
+                  "s": "B",
+                  "ko": "좀도둑이 있나 봐요. 무인택배함을 써야겠어요.",
+                  "en": "There must be a sneak thief about. We'd better use the parcel locker."
+                }
+              ],
+              "form": "좀도둑",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8293",
+      "order": 8293,
+      "unit": 416,
+      "tier": "expert",
+      "lemma": "빈집털이",
+      "pos": "noun",
+      "rom": "binjipteori",
+      "pron": "빈집터리",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "burglary (of an empty home); burglar"
+          ],
+          "examples": [
+            {
+              "ko": "휴가철에는 빈집털이가 늘어요.",
+              "en": "Burglaries go up during the holiday season.",
+              "form": "빈집털이",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "빈집털이 때문에 문을 이중으로 잠가요.",
+              "en": "We double-lock the door because of burglars.",
+              "form": "빈집털이",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "여행 가는데 걱정돼요.",
+                  "en": "I'm going away and I'm worried."
+                },
+                {
+                  "s": "B",
+                  "ko": "불을 켜 둔 채로 가면 빈집털이를 막을 수 있대요.",
+                  "en": "They say leaving a light on helps deter burglars."
+                }
+              ],
+              "form": "빈집털이",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8294",
+      "order": 8294,
+      "unit": 416,
+      "tier": "expert",
+      "lemma": "스미싱",
+      "pos": "noun",
+      "rom": "seumising",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "smishing (a scam by text message)"
+          ],
+          "examples": [
+            {
+              "ko": "택배 문자인 척하는 스미싱이 많아요.",
+              "en": "There are lots of scam texts pretending to be delivery messages.",
+              "form": "스미싱",
+              "level": "haeyo"
+            },
+            {
+              "ko": "스미싱 문자에 있는 링크는 누르지 마세요.",
+              "en": "Don't tap links in scam texts.",
+              "form": "스미싱",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이상한 문자가 왔어요.",
+                  "en": "I've had a strange text."
+                },
+                {
+                  "s": "B",
+                  "ko": "스미싱일지도 모르니까 바로 삭제해야겠어요.",
+                  "en": "It might be a scam, so you'd better delete it straight away."
+                }
+              ],
+              "form": "스미싱",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8295",
+      "order": 8295,
+      "unit": 416,
+      "tier": "expert",
+      "lemma": "습득물",
+      "pos": "noun",
+      "rom": "seupdeungmul",
+      "pron": "습뜽물",
+      "hanja": "拾得物",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "found property (an item someone has picked up)"
+          ],
+          "examples": [
+            {
+              "ko": "습득물을 경찰서에 맡겼어요.",
+              "en": "I handed the item I found in to the police.",
+              "form": "습득물",
+              "level": "haeyo"
+            },
+            {
+              "ko": "습득물 센터에서 지갑을 찾았어요.",
+              "en": "I got my wallet back from the lost property office.",
+              "form": "습득물",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "길에서 휴대폰을 주웠어요.",
+                  "en": "I found a phone in the street."
+                },
+                {
+                  "s": "B",
+                  "ko": "습득물 신고를 하는 대로 주인에게 연락이 갈 거예요.",
+                  "en": "As soon as you report it, they'll contact the owner."
+                }
+              ],
+              "form": "습득물",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8296",
+      "order": 8296,
+      "unit": 416,
+      "tier": "expert",
+      "lemma": "파출소",
+      "pos": "noun",
+      "rom": "pachulso",
+      "pron": "파출쏘",
+      "hanja": "派出所",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "police box, local police post"
+          ],
+          "examples": [
+            {
+              "ko": "길을 잃어서 파출소에 들어갔어요.",
+              "en": "I got lost and went into a police box.",
+              "form": "파출소",
+              "level": "haeyo"
+            },
+            {
+              "ko": "파출소 앞에 순찰차가 서 있어요.",
+              "en": "There's a patrol car outside the police box.",
+              "form": "파출소",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "지갑을 잃어버렸어요.",
+                  "en": "I've lost my wallet."
+                },
+                {
+                  "s": "B",
+                  "ko": "가까운 파출소에 가 볼 테니까 같이 가요.",
+                  "en": "I'll go to the nearest police box — come with me."
+                }
+              ],
+              "form": "파출소",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8297",
+      "order": 8297,
+      "unit": 416,
+      "tier": "expert",
+      "lemma": "지구대",
+      "pos": "noun",
+      "rom": "jigudae",
+      "hanja": "地區隊",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "local police station (district unit)"
+          ],
+          "examples": [
+            {
+              "ko": "지구대 경찰관이 출동했어요.",
+              "en": "Officers from the local station were sent out.",
+              "form": "지구대",
+              "level": "haeyo"
+            },
+            {
+              "ko": "지구대는 밤에도 문을 열어요.",
+              "en": "The local police station is open at night too.",
+              "form": "지구대",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "지구대랑 경찰서는 뭐가 달라요?",
+                  "en": "What is the difference between a 지구대 and a police station?"
+                },
+                {
+                  "s": "B",
+                  "ko": "지구대는 경찰서에 비해 작고 동네를 담당해요.",
+                  "en": "A 지구대 is smaller than a police station and covers the neighbourhood."
+                }
+              ],
+              "form": "지구대",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8298",
+      "order": 8298,
+      "unit": 416,
+      "tier": "expert",
+      "lemma": "순찰차",
+      "pos": "noun",
+      "rom": "sunchalcha",
+      "hanja": "巡察車",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "patrol car, police car"
+          ],
+          "examples": [
+            {
+              "ko": "순찰차가 사이렌을 울리며 지나갔어요.",
+              "en": "A patrol car went past with its siren on.",
+              "form": "순찰차",
+              "level": "haeyo"
+            },
+            {
+              "ko": "밤마다 순찰차가 동네를 돌아요.",
+              "en": "A patrol car goes round the neighbourhood every night.",
+              "form": "순찰차",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "저기 순찰차가 왜 서 있어요?",
+                  "en": "Why is there a police car parked over there?"
+                },
+                {
+                  "s": "B",
+                  "ko": "사고가 났나 봐요.",
+                  "en": "There must have been an accident."
+                }
+              ],
+              "form": "순찰차",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8299",
+      "order": 8299,
+      "unit": 416,
+      "tier": "expert",
+      "lemma": "교통경찰",
+      "pos": "noun",
+      "rom": "gyotonggyeongchal",
+      "hanja": "交通警察",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "traffic police (officer)"
+          ],
+          "examples": [
+            {
+              "ko": "교통경찰이 차를 세웠어요.",
+              "en": "A traffic police officer pulled the car over.",
+              "form": "교통경찰",
+              "level": "haeyo"
+            },
+            {
+              "ko": "신호등이 고장 나서 교통경찰이 정리했어요.",
+              "en": "The traffic lights were broken, so the traffic police directed the cars.",
+              "form": "교통경찰",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 차를 세우래요?",
+                  "en": "Why are they telling us to stop?"
+                },
+                {
+                  "s": "B",
+                  "ko": "교통경찰이 음주단속을 하는 것뿐이에요.",
+                  "en": "The traffic police are just doing drink-drive checks."
+                }
+              ],
+              "form": "교통경찰",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8300",
+      "order": 8300,
+      "unit": 416,
+      "tier": "expert",
+      "lemma": "과속카메라",
+      "pos": "noun",
+      "rom": "gwasokkamera",
+      "hanja": "過速---",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "speed camera"
+          ],
+          "examples": [
+            {
+              "ko": "과속카메라에 찍혀서 벌금을 냈어요.",
+              "en": "I was caught by a speed camera and paid a fine.",
+              "form": "과속카메라",
+              "level": "haeyo"
+            },
+            {
+              "ko": "과속카메라 앞에서만 속도를 줄이는 차가 많아요.",
+              "en": "Lots of drivers slow down only in front of speed cameras.",
+              "form": "과속카메라",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "갑자기 왜 브레이크를 밟아요?",
+                  "en": "Why are you suddenly braking?"
+                },
+                {
+                  "s": "B",
+                  "ko": "앞에 과속카메라가 있다니까요.",
+                  "en": "I told you, there's a speed camera ahead."
+                }
+              ],
+              "form": "과속카메라",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8301",
+      "order": 8301,
+      "unit": 416,
+      "tier": "expert",
+      "lemma": "신고자",
+      "pos": "noun",
+      "rom": "singoja",
+      "hanja": "申告者",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "person who reports (a crime or emergency), informant"
+          ],
+          "examples": [
+            {
+              "ko": "신고자의 이름은 공개되지 않아요.",
+              "en": "The name of the person who reports it isn't made public.",
+              "form": "신고자",
+              "level": "haeyo"
+            },
+            {
+              "ko": "신고자 덕분에 범인을 빨리 잡았어요.",
+              "en": "Thanks to the person who reported it, the culprit was caught quickly.",
+              "form": "신고자",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "제가 신고하면 알려지지 않아요?",
+                  "en": "Won't people find out if I report it?"
+                },
+                {
+                  "s": "B",
+                  "ko": "신고자 정보는 비밀로 보호될 거예요.",
+                  "en": "The informant's details will be kept confidential."
+                }
+              ],
+              "form": "신고자",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8302",
+      "order": 8302,
+      "unit": 416,
+      "tier": "expert",
+      "lemma": "현상금",
+      "pos": "noun",
+      "rom": "hyeonsanggeum",
+      "hanja": "懸賞金",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "reward (for information or capture)"
+          ],
+          "examples": [
+            {
+              "ko": "경찰이 범인에게 현상금을 걸었어요.",
+              "en": "The police offered a reward for the culprit.",
+              "form": "현상금",
+              "level": "haeyo"
+            },
+            {
+              "ko": "잃어버린 개를 찾으려고 현상금을 걸었어요.",
+              "en": "We offered a reward to find the lost dog.",
+              "form": "현상금",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "전단지에 현상금이 있어요.",
+                  "en": "There's a reward on the leaflet."
+                },
+                {
+                  "s": "B",
+                  "ko": "강아지를 찾아 주면 사례하겠다니 꼭 찾았으면 좋겠어요.",
+                  "en": "They'll give a reward for the dog — I really hope it's found."
+                }
+              ],
+              "form": "현상금",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8303",
+      "order": 8303,
+      "unit": 416,
+      "tier": "expert",
+      "lemma": "잠복",
+      "pos": "noun",
+      "rom": "jambok",
+      "hanja": "潛伏",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "stake-out, lying in wait; incubation (of a disease)"
+          ],
+          "note": "잠복기 = incubation period",
+          "examples": [
+            {
+              "ko": "형사들이 밤새 잠복을 했어요.",
+              "en": "The detectives kept watch all night.",
+              "form": "잠복",
+              "level": "haeyo"
+            },
+            {
+              "ko": "이 병은 잠복 기간이 길어요.",
+              "en": "This disease has a long incubation period.",
+              "form": "잠복",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "범인을 어떻게 잡았어요?",
+                  "en": "How did they catch the culprit?"
+                },
+                {
+                  "s": "B",
+                  "ko": "집 앞에서 잠복하고 있다가 나오는 대로 잡았대요.",
+                  "en": "They lay in wait outside the house and caught them as soon as they came out."
+                }
+              ],
+              "form": "잠복",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8304",
+      "order": 8304,
+      "unit": 416,
+      "tier": "expert",
+      "lemma": "검문",
+      "pos": "noun",
+      "rom": "geommun",
+      "hanja": "檢問",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "checkpoint, police check"
+          ],
+          "note": "검문소 = checkpoint",
+          "examples": [
+            {
+              "ko": "국경에서 검문을 받았어요.",
+              "en": "We were checked at the border.",
+              "form": "검문",
+              "level": "haeyo"
+            },
+            {
+              "ko": "검문 때문에 차가 길게 밀렸어요.",
+              "en": "The checkpoint caused a long queue of cars.",
+              "form": "검문",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "신분증 꼭 가지고 가야 해요?",
+                  "en": "Do I really need to take ID?"
+                },
+                {
+                  "s": "B",
+                  "ko": "검문이 있을지도 모르니까 챙기는 게 좋아요.",
+                  "en": "There may be a check, so it's best to take it."
+                }
+              ],
+              "form": "검문",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8305",
+      "order": 8305,
+      "unit": 416,
+      "tier": "expert",
+      "lemma": "씨씨티비",
+      "pos": "noun",
+      "rom": "ssissitibi",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "CCTV (security camera)"
+          ],
+          "examples": [
+            {
+              "ko": "씨씨티비를 확인해서 범인을 찾았어요.",
+              "en": "They found the culprit by checking the CCTV.",
+              "form": "씨씨티비",
+              "level": "haeyo"
+            },
+            {
+              "ko": "골목에 씨씨티비가 설치됐어요.",
+              "en": "CCTV has been installed in the alley.",
+              "form": "씨씨티비",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "자전거를 도둑맞았어요.",
+                  "en": "My bike has been stolen."
+                },
+                {
+                  "s": "B",
+                  "ko": "주차장 씨씨티비를 보면 알 수 있을 거예요.",
+                  "en": "The car park CCTV should show who did it."
+                }
+              ],
+              "form": "씨씨티비",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8306",
+      "order": 8306,
+      "unit": 416,
+      "tier": "expert",
+      "lemma": "방범창",
+      "pos": "noun",
+      "rom": "bangbeomchang",
+      "hanja": "防犯窓",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "security window bars, window grille"
+          ],
+          "examples": [
+            {
+              "ko": "일 층이라서 방범창을 달았어요.",
+              "en": "It's the ground floor, so we put bars on the windows.",
+              "form": "방범창",
+              "level": "haeyo"
+            },
+            {
+              "ko": "방범창 때문에 창문이 답답해 보여요.",
+              "en": "The window bars make the windows look gloomy.",
+              "form": "방범창",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "방범창이 꼭 필요해요?",
+                  "en": "Do we really need window bars?"
+                },
+                {
+                  "s": "B",
+                  "ko": "빈집털이가 많다니 다는 게 좋겠어요.",
+                  "en": "If there are lots of burglaries, we'd better put them up."
+                }
+              ],
+              "form": "방범창",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8307",
+      "order": 8307,
+      "unit": 416,
+      "tier": "expert",
+      "lemma": "호신용",
+      "pos": "noun",
+      "rom": "hosinyong",
+      "hanja": "護身用",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "for self-defence"
+          ],
+          "note": "호신술 = self-defence (skills)",
+          "examples": [
+            {
+              "ko": "호신용 호루라기를 가방에 달았어요.",
+              "en": "I attached a self-defence whistle to my bag.",
+              "form": "호신용",
+              "level": "haeyo"
+            },
+            {
+              "ko": "호신용 스프레이를 들고 다녀요.",
+              "en": "I carry a self-defence spray.",
+              "form": "호신용",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "밤에 혼자 다니면 무서워요.",
+                  "en": "It's scary walking alone at night."
+                },
+                {
+                  "s": "B",
+                  "ko": "호신용 경보기라도 하나 사는 게 어때요?",
+                  "en": "Why not at least buy a personal alarm?"
+                }
+              ],
+              "form": "호신용",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8308",
+      "order": 8308,
+      "unit": 416,
+      "tier": "expert",
+      "lemma": "호루라기",
+      "pos": "noun",
+      "rom": "horuragi",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "whistle"
+          ],
+          "examples": [
+            {
+              "ko": "심판이 호루라기를 불었어요.",
+              "en": "The referee blew the whistle.",
+              "form": "호루라기",
+              "level": "haeyo"
+            },
+            {
+              "ko": "위험할 때 호루라기를 불어서 도움을 청하세요.",
+              "en": "Blow a whistle to call for help when in danger.",
+              "form": "호루라기",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "등산할 때 호루라기는 왜 가져가요?",
+                  "en": "Why take a whistle when hiking?"
+                },
+                {
+                  "s": "B",
+                  "ko": "조난을 당했을 때 소리를 내려고요.",
+                  "en": "To make a noise if you get lost."
+                }
+              ],
+              "form": "호루라기",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8309",
+      "order": 8309,
+      "unit": 416,
+      "tier": "expert",
+      "lemma": "경보기",
+      "pos": "noun",
+      "rom": "gyeongbogi",
+      "hanja": "警報器",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "alarm (device)"
+          ],
+          "note": "화재경보기 = fire alarm",
+          "examples": [
+            {
+              "ko": "연기 때문에 화재경보기가 울렸어요.",
+              "en": "The smoke set off the fire alarm.",
+              "form": "경보기",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "가게에 도난 경보기를 설치했어요.",
+              "en": "We installed a burglar alarm in the shop.",
+              "form": "경보기",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "갑자기 경보기가 울려요!",
+                  "en": "The alarm has suddenly gone off!"
+                },
+                {
+                  "s": "B",
+                  "ko": "요리하다가 연기가 났을 뿐이에요. 창문 열게요.",
+                  "en": "It's just smoke from the cooking. I'll open the window."
+                }
+              ],
+              "form": "경보기",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8310",
+      "order": 8310,
+      "unit": 416,
+      "tier": "expert",
+      "lemma": "도난신고",
+      "pos": "noun",
+      "rom": "donansingo",
+      "hanja": "盜難申告",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "reporting a theft"
+          ],
+          "examples": [
+            {
+              "ko": "자전거를 잃어버려서 도난신고를 했어요.",
+              "en": "My bike went missing, so I reported it stolen.",
+              "form": "도난신고",
+              "level": "haeyo"
+            },
+            {
+              "ko": "카드 도난신고를 하는 대로 사용이 정지돼요.",
+              "en": "The card is blocked as soon as you report it stolen.",
+              "form": "도난신고",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "지갑을 도둑맞았어요.",
+                  "en": "My wallet has been stolen."
+                },
+                {
+                  "s": "B",
+                  "ko": "카드사에 도난신고를 하는 김에 경찰에도 신고해요.",
+                  "en": "Report it to the police too while you tell the card company."
+                }
+              ],
+              "form": "도난신고",
               "level": "haeyo"
             }
           ]
