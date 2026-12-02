@@ -25,6 +25,8 @@ export interface GrammarPoint {
   tags: GrammarTag[];
   /** Skip app sentences containing any of these (e.g. -고 싶다 when showing -고 "and"). */
   avoid?: string[];
+  /** Only use app sentences containing one of these (e.g. 거예 for the future -(으)ㄹ 거예요). */
+  require?: string[];
   /** Skip example words that also contain these parts (e.g. past -었 when showing the present -어요). */
   exclude?: GrammarTag[];
   understand: UnderstandQ[];
@@ -67,6 +69,7 @@ export function findExamples(
     // Very short lines are often fragments (콩 싫어해서.); long ones are hard to read.
     if (!s || seen.has(s.ko) || s.ko.length < 10 || s.ko.length > 32) continue;
     if (point.avoid?.some((a) => s.ko.includes(a))) continue;
+    if (point.require && !point.require.some((r) => s.ko.includes(r))) continue;
     const hit = (tags: GrammarTag[] | undefined, x: WordParts) => x.p.some((p) => (tags ?? []).some((t) => tagMatches(t, p)));
     const w = words.find((x) => hit(point.tags, x) && !hit(point.exclude, x));
     if (!w) continue;

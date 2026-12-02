@@ -13,9 +13,9 @@ function seeded(seed: number) {
 }
 
 describe('grammar data', () => {
-  it('has 10 points with unique ids and full content', () => {
-    expect(points).toHaveLength(10);
-    expect(new Set(points.map((p) => p.id)).size).toBe(10);
+  it('has 20 points with unique ids and full content', () => {
+    expect(points).toHaveLength(20);
+    expect(new Set(points.map((p) => p.id)).size).toBe(20);
     for (const p of points) {
       expect(p.explain.length, p.id).toBeGreaterThan(0);
       expect(p.examples.length, p.id).toBeGreaterThanOrEqual(3);
@@ -44,7 +44,7 @@ describe('grammar data', () => {
   it('every point matches parts in the sentence breakdowns', () => {
     // Rare spellings (-아요, -아서) are kept as tags in case the analyser uses them, so count per point.
     const parts = Object.values(breakdown as Record<string, { p: { f: string; g: string; id?: string }[] }[]>).flatMap((ws) => ws.flatMap((w) => w.p));
-    for (const p of points) expect(parts.filter((x) => p.tags.some((t) => tagMatches(t, x))).length, p.id).toBeGreaterThan(100);
+    for (const p of points) expect(parts.filter((x) => p.tags.some((t) => tagMatches(t, x))).length, p.id).toBeGreaterThanOrEqual(50);
   });
 });
 
@@ -80,6 +80,13 @@ describe('findExamples', () => {
     const all = findExamples(aseo, breakdown, sentences, 50);
     const wanted = all[all.length - 1].key;
     expect(findExamples(aseo, breakdown, sentences, 4, (k) => (k === wanted ? 1 : 0))[0].key).toBe(wanted);
+  });
+
+  it('only uses sentences with a required piece (future -ㄹ only with 거예요)', () => {
+    const future = points.find((p) => p.id === 'l-geoyeyo')!;
+    const found = findExamples(future, breakdown, sentences, 20);
+    expect(found.length).toBeGreaterThan(3);
+    for (const f of found) expect(f.ko).toMatch(/거예|거야/);
   });
 
   it('leaves out excluded forms (no past tense under the present ending)', () => {

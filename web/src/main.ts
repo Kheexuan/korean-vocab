@@ -860,6 +860,13 @@ function grammarScore(id: string): string {
   return r ? `<span class="badge ${r.best >= 8 ? 'ok' : ''}">Best ${r.best}/10</span>` : '<span class="badge">Not practised</span>';
 }
 
+/** The list is shown in sets of 10: name, first index, end index. */
+const GRAMMAR_SETS: [string, number, number][] = [
+  ['Set 1 · Building sentences', 0, 10],
+  ['Set 2 · Saying more', 10, 20],
+  ['More patterns', 20, Infinity],
+];
+
 function renderGrammarList() {
   const done = grammar.points.filter((p) => progress.grammar?.[p.id]).length;
   app.innerHTML = `
@@ -870,15 +877,20 @@ function renderGrammarList() {
       </div>
     </header>
     <p class="muted g-intro">Words carry meaning, but the endings and little words stuck to them tell you who did what, when, and why. Start at the top: each one builds on the last.</p>
-    <ol class="g-list">${grammar.points
-      .map(
-        (p, i) => `<li><a class="card g-item" href="#grammar=${p.id}">
-          <span class="unit-num">${i + 1}</span>
-          <span class="g-item-text"><b lang="ko">${esc(p.title)}</b><span>${esc(p.meaning)}</span>${grammarScore(p.id)}</span>
-          ${icon.chevron()}
-        </a></li>`,
-      )
-      .join('')}</ol>`;
+    ${GRAMMAR_SETS.map(([name, from, to]) => {
+      const set = grammar.points.slice(from, to);
+      if (!set.length) return '';
+      return `<p class="section-label">${esc(name)} · ${set.filter((p) => progress.grammar?.[p.id]).length}/${set.length} practised</p>
+        <ol class="g-list" start="${from + 1}">${set
+          .map(
+            (p, i) => `<li><a class="card g-item" href="#grammar=${p.id}">
+              <span class="unit-num">${from + i + 1}</span>
+              <span class="g-item-text"><b lang="ko">${esc(p.title)}</b><span>${esc(p.meaning)}</span>${grammarScore(p.id)}</span>
+              ${icon.chevron()}
+            </a></li>`,
+          )
+          .join('')}</ol>`;
+    }).join('')}`;
 }
 
 function renderGrammarPoint(id: string) {

@@ -87,6 +87,11 @@ def parts_of(sentence: str):
     return result
 
 
+# 있다 as a helper verb means "be …ing" after -고 (먹고 있다) but "be in a state" after -어/-아
+# (앉아 있다, 포함돼 있다). Kiwi tags both 있다/VX, so look at the ending just before it.
+STATE_ISSDA = "(-어 있다) be in a state (앉아 있다 = be sitting)"
+
+
 def key(m) -> str:
     return f"{m['lemma']}/{m['tag']}"
 
@@ -106,7 +111,9 @@ def main():
             for out_key, ko in sentences:
                 x = {"ko": ko}
                 words = []
+                prev = None
                 for text, morphs in parts_of(x["ko"]):
+                    last = morphs[-1] if morphs else None
                     if text in word_fix:
                         fixed = [dict(p) for p in word_fix[text]]
                         # Link the word's main part (the first) when exactly one entry has that spelling.
@@ -116,6 +123,7 @@ def main():
                             if len(fits) == 1:
                                 first["id"] = fits[0]["id"]
                         words.append({"w": text, "p": fixed})
+                        prev = last
                         continue
                     parts = []
                     for m in morphs:
@@ -123,6 +131,8 @@ def main():
                         own = m["lemma"] == e["lemma"] and m["tag"] in POS_TAGS.get(e["pos"], set())
                         # The word this example teaches gets the exact meaning being taught.
                         gloss = ", ".join(s["gloss"][:2]) if own else context.get(x["ko"], {}).get(k) or lexicon.get(k)
+                        if k == "있다/VX" and not context.get(x["ko"], {}).get(k) and prev and prev["tag"] == "EC" and prev["form"] in ("어", "아", "여"):
+                            gloss = STATE_ISSDA
                         if gloss is None:
                             todo.setdefault(k, x["ko"])
                             continue
@@ -146,6 +156,7 @@ def main():
                                 # No entry of its own (e.g. 입원하다 when only 입원 is listed): link to the headword.
                                 part["id"] = e["id"]
                         parts.append(part)
+                        prev = m
                     words.append({"w": text, "p": parts})
                 out[out_key] = words
 
