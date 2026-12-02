@@ -2,7 +2,7 @@
   "meta": {
     "version": "0.1.0",
     "language": "ko",
-    "title": "Korean core vocabulary — 7270 words",
+    "title": "Korean core vocabulary — 7310 words",
     "description": "Ordered for conversation: survival phrases first, then the most frequent spoken words. Each entry is one word; words spelled the same but with different meanings are separate entries linked by 'related'.",
     "license": "Original glosses and example sentences written for this project. To be verified against NIKL's Basic Korean Dictionary (한국어기초사전, krdict.korean.go.kr) — used for checking only, no dictionary text copied — and approved by a native speaker.",
     "reviewStatus": "All entries are 'draft' until a native Korean speaker approves them.",
@@ -389038,6 +389038,2139 @@
                 }
               ],
               "form": "멍하니",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7271",
+      "order": 7271,
+      "unit": 365,
+      "tier": "expert",
+      "lemma": "전도",
+      "pos": "noun",
+      "rom": "jeondo",
+      "hanja": "傳導",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "conduction (of heat or electricity)"
+          ],
+          "examples": [
+            {
+              "ko": "금속은 열 전도가 잘돼요.",
+              "en": "Metal conducts heat well.",
+              "form": "전도",
+              "level": "haeyo"
+            },
+            {
+              "ko": "구리는 전기 전도율이 높은 편이에요.",
+              "en": "Copper has quite high electrical conductivity.",
+              "form": "전도",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "냄비 손잡이가 왜 뜨거워요?",
+                  "en": "Why is the pan handle hot?"
+                },
+                {
+                  "s": "B",
+                  "ko": "쇠는 열 전도가 빨라서 그래요. 장갑을 끼는 게 좋겠어요.",
+                  "en": "Iron conducts heat fast. You'd better wear an oven glove."
+                }
+              ],
+              "form": "전도",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7272",
+      "order": 7272,
+      "unit": 365,
+      "tier": "expert",
+      "lemma": "열량",
+      "pos": "noun",
+      "rom": "yeollyang",
+      "hanja": "熱量",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "calories, energy content (of food); heat quantity"
+          ],
+          "examples": [
+            {
+              "ko": "이 과자는 열량이 높은 편이에요.",
+              "en": "These snacks are fairly high in calories.",
+              "form": "열량",
+              "level": "haeyo"
+            },
+            {
+              "ko": "운동하면 열량을 많이 소모해요.",
+              "en": "Exercise burns a lot of calories.",
+              "form": "열량",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "저녁은 샐러드만 먹어요?",
+                  "en": "Are you only having salad for dinner?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 열량을 줄이기로 했어요.",
+                  "en": "Yes, I've decided to cut down on calories."
+                }
+              ],
+              "form": "열량",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7273",
+      "order": 7273,
+      "unit": 365,
+      "tier": "expert",
+      "lemma": "산성",
+      "pos": "noun",
+      "rom": "sanseong",
+      "hanja": "酸性",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "acidity; acidic"
+          ],
+          "note": "산성비 = acid rain",
+          "examples": [
+            {
+              "ko": "레몬즙은 강한 산성이에요.",
+              "en": "Lemon juice is strongly acidic.",
+              "form": "산성",
+              "level": "haeyo"
+            },
+            {
+              "ko": "산성비 때문에 동상이 상했어요.",
+              "en": "The statue was damaged by acid rain.",
+              "form": "산성",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 흙에서는 왜 채소가 잘 안 자라요?",
+                  "en": "Why don't vegetables grow well in this soil?"
+                },
+                {
+                  "s": "B",
+                  "ko": "흙이 산성인 편이라서 석회를 뿌려야 해요.",
+                  "en": "The soil is rather acidic, so you need to add lime."
+                }
+              ],
+              "form": "산성",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7274",
+      "order": 7274,
+      "unit": 365,
+      "tier": "expert",
+      "lemma": "염기성",
+      "pos": "noun",
+      "rom": "yeomgiseong",
+      "pron": "염기썽",
+      "hanja": "鹽基性",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "alkalinity; alkaline, basic"
+          ],
+          "examples": [
+            {
+              "ko": "비누는 염기성이에요.",
+              "en": "Soap is alkaline.",
+              "form": "염기성",
+              "level": "haeyo"
+            },
+            {
+              "ko": "리트머스 종이가 파랗게 변하면 염기성이에요.",
+              "en": "If litmus paper turns blue, it is alkaline.",
+              "form": "염기성",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "산성이랑 염기성은 어떻게 구별해요?",
+                  "en": "How do you tell acid from alkali?"
+                },
+                {
+                  "s": "B",
+                  "ko": "리트머스 종이를 넣어 보면 돼요.",
+                  "en": "Just dip litmus paper in."
+                }
+              ],
+              "form": "염기성",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7275",
+      "order": 7275,
+      "unit": 365,
+      "tier": "expert",
+      "lemma": "중화",
+      "pos": "noun",
+      "rom": "junghwa",
+      "hanja": "中和",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "neutralisation"
+          ],
+          "note": "중화하다 = to neutralise",
+          "examples": [
+            {
+              "ko": "산과 염기를 섞으면 중화 반응이 일어나요.",
+              "en": "Mixing an acid and a base causes a neutralisation reaction.",
+              "form": "중화",
+              "level": "haeyo"
+            },
+            {
+              "ko": "식초로 냄새를 중화할 수 있어요.",
+              "en": "You can neutralise smells with vinegar.",
+              "form": "중화",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "속이 쓰려요.",
+                  "en": "I have heartburn."
+                },
+                {
+                  "s": "B",
+                  "ko": "제산제를 먹으면 위산이 중화돼서 괜찮아질 거예요.",
+                  "en": "Take an antacid; it neutralises stomach acid and you will feel better."
+                }
+              ],
+              "form": "중화",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7276",
+      "order": 7276,
+      "unit": 365,
+      "tier": "expert",
+      "lemma": "연소",
+      "pos": "noun",
+      "rom": "yeonso",
+      "hanja": "燃燒",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "combustion, burning"
+          ],
+          "examples": [
+            {
+              "ko": "연소에는 산소가 필요해요.",
+              "en": "Combustion needs oxygen.",
+              "form": "연소",
+              "level": "haeyo"
+            },
+            {
+              "ko": "운동은 지방 연소에 도움이 돼요.",
+              "en": "Exercise helps burn fat.",
+              "form": "연소",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "촛불에 컵을 씌우면 왜 꺼져요?",
+                  "en": "Why does a candle go out when you put a glass over it?"
+                },
+                {
+                  "s": "B",
+                  "ko": "산소가 없어서 연소가 멈추는 거예요.",
+                  "en": "Without oxygen, the burning stops."
+                }
+              ],
+              "form": "연소",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7277",
+      "order": 7277,
+      "unit": 365,
+      "tier": "expert",
+      "lemma": "냉각",
+      "pos": "noun",
+      "rom": "naenggak",
+      "hanja": "冷却",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "cooling"
+          ],
+          "note": "냉각되다 = to be cooled",
+          "examples": [
+            {
+              "ko": "컴퓨터 냉각 팬이 고장 났어요.",
+              "en": "The computer's cooling fan has broken.",
+              "form": "냉각",
+              "level": "haeyo"
+            },
+            {
+              "ko": "두 나라 관계가 냉각됐어요.",
+              "en": "Relations between the two countries have cooled.",
+              "form": "냉각",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "노트북이 너무 뜨거워요.",
+                  "en": "The laptop is really hot."
+                },
+                {
+                  "s": "B",
+                  "ko": "냉각이 잘 안 되는 바람에 느려진 것 같아요.",
+                  "en": "It's not cooling properly, so it seems to have slowed down."
+                }
+              ],
+              "form": "냉각",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7278",
+      "order": 7278,
+      "unit": 365,
+      "tier": "expert",
+      "lemma": "팽창",
+      "pos": "noun",
+      "rom": "paengchang",
+      "hanja": "膨脹",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "expansion"
+          ],
+          "note": "팽창하다 = to expand",
+          "examples": [
+            {
+              "ko": "금속은 열을 받으면 팽창해요.",
+              "en": "Metal expands when heated.",
+              "form": "팽창",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "우주는 계속 팽창하고 있어요.",
+              "en": "The universe keeps expanding.",
+              "form": "팽창",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "여름에 철로가 왜 휘어요?",
+                  "en": "Why do railway tracks bend in summer?"
+                },
+                {
+                  "s": "B",
+                  "ko": "더위로 철이 팽창해서 그래요.",
+                  "en": "The heat makes the steel expand."
+                }
+              ],
+              "form": "팽창",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7279",
+      "order": 7279,
+      "unit": 365,
+      "tier": "expert",
+      "lemma": "수축",
+      "pos": "noun",
+      "rom": "suchuk",
+      "hanja": "收縮",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "contraction, shrinking"
+          ],
+          "note": "수축하다 = to contract",
+          "examples": [
+            {
+              "ko": "추우면 혈관이 수축해요.",
+              "en": "Blood vessels contract in the cold.",
+              "form": "수축",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "근육의 수축과 이완을 반복하세요.",
+              "en": "Repeatedly tense and relax the muscle.",
+              "form": "수축",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "스웨터가 작아졌어요.",
+                  "en": "My jumper has shrunk."
+                },
+                {
+                  "s": "B",
+                  "ko": "뜨거운 물에 빨아서 수축된 거예요. 찬물로 빨걸 그랬어요.",
+                  "en": "It shrank because it was washed in hot water. Should have used cold."
+                }
+              ],
+              "form": "수축",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7280",
+      "order": 7280,
+      "unit": 365,
+      "tier": "expert",
+      "lemma": "용액",
+      "pos": "noun",
+      "rom": "yongaek",
+      "hanja": "溶液",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "solution (liquid)"
+          ],
+          "examples": [
+            {
+              "ko": "소금물은 소금이 녹은 용액이에요.",
+              "en": "Salt water is a solution of dissolved salt.",
+              "form": "용액",
+              "level": "haeyo"
+            },
+            {
+              "ko": "렌즈를 세척 용액에 담가 두세요.",
+              "en": "Leave your lenses soaking in cleaning solution.",
+              "form": "용액",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 투명한 건 물이에요?",
+                  "en": "Is this clear liquid water?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아니요, 실험용 용액이니까 마시면 안 돼요.",
+                  "en": "No, it's a lab solution, so don't drink it."
+                }
+              ],
+              "form": "용액",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7281",
+      "order": 7281,
+      "unit": 365,
+      "tier": "expert",
+      "lemma": "농도",
+      "pos": "noun",
+      "rom": "nongdo",
+      "hanja": "濃度",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "concentration, density (of a substance)"
+          ],
+          "note": "미세먼지 농도 = fine-dust level",
+          "examples": [
+            {
+              "ko": "소금물의 농도를 측정했어요.",
+              "en": "We measured the concentration of the salt water.",
+              "form": "농도",
+              "level": "haeyo"
+            },
+            {
+              "ko": "오늘은 미세먼지 농도가 높은 편이에요.",
+              "en": "Fine-dust levels are fairly high today.",
+              "form": "농도",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "세제를 얼마나 넣어요?",
+                  "en": "How much detergent do I add?"
+                },
+                {
+                  "s": "B",
+                  "ko": "농도가 너무 진하면 안 좋으니까 조금만 넣으세요.",
+                  "en": "Too strong isn't good, so just add a little."
+                }
+              ],
+              "form": "농도",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7282",
+      "order": 7282,
+      "unit": 365,
+      "tier": "expert",
+      "lemma": "전류",
+      "pos": "noun",
+      "rom": "jeollyu",
+      "pron": "절류",
+      "hanja": "電流",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "electric current"
+          ],
+          "examples": [
+            {
+              "ko": "물은 전류가 잘 통해요.",
+              "en": "Water conducts current well.",
+              "form": "전류",
+              "level": "haeyo"
+            },
+            {
+              "ko": "전류가 흐르는 동안 만지지 마세요.",
+              "en": "Don't touch it while current is flowing.",
+              "form": "전류",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "젖은 손으로 플러그 만져도 돼요?",
+                  "en": "Can I touch the plug with wet hands?"
+                },
+                {
+                  "s": "B",
+                  "ko": "안 돼요, 전류가 흘러서 위험해요.",
+                  "en": "No, current can flow through you. It's dangerous."
+                }
+              ],
+              "form": "전류",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7283",
+      "order": 7283,
+      "unit": 365,
+      "tier": "expert",
+      "lemma": "전압",
+      "pos": "noun",
+      "rom": "jeonap",
+      "hanja": "電壓",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "voltage"
+          ],
+          "examples": [
+            {
+              "ko": "한국의 전압은 220볼트예요.",
+              "en": "The voltage in Korea is 220 volts.",
+              "form": "전압",
+              "level": "haeyo"
+            },
+            {
+              "ko": "전압이 맞지 않으면 기계가 고장 나요.",
+              "en": "Machines break if the voltage is wrong.",
+              "form": "전압",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 드라이기 한국에서 써도 돼요?",
+                  "en": "Can I use this hairdryer in Korea?"
+                },
+                {
+                  "s": "B",
+                  "ko": "전압이 다르니까 변압기를 쓰든지 새로 사든지 하세요.",
+                  "en": "The voltage is different, so use a converter or buy a new one."
+                }
+              ],
+              "form": "전압",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7284",
+      "order": 7284,
+      "unit": 365,
+      "tier": "expert",
+      "lemma": "저항",
+      "pos": "noun",
+      "rom": "jeohang",
+      "hanja": "抵抗",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "resistance (electrical, physical or to change)"
+          ],
+          "examples": [
+            {
+              "ko": "전선이 길수록 저항이 커져요.",
+              "en": "The longer the wire, the greater the resistance.",
+              "form": "저항",
+              "level": "haeyo"
+            },
+            {
+              "ko": "새 정책은 많은 저항에 부딪혔어요.",
+              "en": "The new policy met with a lot of resistance.",
+              "form": "저항",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 변화가 이렇게 느려요?",
+                  "en": "Why is change so slow?"
+                },
+                {
+                  "s": "B",
+                  "ko": "익숙한 걸 바꾸는 데는 저항이 있기 마련이에요.",
+                  "en": "There is always resistance to changing familiar things."
+                }
+              ],
+              "form": "저항",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7285",
+      "order": 7285,
+      "unit": 365,
+      "tier": "expert",
+      "lemma": "자기장",
+      "pos": "noun",
+      "rom": "jagijang",
+      "hanja": "磁氣場",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "magnetic field"
+          ],
+          "examples": [
+            {
+              "ko": "지구에는 자기장이 있어요.",
+              "en": "The earth has a magnetic field.",
+              "form": "자기장",
+              "level": "haeyo"
+            },
+            {
+              "ko": "자기장 때문에 나침반이 북쪽을 가리켜요.",
+              "en": "A compass points north because of the magnetic field.",
+              "form": "자기장",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "오로라는 왜 생겨요?",
+                  "en": "Why do auroras happen?"
+                },
+                {
+                  "s": "B",
+                  "ko": "태양에서 온 입자가 지구 자기장과 만나서 생겨요.",
+                  "en": "Particles from the sun meet the earth's magnetic field."
+                }
+              ],
+              "form": "자기장",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7286",
+      "order": 7286,
+      "unit": 365,
+      "tier": "expert",
+      "lemma": "자석",
+      "pos": "noun",
+      "rom": "jaseok",
+      "hanja": "磁石",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "magnet"
+          ],
+          "examples": [
+            {
+              "ko": "냉장고에 자석으로 메모를 붙였어요.",
+              "en": "I stuck a note on the fridge with a magnet.",
+              "form": "자석",
+              "level": "haeyo"
+            },
+            {
+              "ko": "자석은 같은 극끼리 밀어내요.",
+              "en": "Like poles of magnets repel each other.",
+              "form": "자석",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 둘은 왜 붙어 다녀요?",
+                  "en": "Why are those two always together?"
+                },
+                {
+                  "s": "B",
+                  "ko": "자석처럼 서로 끌리나 봐요.",
+                  "en": "They seem drawn to each other like magnets."
+                }
+              ],
+              "form": "자석",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7287",
+      "order": 7287,
+      "unit": 365,
+      "tier": "expert",
+      "lemma": "방전",
+      "pos": "noun",
+      "rom": "bangjeon",
+      "hanja": "放電",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "discharge (of a battery), going flat"
+          ],
+          "note": "방전되다 = to go flat",
+          "examples": [
+            {
+              "ko": "휴대폰 배터리가 방전됐어요.",
+              "en": "My phone battery is dead.",
+              "form": "방전",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "너무 피곤해서 완전히 방전된 느낌이에요.",
+              "en": "I'm so tired I feel completely drained.",
+              "form": "방전",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 연락이 안 됐어요?",
+                  "en": "Why couldn't I reach you?"
+                },
+                {
+                  "s": "B",
+                  "ko": "휴대폰이 방전되는 바람에 연락을 못 했어요.",
+                  "en": "My phone died, so I couldn't get in touch."
+                }
+              ],
+              "form": "방전",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7288",
+      "order": 7288,
+      "unit": 365,
+      "tier": "expert",
+      "lemma": "절연체",
+      "pos": "noun",
+      "rom": "jeoryeonche",
+      "hanja": "絶緣體",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "insulator (electrical)"
+          ],
+          "examples": [
+            {
+              "ko": "고무는 대표적인 절연체예요.",
+              "en": "Rubber is a typical insulator.",
+              "form": "절연체",
+              "level": "haeyo"
+            },
+            {
+              "ko": "전선은 절연체로 감싸져 있어요.",
+              "en": "Wires are wrapped in an insulator.",
+              "form": "절연체",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "전기 작업할 때 왜 고무장갑을 껴요?",
+                  "en": "Why wear rubber gloves for electrical work?"
+                },
+                {
+                  "s": "B",
+                  "ko": "고무가 절연체라서 감전을 막아 줘요.",
+                  "en": "Rubber is an insulator, so it prevents shocks."
+                }
+              ],
+              "form": "절연체",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7289",
+      "order": 7289,
+      "unit": 365,
+      "tier": "expert",
+      "lemma": "도체",
+      "pos": "noun",
+      "rom": "doche",
+      "hanja": "導體",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "conductor (of electricity or heat)"
+          ],
+          "note": "반도체 = semiconductor",
+          "examples": [
+            {
+              "ko": "구리는 전기가 잘 통하는 도체예요.",
+              "en": "Copper is a good conductor of electricity.",
+              "form": "도체",
+              "level": "haeyo"
+            },
+            {
+              "ko": "사람의 몸도 도체라서 감전될 수 있어요.",
+              "en": "The human body is a conductor too, so you can get a shock.",
+              "form": "도체",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 번개 칠 때 나무 밑에 있으면 안 돼요?",
+                  "en": "Why not stand under a tree in lightning?"
+                },
+                {
+                  "s": "B",
+                  "ko": "젖은 나무가 도체 역할을 해서 위험해요.",
+                  "en": "A wet tree acts as a conductor, so it is dangerous."
+                }
+              ],
+              "form": "도체",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7290",
+      "order": 7290,
+      "unit": 365,
+      "tier": "expert",
+      "lemma": "회로",
+      "pos": "noun",
+      "rom": "hoero",
+      "hanja": "回路",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "circuit"
+          ],
+          "examples": [
+            {
+              "ko": "회로가 끊어져서 불이 안 켜져요.",
+              "en": "The light won't come on because the circuit is broken.",
+              "form": "회로",
+              "level": "haeyo"
+            },
+            {
+              "ko": "과학 시간에 간단한 전기 회로를 만들었어요.",
+              "en": "We made a simple electric circuit in science class.",
+              "form": "회로",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 장난감 왜 안 움직여요?",
+                  "en": "Why won't this toy move?"
+                },
+                {
+                  "s": "B",
+                  "ko": "안에 회로가 망가졌거나 건전지가 다 된 것 같아요.",
+                  "en": "Either the circuit inside is broken or the batteries are dead."
+                }
+              ],
+              "form": "회로",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7291",
+      "order": 7291,
+      "unit": 366,
+      "tier": "expert",
+      "lemma": "미주알고주알",
+      "pos": "adverb",
+      "rom": "mijualgojual",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "(telling) every little detail, inside out"
+          ],
+          "examples": [
+            {
+              "ko": "아이가 학교 일을 미주알고주알 이야기해요.",
+              "en": "The child tells me every little thing about school.",
+              "form": "미주알고주알",
+              "level": "haeyo"
+            },
+            {
+              "ko": "미주알고주알 캐묻지 마세요.",
+              "en": "Don't pry into every detail.",
+              "form": "미주알고주알",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그 친구랑 친해요?",
+                  "en": "Are you close to that friend?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 미주알고주알 다 얘기하는 편이에요.",
+                  "en": "Yes, we tend to tell each other everything."
+                }
+              ],
+              "form": "미주알고주알",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7292",
+      "order": 7292,
+      "unit": 366,
+      "tier": "expert",
+      "lemma": "쭈뼛쭈뼛",
+      "pos": "adverb",
+      "rom": "jjuppyeotjjuppyeot",
+      "pron": "쭈뼈쭈뼏",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "hesitantly, shyly, awkwardly"
+          ],
+          "examples": [
+            {
+              "ko": "아이가 쭈뼛쭈뼛 다가왔어요.",
+              "en": "The child came over shyly.",
+              "form": "쭈뼛쭈뼛",
+              "level": "haeyo"
+            },
+            {
+              "ko": "신입 사원이 쭈뼛쭈뼛 인사했어요.",
+              "en": "The new employee said hello awkwardly.",
+              "form": "쭈뼛쭈뼛",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "파티에서 처음엔 어땠어요?",
+                  "en": "What were you like at first at the party?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아는 사람이 없어서 쭈뼛쭈뼛 서 있었어요.",
+                  "en": "I didn't know anyone, so I stood around awkwardly."
+                }
+              ],
+              "form": "쭈뼛쭈뼛",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7293",
+      "order": 7293,
+      "unit": 366,
+      "tier": "expert",
+      "lemma": "어리둥절하다",
+      "pos": "adjective",
+      "rom": "eoridungjeolhada",
+      "forms": [
+        "어리둥절해요",
+        "어리둥절한",
+        "어리둥절해서",
+        "어리둥절했어요"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be bewildered, puzzled, at a loss"
+          ],
+          "examples": [
+            {
+              "ko": "갑자기 박수를 받아서 어리둥절했어요.",
+              "en": "I was bewildered to get sudden applause.",
+              "form": "어리둥절했어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "길을 잃은 관광객이 어리둥절한 표정이에요.",
+              "en": "The lost tourist looks puzzled.",
+              "form": "어리둥절한",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 대답 안 했어요?",
+                  "en": "Why didn't you answer?"
+                },
+                {
+                  "s": "B",
+                  "ko": "질문이 너무 갑작스러워서 어리둥절해서요.",
+                  "en": "The question was so sudden that I was at a loss."
+                }
+              ],
+              "form": "어리둥절해서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7294",
+      "order": 7294,
+      "unit": 366,
+      "tier": "expert",
+      "lemma": "얼떨떨하다",
+      "pos": "adjective",
+      "rom": "eoltteoltteolhada",
+      "forms": [
+        "얼떨떨해요",
+        "얼떨떨한",
+        "얼떨떨했어요"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be dazed, stunned (by something unexpected)"
+          ],
+          "examples": [
+            {
+              "ko": "1등이라니 아직도 얼떨떨해요.",
+              "en": "I still can't believe I came first.",
+              "form": "얼떨떨해요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "얼떨떨한 얼굴로 상을 받았어요.",
+              "en": "They accepted the prize looking stunned.",
+              "form": "얼떨떨한",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "합격 소식 들었을 때 어땠어요?",
+                  "en": "How did you feel when you heard you passed?"
+                },
+                {
+                  "s": "B",
+                  "ko": "너무 갑자기라서 얼떨떨했어요.",
+                  "en": "It was so sudden that I was dazed."
+                }
+              ],
+              "form": "얼떨떨했어요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7295",
+      "order": 7295,
+      "unit": 366,
+      "tier": "expert",
+      "lemma": "뜨악하다",
+      "pos": "adjective",
+      "rom": "tteuakada",
+      "pron": "뜨아카다",
+      "forms": [
+        "뜨악해요",
+        "뜨악한",
+        "뜨악하게",
+        "뜨악했어요"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be taken aback, unwelcoming, cool (towards something)"
+          ],
+          "examples": [
+            {
+              "ko": "제 제안에 다들 뜨악한 표정이었어요.",
+              "en": "Everyone looked taken aback by my suggestion.",
+              "form": "뜨악한",
+              "level": "haeyo"
+            },
+            {
+              "ko": "갑자기 찾아가서 친구가 뜨악하게 쳐다봤어요.",
+              "en": "I turned up unannounced and my friend gave me a cool look.",
+              "form": "뜨악하게",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "사장님이 뭐라고 하셨어요?",
+                  "en": "What did the boss say?"
+                },
+                {
+                  "s": "B",
+                  "ko": "말은 안 했지만 표정이 좀 뜨악했어요.",
+                  "en": "Nothing, but they looked rather taken aback."
+                }
+              ],
+              "form": "뜨악했어요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7296",
+      "order": 7296,
+      "unit": 366,
+      "tier": "expert",
+      "lemma": "시큰하다",
+      "pos": "adjective",
+      "rom": "sikeunhada",
+      "forms": [
+        "시큰해요",
+        "시큰한",
+        "시큰해졌어요"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to tingle, sting (nose, before tears); to ache (joints)"
+          ],
+          "note": "코끝이 시큰하다 = to be moved almost to tears",
+          "examples": [
+            {
+              "ko": "편지를 읽다가 코끝이 시큰해졌어요.",
+              "en": "Reading the letter, I welled up.",
+              "form": "시큰해졌어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "비가 오면 무릎이 시큰해요.",
+              "en": "My knees ache when it rains.",
+              "form": "시큰해요",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "영화 슬펐어요?",
+                  "en": "Was the film sad?"
+                },
+                {
+                  "s": "B",
+                  "ko": "마지막 장면 생각하면 아직도 코끝이 시큰해요.",
+                  "en": "Thinking of the last scene still makes me well up."
+                }
+              ],
+              "form": "시큰해요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7297",
+      "order": 7297,
+      "unit": 366,
+      "tier": "expert",
+      "lemma": "소름",
+      "pos": "noun",
+      "rom": "soreum",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "goosebumps"
+          ],
+          "note": "소름이 돋다 = to get goosebumps",
+          "examples": [
+            {
+              "ko": "무서운 이야기를 듣고 소름이 돋았어요.",
+              "en": "The scary story gave me goosebumps.",
+              "form": "소름",
+              "level": "haeyo"
+            },
+            {
+              "ko": "그 가수 목소리에 소름이 끼쳤어요.",
+              "en": "That singer's voice gave me chills.",
+              "form": "소름",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "공연 어땠어요?",
+                  "en": "How was the performance?"
+                },
+                {
+                  "s": "B",
+                  "ko": "마지막 곡에서 소름이 돋을 만큼 좋았어요.",
+                  "en": "The last song was so good it gave me goosebumps."
+                }
+              ],
+              "form": "소름",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7298",
+      "order": 7298,
+      "unit": 366,
+      "tier": "expert",
+      "lemma": "짜릿하다",
+      "pos": "adjective",
+      "rom": "jjaritada",
+      "pron": "짜리타다",
+      "forms": [
+        "짜릿해요",
+        "짜릿한",
+        "짜릿했어요"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be thrilling, exhilarating; to tingle"
+          ],
+          "examples": [
+            {
+              "ko": "역전승은 정말 짜릿했어요.",
+              "en": "The comeback win was a real thrill.",
+              "form": "짜릿했어요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "롤러코스터를 타면 짜릿해요.",
+              "en": "Roller coasters are exhilarating.",
+              "form": "짜릿해요",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "번지점프 해 봤어요?",
+                  "en": "Have you ever done a bungee jump?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 무서웠지만 짜릿한 경험이었어요.",
+                  "en": "Yes, it was scary but thrilling."
+                }
+              ],
+              "form": "짜릿한",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7299",
+      "order": 7299,
+      "unit": 366,
+      "tier": "expert",
+      "lemma": "껄끄럽다",
+      "pos": "adjective",
+      "rom": "kkeolkkeureopda",
+      "pron": "껄끄럽따",
+      "forms": [
+        "껄끄러워요",
+        "껄끄러운",
+        "껄끄러워서"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be awkward, uncomfortable (between people); scratchy"
+          ],
+          "examples": [
+            {
+              "ko": "싸운 뒤로 그 친구랑 좀 껄끄러워요.",
+              "en": "Since we argued, things are a bit awkward with that friend.",
+              "form": "껄끄러워요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "돈 얘기는 껄끄러운 주제예요.",
+              "en": "Money is an awkward subject.",
+              "form": "껄끄러운",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 그 사람한테 직접 말 안 해요?",
+                  "en": "Why don't you tell that person directly?"
+                },
+                {
+                  "s": "B",
+                  "ko": "좀 껄끄러워서 메일로 보내기로 했어요.",
+                  "en": "It's a bit awkward, so I've decided to email instead."
+                }
+              ],
+              "form": "껄끄러워서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7300",
+      "order": 7300,
+      "unit": 366,
+      "tier": "expert",
+      "lemma": "거북하다",
+      "pos": "adjective",
+      "rom": "geobukada",
+      "pron": "거부카다",
+      "forms": [
+        "거북해요",
+        "거북한",
+        "거북해서"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to feel uncomfortable, ill at ease; (stomach) to feel heavy"
+          ],
+          "examples": [
+            {
+              "ko": "과식해서 속이 거북해요.",
+              "en": "I ate too much and my stomach feels heavy.",
+              "form": "거북해요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "낯선 사람이 너무 가까이 서 있어서 거북했어요.",
+              "en": "A stranger stood too close, which made me uncomfortable.",
+              "form": "거북",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 회식에 안 가요?",
+                  "en": "Why aren't you going to the work dinner?"
+                },
+                {
+                  "s": "B",
+                  "ko": "술자리가 좀 거북해서 빠지기로 했어요.",
+                  "en": "Drinking sessions make me uncomfortable, so I've decided to skip it."
+                }
+              ],
+              "form": "거북해서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7301",
+      "order": 7301,
+      "unit": 366,
+      "tier": "expert",
+      "lemma": "떨떠름하다",
+      "pos": "adjective",
+      "rom": "tteoltteoreumhada",
+      "forms": [
+        "떨떠름해요",
+        "떨떠름한",
+        "떨떠름하게"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be reluctant, unenthusiastic; (taste) to be astringent"
+          ],
+          "examples": [
+            {
+              "ko": "부탁을 들어주긴 했지만 표정이 떨떠름했어요.",
+              "en": "They agreed to the favour, but looked reluctant.",
+              "form": "떨떠름",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "덜 익은 감은 맛이 떨떠름해요.",
+              "en": "Unripe persimmons taste astringent.",
+              "form": "떨떠름해요",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "부모님이 유학 허락하셨어요?",
+                  "en": "Did your parents let you study abroad?"
+                },
+                {
+                  "s": "B",
+                  "ko": "허락은 하셨는데 떨떠름한 눈치예요.",
+                  "en": "They agreed, but they don't seem keen."
+                }
+              ],
+              "form": "떨떠름한",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7302",
+      "order": 7302,
+      "unit": 366,
+      "tier": "expert",
+      "lemma": "아련하다",
+      "pos": "adjective",
+      "rom": "aryeonhada",
+      "forms": [
+        "아련해요",
+        "아련한",
+        "아련하게"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be faint, dim, wistful (memories, sounds)"
+          ],
+          "examples": [
+            {
+              "ko": "어린 시절 기억이 아련해요.",
+              "en": "My childhood memories are faint.",
+              "form": "아련해요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "멀리서 아련하게 종소리가 들렸어요.",
+              "en": "A bell sounded faintly in the distance.",
+              "form": "아련하게",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 노래 들으면 무슨 생각 나요?",
+                  "en": "What does this song remind you of?"
+                },
+                {
+                  "s": "B",
+                  "ko": "학생 때의 아련한 추억이 떠올라요.",
+                  "en": "It brings back wistful memories of my school days."
+                }
+              ],
+              "form": "아련한",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7303",
+      "order": 7303,
+      "unit": 366,
+      "tier": "expert",
+      "lemma": "뒤숭숭하다",
+      "pos": "adjective",
+      "rom": "dwisungsunghada",
+      "forms": [
+        "뒤숭숭해요",
+        "뒤숭숭한",
+        "뒤숭숭해서"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be unsettled, uneasy (mood, atmosphere)"
+          ],
+          "examples": [
+            {
+              "ko": "구조 조정 소문 때문에 회사 분위기가 뒤숭숭해요.",
+              "en": "Rumours of restructuring have unsettled the office.",
+              "form": "뒤숭숭해요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "꿈자리가 뒤숭숭해서 일찍 깼어요.",
+              "en": "I woke early after unsettling dreams.",
+              "form": "뒤숭숭해서",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "요즘 왜 이렇게 조용해요?",
+                  "en": "Why are you so quiet these days?"
+                },
+                {
+                  "s": "B",
+                  "ko": "마음이 좀 뒤숭숭한 일이 있어서요.",
+                  "en": "Something's been unsettling me."
+                }
+              ],
+              "form": "뒤숭숭한",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7304",
+      "order": 7304,
+      "unit": 366,
+      "tier": "expert",
+      "lemma": "싱숭생숭하다",
+      "pos": "adjective",
+      "rom": "singsungsaengsunghada",
+      "forms": [
+        "싱숭생숭해요",
+        "싱숭생숭한",
+        "싱숭생숭해서"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to feel restless, fidgety (often in spring or before a change)"
+          ],
+          "examples": [
+            {
+              "ko": "봄이 되니까 마음이 싱숭생숭해요.",
+              "en": "Spring has come and I feel restless.",
+              "form": "싱숭생숭해요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "졸업을 앞두고 싱숭생숭한 기분이에요.",
+              "en": "With graduation coming up, I feel restless.",
+              "form": "싱숭생숭한",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "갑자기 여행 가요?",
+                  "en": "Off on a trip all of a sudden?"
+                },
+                {
+                  "s": "B",
+                  "ko": "마음이 싱숭생숭해서 바람 좀 쐬기로 했어요.",
+                  "en": "I've been restless, so I decided to get some fresh air."
+                }
+              ],
+              "form": "싱숭생숭해서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7305",
+      "order": 7305,
+      "unit": 366,
+      "tier": "expert",
+      "lemma": "얄밉다",
+      "pos": "adjective",
+      "rom": "yalmipda",
+      "pron": "얄밉따",
+      "forms": [
+        "얄미워요",
+        "얄미운",
+        "얄밉게"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be annoying, irritating (smug, sly)"
+          ],
+          "examples": [
+            {
+              "ko": "혼자만 쏙 빠지는 게 얄미워요.",
+              "en": "It's annoying how they always slip out of things.",
+              "form": "얄미워요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "동생이 얄밉게 놀렸어요.",
+              "en": "My younger sibling teased me in an irritating way.",
+              "form": "얄밉게",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그 동료 어때요?",
+                  "en": "What is that colleague like?"
+                },
+                {
+                  "s": "B",
+                  "ko": "일은 안 하면서 하는 척하는 게 좀 얄미운 사람이에요.",
+                  "en": "They pretend to work without doing any, which is a bit annoying."
+                }
+              ],
+              "form": "얄미운",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7306",
+      "order": 7306,
+      "unit": 366,
+      "tier": "expert",
+      "lemma": "감개무량하다",
+      "pos": "adjective",
+      "rom": "gamgaemuryanghada",
+      "hanja": "感慨無量",
+      "forms": [
+        "감개무량해요",
+        "감개무량한",
+        "감개무량했어요"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be deeply moved, overwhelmed with emotion"
+          ],
+          "examples": [
+            {
+              "ko": "30년 만에 고향에 오니 감개무량해요.",
+              "en": "Coming home after thirty years, I am deeply moved.",
+              "form": "감개무량해요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "졸업식 날 감개무량한 표정이었어요.",
+              "en": "They looked overwhelmed with emotion on graduation day.",
+              "form": "감개무량한",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "첫 책이 나왔을 때 기분이 어땠어요?",
+                  "en": "How did you feel when your first book came out?"
+                },
+                {
+                  "s": "B",
+                  "ko": "정말 감개무량했어요.",
+                  "en": "I was truly moved."
+                }
+              ],
+              "form": "감개무량했어요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7307",
+      "order": 7307,
+      "unit": 366,
+      "tier": "expert",
+      "lemma": "두근두근",
+      "pos": "adverb",
+      "rom": "dugeundugeun",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "(heart) pounding, thumping"
+          ],
+          "note": "두근거리다 = to pound, flutter",
+          "examples": [
+            {
+              "ko": "면접 전에 가슴이 두근두근해요.",
+              "en": "My heart is pounding before the interview.",
+              "form": "두근두근",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "첫 데이트라서 두근두근 떨렸어요.",
+              "en": "It was a first date, so my heart was racing.",
+              "form": "두근두근",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "발표 준비 다 됐어요?",
+                  "en": "Are you ready for the presentation?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 근데 아직도 가슴이 두근두근해요.",
+                  "en": "Yes, but my heart is still pounding."
+                }
+              ],
+              "form": "두근두근",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7308",
+      "order": 7308,
+      "unit": 366,
+      "tier": "expert",
+      "lemma": "오글거리다",
+      "pos": "verb",
+      "rom": "ogeulgeorida",
+      "forms": [
+        "오글거려요",
+        "오글거리는",
+        "오글거렸어요"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to cringe, make your toes curl (embarrassingly cheesy)"
+          ],
+          "examples": [
+            {
+              "ko": "옛날 일기를 읽으니까 손발이 오글거려요.",
+              "en": "Reading my old diary makes me cringe.",
+              "form": "오글거려요",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "오글거리는 대사가 많은 드라마예요.",
+              "en": "It's a drama full of cheesy lines.",
+              "form": "오글거리는",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 사랑 노래 가사 어때요?",
+                  "en": "What do you think of these love-song lyrics?"
+                },
+                {
+                  "s": "B",
+                  "ko": "좀 오글거려요. 그래도 멜로디는 좋던데요.",
+                  "en": "A bit cringeworthy. The melody was nice, though."
+                }
+              ],
+              "form": "오글거려요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7309",
+      "order": 7309,
+      "unit": 366,
+      "tier": "expert",
+      "lemma": "낯간지럽다",
+      "pos": "adjective",
+      "rom": "natganjireopda",
+      "pron": "낟깐지럽따",
+      "forms": [
+        "낯간지러워요",
+        "낯간지러운",
+        "낯간지러워서"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to feel embarrassed, self-conscious (at flattery or soppiness)"
+          ],
+          "examples": [
+            {
+              "ko": "칭찬을 너무 많이 들어서 낯간지러워요.",
+              "en": "So much praise makes me feel self-conscious.",
+              "form": "낯간지러워요",
+              "level": "haeyo"
+            },
+            {
+              "ko": "낯간지러운 말은 잘 못 해요.",
+              "en": "I'm not good at saying soppy things.",
+              "form": "낯간지러운",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "부모님께 사랑한다고 말해요?",
+                  "en": "Do you tell your parents you love them?"
+                },
+                {
+                  "s": "B",
+                  "ko": "낯간지러워서 잘 못 하는데, 말할걸 그랬어요.",
+                  "en": "It feels too awkward, though I wish I'd said it."
+                }
+              ],
+              "form": "낯간지러워서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7310",
+      "order": 7310,
+      "unit": 366,
+      "tier": "expert",
+      "lemma": "조바심",
+      "pos": "noun",
+      "rom": "jobasim",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "impatience, anxiety (to know or get something)"
+          ],
+          "note": "조바심이 나다 = to get impatient",
+          "examples": [
+            {
+              "ko": "결과를 기다리느라 조바심이 났어요.",
+              "en": "I was anxious waiting for the results.",
+              "form": "조바심",
+              "level": "haeyo"
+            },
+            {
+              "ko": "조바심을 내면 실수하기 쉬워요.",
+              "en": "You make mistakes easily when you are impatient.",
+              "form": "조바심",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 자꾸 휴대폰을 봐요?",
+                  "en": "Why do you keep checking your phone?"
+                },
+                {
+                  "s": "B",
+                  "ko": "합격 문자가 올까 봐 조바심이 나서요.",
+                  "en": "I'm on edge waiting to hear whether I've passed."
+                }
+              ],
+              "form": "조바심",
               "level": "haeyo"
             }
           ]
