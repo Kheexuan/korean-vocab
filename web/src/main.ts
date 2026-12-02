@@ -7,9 +7,10 @@ import { allCards, dialogueExample, type CardRef, type Dialogue, type Entry, typ
 import { afterPractice, afterReview, checkOrder, dueLabel, duePoints, findExamples, pointForPart, shuffle, shuffledOptions, type BuildQ, type Grammar, type GrammarPoint } from '../../core/grammar';
 import { icon } from './icons';
 import { koreanVoices, onVoicesChanged, quality, speakConversation, speakKorean, speakKoreanLines, stopSpeaking, voicesSupported } from './voice';
-import { buildListenTest, type ListenItem } from '../../core/listentest';
+import { buildListenTest, checkDictation, DICTATION_PLAN, TEST_PLAN, type ListenItem } from '../../core/listentest';
 import { exportReview, nextToReview, reviewSentences, type Reviews } from '../../core/review';
 import { isSaved, removeText, saveText } from '../../core/texts';
+import { dailyGoal, dayCount, DAILY_GOALS, lastWeek, logPractice } from '../../core/daily';
 import { loadProgress, normalise, requestPersistence, saveProgress } from './store';
 
 const app = document.getElementById('app')!;
@@ -229,6 +230,27 @@ function renderHome() {
   const unitLeft = unitWords.filter((e) => !isChecked(e, progress)).length;
   const firstEx = word.senses[0].examples[0];
 
+  const goal = dailyGoal(progress);
+  const today = dayCount(progress, now);
+  const goalPct = Math.min(100, Math.round((today / goal) * 100));
+  const gDue = grammar.points.length ? grammarDue() : [];
+  // One clear next step: reviews first, then grammar that's due, then new words.
+  const nextStep = !checkedTotal
+    ? { href: unit ? `#words=${unit.id}` : '#words', label: 'Choose words to learn' }
+    : total
+      ? { href: '#quiz', label: `Start quiz · ${total} question${total === 1 ? '' : 's'}` }
+      : gDue.length
+        ? { href: '#greview', label: `Grammar review · ${gDue.length} due` }
+        : unit
+          ? { href: `#words=${unit.id}`, label: `Learn new words · Unit ${unit.id}` }
+          : { href: '#quiz=extra', label: 'Extra practice' };
+  const week = lastWeek(progress, now)
+    .map((d) => `<li class="${d.met ? 'met' : d.count ? 'some' : ''}${d.today ? ' today' : ''}" title="${d.key}: ${d.count}"><span></span>${d.label}</li>`)
+    .join('');
+  const practiceRow = (href: string, ic: string, title: string, sub: string) =>
+    `<a class="row-item" href="${href}"><span class="row-icon">${ic}</span><span class="row-text"><b>${title}</b><span>${sub}</span></span>${icon.chevron()}</a>`;
+  const lt = progress.listenTest;
+
   app.innerHTML = `
     <header class="page-head">
       <div>
@@ -237,11 +259,20 @@ function renderHome() {
       </div>
     </header>
 
-    <div class="stats">
-      <div class="stat"><b>${learned}<small>/${tierEntries.length}</small></b><span>Learned</span></div>
-      <div class="stat"><b>${session.due.length}</b><span>Due now</span></div>
-      <div class="stat"><b>${icon.flame()}${days}</b><span>Day streak</span></div>
-    </div>
+    <section class="card today">
+      <div class="today-top">
+        <div class="goal-ring${today >= goal ? ' met' : ''}" style="--p:${goalPct}" role="img" aria-label="${today} of ${goal} answers today">
+          <div>${today >= goal ? icon.check() : `<b>${today}</b><small>/${goal}</small>`}</div>
+        </div>
+        <div class="today-text">
+          <p class="eyebrow">Today</p>
+          <h3>${today >= goal ? 'Daily goal reached' : today ? `${goal - today} more answer${goal - today === 1 ? '' : 's'} to go` : `Goal: ${goal} answers`}</h3>
+          <p class="streak">${icon.flame()} ${days ? `${days}-day streak` : 'Start a streak today'}</p>
+        </div>
+      </div>
+      <ol class="week" aria-label="Last 7 days">${week}</ol>
+      <a class="btn primary block" href="${nextStep.href}">${esc(nextStep.label)}</a>
+    </section>
 
     <section class="card word-card">
       <div class="wc-top"><p class="eyebrow">Word right now</p>${isChecked(word, progress) ? '<span class="badge ok">Learned</span>' : ''}</div>
@@ -260,55 +291,32 @@ function renderHome() {
       </div>
     </section>
 
-    <section class="card cta">
-      <div class="cta-text">
-        <h3>Practice</h3>
-        <p>${
-          !checkedTotal
-            ? 'Mark words as learned to build your quiz.'
-            : total
-              ? `${total} question${total === 1 ? '' : 's'} from your ${checkedTotal} learned word${checkedTotal === 1 ? '' : 's'}`
-              : 'All caught up — nothing due right now.'
-        }</p>
-      </div>
-      ${
+    <p class="section-label">Practise</p>
+    <nav class="group practice-list">
+      ${practiceRow(
+        checkedTotal ? (total ? '#quiz' : '#quiz=extra') : '#words',
+        icon.layers(),
+        'Word quiz',
         !checkedTotal
-          ? '<a class="btn primary" href="#words">Choose words</a>'
+          ? 'Mark words as learned to build your quiz'
           : total
-            ? '<a class="btn primary" href="#quiz">Start quiz</a>'
-            : '<a class="btn" href="#quiz=extra">Practise</a>'
-      }
-    </section>
-
-    ${(() => {
-      const due = grammar.points.length ? grammarDue() : [];
-      return due.length
-        ? `<section class="card cta">
-            <div class="cta-text"><h3>Grammar review</h3><p>${due.length} pattern${due.length === 1 ? '' : 's'} due: <span lang="ko">${due.slice(0, 3).map((p) => esc(p.title)).join(', ')}${due.length > 3 ? ' …' : ''}</span></p></div>
-            <a class="btn primary" href="#greview">Review</a>
-          </section>`
-        : '';
-    })()}
-
-    <section class="card cta listen-cta">
-      <div class="cta-text">
-        <h3>Listening</h3>
-        <p>${
-          progress.listenTest
-            ? `Test: last ${progress.listenTest.last}/${progress.listenTest.of}, best ${progress.listenTest.best}/${progress.listenTest.of}. Or just listen to conversations.`
-            : 'A 10-question test by ear, or just listen to conversations.'
-        }</p>
-      </div>
-      <div class="cta-btns">
-        <a class="btn" href="#talks">Conversations</a>
-        <a class="btn" href="#listen">Test</a>
-      </div>
-    </section>
+            ? `${session.due.length} due · ${total} question${total === 1 ? '' : 's'} ready`
+            : 'All caught up · extra practice',
+      )}
+      ${practiceRow(
+        gDue.length ? '#greview' : '#grammar',
+        icon.grammar(),
+        'Grammar',
+        gDue.length ? `${gDue.length} pattern${gDue.length === 1 ? '' : 's'} due: <span lang="ko">${gDue.slice(0, 2).map((p) => esc(p.title)).join(', ')}${gDue.length > 2 ? ' …' : ''}</span>` : `${grammar.points.length} patterns · nothing due`,
+      )}
+      ${practiceRow('#listen', icon.speaker(), 'Listening test', lt ? `Last ${lt.last}/${lt.of} · best ${lt.best}/${lt.of}` : '10 questions by ear')}
+      ${practiceRow('#talks', icon.bubbles(), 'Conversations', 'Just listen, text hidden')}
+    </nav>
 
     <section class="card path">
       <div class="path-top">
         <span class="eyebrow">${esc(tier.name)} · ${esc(tier.topik)}</span>
-        <b>${learned}<small> / ${tier.targetWords.toLocaleString()}</small></b>
+        <b>${learned.toLocaleString()}<small> / ${tier.targetWords.toLocaleString()}</small></b>
       </div>
       ${bar(learned, tier.targetWords, `${tier.name} progress`)}
       <p class="milestone"><b>Next: ${next.words.toLocaleString()} words.</b> ${esc(next.goal)}</p>
@@ -324,6 +332,7 @@ function renderHome() {
       }
     </section>`;
 }
+
 
 function renderWord(id: string) {
   const e = vocab.entries.find((x) => x.id === id);
@@ -623,6 +632,12 @@ function renderSettings() {
     <p class="section-label">Quiz</p>
     <div class="group">
       <div class="row-stack">
+        <div class="row-text"><b>Daily goal</b><span>Answers a day: word quiz, grammar and listening all count.</span></div>
+        <div class="segmented" role="radiogroup" aria-label="Daily goal">${DAILY_GOALS
+          .map((n) => `<button role="radio" aria-checked="${dailyGoal(progress) === n}" data-goal="${n}">${n}</button>`)
+          .join('')}</div>
+      </div>
+      <div class="row-stack">
         <div class="row-text"><b>Questions per quiz</b><span>Each meaning of a learned word is one question.</span></div>
         <div class="segmented" role="radiogroup" aria-label="Questions per quiz">${[10, 20, 30, 50]
           .map((n) => `<button role="radio" aria-checked="${progress.settings.quizSize === n}" data-size="${n}">${n}</button>`)
@@ -691,6 +706,12 @@ function renderSettings() {
   app.querySelectorAll<HTMLButtonElement>('[data-size]').forEach((b) =>
     b.addEventListener('click', async () => {
       await commit({ ...progress, settings: { ...progress.settings, quizSize: Number(b.dataset.size) } });
+      renderSettings();
+    }),
+  );
+  app.querySelectorAll<HTMLButtonElement>('[data-goal]').forEach((b) =>
+    b.addEventListener('click', async () => {
+      await commit({ ...progress, settings: { ...progress.settings, dailyGoal: Number(b.dataset.goal) } });
       renderSettings();
     }),
   );
@@ -1013,7 +1034,8 @@ const GRAMMAR_SETS: [string, number, number][] = [
   ['Set 3 · Connecting and reacting', 20, 30],
   ['Set 4 · Sounding natural', 30, 40],
   ['Set 5 · Little words and more', 40, 50],
-  ['More patterns', 50, Infinity],
+  ['Set 6 · Speech styles and everyday patterns', 50, 60],
+  ['More patterns', 60, Infinity],
 ];
 
 function renderGrammarList() {
@@ -1188,6 +1210,7 @@ async function gAnswer(right: boolean, chosen?: number) {
     if (right) t.right++;
   }
   renderGrammarPractice();
+  await commit(logPractice(progress, new Date()));
 }
 
 async function gNext() {
@@ -1590,7 +1613,10 @@ function renderQuiz() {
 interface ListenTest {
   items: ListenItem[];
   i: number;
+  /** Option picked; for dictation, the answer index when right and -2 when not. */
   chosen?: number;
+  typed?: string;
+  verdict?: 'right' | 'sound' | 'wrong';
   score: number;
   done: boolean;
 }
@@ -1601,16 +1627,83 @@ const LISTEN_PROMPT: Record<ListenItem['kind'], string> = {
   word: 'Which word did you hear?',
   sentence: 'What does the sentence mean?',
   dialogue: 'Two people talk. What did the second one mean?',
+  dictation: 'Type the word you hear.',
 };
 
-/** Words to test: the learned ones, or (with fewer than 20 learned) the unit you're on and the two before it. */
-function listenSource(): CardRef[] {
-  const learned = cards.filter((c) => progress.learned[c.entry.id]);
-  if (new Set(learned.map((c) => c.entry.id)).size >= 20) return learned;
+/** The current unit: the first one with words not yet learned. */
+function currentUnitId(): number {
   const unit = levels.units.find((u) => vocab.entries.some((e) => e.unit === u.id && !isChecked(e, progress)));
-  const hi = unit?.id ?? levels.units[levels.units.length - 1].id;
-  const near = cards.filter((c) => c.entry.unit <= hi && c.entry.unit >= hi - 2);
-  return [...new Set([...learned, ...near])];
+  return unit?.id ?? levels.units[levels.units.length - 1].id;
+}
+
+/** Choices for what a listening test covers. `learned` needs 20 learned words. */
+function listenScopes(): { id: string; title: string; sub: string; ok: boolean }[] {
+  const learnedWords = Object.keys(progress.learned).length;
+  const hi = currentUnitId();
+  const lo = Math.max(levels.units[0].id, hi - 2);
+  return [
+    { id: 'learned', title: 'My learned words', sub: learnedWords >= 20 ? `${learnedWords.toLocaleString()} words` : `Learn ${20 - learnedWords} more words first`, ok: learnedWords >= 20 },
+    { id: 'unit', title: 'Where I am now', sub: lo === hi ? `Unit ${hi}` : `Units ${lo}–${hi}`, ok: true },
+    ...levels.tiers
+      .filter((t) => vocab.entries.some((e) => e.tier === t.id))
+      .map((t) => ({ id: `tier:${t.id}`, title: `${t.name} level`, sub: `Any of its ${vocab.entries.filter((e) => e.tier === t.id).length.toLocaleString()} words`, ok: true })),
+  ];
+}
+
+/** Words to test for the chosen scope. With fewer than 20 learned words, "learned" falls back to the current unit. */
+function listenSource(scope = progress.settings.listenScope ?? 'learned'): CardRef[] {
+  if (scope.startsWith('tier:')) {
+    const tier = scope.slice(5);
+    const list = cards.filter((c) => c.entry.tier === tier);
+    if (list.length) return list;
+  }
+  const learned = cards.filter((c) => progress.learned[c.entry.id]);
+  if (scope === 'learned' && new Set(learned.map((c) => c.entry.id)).size >= 20) return learned;
+  const hi = currentUnitId();
+  return cards.filter((c) => c.entry.unit <= hi && c.entry.unit >= hi - 2);
+}
+
+function renderListenSetup() {
+  const scopes = listenScopes();
+  const chosen = scopes.find((s) => s.id === progress.settings.listenScope && s.ok) ?? scopes.find((s) => s.ok)!;
+  const typed = progress.settings.dictation !== false;
+  const lastLine = progress.listenTest ? `Last score ${progress.listenTest.last}/${progress.listenTest.of}, best ${progress.listenTest.best}/${progress.listenTest.of}.` : '';
+  app.innerHTML = `
+    <div class="sub-top"><a class="back-link" href="#home">${icon.back()} Home</a></div>
+    <header class="page-head"><div><h1>Listening test</h1><p class="sub">10 questions by ear: words, sentences and short conversations. ${lastLine}</p></div></header>
+
+    <p class="section-label">Words to test</p>
+    <div class="group" role="radiogroup" aria-label="Words to test">${scopes
+      .map(
+        (s) => `<button class="row-item scope${s.ok ? '' : ' off'}" role="radio" aria-checked="${s.id === chosen.id}" data-scope="${s.id}" ${s.ok ? '' : 'disabled'}>
+          <span class="radio-dot"></span><span class="row-text"><b>${esc(s.title)}</b><span>${esc(s.sub)}</span></span>
+        </button>`,
+      )
+      .join('')}</div>
+
+    <p class="section-label">Question types</p>
+    <div class="group">
+      <div class="row-stack">
+        <div class="row-text"><b>Typed questions</b><span>Two of the word questions ask you to type what you hear (dictation). Needs a Korean keyboard.</span></div>
+        <div class="segmented" role="radiogroup" aria-label="Typed questions">${[true, false]
+          .map((on) => `<button role="radio" aria-checked="${typed === on}" data-dict="${on}">${on ? 'On' : 'Off'}</button>`)
+          .join('')}</div>
+      </div>
+    </div>
+
+    <a class="btn primary block lt-start" href="#listen=go">Start test</a>`;
+  app.querySelectorAll<HTMLButtonElement>('[data-scope]').forEach((b) =>
+    b.addEventListener('click', async () => {
+      await commit({ ...progress, settings: { ...progress.settings, listenScope: b.dataset.scope } });
+      renderListenSetup();
+    }),
+  );
+  app.querySelectorAll<HTMLButtonElement>('[data-dict]').forEach((b) =>
+    b.addEventListener('click', async () => {
+      await commit({ ...progress, settings: { ...progress.settings, dictation: b.dataset.dict === 'true' } });
+      renderListenSetup();
+    }),
+  );
 }
 
 function startListenTest() {
@@ -1622,7 +1715,8 @@ function startListenTest() {
       </section>`;
     return;
   }
-  lt = { items: buildListenTest(listenSource(), cards, Math.random, topics), i: 0, score: 0, done: false };
+  const plan = progress.settings.dictation !== false ? DICTATION_PLAN : TEST_PLAN;
+  lt = { items: buildListenTest(listenSource(), cards, Math.random, topics, plan), i: 0, score: 0, done: false };
   renderListenTest();
   playListen();
 }
@@ -1637,12 +1731,26 @@ async function answerListen(index: number) {
   lt.chosen = index;
   if (index === lt.items[lt.i].answerIndex) lt.score++;
   renderListenTest();
+  await commit(logPractice(progress, new Date()));
+}
+
+async function answerDictation(text: string) {
+  if (!lt || lt.chosen !== undefined) return;
+  const item = lt.items[lt.i];
+  lt.typed = text;
+  lt.verdict = checkDictation(text, item.card.entry.lemma, item.card.entry.pron);
+  lt.chosen = lt.verdict === 'right' ? item.answerIndex : -2;
+  if (lt.verdict === 'right') lt.score++;
+  renderListenTest();
+  await commit(logPractice(progress, new Date()));
 }
 
 async function nextListen() {
   if (!lt) return;
   lt.i++;
   lt.chosen = undefined;
+  lt.typed = undefined;
+  lt.verdict = undefined;
   if (lt.i >= lt.items.length) {
     lt.done = true;
     const prev = progress.listenTest;
@@ -1673,8 +1781,11 @@ function renderListenTest() {
       <section class="card done">
         <h1>${!total ? 'Not enough words yet' : pct >= 80 ? 'Great listening!' : pct >= 50 ? 'Good effort!' : 'Keep listening!'}</h1>
         ${total ? `<div class="score-ring" style="--p:${pct}"><div><b>${lt.score}/${total}</b></div></div><p>Best so far: ${progress.listenTest?.best ?? lt.score}/${total}</p>` : '<p>Learn a few more words first.</p>'}
-        <button class="btn primary block" id="lt-again">Take another test</button>
-        <a class="btn block" href="#home">Back home</a>
+        <div class="g-done-actions">
+          <button class="btn primary block" id="lt-again">Take another test</button>
+          <a class="btn block" href="#listen">Change what's tested</a>
+          <a class="btn block" href="#home">Back home</a>
+        </div>
       </section>`;
     app.querySelector('#lt-again')?.addEventListener('click', startListenTest);
     return;
@@ -1682,7 +1793,28 @@ function renderListenTest() {
 
   const item = lt.items[lt.i];
   const ko = item.kind === 'word';
+  const typedQ = item.kind === 'dictation';
   const right = fb && lt.chosen === item.answerIndex;
+  const verdict = !typedQ
+    ? right
+      ? `${icon.check()} Correct`
+      : `${icon.close()} Not quite`
+    : lt.verdict === 'right'
+      ? `${icon.check()} Correct`
+      : lt.verdict === 'sound'
+        ? `${icon.close()} Sounds right, but it's spelled <span lang="ko">${esc(item.card.entry.lemma)}</span>`
+        : `${icon.close()} Not quite`;
+  const answerArea = typedQ
+    ? `<form class="write-form" id="lt-form" autocomplete="off">
+        <input class="write-input${fb ? (right ? ' ok' : ' no') : ''}" id="lt-input" lang="ko" placeholder="한국어로 쓰세요" value="${esc(lt.typed ?? '')}" ${fb ? 'disabled' : ''} autocapitalize="off" autocorrect="off" spellcheck="false" />
+        ${fb ? '' : `<div class="write-actions"><button type="button" class="btn" id="lt-skip">I don't know</button><button class="btn primary" type="submit">Check</button></div>`}
+      </form>`
+    : `<div class="options ${ko ? 'ko-options' : ''}">${item.options
+        .map((o, i) => {
+          const cls = fb ? (i === item.answerIndex ? 'right' : i === lt!.chosen ? 'wrong' : 'dim') : '';
+          return `<button class="option ${cls}" data-li="${i}" ${fb ? 'disabled' : ''} ${ko ? 'lang="ko"' : ''}><span class="key">${'ABCD'[i]}</span><span>${esc(o)}</span></button>`;
+        })
+        .join('')}</div>`;
   app.innerHTML = `${head}
     <section class="card q-card">
       <p class="eyebrow">Listen · ${esc(LISTEN_PROMPT[item.kind])}</p>
@@ -1690,16 +1822,11 @@ function renderListenTest() {
         <button class="btn primary listen-play" id="lt-play">${icon.speaker()} ${fb ? 'Play again' : 'Play'}</button>
         <button class="btn listen-slow" id="lt-slow">Slower</button>
       </div>
-      <div class="options ${ko ? 'ko-options' : ''}">${item.options
-        .map((o, i) => {
-          const cls = fb ? (i === item.answerIndex ? 'right' : i === lt!.chosen ? 'wrong' : 'dim') : '';
-          return `<button class="option ${cls}" data-li="${i}" ${fb ? 'disabled' : ''} ${ko ? 'lang="ko"' : ''}><span class="key">${'ABCD'[i]}</span><span>${esc(o)}</span></button>`;
-        })
-        .join('')}</div>
+      ${answerArea}
       ${
         fb
           ? `<div class="feedback ${right ? 'ok' : 'no'}">
-              <p class="verdict">${right ? icon.check() + ' Correct' : icon.close() + ' Not quite'}</p>
+              <p class="verdict">${verdict}</p>
               <ul class="lt-reveal">${item.reveal
                 .map((l) => `<li><div class="ko-line"><p class="ko" lang="ko">${item.kind === 'dialogue' ? `<b>${l.s}</b> ` : ''}${esc(l.ko)}</p>${speakButton(l.ko)}</div><p class="en">${esc(l.en)}</p></li>`)
                 .join('')}</ul>
@@ -1711,6 +1838,11 @@ function renderListenTest() {
     ${fb ? `<div class="next-bar"><button class="btn primary block" id="lt-next">${lt.i + 1 < total ? 'Next' : 'See score'}</button></div>` : ''}`;
 
   app.querySelectorAll<HTMLButtonElement>('[data-li]').forEach((b) => b.addEventListener('click', () => answerListen(Number(b.dataset.li))));
+  app.querySelector('#lt-form')?.addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    answerDictation(app.querySelector<HTMLInputElement>('#lt-input')!.value);
+  });
+  app.querySelector('#lt-skip')?.addEventListener('click', () => answerDictation(''));
   app.querySelector('#lt-play')?.addEventListener('click', () => playListen());
   app.querySelector('#lt-slow')?.addEventListener('click', () => playListen(0.6));
   app.querySelector('#lt-next')?.addEventListener('click', nextListen);
@@ -1926,7 +2058,7 @@ function route(resetScroll = true) {
     case 'greview': return startGrammarReview();
     case 'settings': return renderSettings();
     case 'quiz': return startQuiz(arg === 'extra');
-    case 'listen': return startListenTest();
+    case 'listen': return arg === 'go' ? startListenTest() : renderListenSetup();
     case 'talks': return startTalks();
     case 'review': return startReview(arg);
     default: return renderNotFound();
@@ -2009,7 +2141,7 @@ async function registerOffline() {
     await navigator.serviceWorker.ready;
     // Store everything this page loaded so the app opens in airplane mode.
     const urls = performance.getEntriesByType('resource').map((r) => r.name).filter((u) => u.startsWith(location.origin));
-    const cache = await caches.open('korean-vocab-v2');
+    const cache = await caches.open('korean-vocab-v3');
     await cache.addAll([...new Set([location.href.split('#')[0], ...urls])]);
   } catch (e) {
     console.warn('Offline support unavailable', e);

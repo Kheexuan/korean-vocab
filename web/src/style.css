@@ -469,3 +469,32 @@ button.row-item, label.row-item { cursor: pointer; }
 /* Reader: meaning picked from context */
 .rs-best { border-color: var(--ok); }
 .rs-best-tag { margin-bottom: 6px; }
+
+/* Home: today's goal, streak and next step */
+.today-top { display: flex; align-items: center; gap: 14px; }
+.goal-ring { --p: 0; flex: none; width: 74px; height: 74px; border-radius: 50%; display: grid; place-items: center; background: conic-gradient(var(--accent) calc(var(--p) * 1%), var(--raise) 0); }
+.goal-ring > div { width: 60px; height: 60px; border-radius: 50%; background: var(--card); display: grid; place-items: center; line-height: 1; }
+.goal-ring b { font-size: 1.3rem; font-weight: 800; }
+.goal-ring small { display: block; font-size: 0.72rem; color: var(--muted); font-weight: 700; text-align: center; margin-top: 2px; }
+.goal-ring.met { background: var(--ok); }
+.goal-ring.met .icon { width: 30px; height: 30px; color: var(--ok); }
+.today-text { flex: 1; min-width: 0; }
+.today-text h3 { font-size: 1.08rem; margin-top: 2px; }
+.streak { display: flex; align-items: center; gap: 4px; font-size: 0.86rem; color: var(--ink-2); font-weight: 650; margin-top: 3px; }
+.streak .icon { width: 16px; height: 16px; color: #f08a24; }
+.week { list-style: none; margin: 14px 0; padding: 0; display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; text-align: center; font-size: 0.7rem; font-weight: 700; color: var(--muted); }
+.week li { display: grid; justify-items: center; gap: 4px; }
+.week span { width: 22px; height: 22px; border-radius: 50%; background: var(--raise); border: 1.5px solid var(--line); }
+.week li.some span { background: var(--accent-soft); border-color: var(--accent); }
+.week li.met span { background: var(--accent); border-color: var(--accent); }
+.week li.today { color: var(--ink); }
+.practice-list { margin-bottom: 12px; }
+.practice-list .row-item { color: inherit; }
+.practice-list .row-icon { background: var(--accent-soft); color: var(--accent); }
+
+/* Listening test setup */
+.scope { cursor: pointer; }
+.scope.off { opacity: 0.5; cursor: default; }
+.radio-dot { flex: none; width: 20px; height: 20px; border-radius: 50%; border: 2px solid var(--line); }
+.scope[aria-checked='true'] .radio-dot { border: 6px solid var(--accent); }
+.lt-start { margin-top: 16px; }

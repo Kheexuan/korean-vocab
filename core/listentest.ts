@@ -2,18 +2,21 @@
 // Three kinds of question, all heard before anything is shown:
 //   word      – hear a word, pick how it is written (wrong options look and sound close);
 //   sentence  – hear an example sentence, pick its meaning;
-//   dialogue  – hear a two-line exchange, pick what the reply meant.
-import { buildSentenceQuestion, type Rng, type Topics } from './quiz';
+//   dialogue  – hear a two-line exchange, pick what the reply meant;
+//   dictation – hear a word, type it (optional: needs a Korean keyboard).
+import { buildSentenceQuestion, normaliseKo, type Rng, type Topics } from './quiz';
 import type { CardRef, DialogueLine } from './types';
 
-export type ListenKind = 'word' | 'sentence' | 'dialogue';
+export type ListenKind = 'word' | 'sentence' | 'dialogue' | 'dictation';
 
 export interface ListenItem {
   kind: ListenKind;
   card: CardRef;
   /** Korean text to play, in order (one item, or the two lines of a conversation). */
   audio: string[];
+  /** Choices to pick from (empty for dictation, where the answer is typed). */
   options: string[];
+  /** Index of the right option (-1 for dictation). */
   answerIndex: number;
   /** Shown after answering: what was said, with translations. */
   reveal: DialogueLine[];
@@ -124,8 +127,36 @@ export function buildDialogueItem(card: CardRef, pool: CardRef[], rng: Rng, topi
   return { kind: 'dialogue', card, audio: [a.ko, b.ko], options: q.options, answerIndex: q.answerIndex, reveal: [a, b] };
 }
 
+/** Hear a word and type it. */
+export function buildDictationItem(card: CardRef): ListenItem {
+  const word = card.entry.lemma;
+  const ex = card.sense.examples[0];
+  return {
+    kind: 'dictation',
+    card,
+    audio: [word],
+    options: [],
+    answerIndex: -1,
+    reveal: [{ s: 'A', ko: word, en: card.sense.gloss.join(', ') }, ...(ex ? [{ s: 'A' as const, ko: ex.ko, en: ex.en }] : [])],
+  };
+}
+
+/**
+ * Marks a typed dictation answer. 'sound' = spelled differently but it would sound the same
+ * (낫다 for 낮다): not counted as right, but the learner is told their ear was right.
+ */
+export function checkDictation(typed: string, word: string, pron?: string): 'right' | 'sound' | 'wrong' {
+  const t = normaliseKo(typed);
+  if (!t) return 'wrong';
+  if (t === normaliseKo(word)) return 'right';
+  const key = soundKey(t);
+  return key && (key === soundKey(word) || (pron && key === soundKey(pron))) ? 'sound' : 'wrong';
+}
+
 /** Order of question kinds in a 10-question test: easier (words) first, conversations last. */
 export const TEST_PLAN: ListenKind[] = ['word', 'word', 'word', 'word', 'sentence', 'sentence', 'sentence', 'dialogue', 'dialogue', 'dialogue'];
+/** The same test with two of the word questions typed instead of picked. */
+export const DICTATION_PLAN: ListenKind[] = ['word', 'word', 'dictation', 'dictation', 'sentence', 'sentence', 'sentence', 'dialogue', 'dialogue', 'dialogue'];
 
 /**
  * Builds a test from `source` (the words being tested: learned words, or the current unit) with
@@ -139,9 +170,16 @@ export function buildListenTest(source: CardRef[], pool: CardRef[], rng: Rng = M
   for (const kind of plan) {
     for (const card of order) {
       if (used.has(card.entry.id)) continue;
-      if (kind === 'word' && card.entry.lemma.includes(' ')) continue;
-      const item = kind === 'word' ? buildWordItem(card, bank, rng) : kind === 'sentence' ? buildSentenceItem(card, pool, rng, topics) : buildDialogueItem(card, pool, rng, topics);
-      if (!item || item.options.length < 4) continue;
+      if ((kind === 'word' || kind === 'dictation') && card.entry.lemma.includes(' ')) continue;
+      const item =
+        kind === 'word'
+          ? buildWordItem(card, bank, rng)
+          : kind === 'dictation'
+            ? buildDictationItem(card)
+            : kind === 'sentence'
+              ? buildSentenceItem(card, pool, rng, topics)
+              : buildDialogueItem(card, pool, rng, topics);
+      if (!item || (kind !== 'dictation' && item.options.length < 4)) continue;
       used.add(card.entry.id);
       items.push(item);
       break;

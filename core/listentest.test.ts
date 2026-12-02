@@ -56,3 +56,30 @@ describe('listening test', () => {
     }
   });
 });
+
+describe('dictation', () => {
+  it('accepts the exact word, ignoring spaces and punctuation', async () => {
+    const { checkDictation } = await import('./listentest');
+    expect(checkDictation(' 사과. ', '사과')).toBe('right');
+    expect(checkDictation('사고', '사과')).toBe('wrong');
+    expect(checkDictation('', '사과')).toBe('wrong');
+  });
+
+  it('tells the learner when a different spelling sounds the same', async () => {
+    const { checkDictation } = await import('./listentest');
+    expect(checkDictation('낫다', '낮다')).toBe('sound');
+    expect(checkDictation('가치', '같이', '가치')).toBe('sound');
+  });
+
+  it('builds a test with two typed questions', async () => {
+    const { DICTATION_PLAN } = await import('./listentest');
+    const learned = cards.filter((c) => c.entry.unit <= 10);
+    const items = buildListenTest(learned, cards, seeded(5), topics, DICTATION_PLAN);
+    expect(items.map((i) => i.kind)).toEqual(DICTATION_PLAN);
+    for (const i of items.filter((x) => x.kind === 'dictation')) {
+      expect(i.options).toEqual([]);
+      expect(i.audio).toEqual([i.card.entry.lemma]);
+      expect(i.card.entry.lemma).not.toContain(' ');
+    }
+  });
+});

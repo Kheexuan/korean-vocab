@@ -25,12 +25,12 @@ export interface StoredCard {
 export interface Progress {
   version: 1;
   cards: Record<string, StoredCard>;
-  /** Per local date (YYYY-MM-DD): how many new cards were introduced and reviews done. */
-  days: Record<string, { new: number; reviews: number }>;
+  /** Per local date (YYYY-MM-DD): new cards introduced, reviews done, and other answers (grammar, listening). */
+  days: Record<string, { new: number; reviews: number; other?: number }>;
   /** Words the learner has checked off as learned: entry id → date checked (ISO). The quiz only uses these. */
   learned: Record<string, string>;
   /** `listening` and `writing` (typed answers) are on unless set to false. */
-  settings: { quizSize: number; voice?: string; rate?: number; listening?: boolean; writing?: boolean };
+  settings: { quizSize: number; voice?: string; rate?: number; listening?: boolean; writing?: boolean; dailyGoal?: number; listenScope?: string; dictation?: boolean };
   /** Grammar practice: point id → best score (out of 10) and when it was last practised (ISO). */
   grammar?: Record<string, { best: number; last: string; due?: string; step?: number }>;
   /** Listening test: best and last score (out of the number of questions), tests taken, last taken (ISO). */
@@ -142,7 +142,7 @@ export function knownWordIds(entries: Entry[], progress: Progress): string[] {
 export function streak(progress: Progress, now: Date): number {
   const active = (d: Date) => {
     const s = progress.days[dayKey(d)];
-    return Boolean(s && s.new + s.reviews > 0);
+    return Boolean(s && s.new + s.reviews + (s.other ?? 0) > 0);
   };
   const d = new Date(now);
   if (!active(d)) d.setDate(d.getDate() - 1);
