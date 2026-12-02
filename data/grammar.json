@@ -7581,6 +7581,1890 @@
      "why": "Noun + 동안."
     }
    ]
+  },
+  {
+   "id": "do",
+   "title": "도 (also, too, even)",
+   "pattern": "Noun + 도",
+   "meaning": "Also, too; with a negative, (not) either; sometimes \"even\".",
+   "explain": [
+    "도 goes straight after the noun, after a vowel or a consonant: 저도 (me too), 커피도 (coffee too), 물도.",
+    "It replaces 은/는, 이/가 and 을/를: say 저도 가요, not 저는도 가요; 빵도 먹어요, not 빵을도.",
+    "Other particles stay in front of it: 집에서도 (at home too), 친구한테도 (to my friend too).",
+    "With a negative it means \"(not) either\": 저도 안 가요 (I'm not going either).",
+    "It can also mean \"even\": 아무것도 (nothing at all, with a negative), 한 번도 (not even once)."
+   ],
+   "forms": [
+    {
+     "when": "Any noun",
+     "add": "도",
+     "eg": "저도 · 물도 · 이것도"
+    },
+    {
+     "when": "After another particle",
+     "add": "-에서도 / -한테도",
+     "eg": "집에서도 · 친구한테도"
+    },
+    {
+     "when": "Not … either",
+     "add": "도 + negative",
+     "eg": "저도 안 가요"
+    },
+    {
+     "when": "Not even / nothing",
+     "add": "한 번도 / 아무것도",
+     "eg": "한 번도 안 가 봤어요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "저도 커피 좋아해요.",
+     "en": "I like coffee too."
+    },
+    {
+     "ko": "주말에도 일해요.",
+     "en": "I work at weekends too."
+    },
+    {
+     "ko": "저도 아직 안 먹었어요.",
+     "en": "I haven't eaten yet either."
+    },
+    {
+     "ko": "제주도에 한 번도 안 가 봤어요.",
+     "en": "I've never been to Jeju Island, not even once."
+    }
+   ],
+   "tags": [
+    {
+     "f": "도",
+     "g": "also"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "저도 학생이에요.",
+     "q": "What does it mean?",
+     "options": [
+      "I'm a student too.",
+      "I'm only a student.",
+      "I'm not a student."
+     ],
+     "answer": 0,
+     "why": "저도 = me too."
+    },
+    {
+     "ko": "A: 저 고기 안 먹어요. B: 저도요.",
+     "q": "What does B mean?",
+     "options": [
+      "I don't eat meat either.",
+      "I eat meat.",
+      "Do you eat meat?"
+     ],
+     "answer": 0,
+     "why": "After a negative, 도 = not … either."
+    },
+    {
+     "ko": "주말에도 문을 열어요.",
+     "q": "When is the shop open?",
+     "options": [
+      "At weekends as well",
+      "Only at weekends",
+      "Never at weekends"
+     ],
+     "answer": 0,
+     "why": "에 + 도 = at … too."
+    },
+    {
+     "ko": "냉장고에 아무것도 없어요.",
+     "q": "What is in the fridge?",
+     "options": [
+      "Nothing at all",
+      "A few things",
+      "Everything"
+     ],
+     "answer": 0,
+     "why": "아무것도 + negative = nothing at all."
+    },
+    {
+     "ko": "동생도 같이 와요.",
+     "q": "Who is coming?",
+     "options": [
+      "My younger sibling, as well as others",
+      "Only my younger sibling",
+      "Not my younger sibling"
+     ],
+     "answer": 0,
+     "why": "동생도 = my younger sibling too."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "저___ 한국어를 배워요.",
+     "en": "I'm learning Korean too.",
+     "options": [
+      "도",
+      "는도",
+      "만",
+      "의"
+     ],
+     "answer": 0,
+     "why": "도 replaces 는: 저도."
+    },
+    {
+     "kind": "choose",
+     "ko": "빵___ 샀어요.",
+     "en": "I bought bread as well.",
+     "options": [
+      "도",
+      "을도",
+      "도를",
+      "만"
+     ],
+     "answer": 0,
+     "why": "도 replaces 을/를: 빵도."
+    },
+    {
+     "kind": "choose",
+     "ko": "집에서___ 공부해요.",
+     "en": "I study at home too.",
+     "options": [
+      "도",
+      "는",
+      "만",
+      "의"
+     ],
+     "answer": 0,
+     "why": "Keep 에서 and add 도: 집에서도."
+    },
+    {
+     "kind": "choose",
+     "ko": "어제 한 번___ 안 웃었어요.",
+     "en": "Yesterday I didn't laugh even once.",
+     "options": [
+      "도",
+      "만",
+      "의",
+      "로"
+     ],
+     "answer": 0,
+     "why": "한 번도 + negative = not even once."
+    },
+    {
+     "kind": "build",
+     "en": "I like coffee too.",
+     "answer": [
+      "저도",
+      "커피",
+      "좋아해요."
+     ],
+     "extra": [
+      "저는도"
+     ],
+     "why": "저 + 도 (no 는)."
+    }
+   ]
+  },
+  {
+   "id": "man",
+   "title": "만 (only, just)",
+   "pattern": "Noun + 만",
+   "meaning": "Only, just: this one and nothing else.",
+   "explain": [
+    "만 goes straight after the noun: 물만 (only water), 하나만 (just one).",
+    "It usually replaces 이/가 and 을/를: 커피만 마셔요. 은/는 can follow it: 저만은 (me, at least).",
+    "Other particles go in front: 주말에만 (only at weekends), 친구한테만 (only to my friend).",
+    "조금만 and 잠깐만 soften a request: 조금만 기다려 주세요 (Please wait just a moment).",
+    "-기만 하다 = do nothing but: 매일 자기만 해요 (All I do is sleep)."
+   ],
+   "forms": [
+    {
+     "when": "Any noun",
+     "add": "만",
+     "eg": "물만 · 하나만 · 저만"
+    },
+    {
+     "when": "After another particle",
+     "add": "-에만 / -한테만",
+     "eg": "주말에만 · 너한테만"
+    },
+    {
+     "when": "Soft requests",
+     "add": "조금만 / 잠깐만",
+     "eg": "조금만 주세요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "저는 물만 마실게요.",
+     "en": "I'll just have water."
+    },
+    {
+     "ko": "주말에만 운동해요.",
+     "en": "I only exercise at weekends."
+    },
+    {
+     "ko": "잠깐만 기다려 주세요.",
+     "en": "Please wait just a moment."
+    },
+    {
+     "ko": "이건 너한테만 말하는 거야.",
+     "en": "I'm only telling you this."
+    }
+   ],
+   "tags": [
+    {
+     "f": "만",
+     "g": "only"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "하나만 주세요.",
+     "q": "How many does the speaker want?",
+     "options": [
+      "Just one",
+      "One more",
+      "All of them"
+     ],
+     "answer": 0,
+     "why": "하나만 = just one."
+    },
+    {
+     "ko": "저만 몰랐어요.",
+     "q": "What does it mean?",
+     "options": [
+      "I was the only one who didn't know.",
+      "I knew too.",
+      "Nobody knew."
+     ],
+     "answer": 0,
+     "why": "저만 = only me."
+    },
+    {
+     "ko": "아침에만 커피를 마셔요.",
+     "q": "When does the speaker drink coffee?",
+     "options": [
+      "Only in the morning",
+      "In the morning too",
+      "Never in the morning"
+     ],
+     "answer": 0,
+     "why": "에만 = only at/in."
+    },
+    {
+     "ko": "조금만 더 먹어요.",
+     "q": "What is the speaker saying?",
+     "options": [
+      "Have just a little more.",
+      "Don't eat any more.",
+      "Eat a lot more."
+     ],
+     "answer": 0,
+     "why": "조금만 = just a little."
+    },
+    {
+     "ko": "동생은 하루 종일 게임만 해요.",
+     "q": "What does the sibling do all day?",
+     "options": [
+      "Nothing but play games",
+      "Games, and homework",
+      "No games at all"
+     ],
+     "answer": 0,
+     "why": "N만 하다 = do only N."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "저는 커피___ 마셔요.",
+     "en": "I only drink coffee.",
+     "options": [
+      "만",
+      "도",
+      "의",
+      "로"
+     ],
+     "answer": 0,
+     "why": "만 = only."
+    },
+    {
+     "kind": "choose",
+     "ko": "주말___ 시간이 있어요.",
+     "en": "I only have time at weekends.",
+     "options": [
+      "에만",
+      "만에",
+      "도에",
+      "만이"
+     ],
+     "answer": 0,
+     "why": "Keep 에 in front: 주말에만."
+    },
+    {
+     "kind": "choose",
+     "ko": "___ 기다려 주세요.",
+     "en": "Please wait just a moment.",
+     "options": [
+      "잠깐만",
+      "잠깐도",
+      "잠깐의",
+      "잠깐으로"
+     ],
+     "answer": 0,
+     "why": "잠깐만 softens the request."
+    },
+    {
+     "kind": "choose",
+     "ko": "이건 너___ 말하는 거야.",
+     "en": "I'm only telling you this.",
+     "options": [
+      "한테만",
+      "만한테",
+      "한테도",
+      "의"
+     ],
+     "answer": 0,
+     "why": "Keep 한테 in front: 너한테만."
+    },
+    {
+     "kind": "build",
+     "en": "I'll just have water.",
+     "answer": [
+      "저는",
+      "물만",
+      "마실게요."
+     ],
+     "extra": [
+      "물도"
+     ],
+     "why": "물 + 만 = just water."
+    }
+   ]
+  },
+  {
+   "id": "ui",
+   "title": "의 ('s, of)",
+   "pattern": "Noun + 의 + noun",
+   "meaning": "'s, of: whose something is, or what it belongs to.",
+   "explain": [
+    "의 joins two nouns: 친구의 가방 (my friend's bag), 한국의 수도 (the capital of Korea).",
+    "In everyday speech it is often left out: 친구 가방, 우리 엄마.",
+    "With 나, 저 and 너 it shortens: 나의 → 내, 저의 → 제, 너의 → 네 (often said 니): 제 이름 (my name).",
+    "Said aloud, 의 as a particle usually sounds like 에: 친구의 [친구에].",
+    "It is more common in writing, titles and set phrases: 사랑의 노래 (a song of love)."
+   ],
+   "forms": [
+    {
+     "when": "Noun + noun",
+     "add": "의",
+     "eg": "친구의 가방 · 한국의 수도"
+    },
+    {
+     "when": "Me, you (short forms)",
+     "add": "내 / 제 / 네",
+     "eg": "내 책 · 제 이름 · 네 차"
+    },
+    {
+     "when": "Left out in speech",
+     "add": "(no 의)",
+     "eg": "친구 가방 · 우리 집"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "이건 제 친구의 가방이에요.",
+     "en": "This is my friend's bag."
+    },
+    {
+     "ko": "서울은 한국의 수도예요.",
+     "en": "Seoul is the capital of Korea."
+    },
+    {
+     "ko": "제 이름은 지수예요.",
+     "en": "My name is Jisu."
+    },
+    {
+     "ko": "세계의 여러 나라를 여행하고 싶어요.",
+     "en": "I'd like to travel to lots of countries around the world."
+    }
+   ],
+   "tags": [
+    {
+     "f": "의",
+     "g": "possessive"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "이건 선생님의 책이에요.",
+     "q": "Whose book is it?",
+     "options": [
+      "The teacher's",
+      "Mine",
+      "A student's"
+     ],
+     "answer": 0,
+     "why": "선생님의 = the teacher's."
+    },
+    {
+     "ko": "제 동생은 고등학생이에요.",
+     "q": "What does 제 mean here?",
+     "options": [
+      "My (short for 저의)",
+      "Your",
+      "Their"
+     ],
+     "answer": 0,
+     "why": "저의 → 제."
+    },
+    {
+     "ko": "부산은 한국의 두 번째 도시예요.",
+     "q": "What is Busan, according to this?",
+     "options": [
+      "Korea's second city",
+      "The capital of Korea",
+      "A city outside Korea"
+     ],
+     "answer": 0,
+     "why": "한국의 = of Korea."
+    },
+    {
+     "ko": "친구 가방 · 친구의 가방",
+     "q": "Do these mean the same?",
+     "options": [
+      "Yes: 의 is often left out in speech",
+      "No: the first is a different bag",
+      "No: the second is wrong"
+     ],
+     "answer": 0,
+     "why": "의 can be dropped in everyday speech."
+    },
+    {
+     "ko": "내 휴대폰 어디 있어?",
+     "q": "What is the speaker looking for?",
+     "options": [
+      "Their own phone",
+      "Someone else's phone",
+      "A new phone"
+     ],
+     "answer": 0,
+     "why": "나의 → 내 = my."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "이건 언니___ 옷이에요.",
+     "en": "These are my older sister's clothes.",
+     "options": [
+      "의",
+      "도",
+      "만",
+      "로"
+     ],
+     "answer": 0,
+     "why": "의 = 's."
+    },
+    {
+     "kind": "choose",
+     "ko": "___ 이름은 민수예요.",
+     "en": "My name is Minsu.",
+     "options": [
+      "제",
+      "저의는",
+      "저는",
+      "저도"
+     ],
+     "answer": 0,
+     "why": "저의 → 제 (my)."
+    },
+    {
+     "kind": "choose",
+     "ko": "서울은 한국___ 수도예요.",
+     "en": "Seoul is the capital of Korea.",
+     "options": [
+      "의",
+      "에서",
+      "만",
+      "도"
+     ],
+     "answer": 0,
+     "why": "의 = of."
+    },
+    {
+     "kind": "choose",
+     "ko": "이거 ___ 책이야?",
+     "en": "Is this your book?",
+     "options": [
+      "네",
+      "너는",
+      "너도",
+      "너만"
+     ],
+     "answer": 0,
+     "why": "너의 → 네 (your, casual)."
+    },
+    {
+     "kind": "build",
+     "en": "This is my friend's bag.",
+     "answer": [
+      "이건",
+      "제",
+      "친구의",
+      "가방이에요."
+     ],
+     "extra": [
+      "친구도"
+     ],
+     "why": "친구 + 의 + 가방."
+    }
+   ]
+  },
+  {
+   "id": "euro",
+   "title": "(으)로",
+   "pattern": "Noun + (으)로",
+   "meaning": "By, with (a means or tool); towards (a direction); into (a change); as.",
+   "explain": [
+    "로 after a vowel or ㄹ (버스로, 지하철로), 으로 after other consonants (손으로, 숟가락으로).",
+    "Means or tool: 버스로 가요 (I go by bus), 젓가락으로 먹어요 (I eat with chopsticks), 한국어로 말해요 (I speak in Korean).",
+    "Direction, \"towards\": 오른쪽으로 가세요 (Go to the right), 집으로 와요 (Come home).",
+    "Change or choice: 이걸로 할게요 (I'll take this one), 원으로 바꿔 주세요 (Change it into won, please).",
+    "Compare 에: 학교에 가요 names the place you arrive at; 학교로 가요 stresses heading that way."
+   ],
+   "forms": [
+    {
+     "when": "Vowel or ㄹ",
+     "add": "로",
+     "eg": "버스로 · 지하철로 · 이걸로"
+    },
+    {
+     "when": "Other consonants",
+     "add": "으로",
+     "eg": "손으로 · 숟가락으로 · 오른쪽으로"
+    },
+    {
+     "when": "Language",
+     "add": "-어로",
+     "eg": "한국어로 · 영어로"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "회사에 지하철로 가요.",
+     "en": "I go to work on the underground."
+    },
+    {
+     "ko": "한국어로 말해 주세요.",
+     "en": "Please say it in Korean."
+    },
+    {
+     "ko": "저쪽으로 쭉 가세요.",
+     "en": "Go straight on that way."
+    },
+    {
+     "ko": "저는 이걸로 할게요.",
+     "en": "I'll have this one."
+    }
+   ],
+   "tags": [
+    {
+     "f": "로"
+    },
+    {
+     "f": "으로"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "택시로 왔어요.",
+     "q": "How did the speaker come?",
+     "options": [
+      "By taxi",
+      "Towards the taxi",
+      "Without a taxi"
+     ],
+     "answer": 0,
+     "why": "Means: 로 = by."
+    },
+    {
+     "ko": "왼쪽으로 가세요.",
+     "q": "What should you do?",
+     "options": [
+      "Go to the left",
+      "Go from the left",
+      "Stop on the left"
+     ],
+     "answer": 0,
+     "why": "Direction: 으로 = towards."
+    },
+    {
+     "ko": "카드로 계산할게요.",
+     "q": "How will the speaker pay?",
+     "options": [
+      "By card",
+      "In cash",
+      "Later"
+     ],
+     "answer": 0,
+     "why": "Means: 카드로 = by card."
+    },
+    {
+     "ko": "이걸로 주세요.",
+     "q": "What is the speaker saying?",
+     "options": [
+      "I'll take this one.",
+      "I don't want this one.",
+      "Give me something else."
+     ],
+     "answer": 0,
+     "why": "이걸로 = this one (a choice)."
+    },
+    {
+     "ko": "영어로 말해도 돼요?",
+     "q": "What is the speaker asking?",
+     "options": [
+      "Can I speak in English?",
+      "Can you speak English?",
+      "Is English hard?"
+     ],
+     "answer": 0,
+     "why": "언어 + 로 = in (a language)."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "학교에 버스___ 가요.",
+     "en": "I go to school by bus.",
+     "options": [
+      "로",
+      "으로",
+      "에",
+      "를"
+     ],
+     "answer": 0,
+     "why": "버스 ends in a vowel: 로."
+    },
+    {
+     "kind": "choose",
+     "ko": "젓가락___ 먹어요.",
+     "en": "I eat with chopsticks.",
+     "options": [
+      "으로",
+      "로",
+      "에서",
+      "한테"
+     ],
+     "answer": 0,
+     "why": "젓가락 ends in a consonant: 으로."
+    },
+    {
+     "kind": "choose",
+     "ko": "이 문장을 한국어___ 써 보세요.",
+     "en": "Try writing this sentence in Korean.",
+     "options": [
+      "로",
+      "으로",
+      "에",
+      "의"
+     ],
+     "answer": 0,
+     "why": "한국어 ends in a vowel: 로."
+    },
+    {
+     "kind": "choose",
+     "ko": "지하철___ 가면 빨라요.",
+     "en": "It's quick if you go by underground.",
+     "options": [
+      "로",
+      "으로",
+      "를",
+      "에"
+     ],
+     "answer": 0,
+     "why": "지하철 ends in ㄹ: just 로."
+    },
+    {
+     "kind": "build",
+     "en": "Go straight on that way.",
+     "answer": [
+      "저쪽으로",
+      "쭉",
+      "가세요."
+     ],
+     "alt": [
+      [
+       "쭉",
+       "저쪽으로",
+       "가세요."
+      ]
+     ],
+     "extra": [
+      "저쪽에서"
+     ],
+     "why": "Direction: 으로."
+    }
+   ]
+  },
+  {
+   "id": "hante",
+   "title": "한테 / 에게 / 께",
+   "pattern": "Person + 한테 (spoken) / 에게 (written) / 께 (honorific)",
+   "meaning": "To (a person or animal): giving, sending, telling or asking someone.",
+   "explain": [
+    "For people and animals, use 한테 or 에게, not 에: 친구한테 전화했어요 (I called my friend). 에 is for places and things.",
+    "한테 is everyday speech; 에게 is a little more formal and common in writing. They mean the same.",
+    "For someone you respect, use 께 (with honorific verbs): 할머니께 선물을 드렸어요.",
+    "한테서 / 에게서 = from a person: 친구한테서 편지를 받았어요 (I got a letter from a friend). 한테 alone can also mean \"from\" with 받다 and 듣다.",
+    "With 도 and 만: 친구한테도, 너한테만."
+   ],
+   "forms": [
+    {
+     "when": "To (spoken)",
+     "add": "한테",
+     "eg": "친구한테 · 동생한테"
+    },
+    {
+     "when": "To (written)",
+     "add": "에게",
+     "eg": "학생들에게 · 고객에게"
+    },
+    {
+     "when": "To (honorific)",
+     "add": "께",
+     "eg": "선생님께 · 부모님께"
+    },
+    {
+     "when": "From a person",
+     "add": "한테서 / 에게서",
+     "eg": "친구한테서 받았어요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "친구한테 문자를 보냈어요.",
+     "en": "I sent my friend a text."
+    },
+    {
+     "ko": "강아지한테 밥을 줬어요.",
+     "en": "I fed the dog."
+    },
+    {
+     "ko": "선생님께 질문을 드렸어요.",
+     "en": "I asked the teacher a question."
+    },
+    {
+     "ko": "동생한테서 선물을 받았어요.",
+     "en": "I got a present from my younger sibling."
+    }
+   ],
+   "tags": [
+    {
+     "f": "한테"
+    },
+    {
+     "f": "에게"
+    },
+    {
+     "f": "께",
+     "g": "to"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "엄마한테 전화할게요.",
+     "q": "Who will the speaker call?",
+     "options": [
+      "Mum",
+      "Their friend",
+      "Nobody"
+     ],
+     "answer": 0,
+     "why": "한테 = to (a person)."
+    },
+    {
+     "ko": "친구한테서 책을 빌렸어요.",
+     "q": "Where did the book come from?",
+     "options": [
+      "A friend lent it",
+      "The speaker lent it to a friend",
+      "A shop"
+     ],
+     "answer": 0,
+     "why": "한테서 = from (a person)."
+    },
+    {
+     "ko": "할아버지께 편지를 썼어요.",
+     "q": "Why 께 here?",
+     "options": [
+      "The grandfather is someone to show respect to",
+      "It is a place",
+      "It means \"from\""
+     ],
+     "answer": 0,
+     "why": "께 = honorific \"to\"."
+    },
+    {
+     "ko": "고양이한테 물을 줬어요.",
+     "q": "Who got the water?",
+     "options": [
+      "The cat",
+      "The speaker",
+      "Someone else"
+     ],
+     "answer": 0,
+     "why": "한테 works for animals too."
+    },
+    {
+     "ko": "학교에 가요 · 친구한테 가요",
+     "q": "Why 한테 in the second?",
+     "options": [
+      "A friend is a person, so 한테 not 에",
+      "Both mean \"from\"",
+      "The second is a place"
+     ],
+     "answer": 0,
+     "why": "에 for places, 한테 for people."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "친구___ 선물을 줬어요.",
+     "en": "I gave my friend a present.",
+     "options": [
+      "한테",
+      "에",
+      "에서",
+      "로"
+     ],
+     "answer": 0,
+     "why": "To a person: 한테."
+    },
+    {
+     "kind": "choose",
+     "ko": "부모님___ 전화를 드렸어요.",
+     "en": "I called my parents.",
+     "options": [
+      "께",
+      "한테서",
+      "에",
+      "께서"
+     ],
+     "answer": 0,
+     "why": "Respectful \"to\": 께."
+    },
+    {
+     "kind": "choose",
+     "ko": "동생___ 이메일을 받았어요.",
+     "en": "I got an email from my younger sibling.",
+     "options": [
+      "한테서",
+      "께",
+      "에",
+      "으로"
+     ],
+     "answer": 0,
+     "why": "From a person: 한테서."
+    },
+    {
+     "kind": "choose",
+     "ko": "이 소식을 학생들___ 알려 주세요.",
+     "en": "Please let the students know this news.",
+     "options": [
+      "에게",
+      "에",
+      "에서",
+      "로"
+     ],
+     "answer": 0,
+     "why": "To people (written style): 에게."
+    },
+    {
+     "kind": "build",
+     "en": "I sent my friend a text.",
+     "answer": [
+      "친구한테",
+      "문자를",
+      "보냈어요."
+     ],
+     "alt": [
+      [
+       "문자를",
+       "친구한테",
+       "보냈어요."
+      ]
+     ],
+     "extra": [
+      "친구에"
+     ],
+     "why": "To a person: 한테."
+    }
+   ]
+  },
+  {
+   "id": "buteo-kkaji",
+   "title": "부터 / 까지",
+   "pattern": "Time or place + 부터 … + 까지",
+   "meaning": "From … until / to: where or when something starts and ends.",
+   "explain": [
+    "부터 = from (a start time or point): 아홉 시부터 (from nine). 까지 = until, up to: 여섯 시까지 (until six).",
+    "For places, \"from\" is usually 에서: 서울에서 부산까지 (from Seoul to Busan). For times, use 부터.",
+    "까지 also means \"by\" a deadline: 내일까지 내세요 (Hand it in by tomorrow).",
+    "부터 can mean \"first\": 이것부터 하세요 (Do this first). 까지 can mean \"even\": 동생까지 왔어요 (Even my younger sibling came)."
+   ],
+   "forms": [
+    {
+     "when": "From (time)",
+     "add": "부터",
+     "eg": "아침부터 · 월요일부터"
+    },
+    {
+     "when": "From (place)",
+     "add": "에서",
+     "eg": "서울에서 · 집에서"
+    },
+    {
+     "when": "Until, to, by",
+     "add": "까지",
+     "eg": "저녁까지 · 부산까지 · 내일까지"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "수업은 아홉 시부터 열두 시까지예요.",
+     "en": "Class is from nine to twelve."
+    },
+    {
+     "ko": "서울에서 부산까지 기차로 세 시간 걸려요.",
+     "en": "It takes three hours by train from Seoul to Busan."
+    },
+    {
+     "ko": "숙제를 금요일까지 내세요.",
+     "en": "Hand in your homework by Friday."
+    },
+    {
+     "ko": "쉬운 것부터 시작해요.",
+     "en": "Let's start with the easy ones."
+    }
+   ],
+   "tags": [
+    {
+     "f": "부터"
+    },
+    {
+     "f": "까지"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "가게는 열 시부터 문을 열어요.",
+     "q": "When does the shop open?",
+     "options": [
+      "From ten",
+      "Until ten",
+      "At ten in the evening only"
+     ],
+     "answer": 0,
+     "why": "부터 = from."
+    },
+    {
+     "ko": "보고서를 내일까지 보내 주세요.",
+     "q": "When is the deadline?",
+     "options": [
+      "By tomorrow",
+      "From tomorrow",
+      "The day after tomorrow"
+     ],
+     "answer": 0,
+     "why": "까지 = by (a deadline)."
+    },
+    {
+     "ko": "집에서 회사까지 멀어요.",
+     "q": "What is far?",
+     "options": [
+      "Work, from home",
+      "Home, from the shop",
+      "Nothing"
+     ],
+     "answer": 0,
+     "why": "에서 … 까지 = from … to."
+    },
+    {
+     "ko": "밥부터 먹어요.",
+     "q": "What does the speaker suggest?",
+     "options": [
+      "Let's eat first.",
+      "Let's eat last.",
+      "Let's skip the meal."
+     ],
+     "answer": 0,
+     "why": "부터 = first, starting with."
+    },
+    {
+     "ko": "월요일부터 금요일까지 일해요.",
+     "q": "When does the speaker work?",
+     "options": [
+      "Monday to Friday",
+      "Only Monday and Friday",
+      "At weekends"
+     ],
+     "answer": 0,
+     "why": "부터 … 까지 = from … to."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "회의는 두 시___ 시작해요.",
+     "en": "The meeting starts from two.",
+     "options": [
+      "부터",
+      "까지",
+      "에서",
+      "만"
+     ],
+     "answer": 0,
+     "why": "Start time: 부터."
+    },
+    {
+     "kind": "choose",
+     "ko": "저녁 여섯 시___ 일해요.",
+     "en": "I work until six in the evening.",
+     "options": [
+      "까지",
+      "부터",
+      "에서",
+      "로"
+     ],
+     "answer": 0,
+     "why": "Until: 까지."
+    },
+    {
+     "kind": "choose",
+     "ko": "서울___ 부산까지 가요.",
+     "en": "I'm going from Seoul to Busan.",
+     "options": [
+      "에서",
+      "부터",
+      "까지",
+      "한테"
+     ],
+     "answer": 0,
+     "why": "From a place: 에서."
+    },
+    {
+     "kind": "choose",
+     "ko": "이 책을 금요일___ 돌려주세요.",
+     "en": "Please return this book by Friday.",
+     "options": [
+      "까지",
+      "부터",
+      "에서",
+      "도"
+     ],
+     "answer": 0,
+     "why": "Deadline: 까지."
+    },
+    {
+     "kind": "build",
+     "en": "Class is from nine to twelve.",
+     "answer": [
+      "수업은",
+      "아홉 시부터",
+      "열두 시까지예요."
+     ],
+     "extra": [
+      "아홉 시까지"
+     ],
+     "why": "부터 … 까지."
+    }
+   ]
+  },
+  {
+   "id": "hago-rang",
+   "title": "하고 / (이)랑 / 와·과",
+   "pattern": "Noun + 하고 / (이)랑 / 와·과 + noun",
+   "meaning": "And (joining nouns); with (doing something together).",
+   "explain": [
+    "Three ways to say \"and\" or \"with\" between nouns: 하고 (everyday), (이)랑 (casual, friendly), 와/과 (written, formal).",
+    "하고 is the same after any noun: 빵하고 우유. 랑 after a vowel, 이랑 after a consonant: 친구랑, 동생이랑. 와 after a vowel, 과 after a consonant: 사과와 배, 책과 펜.",
+    "\"With\" someone: 친구하고 같이 가요 / 친구랑 영화 봤어요 (I saw a film with a friend).",
+    "Use one style in a sentence; don't mix 하고 and 와 in the same list.",
+    "To join verbs or sentences, use -고 instead (먹고 자요), not these."
+   ],
+   "forms": [
+    {
+     "when": "Everyday",
+     "add": "하고",
+     "eg": "빵하고 우유 · 친구하고"
+    },
+    {
+     "when": "Casual, vowel / consonant",
+     "add": "랑 / 이랑",
+     "eg": "친구랑 · 동생이랑"
+    },
+    {
+     "when": "Written, vowel / consonant",
+     "add": "와 / 과",
+     "eg": "사과와 배 · 책과 펜"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "빵하고 우유를 샀어요.",
+     "en": "I bought bread and milk."
+    },
+    {
+     "ko": "주말에 친구랑 영화 봤어요.",
+     "en": "I saw a film with a friend at the weekend."
+    },
+    {
+     "ko": "동생이랑 같이 살아요.",
+     "en": "I live with my younger sibling."
+    },
+    {
+     "ko": "책과 연필을 준비하세요.",
+     "en": "Get your book and pencil ready."
+    }
+   ],
+   "tags": [
+    {
+     "f": "하고",
+     "g": "and"
+    },
+    {
+     "f": "하고",
+     "g": "with"
+    },
+    {
+     "f": "랑"
+    },
+    {
+     "f": "이랑"
+    },
+    {
+     "f": "와",
+     "g": "with"
+    },
+    {
+     "f": "와",
+     "g": "and"
+    },
+    {
+     "f": "과",
+     "g": "and"
+    },
+    {
+     "f": "과",
+     "g": "with"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "김밥하고 라면 주세요.",
+     "q": "What does the speaker order?",
+     "options": [
+      "Gimbap and ramyeon",
+      "Only gimbap",
+      "Gimbap with no ramyeon"
+     ],
+     "answer": 0,
+     "why": "하고 = and."
+    },
+    {
+     "ko": "누구랑 갔어요?",
+     "q": "What is being asked?",
+     "options": [
+      "Who did you go with?",
+      "Where did you go?",
+      "When did you go?"
+     ],
+     "answer": 0,
+     "why": "랑 = with."
+    },
+    {
+     "ko": "동생이랑 · 동생랑",
+     "q": "Which one is right?",
+     "options": [
+      "동생이랑",
+      "동생랑",
+      "Both"
+     ],
+     "answer": 0,
+     "why": "동생 ends in a consonant, so 이랑."
+    },
+    {
+     "ko": "사과와 배 · 책와 펜",
+     "q": "Which one is right?",
+     "options": [
+      "사과와 배",
+      "책와 펜",
+      "Both"
+     ],
+     "answer": 0,
+     "why": "와 after a vowel, 과 after a consonant: 책과."
+    },
+    {
+     "ko": "저는 친구하고 같이 살아요.",
+     "q": "What does it mean?",
+     "options": [
+      "I live with a friend.",
+      "I live near a friend.",
+      "I don't live with anyone."
+     ],
+     "answer": 0,
+     "why": "하고 같이 = together with."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "커피___ 케이크 주세요.",
+     "en": "Coffee and cake, please.",
+     "options": [
+      "하고",
+      "이랑",
+      "과",
+      "고"
+     ],
+     "answer": 0,
+     "why": "하고 works after any noun."
+    },
+    {
+     "kind": "choose",
+     "ko": "주말에 엄마___ 쇼핑했어요.",
+     "en": "I went shopping with Mum at the weekend.",
+     "options": [
+      "랑",
+      "이랑",
+      "과",
+      "고"
+     ],
+     "answer": 0,
+     "why": "엄마 ends in a vowel: 랑."
+    },
+    {
+     "kind": "choose",
+     "ko": "선생님___ 학생들이 모였어요.",
+     "en": "The teacher and students gathered.",
+     "options": [
+      "과",
+      "와",
+      "랑",
+      "고"
+     ],
+     "answer": 0,
+     "why": "Written style, after a consonant: 과."
+    },
+    {
+     "kind": "choose",
+     "ko": "밥을 ___ 잤어요.",
+     "en": "I ate and went to bed.",
+     "options": [
+      "먹고",
+      "먹하고",
+      "먹이랑",
+      "먹과"
+     ],
+     "answer": 0,
+     "why": "Verbs join with -고, not 하고."
+    },
+    {
+     "kind": "build",
+     "en": "I bought bread and milk.",
+     "answer": [
+      "빵하고",
+      "우유를",
+      "샀어요."
+     ],
+     "extra": [
+      "빵이랑하고"
+     ],
+     "why": "Noun + 하고 + noun."
+    }
+   ]
+  },
+  {
+   "id": "get",
+   "title": "-겠-",
+   "pattern": "Stem + 겠 + ending",
+   "meaning": "I will (intention); it must be, I guess (a judgement); and set polite phrases.",
+   "explain": [
+    "Add 겠 to any stem before the ending: 하다 → 하겠어요, 맛있다 → 맛있겠어요. Past + 겠: 힘들었겠어요 (that must have been hard).",
+    "Intention, with \"I\": 제가 하겠습니다 (I'll do it). It sounds more formal and committed than -(으)ㄹ게요.",
+    "A guess from what you see or hear: 맛있겠어요! (That looks delicious!), 피곤하겠어요 (You must be tired).",
+    "Set phrases: 알겠어요 (I see, got it), 모르겠어요 (I'm not sure), 처음 뵙겠습니다 (Nice to meet you), 잘 먹겠습니다 (said before eating).",
+    "Asking politely: 뭐 드시겠어요? (What would you like?)"
+   ],
+   "forms": [
+    {
+     "when": "Intention",
+     "add": "-겠어요 / -겠습니다",
+     "eg": "하겠습니다 · 가겠어요"
+    },
+    {
+     "when": "Guess (now)",
+     "add": "-겠어요",
+     "eg": "맛있겠어요 · 피곤하겠어요"
+    },
+    {
+     "when": "Guess (past)",
+     "add": "-았겠어요 / -었겠어요",
+     "eg": "힘들었겠어요 · 놀랐겠어요"
+    },
+    {
+     "when": "Set phrases",
+     "add": "알겠어요 · 모르겠어요",
+     "eg": "잘 먹겠습니다"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "와, 맛있겠어요!",
+     "en": "Wow, that looks delicious!"
+    },
+    {
+     "ko": "하루 종일 일해서 피곤하겠어요.",
+     "en": "You've worked all day, so you must be tired."
+    },
+    {
+     "ko": "네, 알겠어요. 바로 할게요.",
+     "en": "OK, got it. I'll do it straight away."
+    },
+    {
+     "ko": "잘 모르겠어요.",
+     "en": "I'm not really sure."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-겠"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "와, 재미있겠어요!",
+     "q": "What is the speaker doing?",
+     "options": [
+      "Guessing it will be fun",
+      "Saying it was fun",
+      "Saying it is boring"
+     ],
+     "answer": 0,
+     "why": "-겠 = a guess from what you know now."
+    },
+    {
+     "ko": "혼자 이사했어요? 힘들었겠어요.",
+     "q": "What does 힘들었겠어요 mean?",
+     "options": [
+      "That must have been hard.",
+      "It will be hard.",
+      "It wasn't hard."
+     ],
+     "answer": 0,
+     "why": "Past + 겠 = it must have been."
+    },
+    {
+     "ko": "잘 모르겠어요.",
+     "q": "What does the speaker mean?",
+     "options": [
+      "I'm not really sure.",
+      "I know it well.",
+      "I'll find out."
+     ],
+     "answer": 0,
+     "why": "모르겠어요 = I don't know (soft)."
+    },
+    {
+     "ko": "제가 내일까지 보내겠습니다.",
+     "q": "What is the speaker doing?",
+     "options": [
+      "Promising to send it by tomorrow",
+      "Asking you to send it",
+      "Saying it was sent"
+     ],
+     "answer": 0,
+     "why": "Intention with \"I\": -겠습니다."
+    },
+    {
+     "ko": "뭐 드시겠어요?",
+     "q": "Who would say this?",
+     "options": [
+      "A waiter taking an order",
+      "A customer paying",
+      "A friend leaving"
+     ],
+     "answer": 0,
+     "why": "A polite question with -시겠어요?"
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "비가 많이 와요. 길이 ___.",
+     "en": "It's pouring. The roads must be busy.",
+     "options": [
+      "막히겠어요",
+      "막혔어요요",
+      "막히겠어서",
+      "막히겠는"
+     ],
+     "answer": 0,
+     "why": "A guess: -겠어요."
+    },
+    {
+     "kind": "choose",
+     "ko": "네, ___. 지금 갈게요.",
+     "en": "OK, got it. I'm coming now.",
+     "options": [
+      "알겠어요",
+      "알았겠어요",
+      "알겠어서",
+      "알게요"
+     ],
+     "answer": 0,
+     "why": "Set phrase: 알겠어요."
+    },
+    {
+     "kind": "choose",
+     "ko": "그 케이크 정말 ___!",
+     "en": "That cake looks really tasty!",
+     "options": [
+      "맛있겠어요",
+      "맛있었겠어요",
+      "맛있게요",
+      "맛있겠는"
+     ],
+     "answer": 0,
+     "why": "A guess from what you see: 맛있겠어요."
+    },
+    {
+     "kind": "choose",
+     "ko": "혼자 다 하셨어요? ___.",
+     "en": "Did you do it all on your own? That must have been tiring.",
+     "options": [
+      "피곤하셨겠어요",
+      "피곤하겠었어요",
+      "피곤해겠어요",
+      "피곤하겠다요"
+     ],
+     "answer": 0,
+     "why": "Past guess: -았/었겠어요."
+    },
+    {
+     "kind": "build",
+     "en": "I'll do it.",
+     "answer": [
+      "제가",
+      "하겠습니다."
+     ],
+     "extra": [
+      "했겠습니다."
+     ],
+     "why": "Intention: -겠습니다."
+    }
+   ]
+  },
+  {
+   "id": "ge",
+   "title": "-게 (adverbs and \"so that\")",
+   "pattern": "Adjective stem + 게",
+   "meaning": "Turns an adjective into an adverb (-ly); also \"so that, in a way that\".",
+   "explain": [
+    "Add 게 to an adjective stem to say how something is done: 예쁘다 → 예쁘게 (prettily), 맛있다 → 맛있게, 늦다 → 늦게 (late).",
+    "It usually goes right before the verb: 맛있게 드세요 (Enjoy your meal), 크게 말해 주세요 (Please speak up).",
+    "With 하다: make it …: 방을 따뜻하게 했어요 (I made the room warm).",
+    "-게 되다 = end up, come to: 한국에서 일하게 됐어요 (I ended up working in Korea).",
+    "Some adverbs have their own form: 빨리 (quickly), 잘 (well), 많이 (a lot), 천천히 (slowly)."
+   ],
+   "forms": [
+    {
+     "when": "Adjective → adverb",
+     "add": "-게",
+     "eg": "예쁘게 · 맛있게 · 늦게"
+    },
+    {
+     "when": "Make it …",
+     "add": "-게 하다",
+     "eg": "따뜻하게 하다 · 깨끗하게 하다"
+    },
+    {
+     "when": "End up, come to",
+     "add": "-게 되다",
+     "eg": "알게 됐어요 · 가게 됐어요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "맛있게 드세요.",
+     "en": "Enjoy your meal."
+    },
+    {
+     "ko": "어제 늦게 잤어요.",
+     "en": "I went to bed late last night."
+    },
+    {
+     "ko": "좀 크게 말해 주세요.",
+     "en": "Could you speak up a little, please?"
+    },
+    {
+     "ko": "회사 때문에 부산에 살게 됐어요.",
+     "en": "I ended up living in Busan because of work."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-게",
+     "g": "-ly"
+    },
+    {
+     "f": "-게",
+     "g": "in a way"
+    }
+   ],
+   "exclude": [
+    {
+     "f": "어떻다"
+    },
+    {
+     "f": "이렇다"
+    },
+    {
+     "f": "그렇다"
+    },
+    {
+     "f": "저렇다"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "조용하게 말해 주세요.",
+     "q": "How should you speak?",
+     "options": [
+      "Quietly",
+      "Loudly",
+      "Quickly"
+     ],
+     "answer": 0,
+     "why": "조용하다 → 조용하게."
+    },
+    {
+     "ko": "재미있게 놀았어요.",
+     "q": "What does it mean?",
+     "options": [
+      "I had a fun time.",
+      "I played a boring game.",
+      "I want to have fun."
+     ],
+     "answer": 0,
+     "why": "재미있게 = in a fun way."
+    },
+    {
+     "ko": "한국어를 배우게 됐어요.",
+     "q": "What does the speaker mean?",
+     "options": [
+      "I ended up learning Korean.",
+      "I don't want to learn Korean.",
+      "I learned Korean quickly."
+     ],
+     "answer": 0,
+     "why": "-게 되다 = end up, come to."
+    },
+    {
+     "ko": "방을 깨끗하게 청소했어요.",
+     "q": "How was the room cleaned?",
+     "options": [
+      "Thoroughly, until clean",
+      "Quickly",
+      "Badly"
+     ],
+     "answer": 0,
+     "why": "깨끗하게 = so it is clean."
+    },
+    {
+     "ko": "예쁘게 · 예뻐요",
+     "q": "Which one describes how something is done?",
+     "options": [
+      "예쁘게",
+      "예뻐요",
+      "Both"
+     ],
+     "answer": 0,
+     "why": "-게 makes an adverb."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "___ 드세요.",
+     "en": "Enjoy your meal.",
+     "options": [
+      "맛있게",
+      "맛있어",
+      "맛있는",
+      "맛있고"
+     ],
+     "answer": 0,
+     "why": "맛있 + 게 → how you eat."
+    },
+    {
+     "kind": "choose",
+     "ko": "오늘은 ___ 일어났어요.",
+     "en": "I got up early today.",
+     "options": [
+      "일찍",
+      "이르게요",
+      "일찍게",
+      "이른"
+     ],
+     "answer": 0,
+     "why": "Some adverbs have their own form: 일찍."
+    },
+    {
+     "kind": "choose",
+     "ko": "좀 ___ 말해 주세요.",
+     "en": "Please speak a bit more slowly.",
+     "options": [
+      "천천히",
+      "천천하게",
+      "천천한",
+      "천천해"
+     ],
+     "answer": 0,
+     "why": "천천히 is its own adverb."
+    },
+    {
+     "kind": "choose",
+     "ko": "글씨를 ___ 써 주세요.",
+     "en": "Please write clearly.",
+     "options": [
+      "크게",
+      "큰",
+      "커서",
+      "크고"
+     ],
+     "answer": 0,
+     "why": "크다 → 크게 (big, so it's clear)."
+    },
+    {
+     "kind": "build",
+     "en": "I went to bed late last night.",
+     "answer": [
+      "어제",
+      "늦게",
+      "잤어요."
+     ],
+     "extra": [
+      "늦은"
+     ],
+     "why": "늦다 → 늦게."
+    }
+   ]
+  },
+  {
+   "id": "neunji",
+   "title": "-는지 / -(으)ㄴ지 / -(으)ㄹ지",
+   "pattern": "Stem + 는지 / (으)ㄴ지 / (으)ㄹ지 + 알다, 모르다, 궁금하다 …",
+   "meaning": "Whether, if, what, where …: a question inside a sentence (\"I don't know where it is\").",
+   "explain": [
+    "Verbs: 는지 (가는지, 먹는지). Adjectives: ㄴ지 after a vowel (바쁜지), 은지 after a consonant (좋은지). Nouns: 인지 (학생인지). Future or guess: -(으)ㄹ지 (갈지, 먹을지).",
+    "It is followed by verbs like 알다, 모르다, 궁금하다, 물어보다, 생각하다: 화장실이 어디에 있는지 알아요? (Do you know where the toilet is?)",
+    "Question words fit inside: 뭐 먹을지 (what to eat), 언제 오는지 (when they're coming), 왜 늦었는지 (why they were late).",
+    "Past: -았는지/-었는지: 어제 갔는지 몰라요 (I don't know if they went yesterday).",
+    "-(으)ㄹ지도 모르다 = might: 비가 올지도 몰라요 (It might rain)."
+   ],
+   "forms": [
+    {
+     "when": "Verb",
+     "add": "-는지",
+     "eg": "가는지 · 먹는지"
+    },
+    {
+     "when": "Adjective",
+     "add": "-(으)ㄴ지",
+     "eg": "바쁜지 · 좋은지"
+    },
+    {
+     "when": "Noun",
+     "add": "인지",
+     "eg": "학생인지 · 누구인지"
+    },
+    {
+     "when": "Future, guess",
+     "add": "-(으)ㄹ지",
+     "eg": "갈지 · 먹을지"
+    },
+    {
+     "when": "Past",
+     "add": "-았는지 / -었는지",
+     "eg": "갔는지 · 먹었는지"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "화장실이 어디에 있는지 알아요?",
+     "en": "Do you know where the toilet is?"
+    },
+    {
+     "ko": "뭐 먹을지 아직 못 정했어요.",
+     "en": "I haven't decided what to eat yet."
+    },
+    {
+     "ko": "그 사람이 누구인지 궁금해요.",
+     "en": "I wonder who that person is."
+    },
+    {
+     "ko": "내일 비가 올지도 몰라요.",
+     "en": "It might rain tomorrow."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-는지"
+    },
+    {
+     "f": "-ㄴ지"
+    },
+    {
+     "f": "-은지"
+    },
+    {
+     "f": "-ㄹ지"
+    },
+    {
+     "f": "-을지"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "지하철역이 어디인지 몰라요.",
+     "q": "What does the speaker not know?",
+     "options": [
+      "Where the underground station is",
+      "Whether there is a station",
+      "When the train comes"
+     ],
+     "answer": 0,
+     "why": "어디인지 = where (it) is."
+    },
+    {
+     "ko": "뭐 살지 고민이에요.",
+     "q": "What is the speaker thinking about?",
+     "options": [
+      "What to buy",
+      "Where to buy it",
+      "Who to buy it for"
+     ],
+     "answer": 0,
+     "why": "뭐 살지 = what to buy."
+    },
+    {
+     "ko": "친구가 왜 화났는지 모르겠어요.",
+     "q": "What does it mean?",
+     "options": [
+      "I don't know why my friend is angry.",
+      "My friend is angry with me.",
+      "My friend doesn't know why I'm angry."
+     ],
+     "answer": 0,
+     "why": "왜 화났는지 = why (they) got angry."
+    },
+    {
+     "ko": "주말에 시간이 있는지 물어볼게요.",
+     "q": "What will the speaker ask?",
+     "options": [
+      "Whether you have time at the weekend",
+      "What you did at the weekend",
+      "Where you will be"
+     ],
+     "answer": 0,
+     "why": "있는지 = whether there is."
+    },
+    {
+     "ko": "늦을지도 몰라요.",
+     "q": "What does it mean?",
+     "options": [
+      "I might be late.",
+      "I won't be late.",
+      "I was late."
+     ],
+     "answer": 0,
+     "why": "-(으)ㄹ지도 모르다 = might."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "이 버스가 시청에 ___ 알아요?",
+     "en": "Do you know if this bus goes to City Hall?",
+     "options": [
+      "가는지",
+      "간지",
+      "가은지",
+      "가지"
+     ],
+     "answer": 0,
+     "why": "Verb now: 는지."
+    },
+    {
+     "kind": "choose",
+     "ko": "오늘 저녁에 뭐 ___ 생각 중이에요.",
+     "en": "I'm thinking about what to cook tonight.",
+     "options": [
+      "만들지",
+      "만들는지",
+      "만드을지",
+      "만들은지"
+     ],
+     "answer": 0,
+     "why": "Future / deciding: -(으)ㄹ지; ㄹ stems just add 지."
+    },
+    {
+     "kind": "choose",
+     "ko": "그 식당이 ___ 모르겠어요.",
+     "en": "I don't know if that restaurant is any good.",
+     "options": [
+      "좋은지",
+      "좋는지",
+      "좋을지도",
+      "좋지"
+     ],
+     "answer": 0,
+     "why": "Adjective: 은지 after a consonant."
+    },
+    {
+     "kind": "choose",
+     "ko": "내일 눈이 ___ 몰라요.",
+     "en": "It might snow tomorrow.",
+     "options": [
+      "올지도",
+      "오는지도",
+      "온지도",
+      "올지는"
+     ],
+     "answer": 0,
+     "why": "-(으)ㄹ지도 모르다 = might."
+    },
+    {
+     "kind": "build",
+     "en": "I haven't decided what to eat yet.",
+     "answer": [
+      "뭐",
+      "먹을지",
+      "아직",
+      "못",
+      "정했어요."
+     ],
+     "extra": [
+      "먹는지"
+     ],
+     "why": "뭐 + -(으)ㄹ지 = what to …"
+    }
+   ]
   }
  ]
 }

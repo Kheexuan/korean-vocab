@@ -13,9 +13,9 @@ function seeded(seed: number) {
 }
 
 describe('grammar data', () => {
-  it('has 40 points with unique ids and full content', () => {
-    expect(points).toHaveLength(40);
-    expect(new Set(points.map((p) => p.id)).size).toBe(40);
+  it('has 50 points with unique ids and full content', () => {
+    expect(points).toHaveLength(50);
+    expect(new Set(points.map((p) => p.id)).size).toBe(50);
     for (const p of points) {
       expect(p.explain.length, p.id).toBeGreaterThan(0);
       expect(p.examples.length, p.id).toBeGreaterThanOrEqual(3);
@@ -70,6 +70,10 @@ describe('pointForPart', () => {
     expect(pointForPart({ f: '같다', g: '(-ㄴ 것 같다) it seems, I think', id: 'w048' }, points)?.id).toBe('geot-gatda');
     expect(pointForPart({ f: '같다', g: 'to be the same; to seem', id: 'w048' }, points)).toBeUndefined();
     expect(pointForPart({ f: '주다', g: 'to give', id: 'w015' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '와', g: 'wow' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '만', g: 'ten thousand', id: 'w391' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '도', g: 'degree(s)' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '만', g: 'only, just' }, points)?.id).toBe('man');
     expect(pointForPart({ f: '-래요', g: 'they say it is …' }, points)?.id).toBe('daeyo');
     expect(pointForPart({ f: '-ㄹ래요', g: "do you want to …? / I'll … (polite)" }, points)?.id).toBe('lraeyo');
   });
