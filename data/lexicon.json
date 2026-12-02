@@ -5480,7 +5480,59 @@
     "은퇴/NNG": "retirement",
     "케첩/NNG": "ketchup",
     "보물/NNG": "treasure",
-    "오디션/NNG": "audition"
+    "오디션/NNG": "audition",
+    "체크/NNG": "check (체크아웃 = check-out)",
+    "아웃/NNG": "out",
+    "발자국/NNG": "footprint",
+    "이천/NNP": "Icheon (a city)",
+    "다큐/NNG": "documentary",
+    "북극/NNP": "the Arctic",
+    "국경일/NNG": "national holiday",
+    "무늬/NNG": "pattern",
+    "연못/NNG": "pond",
+    "갈대밭/NNG": "reed bed",
+    "항구/NNG": "port, harbour",
+    "물집/NNG": "blister",
+    "수습/NNG": "probation",
+    "단정하다/VA": "to be neat, tidy",
+    "인/NNG": "person (일반인 = member of the public)",
+    "일반인/NNG": "member of the public",
+    "용어/NNG": "term(inology)",
+    "법률/NNG": "law, legal",
+    "노랑/NNG": "yellow",
+    "보라/NNG": "purple",
+    "하/NNP": "(white, 하양)",
+    "양/NNB": "(white, 하양)",
+    "온통/MAG": "entirely, all",
+    "적당하다/VA": "to be suitable, right",
+    "미끄럼/NNG": "slipping (미끄럼 방지 = non-slip)",
+    "매트/NNG": "mat",
+    "주의하다/VV": "to be careful",
+    "비상금/NNG": "emergency money",
+    "배정/NNG": "allocation",
+    "팬클럽/NNG": "fan club",
+    "창립되다/VV": "to be founded",
+    "중계/NNG": "broadcast (sports coverage)",
+    "턱/NNG": "chin",
+    "특징/NNG": "feature, characteristic",
+    "원칙/NNG": "principle, rule",
+    "의논하다/VV": "to discuss",
+    "캠페인/NNG": "campaign",
+    "페인트/NNG": "paint",
+    "구슬/NNG": "bead",
+    "블록/NNG": "block",
+    "장비/NNG": "equipment, gear",
+    "안마/NNG": "massage (안마 의자 = massage chair)",
+    "뛰어오르다/VV": "to run up",
+    "꿰매다/VV": "to sew, to stitch",
+    "초승달/NNG": "crescent moon",
+    "줄기/NNG": "stem",
+    "악당/NNG": "villain",
+    "행동하다/VV": "to behave",
+    "소독약/NNG": "antiseptic",
+    "방향제/NNG": "air freshener",
+    "복사기/NNG": "photocopier",
+    "설치다/VV": "to sleep badly (잠을 설치다)"
   },
   "words": {
     "계세요": [
@@ -13164,6 +13216,190 @@
       {
         "f": "-어요",
         "g": "polite ending"
+      }
+    ],
+    "알려졌어요": [
+      {
+        "f": "알려지다",
+        "g": "to become known",
+        "id": "w5409"
+      },
+      {
+        "f": "-었",
+        "g": "past tense"
+      },
+      {
+        "f": "-어요",
+        "g": "polite ending"
+      }
+    ],
+    "알려지지": [
+      {
+        "f": "알려지다",
+        "g": "to become known",
+        "id": "w5409"
+      },
+      {
+        "f": "-지",
+        "g": "(-지 않다) not"
+      }
+    ],
+    "알려진": [
+      {
+        "f": "알려지다",
+        "g": "to become known",
+        "id": "w5409"
+      },
+      {
+        "f": "-ㄴ",
+        "g": "(describes the next word)"
+      }
+    ],
+    "쓰려요": [
+      {
+        "f": "쓰리다",
+        "g": "to sting, to burn",
+        "id": "w5422"
+      },
+      {
+        "f": "-어요",
+        "g": "polite ending"
+      }
+    ],
+    "앞자리에": [
+      {
+        "f": "앞자리",
+        "g": "front seat, seat at the front",
+        "id": "w5355"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      }
+    ],
+    "하늘색으로": [
+      {
+        "f": "하늘색",
+        "g": "sky blue, light blue",
+        "id": "w5371"
+      },
+      {
+        "f": "으로",
+        "g": "to, toward; by (means)"
+      }
+    ],
+    "하양하고": [
+      {
+        "f": "하양",
+        "g": "white",
+        "id": "w5375"
+      },
+      {
+        "f": "하고",
+        "g": "and (joins nouns)"
+      }
+    ],
+    "눈앞에서": [
+      {
+        "f": "눈앞",
+        "g": "right in front of you; (time) at hand",
+        "id": "w5383"
+      },
+      {
+        "f": "에서",
+        "g": "at, in (where something happens); from"
+      }
+    ],
+    "여름밤에": [
+      {
+        "f": "여름밤",
+        "g": "summer night",
+        "id": "w5432"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      }
+    ],
+    "여름밤에는": [
+      {
+        "f": "여름밤",
+        "g": "summer night",
+        "id": "w5432"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      },
+      {
+        "f": "는",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "꽃향기가": [
+      {
+        "f": "꽃향기",
+        "g": "scent of flowers",
+        "id": "w5434"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "갈대밭이에요": [
+      {
+        "f": "갈대밭",
+        "g": "reed bed",
+        "id": "w5349"
+      },
+      {
+        "f": "이다",
+        "g": "to be"
+      },
+      {
+        "f": "-에요",
+        "g": "polite ending"
+      }
+    ],
+    "실제로": [
+      {
+        "f": "실제로",
+        "g": "actually, in reality",
+        "id": "w5357"
+      }
+    ],
+    "고속버스로": [
+      {
+        "f": "고속버스",
+        "g": "express bus",
+        "id": "w5359"
+      },
+      {
+        "f": "로",
+        "g": "by"
+      }
+    ],
+    "일반인도": [
+      {
+        "f": "일반인",
+        "g": "member of the public",
+        "id": "w5366"
+      },
+      {
+        "f": "도",
+        "g": "also, even"
+      }
+    ],
+    "비상구가": [
+      {
+        "f": "비상구",
+        "g": "emergency exit",
+        "id": "w5388"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
       }
     ]
   },
