@@ -13,9 +13,9 @@ function seeded(seed: number) {
 }
 
 describe('grammar data', () => {
-  it('has 60 points with unique ids and full content', () => {
-    expect(points).toHaveLength(60);
-    expect(new Set(points.map((p) => p.id)).size).toBe(60);
+  it('has 70 points with unique ids and full content', () => {
+    expect(points).toHaveLength(70);
+    expect(new Set(points.map((p) => p.id)).size).toBe(70);
     for (const p of points) {
       expect(p.explain.length, p.id).toBeGreaterThan(0);
       expect(p.examples.length, p.id).toBeGreaterThanOrEqual(3);
@@ -87,6 +87,20 @@ describe('pointForPart', () => {
     expect(pointForPart({ f: '-자', g: 'as soon as, when' }, points)).toBeUndefined();
     expect(pointForPart({ f: '때문', g: '(때문에) because of', id: 'w1778' }, points)?.id).toBe('ttaemune');
     expect(pointForPart({ f: '않다', g: '(-지 않다) not' }, points)?.id).toBe('negation');
+  });
+
+  it('links the set 7 patterns and not their look-alikes', () => {
+    expect(pointForPart({ f: '적', g: '(-ㄴ 적 있다) have ever done', id: 'w1227' }, points)?.id).toBe('jeok-itda');
+    expect(pointForPart({ f: '적', g: 'enemy', id: 'w1227' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '적', g: '-ic, -ing (감동적 = moving)' }, points)?.id).toBe('jeok');
+    expect(pointForPart({ f: '줄', g: '(-ㄹ 줄 알다) know how to', id: 'w867' }, points)?.id).toBe('l-jul');
+    expect(pointForPart({ f: '줄', g: 'line, queue', id: 'w867' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '나다', g: '(-고 나서) after doing', id: 'w2737' }, points)?.id).toBe('go-naseo');
+    expect(pointForPart({ f: '나다', g: 'to come out, occur (생각이 나다 = to remember)', id: 'w2737' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '-ㄹ까', g: '(afraid) that … might (-ㄹ까 봐)' }, points)?.id).toBe('kka-bwa');
+    expect(pointForPart({ f: '-ㄹ까', g: 'shall we …? (casual)' }, points)?.id).toBe('lkkayo');
+    expect(pointForPart({ f: '하다', g: '(-긴 하다) it is … (but)', id: 'w037' }, points)?.id).toBe('gin-hada');
+    expect(pointForPart({ f: '하다', g: 'to do', id: 'w037' }, points)).toBeUndefined();
   });
 });
 
