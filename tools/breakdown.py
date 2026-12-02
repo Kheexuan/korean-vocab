@@ -90,6 +90,10 @@ def parts_of(sentence: str):
 # 있다 as a helper verb means "be …ing" after -고 (먹고 있다) but "be in a state" after -어/-아
 # (앉아 있다, 포함돼 있다). Kiwi tags both 있다/VX, so look at the ending just before it.
 STATE_ISSDA = "(-어 있다) be in a state (앉아 있다 = be sitting)"
+# 보다 as a helper verb means "try" after -어/-아 (먹어 보다) but "it seems" after -나 / -(으)ㄴ가
+# (비가 오나 봐요, 바쁜가 봐요). Both are 보다/VX.
+SEEM_BODA = "(-나 보다) it seems, must be"
+SEEM_ENDINGS = ("나", "ㄴ가", "은가", "는가", "가")
 
 
 def key(m) -> str:
@@ -133,6 +137,8 @@ def main():
                         gloss = ", ".join(s["gloss"][:2]) if own else context.get(x["ko"], {}).get(k) or lexicon.get(k)
                         if k == "있다/VX" and not context.get(x["ko"], {}).get(k) and prev and prev["tag"] == "EC" and prev["form"] in ("어", "아", "여"):
                             gloss = STATE_ISSDA
+                        if k == "보다/VX" and not context.get(x["ko"], {}).get(k) and prev and prev["tag"].startswith("E") and prev["form"] in SEEM_ENDINGS:
+                            gloss = SEEM_BODA
                         if gloss is None:
                             todo.setdefault(k, x["ko"])
                             continue

@@ -13,9 +13,9 @@ function seeded(seed: number) {
 }
 
 describe('grammar data', () => {
-  it('has 20 points with unique ids and full content', () => {
-    expect(points).toHaveLength(20);
-    expect(new Set(points.map((p) => p.id)).size).toBe(20);
+  it('has 30 points with unique ids and full content', () => {
+    expect(points).toHaveLength(30);
+    expect(new Set(points.map((p) => p.id)).size).toBe(30);
     for (const p of points) {
       expect(p.explain.length, p.id).toBeGreaterThan(0);
       expect(p.examples.length, p.id).toBeGreaterThanOrEqual(3);
@@ -57,6 +57,16 @@ describe('pointForPart', () => {
     expect(pointForPart({ f: '이', g: 'this', id: 'w022' }, points)).toBeUndefined();
     expect(pointForPart({ f: '면', g: 'cotton' }, points)).toBeUndefined();
     expect(pointForPart({ f: '이', g: '(with 되다/아니다) marks what something becomes' }, points)).toBeUndefined();
+  });
+
+  it('tells the three uses of 보다 apart, and 말다 (do not) from 말고 (instead of)', () => {
+    expect(pointForPart({ f: '보다', g: 'than' }, points)?.id).toBe('boda');
+    expect(pointForPart({ f: '보다', g: '(-아/어 보다) try doing', id: 'w041' }, points)?.id).toBe('a-boda');
+    expect(pointForPart({ f: '보다', g: 'to see, watch; to meet', id: 'w041' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '말다', g: "(-지 말다) don't" }, points)?.id).toBe('ji-mara');
+    expect(pointForPart({ f: '말다', g: '(N 말고) not N, instead of N' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '때', g: 'time, when', id: 'w1222' }, points)?.id).toBe('l-ttae');
+    expect(pointForPart({ f: '전', g: 'jeon (Korean pancake)', id: 'w1318' }, points)).toBeUndefined();
   });
 });
 

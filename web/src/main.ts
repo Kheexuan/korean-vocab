@@ -903,7 +903,8 @@ function grammarScore(id: string): string {
 const GRAMMAR_SETS: [string, number, number][] = [
   ['Set 1 · Building sentences', 0, 10],
   ['Set 2 · Saying more', 10, 20],
-  ['More patterns', 20, Infinity],
+  ['Set 3 · Connecting and reacting', 20, 30],
+  ['More patterns', 30, Infinity],
 ];
 
 function renderGrammarList() {

@@ -3770,6 +3770,1912 @@
      "why": "자주 (often) = a habit, so -는: 가는."
     }
    ]
+  },
+  {
+   "id": "neunde",
+   "title": "-는데 / -(으)ㄴ데",
+   "pattern": "Verb stem + 는데 · Adjective stem + (으)ㄴ데 · Noun + 인데",
+   "meaning": "Sets the scene: gives background before what you really want to say (… and / … but / … so).",
+   "explain": [
+    "Verbs, and 있다/없다: add 는데 (가다 → 가는데, 맛있다 → 맛있는데). Adjectives: ㄴ데 after a vowel (바쁘다 → 바쁜데), 은데 after a consonant (작다 → 작은데). Nouns: 인데 (학생인데).",
+    "It gives background for what comes next: 비가 오는데 우산 있어요? (It's raining. Do you have an umbrella?)",
+    "It can also contrast, like a soft \"but\": 비싼데 맛있어요 (It's expensive, but it's tasty).",
+    "Past: -았는데/-었는데 for verbs and adjectives alike: 어제 갔는데 문을 닫았어요 (I went yesterday, but it was closed).",
+    "At the end of a sentence, -는데요 softens what you say or leaves room for a reply: 저는 좀 바쁜데요 (I'm a bit busy, actually)."
+   ],
+   "forms": [
+    {
+     "when": "Verb, 있다, 없다",
+     "add": "-는데",
+     "eg": "가다 → 가는데 · 맛있다 → 맛있는데"
+    },
+    {
+     "when": "Adjective, vowel stem",
+     "add": "-ㄴ데",
+     "eg": "바쁘다 → 바쁜데 · 크다 → 큰데"
+    },
+    {
+     "when": "Adjective, consonant stem",
+     "add": "-은데",
+     "eg": "작다 → 작은데 · 많다 → 많은데"
+    },
+    {
+     "when": "ㄹ stems (drop ㄹ)",
+     "add": "-는데 / -ㄴ데",
+     "eg": "살다 → 사는데 · 멀다 → 먼데"
+    },
+    {
+     "when": "Noun",
+     "add": "인데",
+     "eg": "학생인데 · 주말인데"
+    },
+    {
+     "when": "Past",
+     "add": "-았는데 / -었는데",
+     "eg": "갔는데 · 좋았는데"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "지금 밥 먹는데 같이 먹을래요?",
+     "en": "I'm eating now. Do you want to join me?"
+    },
+    {
+     "ko": "이 가방은 비싼데 정말 튼튼해요.",
+     "en": "This bag is expensive, but it's really sturdy."
+    },
+    {
+     "ko": "내일 주말인데 뭐 할 거예요?",
+     "en": "It's the weekend tomorrow. What are you going to do?"
+    },
+    {
+     "ko": "어제 그 식당에 갔는데 문을 닫았어요.",
+     "en": "I went to that restaurant yesterday, but it was closed."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-는데",
+     "g": "background"
+    },
+    {
+     "f": "-ㄴ데",
+     "g": "background"
+    },
+    {
+     "f": "-은데",
+     "g": "background"
+    },
+    {
+     "f": "-는데요",
+     "g": "softens"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "날씨가 좋은데 산책할까요?",
+     "q": "What is the speaker doing?",
+     "options": [
+      "Giving background, then suggesting a walk",
+      "Saying they can't walk because of the weather",
+      "Asking what the weather is like"
+     ],
+     "answer": 0,
+     "why": "좋은데 sets the scene (the weather is nice) for the suggestion."
+    },
+    {
+     "ko": "이 식당은 작은데 음식이 맛있어요.",
+     "q": "What does it mean?",
+     "options": [
+      "This restaurant is small, but the food is tasty.",
+      "This restaurant is small, so the food is tasty.",
+      "If the restaurant is small, the food is tasty."
+     ],
+     "answer": 0,
+     "why": "Here -은데 contrasts, like a soft \"but\"."
+    },
+    {
+     "ko": "어제 전화했는데 안 받았어요.",
+     "q": "What happened?",
+     "options": [
+      "I called yesterday, but they didn't answer.",
+      "I didn't call yesterday.",
+      "Someone called me, and I answered."
+     ],
+     "answer": 0,
+     "why": "Past + 는데: 했는데 = I called, but …"
+    },
+    {
+     "ko": "저 학생인데 할인돼요?",
+     "q": "Why does the speaker say 학생인데?",
+     "options": [
+      "To give background before asking for a discount",
+      "To say they are not a student",
+      "To ask whether the other person is a student"
+     ],
+     "answer": 0,
+     "why": "Noun + 인데 gives background for the question."
+    },
+    {
+     "ko": "같이 갈래요? — 저는 좀 바쁜데요.",
+     "q": "What does the reply mean?",
+     "options": [
+      "I'm a bit busy (a soft no).",
+      "I'm free and want to go.",
+      "Are you busy?"
+     ],
+     "answer": 0,
+     "why": "Ending with -는데요/-ㄴ데요 softens a refusal."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "밖에 비가 ___ 우산 있어요?",
+     "en": "It's raining outside. Do you have an umbrella?",
+     "options": [
+      "오는데",
+      "온데",
+      "오은데",
+      "오면서"
+     ],
+     "answer": 0,
+     "why": "오다 is a verb, so -는데."
+    },
+    {
+     "kind": "choose",
+     "ko": "이 옷은 ___ 디자인이 예뻐요.",
+     "en": "These clothes are cheap, but the design is pretty.",
+     "options": [
+      "싼데",
+      "싸는데",
+      "싸은데",
+      "싸니데"
+     ],
+     "answer": 0,
+     "why": "싸다 is an adjective with a vowel stem: 싼데."
+    },
+    {
+     "kind": "choose",
+     "ko": "방이 좀 ___ 더 큰 방 있어요?",
+     "en": "The room is a bit small. Do you have a bigger one?",
+     "options": [
+      "작은데",
+      "작는데",
+      "작아는데",
+      "작으면서"
+     ],
+     "answer": 0,
+     "why": "작다 is an adjective with a consonant stem: 작은데."
+    },
+    {
+     "kind": "choose",
+     "ko": "어제 친구 집에 ___ 친구가 없었어요.",
+     "en": "I went to my friend's place yesterday, but they weren't in.",
+     "options": [
+      "갔는데",
+      "가는데",
+      "간데",
+      "갔은데"
+     ],
+     "answer": 0,
+     "why": "Past: 갔 + 는데."
+    },
+    {
+     "kind": "build",
+     "en": "I'm a student. Is there a discount?",
+     "answer": [
+      "저는",
+      "학생인데",
+      "할인돼요?"
+     ],
+     "extra": [
+      "학생은데"
+     ],
+     "why": "Noun + 인데 gives the background."
+    }
+   ]
+  },
+  {
+   "id": "neyo",
+   "title": "-네요",
+   "pattern": "Stem + 네요",
+   "meaning": "Oh, …! Reacting to something you've just noticed or found out.",
+   "explain": [
+    "Add 네요 to any stem, with or without a final consonant: 크다 → 크네요, 맛있다 → 맛있네요. ㄹ stems drop ㄹ: 멀다 → 머네요.",
+    "Use it for something you notice right now, by seeing, tasting or hearing it: 와, 사람이 많네요! (Wow, there are lots of people!)",
+    "It is often a compliment or mild surprise: 한국어를 잘하시네요 (You speak Korean well!).",
+    "Not for facts you already knew, such as your own name or job: use -아요/-어요 for those.",
+    "Past: -았네요/-었네요 (벌써 다 먹었네요, You've eaten it all already!). Nouns: 이네요 after a consonant (학생이네요), 네요 after a vowel (친구네요)."
+   ],
+   "forms": [
+    {
+     "when": "Any stem",
+     "add": "-네요",
+     "eg": "크다 → 크네요 · 좋다 → 좋네요"
+    },
+    {
+     "when": "ㄹ stem (drops ㄹ)",
+     "add": "-네요",
+     "eg": "멀다 → 머네요 · 알다 → 아네요"
+    },
+    {
+     "when": "Past",
+     "add": "-았네요 / -었네요",
+     "eg": "왔네요 · 컸네요"
+    },
+    {
+     "when": "Noun",
+     "add": "-(이)네요",
+     "eg": "학생이네요 · 친구네요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "와, 경치가 정말 아름답네요.",
+     "en": "Wow, the view is really beautiful."
+    },
+    {
+     "ko": "한국어를 정말 잘하시네요.",
+     "en": "You speak Korean really well!"
+    },
+    {
+     "ko": "벌써 열두 시네요.",
+     "en": "Oh, it's already twelve o'clock."
+    },
+    {
+     "ko": "이 김치 진짜 맛있네요!",
+     "en": "This kimchi is really tasty!"
+    }
+   ],
+   "tags": [
+    {
+     "f": "-네요",
+     "g": "surprise"
+    },
+    {
+     "f": "-네",
+     "g": "exclamation"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "와, 눈이 많이 왔네요!",
+     "q": "When would you say this?",
+     "options": [
+      "On seeing lots of snow outside just now",
+      "When forecasting snow for tomorrow",
+      "When asking whether it snowed"
+     ],
+     "answer": 0,
+     "why": "-네요 reacts to something you've just noticed."
+    },
+    {
+     "ko": "가방이 정말 예쁘네요.",
+     "q": "What is the speaker doing?",
+     "options": [
+      "Complimenting the bag",
+      "Asking for the bag",
+      "Saying the bag isn't pretty"
+     ],
+     "answer": 0,
+     "why": "-네요 is often a compliment."
+    },
+    {
+     "ko": "저는 학생이에요 · 저는 학생이네요",
+     "q": "Which is the normal way to tell someone you're a student?",
+     "options": [
+      "저는 학생이에요",
+      "저는 학생이네요",
+      "Both are normal"
+     ],
+     "answer": 0,
+     "why": "-네요 is for something you've just noticed, not facts about yourself."
+    },
+    {
+     "ko": "생각보다 머네요.",
+     "q": "What does it mean?",
+     "options": [
+      "It's further than I thought!",
+      "It's closer than I thought.",
+      "I think it will be far."
+     ],
+     "answer": 0,
+     "why": "멀다 drops ㄹ: 머네요. 생각보다 = than I thought."
+    },
+    {
+     "ko": "이 문제 어렵네요.",
+     "q": "What does the speaker mean?",
+     "options": [
+      "Oh, this question is hard!",
+      "This question was easy.",
+      "Is this question hard?"
+     ],
+     "answer": 0,
+     "why": "어렵 + 네요: a reaction on finding it hard."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "와, 이 커피 정말 ___!",
+     "en": "Wow, this coffee is really good!",
+     "options": [
+      "맛있네요",
+      "맛있어네요",
+      "맛있으네요",
+      "맛있는네요"
+     ],
+     "answer": 0,
+     "why": "Add 네요 straight to the stem: 맛있 + 네요."
+    },
+    {
+     "kind": "choose",
+     "ko": "집이 역에서 좀 ___.",
+     "en": "Your house is quite far from the station, isn't it!",
+     "options": [
+      "머네요",
+      "멀으네요",
+      "멀어네요",
+      "먼네요"
+     ],
+     "answer": 0,
+     "why": "ㄹ stems drop ㄹ before 네: 멀 → 머네요."
+    },
+    {
+     "kind": "choose",
+     "ko": "벌써 다 ___!",
+     "en": "You've already eaten it all!",
+     "options": [
+      "먹었네요",
+      "먹었으네요",
+      "먹는네요",
+      "먹어네요"
+     ],
+     "answer": 0,
+     "why": "Past: 먹었 + 네요."
+    },
+    {
+     "kind": "choose",
+     "ko": "오늘 날씨가 정말 ___.",
+     "en": "It's really cold today!",
+     "options": [
+      "춥네요",
+      "추워네요",
+      "추우네요",
+      "춥으네요"
+     ],
+     "answer": 0,
+     "why": "Add 네요 to the stem 춥: 춥네요 (ㅂ stays before ㄴ)."
+    },
+    {
+     "kind": "build",
+     "en": "Wow, there are lots of people!",
+     "answer": [
+      "와,",
+      "사람이",
+      "많네요!"
+     ],
+     "extra": [
+      "많아네요!"
+     ],
+     "why": "많 + 네요."
+    }
+   ]
+  },
+  {
+   "id": "reo",
+   "title": "-(으)러 가다/오다",
+   "pattern": "Verb stem + (으)러 + 가다 / 오다 / 다니다",
+   "meaning": "Go or come (somewhere) to do something: the purpose of going or coming.",
+   "explain": [
+    "Vowel stem or ㄹ stem: add 러 (보다 → 보러, 놀다 → 놀러). Consonant stem: add 으러 (먹다 → 먹으러). ㄷ verbs such as 듣다 change: 들으러.",
+    "It is only used with verbs of movement, such as 가다, 오다, 다니다, 나가다 and 들어가다: 영화 보러 가요 (I'm going to see a film).",
+    "The place usually goes with 에: 도서관에 책 빌리러 가요 (I'm going to the library to borrow a book).",
+    "For a purpose without going or coming, use -(으)려고 instead (next point)."
+   ],
+   "forms": [
+    {
+     "when": "Vowel stem",
+     "add": "-러",
+     "eg": "보다 → 보러 · 사다 → 사러"
+    },
+    {
+     "when": "ㄹ stem",
+     "add": "-러",
+     "eg": "놀다 → 놀러 · 만들다 → 만들러"
+    },
+    {
+     "when": "Consonant stem",
+     "add": "-으러",
+     "eg": "먹다 → 먹으러 · 찾다 → 찾으러"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "주말에 친구랑 영화 보러 가요.",
+     "en": "I'm going to see a film with a friend at the weekend."
+    },
+    {
+     "ko": "점심 먹으러 갈까요?",
+     "en": "Shall we go and get lunch?"
+    },
+    {
+     "ko": "한국어를 배우러 한국에 왔어요.",
+     "en": "I came to Korea to learn Korean."
+    },
+    {
+     "ko": "우리 집에 놀러 오세요.",
+     "en": "Come over to my place."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-러",
+     "g": "to do"
+    },
+    {
+     "f": "-으러",
+     "g": "to do"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "빵 사러 가요.",
+     "q": "Why is the speaker going?",
+     "options": [
+      "To buy bread",
+      "Because they bought bread",
+      "After buying bread"
+     ],
+     "answer": 0,
+     "why": "사러 가요 = going to buy."
+    },
+    {
+     "ko": "친구가 우리 집에 놀러 왔어요.",
+     "q": "What happened?",
+     "options": [
+      "A friend came over to my place to hang out.",
+      "I went to my friend's place to hang out.",
+      "My friend didn't come."
+     ],
+     "answer": 0,
+     "why": "놀러 오다 = come over to hang out."
+    },
+    {
+     "ko": "은행에 돈을 찾으러 가요.",
+     "q": "What will the speaker do at the bank?",
+     "options": [
+      "Take out money",
+      "Look for a lost wallet",
+      "Open an account"
+     ],
+     "answer": 0,
+     "why": "돈을 찾다 = to withdraw money; 찾으러 가요 = going to do that."
+    },
+    {
+     "ko": "공부하러 도서관에 가요 · 공부하러 집에 있어요",
+     "q": "Which one is correct?",
+     "options": [
+      "공부하러 도서관에 가요",
+      "공부하러 집에 있어요",
+      "Both are correct"
+     ],
+     "answer": 0,
+     "why": "-(으)러 needs a verb of movement such as 가다."
+    },
+    {
+     "ko": "점심 먹으러 나갈래요?",
+     "q": "What is the speaker suggesting?",
+     "options": [
+      "Going out to eat lunch",
+      "Eating lunch at their desk",
+      "Skipping lunch"
+     ],
+     "answer": 0,
+     "why": "먹으러 나가다 = go out to eat."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "저녁 ___ 가요.",
+     "en": "Let's go and eat dinner.",
+     "options": [
+      "먹으러",
+      "먹러",
+      "먹어러",
+      "먹으려"
+     ],
+     "answer": 0,
+     "why": "먹 ends in a consonant: 먹으러."
+    },
+    {
+     "kind": "choose",
+     "ko": "공원에 ___ 가요.",
+     "en": "I'm going to the park to play.",
+     "options": [
+      "놀러",
+      "놀으러",
+      "노러",
+      "놀아러"
+     ],
+     "answer": 0,
+     "why": "ㄹ stems just add 러: 놀러."
+    },
+    {
+     "kind": "choose",
+     "ko": "책을 ___ 도서관에 왔어요.",
+     "en": "I came to the library to borrow a book.",
+     "options": [
+      "빌리러",
+      "빌리으러",
+      "빌려러",
+      "빌리면"
+     ],
+     "answer": 0,
+     "why": "Vowel stem: 빌리 + 러."
+    },
+    {
+     "kind": "choose",
+     "ko": "음악을 ___ 콘서트에 가요.",
+     "en": "I'm going to a concert to listen to music.",
+     "options": [
+      "들으러",
+      "듣으러",
+      "듣러",
+      "들러"
+     ],
+     "answer": 0,
+     "why": "듣다 changes ㄷ to ㄹ before 으: 들으러."
+    },
+    {
+     "kind": "build",
+     "en": "I'm going to the market to buy fruit.",
+     "answer": [
+      "과일",
+      "사러",
+      "시장에",
+      "가요."
+     ],
+     "alt": [
+      [
+       "시장에",
+       "과일",
+       "사러",
+       "가요."
+      ]
+     ],
+     "extra": [
+      "사서"
+     ],
+     "why": "Purpose of going: 사러 가요."
+    }
+   ]
+  },
+  {
+   "id": "ryeogo",
+   "title": "-(으)려고",
+   "pattern": "Verb stem + (으)려고 (하다)",
+   "meaning": "In order to; planning or intending to do something.",
+   "explain": [
+    "Vowel or ㄹ stem: add 려고 (사다 → 사려고, 만들다 → 만들려고). Consonant stem: add 으려고 (먹다 → 먹으려고).",
+    "X-(으)려고 Y = do Y in order to X: 살을 빼려고 운동해요 (I exercise to lose weight). Unlike -(으)러, Y can be any verb, not only going or coming.",
+    "-(으)려고 하다 = plan or intend to: 내일 일찍 일어나려고 해요 (I'm planning to get up early tomorrow). Past: 전화하려고 했어요 (I was going to call).",
+    "In speech, -(으)려고요 on its own answers \"Why?\" or \"What are you going to do?\": 왜 일찍 가요? — 친구 만나려고요.",
+    "It doesn't go before a request or suggestion (-(으)세요, -(으)ㄹ까요): for \"Let's go and eat\", say 먹으러 가요."
+   ],
+   "forms": [
+    {
+     "when": "Vowel stem",
+     "add": "-려고",
+     "eg": "사다 → 사려고 · 보다 → 보려고"
+    },
+    {
+     "when": "ㄹ stem",
+     "add": "-려고",
+     "eg": "만들다 → 만들려고 · 놀다 → 놀려고"
+    },
+    {
+     "when": "Consonant stem",
+     "add": "-으려고",
+     "eg": "먹다 → 먹으려고 · 읽다 → 읽으려고"
+    },
+    {
+     "when": "Plan to",
+     "add": "-(으)려고 하다",
+     "eg": "가려고 해요 · 가려고 했어요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "한국어를 배우려고 매일 드라마를 봐요.",
+     "en": "I watch dramas every day to learn Korean."
+    },
+    {
+     "ko": "선물을 사려고 돈을 모으고 있어요.",
+     "en": "I'm saving money to buy a present."
+    },
+    {
+     "ko": "이번 주말에는 집에서 쉬려고 해요.",
+     "en": "I'm planning to rest at home this weekend."
+    },
+    {
+     "ko": "전화하려고 했는데 잊어버렸어요.",
+     "en": "I was going to call, but I forgot."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-려고"
+    },
+    {
+     "f": "-으려고"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "건강해지려고 매일 걸어요.",
+     "q": "Why does the speaker walk every day?",
+     "options": [
+      "To get healthier",
+      "Because they're healthy",
+      "While getting healthier"
+     ],
+     "answer": 0,
+     "why": "-(으)려고 = in order to."
+    },
+    {
+     "ko": "내일 부산에 가려고 해요.",
+     "q": "What does it mean?",
+     "options": [
+      "I'm planning to go to Busan tomorrow.",
+      "I went to Busan yesterday.",
+      "I have to go to Busan tomorrow."
+     ],
+     "answer": 0,
+     "why": "-(으)려고 하다 = plan to."
+    },
+    {
+     "ko": "왜 그렇게 일찍 일어났어요? — 운동하려고요.",
+     "q": "Why did they get up early?",
+     "options": [
+      "To exercise",
+      "Because they had exercised",
+      "They don't want to exercise"
+     ],
+     "answer": 0,
+     "why": "-(으)려고요 answers \"why?\" with a purpose."
+    },
+    {
+     "ko": "택시를 타려고 했는데 버스를 탔어요.",
+     "q": "What happened?",
+     "options": [
+      "I was going to take a taxi, but I took the bus.",
+      "I took a taxi and then the bus.",
+      "I wanted the bus, but took a taxi."
+     ],
+     "answer": 0,
+     "why": "-려고 했는데 = I was going to, but …"
+    },
+    {
+     "ko": "영화 보러 갈까요? · 영화 보려고 갈까요?",
+     "q": "Which one is a natural suggestion?",
+     "options": [
+      "영화 보러 갈까요?",
+      "영화 보려고 갈까요?",
+      "Both"
+     ],
+     "answer": 0,
+     "why": "-(으)려고 can't come before a suggestion; -(으)러 can."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "책을 ___ 도서관에 갔어요.",
+     "en": "I went to the library to read a book.",
+     "options": [
+      "읽으려고",
+      "읽려고",
+      "읽어려고",
+      "읽으면"
+     ],
+     "answer": 0,
+     "why": "읽 ends in a consonant: 읽으려고."
+    },
+    {
+     "kind": "choose",
+     "ko": "이번 휴가에 제주도에 ___ 해요.",
+     "en": "I'm planning to go to Jeju Island this holiday.",
+     "options": [
+      "가려고",
+      "가으려고",
+      "갔려고",
+      "가서"
+     ],
+     "answer": 0,
+     "why": "-려고 하다 = plan to; 가 is a vowel stem."
+    },
+    {
+     "kind": "choose",
+     "ko": "케이크를 ___ 밀가루를 샀어요.",
+     "en": "I bought flour to make a cake.",
+     "options": [
+      "만들려고",
+      "만들으려고",
+      "만드려고",
+      "만들어서"
+     ],
+     "answer": 0,
+     "why": "ㄹ stems keep ㄹ and add 려고: 만들려고."
+    },
+    {
+     "kind": "choose",
+     "ko": "살을 ___ 저녁을 안 먹어요.",
+     "en": "I'm not eating dinner, to lose weight.",
+     "options": [
+      "빼려고",
+      "빼러",
+      "빼으려고",
+      "빼면"
+     ],
+     "answer": 0,
+     "why": "Not about going or coming, so -(으)려고, not -(으)러."
+    },
+    {
+     "kind": "build",
+     "en": "I was going to call, but I forgot.",
+     "answer": [
+      "전화하려고",
+      "했는데",
+      "잊어버렸어요."
+     ],
+     "extra": [
+      "전화하러"
+     ],
+     "why": "-려고 했는데 = I was going to, but …"
+    }
+   ]
+  },
+  {
+   "id": "boda",
+   "title": "보다 (comparisons)",
+   "pattern": "A + 보다 (더) + adjective",
+   "meaning": "Than: comparing two things.",
+   "explain": [
+    "보다 goes after the thing you compare against: 서울이 부산보다 커요 (Seoul is bigger than Busan).",
+    "더 (more) is often added, and can be left out: 오늘이 어제보다 (더) 추워요.",
+    "덜 = less: 이 커피는 저 커피보다 덜 달아요 (This coffee is less sweet than that one).",
+    "The order is flexible: 부산보다 서울이 커요 means the same.",
+    "제일 or 가장 = the most: 반에서 제일 키가 커요 (I'm the tallest in the class). 생각보다 = than I thought."
+   ],
+   "forms": [
+    {
+     "when": "Than",
+     "add": "Noun + 보다",
+     "eg": "어제보다 · 커피보다"
+    },
+    {
+     "when": "More",
+     "add": "보다 더 …",
+     "eg": "버스보다 더 빨라요"
+    },
+    {
+     "when": "Less",
+     "add": "보다 덜 …",
+     "eg": "보다 덜 비싸요"
+    },
+    {
+     "when": "The most",
+     "add": "제일 / 가장 …",
+     "eg": "제일 좋아요 · 가장 커요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "지하철이 버스보다 빨라요.",
+     "en": "The underground is faster than the bus."
+    },
+    {
+     "ko": "저는 커피보다 차를 더 좋아해요.",
+     "en": "I like tea more than coffee."
+    },
+    {
+     "ko": "시험이 생각보다 쉬웠어요.",
+     "en": "The exam was easier than I thought."
+    },
+    {
+     "ko": "오늘은 어제보다 덜 추워요.",
+     "en": "Today isn't as cold as yesterday."
+    }
+   ],
+   "tags": [
+    {
+     "f": "보다",
+     "g": "than"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "동생이 저보다 키가 커요.",
+     "q": "Who is taller?",
+     "options": [
+      "My younger sibling",
+      "Me",
+      "We're the same height"
+     ],
+     "answer": 0,
+     "why": "저보다 = than me, so 동생 is taller."
+    },
+    {
+     "ko": "기차가 비행기보다 싸요.",
+     "q": "Which is cheaper?",
+     "options": [
+      "The train",
+      "The plane",
+      "Neither"
+     ],
+     "answer": 0,
+     "why": "비행기보다 싸요 = cheaper than the plane."
+    },
+    {
+     "ko": "이 영화가 생각보다 재미있었어요.",
+     "q": "What does it mean?",
+     "options": [
+      "The film was more fun than I expected.",
+      "The film was less fun than I expected.",
+      "I thought the film would be fun."
+     ],
+     "answer": 0,
+     "why": "생각보다 = than I thought."
+    },
+    {
+     "ko": "저는 여름보다 겨울을 더 좋아해요.",
+     "q": "Which season does the speaker prefer?",
+     "options": [
+      "Winter",
+      "Summer",
+      "Both equally"
+     ],
+     "answer": 0,
+     "why": "여름보다 겨울을 더 = winter more than summer."
+    },
+    {
+     "ko": "이 가방이 저 가방보다 덜 무거워요.",
+     "q": "Which bag is heavier?",
+     "options": [
+      "That bag",
+      "This bag",
+      "They weigh the same"
+     ],
+     "answer": 0,
+     "why": "덜 = less: this one is less heavy."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "서울이 부산___ 커요.",
+     "en": "Seoul is bigger than Busan.",
+     "options": [
+      "보다",
+      "처럼",
+      "하고",
+      "부터"
+     ],
+     "answer": 0,
+     "why": "보다 = than."
+    },
+    {
+     "kind": "choose",
+     "ko": "저는 고기보다 생선을 ___ 좋아해요.",
+     "en": "I like fish more than meat.",
+     "options": [
+      "더",
+      "덜",
+      "제일",
+      "보다"
+     ],
+     "answer": 0,
+     "why": "더 = more."
+    },
+    {
+     "kind": "choose",
+     "ko": "오늘이 어제___ 더 더워요.",
+     "en": "Today is hotter than yesterday.",
+     "options": [
+      "보다",
+      "까지",
+      "만",
+      "도"
+     ],
+     "answer": 0,
+     "why": "Compared with yesterday: 어제보다."
+    },
+    {
+     "kind": "choose",
+     "ko": "우리 반에서 민수가 ___ 키가 커요.",
+     "en": "Minsu is the tallest in our class.",
+     "options": [
+      "제일",
+      "보다",
+      "덜",
+      "더욱"
+     ],
+     "answer": 0,
+     "why": "제일 = the most."
+    },
+    {
+     "kind": "build",
+     "en": "The underground is faster than the bus.",
+     "answer": [
+      "지하철이",
+      "버스보다",
+      "빨라요."
+     ],
+     "alt": [
+      [
+       "버스보다",
+       "지하철이",
+       "빨라요."
+      ]
+     ],
+     "extra": [
+      "버스처럼"
+     ],
+     "why": "Thing compared against + 보다."
+    }
+   ]
+  },
+  {
+   "id": "ji-mara",
+   "title": "-지 마세요 (-지 말다)",
+   "pattern": "Verb stem + 지 마세요 / 지 말고 / 지 마",
+   "meaning": "Don't …: telling or asking someone not to do something.",
+   "explain": [
+    "Add 지 마세요 to any verb stem: 가다 → 가지 마세요, 먹다 → 먹지 마세요.",
+    "It comes from 말다 (to stop, not do). Casual: -지 마 (가지 마!). Very formal, as on signs: -지 마십시오.",
+    "Let's not: -지 맙시다, or casually -지 말자: 포기하지 맙시다 (Let's not give up).",
+    "-지 말고 = don't … but instead: 택시 타지 말고 지하철 타세요 (Don't take a taxi; take the underground).",
+    "안 + verb only states a fact (안 가요 = I'm not going). To ask someone not to do something, use -지 마세요."
+   ],
+   "forms": [
+    {
+     "when": "Polite request",
+     "add": "-지 마세요",
+     "eg": "가지 마세요 · 먹지 마세요"
+    },
+    {
+     "when": "Casual",
+     "add": "-지 마",
+     "eg": "가지 마 · 울지 마"
+    },
+    {
+     "when": "Instead",
+     "add": "-지 말고",
+     "eg": "걱정하지 말고 쉬세요"
+    },
+    {
+     "when": "Let's not",
+     "add": "-지 맙시다 / -지 말자",
+     "eg": "늦지 맙시다 · 포기하지 말자"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "여기에서 사진을 찍지 마세요.",
+     "en": "Please don't take photos here."
+    },
+    {
+     "ko": "걱정하지 마세요. 다 잘될 거예요.",
+     "en": "Don't worry. Everything will be fine."
+    },
+    {
+     "ko": "늦지 말고 일찍 오세요.",
+     "en": "Don't be late. Come early."
+    },
+    {
+     "ko": "울지 마. 괜찮아.",
+     "en": "Don't cry. It's OK."
+    }
+   ],
+   "tags": [
+    {
+     "f": "말다",
+     "g": "(-지 말다)"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "수업 시간에 휴대폰을 쓰지 마세요.",
+     "q": "What is the rule?",
+     "options": [
+      "Don't use your phone in class.",
+      "Use your phone in class.",
+      "You can use your phone after class."
+     ],
+     "answer": 0,
+     "why": "쓰지 마세요 = please don't use."
+    },
+    {
+     "ko": "택시 타지 말고 걸어가요.",
+     "q": "What does the speaker suggest?",
+     "options": [
+      "Walking instead of taking a taxi",
+      "Taking a taxi",
+      "Walking to the taxi"
+     ],
+     "answer": 0,
+     "why": "-지 말고 = instead of."
+    },
+    {
+     "ko": "이거 먹어도 돼요? — 먹지 마세요. 상했어요.",
+     "q": "Why is the answer no?",
+     "options": [
+      "The food has gone off.",
+      "The speaker wants to eat it.",
+      "It's someone else's food."
+     ],
+     "answer": 0,
+     "why": "먹지 마세요 = please don't eat; 상했어요 = it's gone off."
+    },
+    {
+     "ko": "잊지 마세요 · 안 잊어요",
+     "q": "Which one asks someone not to forget?",
+     "options": [
+      "잊지 마세요",
+      "안 잊어요",
+      "Both"
+     ],
+     "answer": 0,
+     "why": "안 잊어요 = I won't forget (a statement); -지 마세요 asks someone not to."
+    },
+    {
+     "ko": "포기하지 맙시다!",
+     "q": "What does it mean?",
+     "options": [
+      "Let's not give up!",
+      "I gave up.",
+      "Please give up."
+     ],
+     "answer": 0,
+     "why": "-지 맙시다 = let's not."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "여기에 차를 ___ 마세요.",
+     "en": "Please don't park here.",
+     "options": [
+      "세우지",
+      "세우고",
+      "세워서",
+      "세우면"
+     ],
+     "answer": 0,
+     "why": "Verb stem + 지 마세요."
+    },
+    {
+     "kind": "choose",
+     "ko": "___ 마세요. 괜찮아요.",
+     "en": "Don't worry. It's OK.",
+     "options": [
+      "걱정하지",
+      "걱정하고",
+      "걱정해서",
+      "걱정하면"
+     ],
+     "answer": 0,
+     "why": "Verb stem + 지 마세요."
+    },
+    {
+     "kind": "choose",
+     "ko": "커피 ___ 물 드세요.",
+     "en": "Don't drink coffee; have water instead.",
+     "options": [
+      "마시지 말고",
+      "마시지 마고",
+      "마시지 말아서",
+      "마시면"
+     ],
+     "answer": 0,
+     "why": "-지 말고 = don't … (but) instead."
+    },
+    {
+     "kind": "choose",
+     "ko": "밤에 너무 늦게 자지 ___.",
+     "en": "Let's not go to bed too late.",
+     "options": [
+      "맙시다",
+      "마세요",
+      "마서",
+      "말고"
+     ],
+     "answer": 0,
+     "why": "Let's not: -지 맙시다."
+    },
+    {
+     "kind": "build",
+     "en": "Please don't take photos here.",
+     "answer": [
+      "여기에서",
+      "사진을",
+      "찍지",
+      "마세요."
+     ],
+     "extra": [
+      "안"
+     ],
+     "why": "Verb stem + 지 마세요."
+    }
+   ]
+  },
+  {
+   "id": "a-boda",
+   "title": "-아/어 보다",
+   "pattern": "Verb stem + 아/어 보다",
+   "meaning": "Try doing something; have the experience of doing it.",
+   "explain": [
+    "Same stem change as -아요/-어요: 가다 → 가 보다, 먹다 → 먹어 보다, 하다 → 해 보다.",
+    "Request: 한번 입어 보세요 (Try it on). 한번 (once) is often added.",
+    "Past = have tried, have done before: 김치를 먹어 봤어요 (I've tried kimchi). Common in questions: 제주도에 가 봤어요? (Have you been to Jeju?)",
+    "-아/어 보고 싶다 = would like to try: 한복을 입어 보고 싶어요.",
+    "It is written with a space (먹어 보다) but said as one word."
+   ],
+   "forms": [
+    {
+     "when": "ㅏ or ㅗ stem",
+     "add": "-아 보다",
+     "eg": "가 보다 · 만나 보다 · 놀아 보다"
+    },
+    {
+     "when": "Other stems",
+     "add": "-어 보다",
+     "eg": "먹어 보다 · 읽어 보다"
+    },
+    {
+     "when": "하다",
+     "add": "해 보다",
+     "eg": "운동해 보다 · 요리해 보다"
+    },
+    {
+     "when": "Have done",
+     "add": "-아/어 봤어요",
+     "eg": "가 봤어요 · 먹어 봤어요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "이 옷 한번 입어 보세요.",
+     "en": "Try these clothes on."
+    },
+    {
+     "ko": "한국 음식을 먹어 봤어요?",
+     "en": "Have you tried Korean food?"
+    },
+    {
+     "ko": "저도 한번 해 볼게요.",
+     "en": "I'll give it a try too."
+    },
+    {
+     "ko": "언젠가 제주도에 가 보고 싶어요.",
+     "en": "I'd like to go to Jeju Island some day."
+    }
+   ],
+   "tags": [
+    {
+     "f": "보다",
+     "g": "try",
+     "id": "w041"
+    }
+   ],
+   "avoid": [
+    "나 봐",
+    "나 보",
+    "인가 봐",
+    "은가 봐",
+    "는가 봐"
+   ],
+   "understand": [
+    {
+     "ko": "이 신발 신어 봐도 돼요?",
+     "q": "What is the speaker asking?",
+     "options": [
+      "Can I try these shoes on?",
+      "Can I buy these shoes?",
+      "Have you seen these shoes?"
+     ],
+     "answer": 0,
+     "why": "신어 보다 = try on (shoes)."
+    },
+    {
+     "ko": "한국에 가 봤어요? — 아니요, 아직이요.",
+     "q": "What does the reply mean?",
+     "options": [
+      "I haven't been to Korea yet.",
+      "I live in Korea.",
+      "I'm going to Korea now."
+     ],
+     "answer": 0,
+     "why": "가 봤어요? = have you been?"
+    },
+    {
+     "ko": "한번 먹어 보세요. 맛있어요.",
+     "q": "What is the speaker doing?",
+     "options": [
+      "Inviting someone to try the food",
+      "Watching someone eat",
+      "Asking what the food is"
+     ],
+     "answer": 0,
+     "why": "먹어 보세요 = try eating it."
+    },
+    {
+     "ko": "스키를 타 보고 싶어요.",
+     "q": "What does it mean?",
+     "options": [
+      "I'd like to try skiing.",
+      "I went skiing.",
+      "I can ski well."
+     ],
+     "answer": 0,
+     "why": "-아 보고 싶다 = would like to try."
+    },
+    {
+     "ko": "김치를 먹었어요 · 김치를 먹어 봤어요",
+     "q": "Which one means \"I've tried kimchi (before)\"?",
+     "options": [
+      "김치를 먹어 봤어요",
+      "김치를 먹었어요",
+      "Neither"
+     ],
+     "answer": 0,
+     "why": "-어 봤어요 = have tried, as an experience; 먹었어요 just reports eating."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "이 바지 한번 ___ 보세요.",
+     "en": "Try these trousers on.",
+     "options": [
+      "입어",
+      "입아",
+      "입고",
+      "입으"
+     ],
+     "answer": 0,
+     "why": "입 has ㅣ, so 어: 입어 보세요."
+    },
+    {
+     "kind": "choose",
+     "ko": "제주도에 ___ 봤어요?",
+     "en": "Have you been to Jeju Island?",
+     "options": [
+      "가",
+      "가어",
+      "가고",
+      "갔어"
+     ],
+     "answer": 0,
+     "why": "가 + 아 → 가: 가 봤어요."
+    },
+    {
+     "kind": "choose",
+     "ko": "저도 한번 ___ 볼게요.",
+     "en": "I'll give it a try too.",
+     "options": [
+      "해",
+      "하어",
+      "하고",
+      "했어"
+     ],
+     "answer": 0,
+     "why": "하다 → 해 보다."
+    },
+    {
+     "kind": "choose",
+     "ko": "한국 음식을 ___ 봤어요.",
+     "en": "I've tried Korean food.",
+     "options": [
+      "먹어",
+      "먹아",
+      "먹으",
+      "먹고"
+     ],
+     "answer": 0,
+     "why": "먹 + 어 보다."
+    },
+    {
+     "kind": "build",
+     "en": "I'd like to try skiing.",
+     "answer": [
+      "스키를",
+      "타",
+      "보고",
+      "싶어요."
+     ],
+     "extra": [
+      "타고"
+     ],
+     "why": "-아 보고 싶다 = would like to try."
+    }
+   ]
+  },
+  {
+   "id": "before-after",
+   "title": "-기 전에 / -(으)ㄴ 후에",
+   "pattern": "Verb stem + 기 전에 · Verb stem + (으)ㄴ 후에",
+   "meaning": "Before doing / after doing something.",
+   "explain": [
+    "Before: add 기 전에 to any verb stem: 자다 → 자기 전에 (before going to bed).",
+    "After: ㄴ 후에 after a vowel (하다 → 한 후에), 은 후에 after a consonant (먹다 → 먹은 후에). ㄹ stems drop ㄹ: 만들다 → 만든 후에.",
+    "-(으)ㄴ 다음에 and -(으)ㄴ 뒤에 mean the same as -(으)ㄴ 후에.",
+    "With nouns, just 전에 / 후에: 수업 전에 (before class), 식사 후에 (after the meal).",
+    "With lengths of time: 삼 년 전에 = three years ago; 한 시간 후에 = in an hour."
+   ],
+   "forms": [
+    {
+     "when": "Before",
+     "add": "-기 전에",
+     "eg": "자기 전에 · 먹기 전에"
+    },
+    {
+     "when": "After, vowel stem",
+     "add": "-ㄴ 후에",
+     "eg": "한 후에 · 본 후에"
+    },
+    {
+     "when": "After, consonant stem",
+     "add": "-은 후에",
+     "eg": "먹은 후에 · 읽은 후에"
+    },
+    {
+     "when": "After, ㄹ stem (drops ㄹ)",
+     "add": "-ㄴ 후에",
+     "eg": "만든 후에 · 논 후에"
+    },
+    {
+     "when": "Noun",
+     "add": "전에 / 후에",
+     "eg": "수업 전에 · 식사 후에"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "자기 전에 이를 닦으세요.",
+     "en": "Brush your teeth before going to bed."
+    },
+    {
+     "ko": "밥을 먹은 후에 산책해요.",
+     "en": "I go for a walk after eating."
+    },
+    {
+     "ko": "수업 전에 커피를 마셨어요.",
+     "en": "I had a coffee before class."
+    },
+    {
+     "ko": "한 시간 후에 다시 전화할게요.",
+     "en": "I'll call again in an hour."
+    }
+   ],
+   "tags": [
+    {
+     "f": "전",
+     "g": "before"
+    },
+    {
+     "f": "후",
+     "g": "after",
+     "id": "w420"
+    }
+   ],
+   "require": [
+    "전에",
+    "후에"
+   ],
+   "understand": [
+    {
+     "ko": "운동하기 전에 물을 마셔요.",
+     "q": "When does the speaker drink water?",
+     "options": [
+      "Before exercising",
+      "After exercising",
+      "While exercising"
+     ],
+     "answer": 0,
+     "why": "-기 전에 = before."
+    },
+    {
+     "ko": "숙제를 한 후에 게임을 해요.",
+     "q": "What comes first?",
+     "options": [
+      "Homework",
+      "The game",
+      "They happen at the same time"
+     ],
+     "answer": 0,
+     "why": "한 후에 = after doing."
+    },
+    {
+     "ko": "삼 년 전에 한국에 왔어요.",
+     "q": "What does it mean?",
+     "options": [
+      "I came to Korea three years ago.",
+      "I'll go to Korea in three years.",
+      "I came to Korea for three years."
+     ],
+     "answer": 0,
+     "why": "Length of time + 전에 = … ago."
+    },
+    {
+     "ko": "식사 후에 약을 드세요.",
+     "q": "When should the medicine be taken?",
+     "options": [
+      "After meals",
+      "Before meals",
+      "With meals"
+     ],
+     "answer": 0,
+     "why": "Noun + 후에 = after."
+    },
+    {
+     "ko": "한 시간 후에 출발해요.",
+     "q": "When are they leaving?",
+     "options": [
+      "In an hour",
+      "An hour ago",
+      "For an hour"
+     ],
+     "answer": 0,
+     "why": "Length of time + 후에 = in … (from now)."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "___ 전에 손을 씻으세요.",
+     "en": "Wash your hands before eating.",
+     "options": [
+      "먹기",
+      "먹은",
+      "먹는",
+      "먹어"
+     ],
+     "answer": 0,
+     "why": "Before: stem + 기 전에."
+    },
+    {
+     "kind": "choose",
+     "ko": "영화를 ___ 후에 저녁을 먹었어요.",
+     "en": "We had dinner after watching the film.",
+     "options": [
+      "본",
+      "보기",
+      "보는",
+      "봐"
+     ],
+     "answer": 0,
+     "why": "보 has no final consonant: 본 후에."
+    },
+    {
+     "kind": "choose",
+     "ko": "책을 ___ 후에 친구에게 줬어요.",
+     "en": "After reading the book, I gave it to a friend.",
+     "options": [
+      "읽은",
+      "읽기",
+      "읽는",
+      "읽을"
+     ],
+     "answer": 0,
+     "why": "Consonant stem 읽 + 은 후에."
+    },
+    {
+     "kind": "choose",
+     "ko": "케이크를 ___ 후에 사진을 찍었어요.",
+     "en": "After making the cake, I took a photo.",
+     "options": [
+      "만든",
+      "만들은",
+      "만들기",
+      "만드는"
+     ],
+     "answer": 0,
+     "why": "ㄹ drops: 만든 후에."
+    },
+    {
+     "kind": "build",
+     "en": "Brush your teeth before going to bed.",
+     "answer": [
+      "자기",
+      "전에",
+      "이를",
+      "닦으세요."
+     ],
+     "extra": [
+      "잔"
+     ],
+     "why": "Before: 자기 전에."
+    }
+   ]
+  },
+  {
+   "id": "myeonseo",
+   "title": "-(으)면서",
+   "pattern": "Verb stem + (으)면서",
+   "meaning": "While: doing two things at the same time (the same person).",
+   "explain": [
+    "Vowel or ㄹ stem: add 면서 (보다 → 보면서, 살다 → 살면서). Consonant stem: add 으면서 (먹다 → 먹으면서). 듣다 and 걷다 change ㄷ to ㄹ: 들으면서, 걸으면서.",
+    "The same person does both things at the same time: 음악을 들으면서 공부해요 (I study while listening to music).",
+    "Put the tense on the last verb only: 밥을 먹으면서 뉴스를 봤어요 (I watched the news while eating).",
+    "It can also join two facts about the same thing: 그 식당은 싸면서 맛있어요 (That restaurant is cheap and tasty too).",
+    "For two different people at the same time, use -는 동안 instead."
+   ],
+   "forms": [
+    {
+     "when": "Vowel stem",
+     "add": "-면서",
+     "eg": "보다 → 보면서 · 마시다 → 마시면서"
+    },
+    {
+     "when": "ㄹ stem",
+     "add": "-면서",
+     "eg": "살다 → 살면서 · 만들다 → 만들면서"
+    },
+    {
+     "when": "Consonant stem",
+     "add": "-으면서",
+     "eg": "먹다 → 먹으면서 · 듣다 → 들으면서"
+    },
+    {
+     "when": "Noun",
+     "add": "-(이)면서",
+     "eg": "학생이면서 · 가수면서"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "음악을 들으면서 공부해요.",
+     "en": "I study while listening to music."
+    },
+    {
+     "ko": "운전하면서 전화하지 마세요.",
+     "en": "Don't talk on the phone while driving."
+    },
+    {
+     "ko": "커피를 마시면서 이야기했어요.",
+     "en": "We chatted over coffee."
+    },
+    {
+     "ko": "그 식당은 싸면서 맛있어요.",
+     "en": "That restaurant is cheap and tasty too."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-면서"
+    },
+    {
+     "f": "-으면서"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "노래를 부르면서 요리해요.",
+     "q": "What is the person doing?",
+     "options": [
+      "Cooking while singing",
+      "Singing after cooking",
+      "Cooking, then singing"
+     ],
+     "answer": 0,
+     "why": "-면서 = at the same time."
+    },
+    {
+     "ko": "걸으면서 휴대폰을 보지 마세요.",
+     "q": "What is the advice?",
+     "options": [
+      "Don't look at your phone while walking.",
+      "Walk after checking your phone.",
+      "Look at your phone while you walk."
+     ],
+     "answer": 0,
+     "why": "걸으면서 = while walking."
+    },
+    {
+     "ko": "밥을 먹으면서 뉴스를 봤어요.",
+     "q": "When did this happen?",
+     "options": [
+      "In the past",
+      "Now",
+      "Tomorrow"
+     ],
+     "answer": 0,
+     "why": "The tense is on the last verb only (봤어요)."
+    },
+    {
+     "ko": "이 휴대폰은 가벼우면서 튼튼해요.",
+     "q": "What does it mean?",
+     "options": [
+      "This phone is light and also sturdy.",
+      "This phone is light but breaks easily.",
+      "This phone gets sturdier as it gets lighter."
+     ],
+     "answer": 0,
+     "why": "Two facts about the same thing."
+    },
+    {
+     "ko": "제가 요리하면서 동생이 청소했어요.",
+     "q": "Is this sentence natural?",
+     "options": [
+      "No: -(으)면서 needs the same person doing both",
+      "Yes, it's natural",
+      "Yes, but only in writing"
+     ],
+     "answer": 0,
+     "why": "For two different people, use -는 동안."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "음악을 ___ 운동해요.",
+     "en": "I exercise while listening to music.",
+     "options": [
+      "들으면서",
+      "듣면서",
+      "들면서",
+      "들어서"
+     ],
+     "answer": 0,
+     "why": "듣다 → 들으면서 (ㄷ becomes ㄹ before 으)."
+    },
+    {
+     "kind": "choose",
+     "ko": "커피를 ___ 이야기해요.",
+     "en": "Let's chat over coffee.",
+     "options": [
+      "마시면서",
+      "마시으면서",
+      "마셔면서",
+      "마시러"
+     ],
+     "answer": 0,
+     "why": "Vowel stem: 마시 + 면서."
+    },
+    {
+     "kind": "choose",
+     "ko": "텔레비전을 ___ 밥을 먹어요.",
+     "en": "I eat while watching TV.",
+     "options": [
+      "보면서",
+      "보으면서",
+      "봐면서",
+      "보기 전에"
+     ],
+     "answer": 0,
+     "why": "Vowel stem: 보 + 면서."
+    },
+    {
+     "kind": "choose",
+     "ko": "길을 ___ 전화했어요.",
+     "en": "I made a phone call while walking down the street.",
+     "options": [
+      "걸으면서",
+      "걷으면서",
+      "걸면서",
+      "걷면서"
+     ],
+     "answer": 0,
+     "why": "걷다 → 걸으면서."
+    },
+    {
+     "kind": "build",
+     "en": "Don't talk on the phone while driving.",
+     "answer": [
+      "운전하면서",
+      "전화하지",
+      "마세요."
+     ],
+     "extra": [
+      "운전한 후에"
+     ],
+     "why": "-면서 = while."
+    }
+   ]
+  },
+  {
+   "id": "l-ttae",
+   "title": "-(으)ㄹ 때",
+   "pattern": "Stem + (으)ㄹ 때",
+   "meaning": "When, at the time when …",
+   "explain": [
+    "Vowel stem: add ㄹ 때 (가다 → 갈 때). Consonant stem: 을 때 (먹다 → 먹을 때). ㄹ stems just add 때 (살다 → 살 때).",
+    "It works with verbs and adjectives: 바쁠 때 (when I'm busy), 어릴 때 (when I was young).",
+    "Past: -았을/-었을 때 for a finished moment in the past: 한국에 왔을 때 (when I came to Korea).",
+    "Nouns: just 때: 방학 때 (in the holidays), 점심 때 (at lunchtime). 그때 = then, at that time.",
+    "Particles can follow: 때는, 때도, 때마다 (every time): 비가 올 때마다 (every time it rains)."
+   ],
+   "forms": [
+    {
+     "when": "Vowel stem",
+     "add": "-ㄹ 때",
+     "eg": "갈 때 · 바쁠 때"
+    },
+    {
+     "when": "Consonant stem",
+     "add": "-을 때",
+     "eg": "먹을 때 · 좋을 때"
+    },
+    {
+     "when": "ㄹ stem",
+     "add": "때",
+     "eg": "살 때 · 만들 때"
+    },
+    {
+     "when": "Past",
+     "add": "-았을 / -었을 때",
+     "eg": "갔을 때 · 어렸을 때"
+    },
+    {
+     "when": "Noun",
+     "add": "때",
+     "eg": "방학 때 · 점심 때"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "시간이 있을 때 연락 주세요.",
+     "en": "Get in touch when you have time."
+    },
+    {
+     "ko": "어렸을 때 부산에 살았어요.",
+     "en": "I lived in Busan when I was little."
+    },
+    {
+     "ko": "밥 먹을 때 휴대폰 보지 마세요.",
+     "en": "Don't look at your phone while you're eating."
+    },
+    {
+     "ko": "방학 때 여행을 갈 거예요.",
+     "en": "I'm going travelling in the holidays."
+    }
+   ],
+   "tags": [
+    {
+     "f": "때",
+     "id": "w1222"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "피곤할 때 커피를 마셔요.",
+     "q": "When does the speaker drink coffee?",
+     "options": [
+      "When they're tired",
+      "Before getting tired",
+      "So that they get tired"
+     ],
+     "answer": 0,
+     "why": "피곤할 때 = when (I'm) tired."
+    },
+    {
+     "ko": "처음 한국에 왔을 때 아무것도 몰랐어요.",
+     "q": "What does it mean?",
+     "options": [
+      "When I first came to Korea, I didn't know anything.",
+      "Before I came to Korea, I knew everything.",
+      "I'll learn everything when I go to Korea."
+     ],
+     "answer": 0,
+     "why": "왔을 때 = when I came."
+    },
+    {
+     "ko": "비가 올 때마다 머리가 아파요.",
+     "q": "How often does the speaker get a headache?",
+     "options": [
+      "Every time it rains",
+      "Only once",
+      "When it stops raining"
+     ],
+     "answer": 0,
+     "why": "때마다 = every time."
+    },
+    {
+     "ko": "어릴 때 피아노를 배웠어요.",
+     "q": "When did the speaker learn the piano?",
+     "options": [
+      "As a child",
+      "Recently",
+      "They haven't yet"
+     ],
+     "answer": 0,
+     "why": "어릴 때 = when I was young."
+    },
+    {
+     "ko": "방학 때 뭐 해요?",
+     "q": "What is being asked?",
+     "options": [
+      "What are you doing in the holidays?",
+      "When are the holidays?",
+      "Did you have a good holiday?"
+     ],
+     "answer": 0,
+     "why": "Noun + 때 = during, at the time of."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "시간이 ___ 때 같이 영화 봐요.",
+     "en": "Let's watch a film together when you have time.",
+     "options": [
+      "있을",
+      "있는",
+      "있은",
+      "있으면"
+     ],
+     "answer": 0,
+     "why": "Consonant stem 있 + 을 때."
+    },
+    {
+     "kind": "choose",
+     "ko": "집에서 ___ 때 전화하세요.",
+     "en": "Call me when you leave home.",
+     "options": [
+      "나갈",
+      "나가을",
+      "나간",
+      "나가서"
+     ],
+     "answer": 0,
+     "why": "Vowel stem 나가 + ㄹ 때."
+    },
+    {
+     "kind": "choose",
+     "ko": "___ 때 어디에 살았어요?",
+     "en": "Where did you live when you were little?",
+     "options": [
+      "어렸을",
+      "어리을",
+      "어린",
+      "어려서"
+     ],
+     "answer": 0,
+     "why": "A time in the past: 어렸을 때."
+    },
+    {
+     "kind": "choose",
+     "ko": "음식을 ___ 때 음악을 들어요.",
+     "en": "I listen to music when I cook.",
+     "options": [
+      "만들",
+      "만들을",
+      "만드는",
+      "만들어"
+     ],
+     "answer": 0,
+     "why": "ㄹ stems just add 때: 만들 때."
+    },
+    {
+     "kind": "build",
+     "en": "Get in touch when you have time.",
+     "answer": [
+      "시간이",
+      "있을",
+      "때",
+      "연락",
+      "주세요."
+     ],
+     "extra": [
+      "있는"
+     ],
+     "why": "Consonant stem + 을 때."
+    }
+   ]
   }
  ]
 }
