@@ -2,7 +2,7 @@
   "meta": {
     "version": "0.1.0",
     "language": "ko",
-    "title": "Korean core vocabulary — 7350 words",
+    "title": "Korean core vocabulary — 7390 words",
     "description": "Ordered for conversation: survival phrases first, then the most frequent spoken words. Each entry is one word; words spelled the same but with different meanings are separate entries linked by 'related'.",
     "license": "Original glosses and example sentences written for this project. To be verified against NIKL's Basic Korean Dictionary (한국어기초사전, krdict.korean.go.kr) — used for checking only, no dictionary text copied — and approved by a native speaker.",
     "reviewStatus": "All entries are 'draft' until a native Korean speaker approves them.",
@@ -393256,6 +393256,2074 @@
                 }
               ],
               "form": "분해자",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7351",
+      "order": 7351,
+      "unit": 369,
+      "tier": "expert",
+      "lemma": "방화벽",
+      "pos": "noun",
+      "rom": "banghwabyeok",
+      "hanja": "防火壁",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "firewall"
+          ],
+          "examples": [
+            {
+              "ko": "방화벽이 외부 공격을 막아 줘요.",
+              "en": "The firewall blocks outside attacks.",
+              "form": "방화벽",
+              "level": "haeyo"
+            },
+            {
+              "ko": "회사 방화벽 때문에 이 사이트에 못 들어가요.",
+              "en": "I can't get onto this site because of the company firewall.",
+              "form": "방화벽",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 이 프로그램이 안 열려요?",
+                  "en": "Why won't this program open?"
+                },
+                {
+                  "s": "B",
+                  "ko": "방화벽이 막는 바람에 연결이 안 되는 것 같아요.",
+                  "en": "The firewall seems to be blocking the connection."
+                }
+              ],
+              "form": "방화벽",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7352",
+      "order": 7352,
+      "unit": 369,
+      "tier": "expert",
+      "lemma": "증강현실",
+      "pos": "noun",
+      "rom": "jeunggang-hyeonsil",
+      "hanja": "增强現實",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "augmented reality (AR)"
+          ],
+          "note": "가상현실 = virtual reality",
+          "examples": [
+            {
+              "ko": "증강현실 앱으로 가구를 미리 배치해 봤어요.",
+              "en": "I tried placing furniture in advance with an AR app.",
+              "form": "증강현실",
+              "level": "haeyo"
+            },
+            {
+              "ko": "증강현실 게임이 한때 크게 유행했어요.",
+              "en": "Augmented-reality games were once hugely popular.",
+              "form": "증강현실",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 안경 쓰면 뭐가 보여요?",
+                  "en": "What do you see with these glasses on?"
+                },
+                {
+                  "s": "B",
+                  "ko": "증강현실이라서 길 안내가 눈앞에 떠요.",
+                  "en": "It's augmented reality, so directions appear in front of you."
+                }
+              ],
+              "form": "증강현실",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7353",
+      "order": 7353,
+      "unit": 369,
+      "tier": "expert",
+      "lemma": "사물인터넷",
+      "pos": "noun",
+      "rom": "samurinteonet",
+      "pron": "사무린터넫",
+      "hanja": "事物-",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "the internet of things (IoT)"
+          ],
+          "examples": [
+            {
+              "ko": "사물인터넷 덕분에 밖에서도 에어컨을 켤 수 있어요.",
+              "en": "Thanks to the internet of things, I can switch the air conditioning on from outside.",
+              "form": "사물인터넷",
+              "level": "haeyo"
+            },
+            {
+              "ko": "사물인터넷 기기는 보안이 약한 편이에요.",
+              "en": "Internet-of-things devices tend to have weak security.",
+              "form": "사물인터넷",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "냉장고가 우유가 떨어졌다고 알려 줘요?",
+                  "en": "Your fridge tells you when you run out of milk?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 사물인터넷 기능이 있거든요.",
+                  "en": "Yes, it has internet-of-things features."
+                }
+              ],
+              "form": "사물인터넷",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7354",
+      "order": 7354,
+      "unit": 369,
+      "tier": "expert",
+      "lemma": "블록체인",
+      "pos": "noun",
+      "rom": "beullokchein",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "blockchain"
+          ],
+          "examples": [
+            {
+              "ko": "블록체인 기술은 기록을 바꾸기 어렵게 만들어요.",
+              "en": "Blockchain technology makes records hard to alter.",
+              "form": "블록체인",
+              "level": "haeyo"
+            },
+            {
+              "ko": "은행들도 블록체인을 연구하고 있어요.",
+              "en": "Banks are researching blockchain too.",
+              "form": "블록체인",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "블록체인이 뭐예요?",
+                  "en": "What is blockchain?"
+                },
+                {
+                  "s": "B",
+                  "ko": "거래 기록을 여러 컴퓨터에 나눠 저장하는 기술이에요.",
+                  "en": "It's technology that stores transaction records across many computers."
+                }
+              ],
+              "form": "블록체인",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7355",
+      "order": 7355,
+      "unit": 369,
+      "tier": "expert",
+      "lemma": "가상화폐",
+      "pos": "noun",
+      "rom": "gasanghwapye",
+      "hanja": "假想貨幣",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "cryptocurrency, virtual currency"
+          ],
+          "examples": [
+            {
+              "ko": "가상화폐는 가격 변동이 심한 편이에요.",
+              "en": "Cryptocurrency prices tend to swing wildly.",
+              "form": "가상화폐",
+              "level": "haeyo"
+            },
+            {
+              "ko": "가상화폐 사기 피해가 늘고 있어요.",
+              "en": "Cryptocurrency scams are on the rise.",
+              "form": "가상화폐",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "가상화폐 사 볼까요?",
+                  "en": "Shall I buy some cryptocurrency?"
+                },
+                {
+                  "s": "B",
+                  "ko": "위험하니까 잘 알아보고 결정하세요.",
+                  "en": "It's risky, so look into it properly before deciding."
+                }
+              ],
+              "form": "가상화폐",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7356",
+      "order": 7356,
+      "unit": 369,
+      "tier": "expert",
+      "lemma": "버그",
+      "pos": "noun",
+      "rom": "beogeu",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "bug (in software)"
+          ],
+          "examples": [
+            {
+              "ko": "업데이트 후에 버그가 생겼어요.",
+              "en": "A bug appeared after the update.",
+              "form": "버그",
+              "level": "haeyo"
+            },
+            {
+              "ko": "개발자들이 밤새 버그를 고쳤어요.",
+              "en": "The developers fixed the bug overnight.",
+              "form": "버그",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "게임이 자꾸 멈춰요.",
+                  "en": "The game keeps freezing."
+                },
+                {
+                  "s": "B",
+                  "ko": "버그 때문이래요. 패치가 나올 때까지 기다리기로 했어요.",
+                  "en": "It's a bug, apparently. I've decided to wait for a patch."
+                }
+              ],
+              "form": "버그",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7357",
+      "order": 7357,
+      "unit": 369,
+      "tier": "expert",
+      "lemma": "피싱",
+      "pos": "noun",
+      "rom": "pising",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "phishing (scam)"
+          ],
+          "note": "보이스 피싱 = phone scam",
+          "examples": [
+            {
+              "ko": "은행을 사칭한 피싱 문자를 받았어요.",
+              "en": "I got a phishing text pretending to be from my bank.",
+              "form": "피싱",
+              "level": "haeyo"
+            },
+            {
+              "ko": "피싱 사이트에 비밀번호를 입력하면 안 돼요.",
+              "en": "Never type your password into a phishing site.",
+              "form": "피싱",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "택배 문자에 링크가 있는데 눌러도 돼요?",
+                  "en": "There is a link in this delivery text. Is it safe to tap?"
+                },
+                {
+                  "s": "B",
+                  "ko": "피싱일 수도 있으니까 누르지 마세요.",
+                  "en": "It could be phishing, so don't tap it."
+                }
+              ],
+              "form": "피싱",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7358",
+      "order": 7358,
+      "unit": 369,
+      "tier": "expert",
+      "lemma": "악성코드",
+      "pos": "noun",
+      "rom": "akseongkodeu",
+      "pron": "악썽코드",
+      "hanja": "惡性-",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "malware, malicious code"
+          ],
+          "examples": [
+            {
+              "ko": "이상한 파일을 열었다가 악성코드에 감염됐어요.",
+              "en": "I opened a strange file and got infected with malware.",
+              "form": "악성코드",
+              "level": "haeyo"
+            },
+            {
+              "ko": "백신 프로그램이 악성코드를 찾아냈어요.",
+              "en": "The antivirus program found the malware.",
+              "form": "악성코드",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "컴퓨터가 너무 느려졌어요.",
+                  "en": "My computer has got really slow."
+                },
+                {
+                  "s": "B",
+                  "ko": "악성코드가 깔렸는지 검사해 보세요.",
+                  "en": "Scan it to see whether malware has been installed."
+                }
+              ],
+              "form": "악성코드",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7359",
+      "order": 7359,
+      "unit": 369,
+      "tier": "expert",
+      "lemma": "랜섬웨어",
+      "pos": "noun",
+      "rom": "raenseomweeo",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "ransomware"
+          ],
+          "examples": [
+            {
+              "ko": "병원이 랜섬웨어 공격을 받았어요.",
+              "en": "The hospital was hit by a ransomware attack.",
+              "form": "랜섬웨어",
+              "level": "haeyo"
+            },
+            {
+              "ko": "랜섬웨어는 파일을 잠그고 돈을 요구해요.",
+              "en": "Ransomware locks your files and demands money.",
+              "form": "랜섬웨어",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "백업을 왜 그렇게 자주 해요?",
+                  "en": "Why do you back up so often?"
+                },
+                {
+                  "s": "B",
+                  "ko": "랜섬웨어에 당하면 파일을 다 잃을 수 있거든요.",
+                  "en": "If ransomware gets you, you can lose all your files."
+                }
+              ],
+              "form": "랜섬웨어",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7360",
+      "order": 7360,
+      "unit": 369,
+      "tier": "expert",
+      "lemma": "상표",
+      "pos": "noun",
+      "rom": "sangpyo",
+      "hanja": "商標",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "trademark, brand"
+          ],
+          "note": "상표권 = trademark rights",
+          "examples": [
+            {
+              "ko": "그 회사는 이름을 상표로 등록했어요.",
+              "en": "The company registered its name as a trademark.",
+              "form": "상표",
+              "level": "haeyo"
+            },
+            {
+              "ko": "상표를 베낀 가짜 상품이 많아요.",
+              "en": "There are many fakes copying the trademark.",
+              "form": "상표",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 가방 진짜예요?",
+                  "en": "Is this bag genuine?"
+                },
+                {
+                  "s": "B",
+                  "ko": "상표가 좀 이상하던데요. 가짜 같아요.",
+                  "en": "The logo looked a bit off. I think it is fake."
+                }
+              ],
+              "form": "상표",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7361",
+      "order": 7361,
+      "unit": 369,
+      "tier": "expert",
+      "lemma": "라이선스",
+      "pos": "noun",
+      "rom": "raiseonseu",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "licence (for software, rights)"
+          ],
+          "examples": [
+            {
+              "ko": "이 프로그램은 라이선스를 사야 쓸 수 있어요.",
+              "en": "You need to buy a licence to use this program.",
+              "form": "라이선스",
+              "level": "haeyo"
+            },
+            {
+              "ko": "해외 드라마 방송 라이선스를 샀어요.",
+              "en": "They bought the broadcast licence for a foreign drama.",
+              "form": "라이선스",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 사진 써도 돼요?",
+                  "en": "Can I use this photo?"
+                },
+                {
+                  "s": "B",
+                  "ko": "라이선스를 확인하고 쓰는 게 좋아요.",
+                  "en": "Better check the licence before you use it."
+                }
+              ],
+              "form": "라이선스",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7362",
+      "order": 7362,
+      "unit": 369,
+      "tier": "expert",
+      "lemma": "오픈소스",
+      "pos": "noun",
+      "rom": "opeunsoseu",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "open source"
+          ],
+          "examples": [
+            {
+              "ko": "오픈소스 프로그램은 누구나 무료로 쓸 수 있어요.",
+              "en": "Anyone can use open-source programs for free.",
+              "form": "오픈소스",
+              "level": "haeyo"
+            },
+            {
+              "ko": "개발자들이 오픈소스 프로젝트에 참여해요.",
+              "en": "Developers take part in open-source projects.",
+              "form": "오픈소스",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 앱 유료예요?",
+                  "en": "Is this app paid?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아니요, 오픈소스라서 무료예요.",
+                  "en": "No, it's open source, so it's free."
+                }
+              ],
+              "form": "오픈소스",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7363",
+      "order": 7363,
+      "unit": 369,
+      "tier": "expert",
+      "lemma": "재택",
+      "pos": "noun",
+      "rom": "jaetaek",
+      "hanja": "在宅",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "(working) from home"
+          ],
+          "note": "재택근무 = working from home",
+          "examples": [
+            {
+              "ko": "우리 회사는 일주일에 이틀 재택을 해요.",
+              "en": "Our company works from home two days a week.",
+              "form": "재택",
+              "level": "haeyo"
+            },
+            {
+              "ko": "재택 덕분에 아침 시간이 여유로워졌어요.",
+              "en": "Working from home has given me more time in the mornings.",
+              "form": "재택",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "내일 사무실 나와요?",
+                  "en": "Are you coming into the office tomorrow?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아니요, 내일은 재택이에요.",
+                  "en": "No, I'm working from home tomorrow."
+                }
+              ],
+              "form": "재택",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7364",
+      "order": 7364,
+      "unit": 369,
+      "tier": "expert",
+      "lemma": "콘텐츠",
+      "pos": "noun",
+      "rom": "kontencheu",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "content (media)"
+          ],
+          "examples": [
+            {
+              "ko": "요즘은 짧은 영상 콘텐츠가 인기예요.",
+              "en": "Short video content is popular these days.",
+              "form": "콘텐츠",
+              "level": "haeyo"
+            },
+            {
+              "ko": "좋은 콘텐츠를 만들려면 시간이 많이 들어요.",
+              "en": "Making good content takes a lot of time.",
+              "form": "콘텐츠",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "채널 구독자가 왜 늘었어요?",
+                  "en": "Why have your channel subscribers gone up?"
+                },
+                {
+                  "s": "B",
+                  "ko": "콘텐츠를 꾸준히 올리기로 했거든요.",
+                  "en": "I decided to post content regularly."
+                }
+              ],
+              "form": "콘텐츠",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7365",
+      "order": 7365,
+      "unit": 369,
+      "tier": "expert",
+      "lemma": "썸네일",
+      "pos": "noun",
+      "rom": "sseomneil",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "thumbnail (image)"
+          ],
+          "examples": [
+            {
+              "ko": "썸네일이 눈에 띄어야 사람들이 클릭해요.",
+              "en": "Thumbnails need to stand out to get clicks.",
+              "form": "썸네일",
+              "level": "haeyo"
+            },
+            {
+              "ko": "영상 썸네일을 새로 만들었어요.",
+              "en": "I made a new thumbnail for the video.",
+              "form": "썸네일",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "조회수가 왜 낮을까요?",
+                  "en": "Why are the views so low?"
+                },
+                {
+                  "s": "B",
+                  "ko": "썸네일이 좀 밋밋한 편이에요. 바꿔 보세요.",
+                  "en": "The thumbnail is rather plain. Try changing it."
+                }
+              ],
+              "form": "썸네일",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7366",
+      "order": 7366,
+      "unit": 369,
+      "tier": "expert",
+      "lemma": "생방송",
+      "pos": "noun",
+      "rom": "saengbangsong",
+      "hanja": "生放送",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "live broadcast"
+          ],
+          "examples": [
+            {
+              "ko": "생방송 중에 실수를 해서 당황했어요.",
+              "en": "I made a mistake during the live broadcast and panicked.",
+              "form": "생방송",
+              "level": "haeyo"
+            },
+            {
+              "ko": "시상식을 생방송으로 봤어요.",
+              "en": "I watched the awards ceremony live.",
+              "form": "생방송",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이거 녹화예요?",
+                  "en": "Is this recorded?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아니요, 생방송이라서 편집이 안 돼요.",
+                  "en": "No, it's live, so it can't be edited."
+                }
+              ],
+              "form": "생방송",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7367",
+      "order": 7367,
+      "unit": 369,
+      "tier": "expert",
+      "lemma": "광고비",
+      "pos": "noun",
+      "rom": "gwanggobi",
+      "hanja": "廣告費",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "advertising costs, ad spend"
+          ],
+          "examples": [
+            {
+              "ko": "광고비가 너무 많이 들어서 줄이기로 했어요.",
+              "en": "Ad spend was too high, so we decided to cut it.",
+              "form": "광고비",
+              "level": "haeyo"
+            },
+            {
+              "ko": "광고비를 받고 제품을 소개했어요.",
+              "en": "They were paid to promote the product.",
+              "form": "광고비",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 제품 왜 이렇게 비싸요?",
+                  "en": "Why is this product so expensive?"
+                },
+                {
+                  "s": "B",
+                  "ko": "광고비가 가격에 포함된 편이라서요.",
+                  "en": "Advertising costs tend to be built into the price."
+                }
+              ],
+              "form": "광고비",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7368",
+      "order": 7368,
+      "unit": 369,
+      "tier": "expert",
+      "lemma": "맞춤형",
+      "pos": "noun",
+      "rom": "matchumhyeong",
+      "pron": "맏춤형",
+      "hanja": "-型",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "tailored, customised"
+          ],
+          "examples": [
+            {
+              "ko": "맞춤형 운동 계획을 받았어요.",
+              "en": "I got a tailored exercise plan.",
+              "form": "맞춤형",
+              "level": "haeyo"
+            },
+            {
+              "ko": "고객 맞춤형 서비스를 제공해요.",
+              "en": "They offer services tailored to each customer.",
+              "form": "맞춤형",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 영양제 어디서 샀어요?",
+                  "en": "Where did you get these supplements?"
+                },
+                {
+                  "s": "B",
+                  "ko": "건강 검사 결과에 따라 맞춤형으로 받았어요.",
+                  "en": "I got them tailored to my health check results."
+                }
+              ],
+              "form": "맞춤형",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7369",
+      "order": 7369,
+      "unit": 369,
+      "tier": "expert",
+      "lemma": "개인화",
+      "pos": "noun",
+      "rom": "gaeinhwa",
+      "hanja": "個人化",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "personalisation"
+          ],
+          "note": "개인화하다 = to personalise",
+          "examples": [
+            {
+              "ko": "개인화 광고가 너무 정확해서 무서워요.",
+              "en": "Personalised ads are so accurate it is scary.",
+              "form": "개인화",
+              "level": "haeyo"
+            },
+            {
+              "ko": "앱이 개인화 설정을 지원해요.",
+              "en": "The app supports personalised settings.",
+              "form": "개인화",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 내가 본 상품만 광고에 나와요?",
+                  "en": "Why do ads only show things I have looked at?"
+                },
+                {
+                  "s": "B",
+                  "ko": "검색 기록으로 개인화를 해서 그래요.",
+                  "en": "They personalise them using your search history."
+                }
+              ],
+              "form": "개인화",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7370",
+      "order": 7370,
+      "unit": 369,
+      "tier": "expert",
+      "lemma": "초기화",
+      "pos": "noun",
+      "rom": "chogihwa",
+      "hanja": "初期化",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "reset (to factory settings), initialisation"
+          ],
+          "note": "초기화하다 = to reset",
+          "examples": [
+            {
+              "ko": "휴대폰을 팔기 전에 초기화했어요.",
+              "en": "I reset my phone before selling it.",
+              "form": "초기화",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "비밀번호를 초기화하고 새로 만들었어요.",
+              "en": "I reset my password and made a new one.",
+              "form": "초기화",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "공유기가 계속 끊겨요.",
+                  "en": "The router keeps cutting out."
+                },
+                {
+                  "s": "B",
+                  "ko": "초기화하면 고쳐지는 편이에요. 해 보세요.",
+                  "en": "A reset usually fixes it. Give it a go."
+                }
+              ],
+              "form": "초기화",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7371",
+      "order": 7371,
+      "unit": 370,
+      "tier": "expert",
+      "lemma": "공소시효",
+      "pos": "noun",
+      "rom": "gongsosihyo",
+      "hanja": "公訴時效",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "statute of limitations (for prosecution)"
+          ],
+          "examples": [
+            {
+              "ko": "공소시효가 지나서 처벌할 수 없게 됐어요.",
+              "en": "The statute of limitations has run out, so they can no longer be punished.",
+              "form": "공소시효",
+              "level": "haeyo"
+            },
+            {
+              "ko": "살인죄의 공소시효를 없앴어요.",
+              "en": "The statute of limitations for murder was abolished.",
+              "form": "공소시효",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그 사건 다시 수사해요?",
+                  "en": "Are they reopening that case?"
+                },
+                {
+                  "s": "B",
+                  "ko": "공소시효가 아직 남아 있어서 다시 수사하기로 했대요.",
+                  "en": "The limitation period has not run out, so they decided to reinvestigate."
+                }
+              ],
+              "form": "공소시효",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7372",
+      "order": 7372,
+      "unit": 370,
+      "tier": "expert",
+      "lemma": "불기소",
+      "pos": "noun",
+      "rom": "bulgiso",
+      "hanja": "不起訴",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "decision not to prosecute"
+          ],
+          "examples": [
+            {
+              "ko": "증거가 부족해서 불기소 처분이 내려졌어요.",
+              "en": "With too little evidence, it was decided not to prosecute.",
+              "form": "불기소",
+              "level": "haeyo"
+            },
+            {
+              "ko": "검찰은 그 사건을 불기소로 끝냈어요.",
+              "en": "The prosecutors closed the case without charges.",
+              "form": "불기소",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그 사람 재판받아요?",
+                  "en": "Is that person going on trial?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아니요, 불기소돼서 재판은 없대요.",
+                  "en": "No, they were not charged, so there is no trial."
+                }
+              ],
+              "form": "불기소",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7373",
+      "order": 7373,
+      "unit": 370,
+      "tier": "expert",
+      "lemma": "실형",
+      "pos": "noun",
+      "rom": "silhyeong",
+      "hanja": "實刑",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "prison sentence (to be served, not suspended)"
+          ],
+          "examples": [
+            {
+              "ko": "음주 운전으로 실형을 선고받았어요.",
+              "en": "They were jailed for drink-driving.",
+              "form": "실형",
+              "level": "haeyo"
+            },
+            {
+              "ko": "초범이라서 실형은 피했어요.",
+              "en": "As a first offender, they avoided jail.",
+              "form": "실형",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "집행유예예요?",
+                  "en": "Was it a suspended sentence?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아니요, 죄가 무거워서 실형이 나왔어요.",
+                  "en": "No, the crime was serious, so it was a prison term."
+                }
+              ],
+              "form": "실형",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7374",
+      "order": 7374,
+      "unit": 370,
+      "tier": "expert",
+      "lemma": "영장",
+      "pos": "noun",
+      "rom": "yeongjang",
+      "pron": "영짱",
+      "hanja": "令狀",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "warrant"
+          ],
+          "note": "구속 영장 = arrest warrant",
+          "examples": [
+            {
+              "ko": "경찰이 영장을 받아 집을 수색했어요.",
+              "en": "The police got a warrant and searched the house.",
+              "form": "영장",
+              "level": "haeyo"
+            },
+            {
+              "ko": "법원이 구속 영장을 발부했어요.",
+              "en": "The court issued an arrest warrant.",
+              "form": "영장",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "경찰이 마음대로 휴대폰을 볼 수 있어요?",
+                  "en": "Can the police just look at your phone?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아니요, 영장이 있어야 해요.",
+                  "en": "No, they need a warrant."
+                }
+              ],
+              "form": "영장",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7375",
+      "order": 7375,
+      "unit": 370,
+      "tier": "expert",
+      "lemma": "피의자",
+      "pos": "noun",
+      "rom": "piuija",
+      "pron": "피이자",
+      "hanja": "被疑者",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "suspect (under investigation)"
+          ],
+          "examples": [
+            {
+              "ko": "피의자는 혐의를 부인하고 있어요.",
+              "en": "The suspect denies the charges.",
+              "form": "피의자",
+              "level": "haeyo"
+            },
+            {
+              "ko": "경찰이 피의자의 얼굴을 공개했어요.",
+              "en": "The police released the suspect's photo.",
+              "form": "피의자",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "범인 잡혔어요?",
+                  "en": "Have they caught the culprit?"
+                },
+                {
+                  "s": "B",
+                  "ko": "피의자가 체포됐는데 아직 조사 중이래요.",
+                  "en": "A suspect was arrested, but they are still investigating."
+                }
+              ],
+              "form": "피의자",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7376",
+      "order": 7376,
+      "unit": 370,
+      "tier": "expert",
+      "lemma": "피고인",
+      "pos": "noun",
+      "rom": "pigoin",
+      "hanja": "被告人",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "the accused, defendant (criminal trial)"
+          ],
+          "examples": [
+            {
+              "ko": "피고인은 최후 진술에서 사과했어요.",
+              "en": "The defendant apologised in their final statement.",
+              "form": "피고인",
+              "level": "haeyo"
+            },
+            {
+              "ko": "재판장이 피고인에게 질문했어요.",
+              "en": "The presiding judge questioned the defendant.",
+              "form": "피고인",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "피의자랑 피고인은 뭐가 달라요?",
+                  "en": "What's the difference between a suspect and a defendant?"
+                },
+                {
+                  "s": "B",
+                  "ko": "기소되면 피의자가 피고인이 되는 거예요.",
+                  "en": "Once charged, a suspect becomes a defendant."
+                }
+              ],
+              "form": "피고인",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7377",
+      "order": 7377,
+      "unit": 370,
+      "tier": "expert",
+      "lemma": "형량",
+      "pos": "noun",
+      "rom": "hyeongnyang",
+      "pron": "형냥",
+      "hanja": "刑量",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "length of sentence, sentence"
+          ],
+          "examples": [
+            {
+              "ko": "형량이 너무 가볍다는 비판이 나왔어요.",
+              "en": "There was criticism that the sentence was too light.",
+              "form": "형량",
+              "level": "haeyo"
+            },
+            {
+              "ko": "반성하는 태도 덕분에 형량이 줄었어요.",
+              "en": "Their remorse helped reduce the sentence.",
+              "form": "형량",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "판결 어떻게 나왔어요?",
+                  "en": "What was the verdict?"
+                },
+                {
+                  "s": "B",
+                  "ko": "유죄인데 형량은 예상보다 낮은 편이에요.",
+                  "en": "Guilty, but the sentence is lower than expected."
+                }
+              ],
+              "form": "형량",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7378",
+      "order": 7378,
+      "unit": 370,
+      "tier": "expert",
+      "lemma": "감형",
+      "pos": "noun",
+      "rom": "gamhyeong",
+      "hanja": "減刑",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "reduction of a sentence, commutation"
+          ],
+          "examples": [
+            {
+              "ko": "항소심에서 감형됐어요.",
+              "en": "The sentence was reduced on appeal.",
+              "form": "감형",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "피해자와 합의해서 감형을 받았어요.",
+              "en": "They got a lighter sentence after settling with the victim.",
+              "form": "감형",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 형이 줄었어요?",
+                  "en": "Why was the sentence cut?"
+                },
+                {
+                  "s": "B",
+                  "ko": "반성하는 척한 게 아니라 진심으로 사과해서 감형이 된 거래요.",
+                  "en": "They genuinely apologised rather than just pretending, so it was reduced."
+                }
+              ],
+              "form": "감형",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7379",
+      "order": 7379,
+      "unit": 370,
+      "tier": "expert",
+      "lemma": "사면",
+      "pos": "noun",
+      "rom": "samyeon",
+      "hanja": "赦免",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "pardon, amnesty"
+          ],
+          "note": "특별 사면 = special pardon",
+          "examples": [
+            {
+              "ko": "광복절에 특별 사면이 있었어요.",
+              "en": "There was a special pardon on Liberation Day.",
+              "form": "사면",
+              "level": "haeyo"
+            },
+            {
+              "ko": "정치인 사면에 반대하는 목소리가 커요.",
+              "en": "Opposition to pardoning politicians is strong.",
+              "form": "사면",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그 사람 벌써 풀려났어요?",
+                  "en": "Have they been released already?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 사면을 받는 바람에 일찍 나왔대요.",
+                  "en": "Yes, they got a pardon, so they came out early."
+                }
+              ],
+              "form": "사면",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7380",
+      "order": 7380,
+      "unit": 370,
+      "tier": "expert",
+      "lemma": "가석방",
+      "pos": "noun",
+      "rom": "gaseokbang",
+      "pron": "가석빵",
+      "hanja": "假釋放",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "parole"
+          ],
+          "examples": [
+            {
+              "ko": "모범수라서 가석방됐어요.",
+              "en": "They were paroled for good behaviour.",
+              "form": "가석방",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "가석방 기간에는 보호관찰을 받아요.",
+              "en": "You are under supervision while on parole.",
+              "form": "가석방",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "형기를 다 채웠어요?",
+                  "en": "Did they serve the full sentence?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아니요, 가석방으로 일찍 나왔어요.",
+                  "en": "No, they got out early on parole."
+                }
+              ],
+              "form": "가석방",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7381",
+      "order": 7381,
+      "unit": 370,
+      "tier": "expert",
+      "lemma": "수감",
+      "pos": "noun",
+      "rom": "sugam",
+      "hanja": "收監",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "imprisonment, being jailed"
+          ],
+          "note": "수감되다 = to be imprisoned",
+          "examples": [
+            {
+              "ko": "그 사람은 3년째 수감 중이에요.",
+              "en": "That person has been in prison for three years.",
+              "form": "수감",
+              "level": "haeyo"
+            },
+            {
+              "ko": "교도소에 수감된 사람들을 위한 교육이 있어요.",
+              "en": "There are classes for people held in prison.",
+              "form": "수감",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그 사건 범인은 어떻게 됐어요?",
+                  "en": "What happened to the culprit in that case?"
+                },
+                {
+                  "s": "B",
+                  "ko": "지금 수감 중이래요.",
+                  "en": "They're in prison now, apparently."
+                }
+              ],
+              "form": "수감",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7382",
+      "order": 7382,
+      "unit": 370,
+      "tier": "expert",
+      "lemma": "출소",
+      "pos": "noun",
+      "rom": "chulso",
+      "pron": "출쏘",
+      "hanja": "出所",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "release from prison"
+          ],
+          "note": "출소하다 = to get out of prison",
+          "examples": [
+            {
+              "ko": "출소 후에 새로운 삶을 시작했어요.",
+              "en": "After their release, they started a new life.",
+              "form": "출소",
+              "level": "haeyo"
+            },
+            {
+              "ko": "출소한 사람들의 사회 복귀를 도와요.",
+              "en": "They help released prisoners return to society.",
+              "form": "출소",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그 사람 언제 나와요?",
+                  "en": "When do they get out?"
+                },
+                {
+                  "s": "B",
+                  "ko": "다음 달에 출소한대요.",
+                  "en": "They're due out next month."
+                }
+              ],
+              "form": "출소",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7383",
+      "order": 7383,
+      "unit": 370,
+      "tier": "expert",
+      "lemma": "전과",
+      "pos": "noun",
+      "rom": "jeongwa",
+      "pron": "전꽈",
+      "hanja": "前科",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "criminal record, previous conviction"
+          ],
+          "note": "전과자 = ex-offender",
+          "examples": [
+            {
+              "ko": "전과가 있으면 취업이 어려워요.",
+              "en": "It's hard to get work with a criminal record.",
+              "form": "전과",
+              "level": "haeyo"
+            },
+            {
+              "ko": "그 사람은 전과가 여러 번 있어요.",
+              "en": "That person has several previous convictions.",
+              "form": "전과",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 직업에 신원 조회가 필요해요?",
+                  "en": "Does this job need a background check?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 전과가 있는지 확인한대요.",
+                  "en": "Yes, they check whether you have a record."
+                }
+              ],
+              "form": "전과",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7384",
+      "order": 7384,
+      "unit": 370,
+      "tier": "expert",
+      "lemma": "재범",
+      "pos": "noun",
+      "rom": "jaebeom",
+      "hanja": "再犯",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "reoffending, repeat offence"
+          ],
+          "note": "재범률 = reoffending rate",
+          "examples": [
+            {
+              "ko": "재범을 막으려면 교육이 중요해요.",
+              "en": "Education is key to preventing reoffending.",
+              "form": "재범",
+              "level": "haeyo"
+            },
+            {
+              "ko": "음주 운전은 재범이 많은 편이에요.",
+              "en": "Drink-driving tends to be repeated.",
+              "form": "재범",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "처벌을 더 세게 해야 할까요?",
+                  "en": "Should punishments be harsher?"
+                },
+                {
+                  "s": "B",
+                  "ko": "처벌만으로는 재범을 줄이기 어렵대요.",
+                  "en": "Apparently punishment alone doesn't cut reoffending much."
+                }
+              ],
+              "form": "재범",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7385",
+      "order": 7385,
+      "unit": 370,
+      "tier": "expert",
+      "lemma": "공범",
+      "pos": "noun",
+      "rom": "gongbeom",
+      "hanja": "共犯",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "accomplice"
+          ],
+          "examples": [
+            {
+              "ko": "경찰이 공범을 추적하고 있어요.",
+              "en": "Police are tracking down an accomplice.",
+              "form": "공범",
+              "level": "haeyo"
+            },
+            {
+              "ko": "망을 본 사람도 공범으로 처벌받아요.",
+              "en": "Even the lookout is punished as an accomplice.",
+              "form": "공범",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "범인이 혼자였어요?",
+                  "en": "Was the culprit acting alone?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아니요, 공범이 두 명 더 있었대요.",
+                  "en": "No, there were two accomplices."
+                }
+              ],
+              "form": "공범",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7386",
+      "order": 7386,
+      "unit": 370,
+      "tier": "expert",
+      "lemma": "주범",
+      "pos": "noun",
+      "rom": "jubeom",
+      "hanja": "主犯",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "ringleader, main culprit; main cause"
+          ],
+          "examples": [
+            {
+              "ko": "사기 사건의 주범이 해외로 도망갔어요.",
+              "en": "The ringleader of the fraud fled abroad.",
+              "form": "주범",
+              "level": "haeyo"
+            },
+            {
+              "ko": "미세먼지의 주범은 자동차 배기가스예요.",
+              "en": "Car exhaust is the main cause of fine dust.",
+              "form": "주범",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "누가 계획했어요?",
+                  "en": "Who planned it?"
+                },
+                {
+                  "s": "B",
+                  "ko": "주범은 따로 있고 이 사람은 시키는 대로 한 거래요.",
+                  "en": "Someone else was the mastermind; this person just did as they were told."
+                }
+              ],
+              "form": "주범",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7387",
+      "order": 7387,
+      "unit": 370,
+      "tier": "expert",
+      "lemma": "검거",
+      "pos": "noun",
+      "rom": "geomgeo",
+      "hanja": "檢擧",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "arrest, apprehension (of suspects)"
+          ],
+          "note": "검거하다 = to apprehend",
+          "examples": [
+            {
+              "ko": "경찰이 일주일 만에 범인을 검거했어요.",
+              "en": "Police caught the culprit within a week.",
+              "form": "검거",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "보이스 피싱 조직이 대거 검거됐어요.",
+              "en": "A whole phone-scam ring was arrested.",
+              "form": "검거",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "범인 잡았대요?",
+                  "en": "Did they catch the culprit?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 공항에서 검거됐대요.",
+                  "en": "Yes, they were arrested at the airport."
+                }
+              ],
+              "form": "검거",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7388",
+      "order": 7388,
+      "unit": 370,
+      "tier": "expert",
+      "lemma": "수배",
+      "pos": "noun",
+      "rom": "subae",
+      "hanja": "手配",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "wanted notice, search (for a suspect)"
+          ],
+          "note": "지명 수배 = wanted list",
+          "examples": [
+            {
+              "ko": "그 사람은 지명 수배 중이에요.",
+              "en": "That person is on the wanted list.",
+              "form": "수배",
+              "level": "haeyo"
+            },
+            {
+              "ko": "경찰이 용의자를 공개 수배했어요.",
+              "en": "Police issued a public appeal for the suspect.",
+              "form": "수배",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 사진은 뭐예요?",
+                  "en": "What is this photo?"
+                },
+                {
+                  "s": "B",
+                  "ko": "수배 전단이에요. 보면 신고하래요.",
+                  "en": "It's a wanted poster. They say to report it if you see them."
+                }
+              ],
+              "form": "수배",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7389",
+      "order": 7389,
+      "unit": 370,
+      "tier": "expert",
+      "lemma": "묵비권",
+      "pos": "noun",
+      "rom": "mukbigwon",
+      "pron": "묵삐꿘",
+      "hanja": "默祕權",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "the right to remain silent"
+          ],
+          "note": "묵비권을 행사하다 = to remain silent",
+          "examples": [
+            {
+              "ko": "피의자는 조사 내내 묵비권을 행사했어요.",
+              "en": "The suspect stayed silent throughout questioning.",
+              "form": "묵비권",
+              "level": "haeyo"
+            },
+            {
+              "ko": "체포할 때 묵비권이 있다고 알려야 해요.",
+              "en": "On arrest, people must be told they have the right to silence.",
+              "form": "묵비권",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "경찰 질문에 꼭 대답해야 해요?",
+                  "en": "Do you have to answer police questions?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아니요, 묵비권이 있어요. 변호사를 부를걸 그랬다고 후회하지 마세요.",
+                  "en": "No, you have the right to silence. Don't end up wishing you'd called a lawyer."
+                }
+              ],
+              "form": "묵비권",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7390",
+      "order": 7390,
+      "unit": 370,
+      "tier": "expert",
+      "lemma": "구형",
+      "pos": "noun",
+      "rom": "guhyeong",
+      "hanja": "求刑",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "the sentence a prosecutor asks for"
+          ],
+          "note": "구형하다 = to demand (a sentence)",
+          "examples": [
+            {
+              "ko": "검찰은 징역 5년을 구형했어요.",
+              "en": "Prosecutors sought five years in prison.",
+              "form": "구형",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "판사는 구형보다 낮은 형을 선고했어요.",
+              "en": "The judge passed a lighter sentence than the prosecution sought.",
+              "form": "구형",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "판결이 벌써 나왔어요?",
+                  "en": "Is the verdict out already?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아니요, 오늘은 구형만 있었어요. 선고는 다음 달이에요.",
+                  "en": "No, today was just the prosecution's request. Sentencing is next month."
+                }
+              ],
+              "form": "구형",
               "level": "haeyo"
             }
           ]
