@@ -422,3 +422,10 @@ button.row-item, label.row-item { cursor: pointer; }
 .lt-reveal .ko { font-size: 1.05rem; }
 .lt-reveal .ko b { color: var(--muted); font-size: 0.8rem; margin-right: 4px; }
 .lt-reveal .en { color: var(--muted); font-size: 0.88rem; margin-top: 2px; }
+
+/* Grammar review */
+.g-due { font-size: 0.74rem; color: var(--muted); margin-left: 6px; }
+.g-review-cta { margin-bottom: 12px; }
+.g-review-list { list-style: none; margin: 4px 0 14px; padding: 0; display: grid; gap: 6px; text-align: left; }
+.g-review-list a { display: flex; justify-content: space-between; gap: 8px; padding: 9px 12px; border-radius: var(--r-sm); background: var(--raise); color: inherit; }
+.g-review-list span { color: var(--muted); font-size: 0.84rem; }

@@ -103,3 +103,45 @@ export function shuffledOptions(options: string[], answer: number, rand: () => n
   const order = shuffle(options.map((_, i) => i), rand);
   return { options: order.map((i) => options[i]), answer: order.indexOf(answer) };
 }
+
+// ---------- spaced review ----------
+
+/** Saved per practised point. `due` and `step` are set once a point is on the review schedule. */
+export interface GrammarRecord { best: number; last: string; due?: string; step?: number }
+
+/** Days until the next review, by step: a point you keep getting right comes back less and less often. */
+export const REVIEW_DAYS = [1, 3, 7, 16, 35, 80, 180];
+
+const addDays = (d: Date, n: number) => new Date(d.getTime() + n * 86_400_000);
+const clampStep = (n: number) => Math.max(0, Math.min(REVIEW_DAYS.length - 1, n));
+
+/** When the point is due. Points practised before reviews existed count from their last practice. */
+export function dueDate(r: GrammarRecord): Date {
+  return r.due ? new Date(r.due) : addDays(new Date(r.last), REVIEW_DAYS[r.best >= 8 ? 1 : 0]);
+}
+
+/** After a full practice (all 10 questions): 8 or more right moves the point on, fewer starts it again. */
+export function afterPractice(prev: GrammarRecord | undefined, correct: number, total: number, now: Date): GrammarRecord {
+  const good = correct >= Math.ceil(total * 0.8);
+  const step = good ? clampStep((prev?.step ?? 0) + 1) : 0;
+  return { best: Math.max(prev?.best ?? 0, correct), last: now.toISOString(), step, due: addDays(now, REVIEW_DAYS[step]).toISOString() };
+}
+
+/** After a review (a few questions on the point): all right moves it on, none right starts it again. */
+export function afterReview(prev: GrammarRecord, right: number, asked: number, now: Date): GrammarRecord {
+  const step = clampStep(right === asked ? (prev.step ?? (prev.best >= 8 ? 1 : 0)) + 1 : right === 0 ? 0 : (prev.step ?? 0));
+  return { ...prev, last: now.toISOString(), step, due: addDays(now, REVIEW_DAYS[step]).toISOString() };
+}
+
+/** Practised points that are due, most overdue first. `ids` keeps only points that still exist. */
+export function duePoints(records: Record<string, GrammarRecord> | undefined, ids: string[], now: Date): string[] {
+  return ids
+    .filter((id) => records?.[id] && dueDate(records[id]) <= now)
+    .sort((a, b) => +dueDate(records![a]) - +dueDate(records![b]));
+}
+
+/** "today", "tomorrow", "in 5 days". */
+export function dueLabel(r: GrammarRecord, now: Date): string {
+  const days = Math.ceil((+dueDate(r) - +now) / 86_400_000);
+  return days <= 0 ? 'today' : days === 1 ? 'tomorrow' : `in ${days} days`;
+}

@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { checkOrder, findExamples, pointForPart, shuffle, shuffledOptions, tagMatches, type BuildQ, type Grammar } from './grammar';
+import { afterPractice, afterReview, checkOrder, dueDate, dueLabel, duePoints, findExamples, pointForPart, shuffle, shuffledOptions, tagMatches, type BuildQ, type Grammar } from './grammar';
 import type { Vocab } from './types';
 
 const grammar: Grammar = JSON.parse(readFileSync(new URL('../data/grammar.json', import.meta.url), 'utf8'));
@@ -123,5 +123,45 @@ describe('practice helpers', () => {
       const r = shuffledOptions(['right', 'b', 'c', 'd'], 0, rand);
       expect(r.options[r.answer]).toBe('right');
     }
+  });
+});
+
+describe('grammar review schedule', () => {
+  const now = new Date(2026, 11, 2, 12);
+  const days = (iso: string) => Math.round((+new Date(iso) - +now) / 86_400_000);
+
+  it('brings a well-practised point back in 3 days and a shaky one tomorrow', () => {
+    expect(days(afterPractice(undefined, 9, 10, now).due!)).toBe(3);
+    expect(days(afterPractice(undefined, 5, 10, now).due!)).toBe(1);
+    expect(afterPractice({ best: 9, last: '', step: 2 }, 4, 10, now).best).toBe(9);
+  });
+
+  it('spaces reviews out when right, keeps them when half right, restarts when all wrong', () => {
+    let r = afterPractice(undefined, 10, 10, now); // step 1
+    r = afterReview(r, 2, 2, now);
+    expect(days(r.due!)).toBe(7);
+    r = afterReview(r, 2, 2, now);
+    expect(days(r.due!)).toBe(16);
+    expect(days(afterReview(r, 1, 2, now).due!)).toBe(16);
+    expect(days(afterReview(r, 0, 2, now).due!)).toBe(1);
+    for (let i = 0; i < 20; i++) r = afterReview(r, 2, 2, now);
+    expect(days(r.due!)).toBe(180);
+  });
+
+  it('schedules points practised before reviews existed from their last practice', () => {
+    const old = { best: 9, last: new Date(2026, 10, 25, 12).toISOString() };
+    expect(dueDate(old)).toEqual(new Date(2026, 10, 28, 12));
+    expect(duePoints({ a: old, b: { best: 3, last: now.toISOString() } }, ['a', 'b', 'gone'], now)).toEqual(['a']);
+    expect(dueLabel({ best: 3, last: now.toISOString() }, now)).toBe('tomorrow');
+  });
+
+  it('lists due points most overdue first and skips points no longer in the app', () => {
+    const recs = {
+      x: { best: 8, last: '', due: new Date(2026, 11, 1).toISOString() },
+      y: { best: 8, last: '', due: new Date(2026, 10, 20).toISOString() },
+      z: { best: 8, last: '', due: new Date(2026, 11, 9).toISOString() },
+    };
+    expect(duePoints(recs, ['x', 'y', 'z'], now)).toEqual(['y', 'x']);
+    expect(duePoints(recs, ['x'], now)).toEqual(['x']);
   });
 });

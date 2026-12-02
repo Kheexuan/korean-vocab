@@ -4,7 +4,7 @@ import { buildQuestion, buildSentenceQuestion, checkTyped, glossText, pickMode, 
 import { isChecked, isMastered, isMature, knownWordIds, planSession, Rating, review, setLearned, streak, type Progress } from '../../core/srs';
 import { analyse, buildIndex, type ReaderIndex, type Token } from '../../core/reader';
 import { allCards, dialogueExample, type CardRef, type Dialogue, type Entry, type Example, type Levels, type Vocab } from '../../core/types';
-import { checkOrder, findExamples, pointForPart, shuffle, shuffledOptions, type BuildQ, type Grammar, type GrammarPoint } from '../../core/grammar';
+import { afterPractice, afterReview, checkOrder, dueLabel, duePoints, findExamples, pointForPart, shuffle, shuffledOptions, type BuildQ, type Grammar, type GrammarPoint } from '../../core/grammar';
 import { icon } from './icons';
 import { koreanVoices, onVoicesChanged, quality, speakKorean, speakKoreanLines, voicesSupported } from './voice';
 import { buildListenTest, type ListenItem } from '../../core/listentest';
@@ -259,6 +259,16 @@ function renderHome() {
             : '<a class="btn" href="#quiz=extra">Practise</a>'
       }
     </section>
+
+    ${(() => {
+      const due = grammar.points.length ? grammarDue() : [];
+      return due.length
+        ? `<section class="card cta">
+            <div class="cta-text"><h3>Grammar review</h3><p>${due.length} pattern${due.length === 1 ? '' : 's'} due: <span lang="ko">${due.slice(0, 3).map((p) => esc(p.title)).join(', ')}${due.length > 3 ? ' …' : ''}</span></p></div>
+            <a class="btn primary" href="#greview">Review</a>
+          </section>`
+        : '';
+    })()}
 
     <section class="card cta">
       <div class="cta-text">
@@ -896,8 +906,19 @@ function renderReader() {
 
 function grammarScore(id: string): string {
   const r = progress.grammar?.[id];
-  return r ? `<span class="badge ${r.best >= 8 ? 'ok' : ''}">Best ${r.best}/10</span>` : '<span class="badge">Not practised</span>';
+  return r
+    ? `<span class="badge ${r.best >= 8 ? 'ok' : ''}">Best ${r.best}/10</span><span class="g-due">Review ${dueLabel(r, new Date())}</span>`
+    : '<span class="badge">Not practised</span>';
 }
+
+/** Practised grammar points due for review now. */
+function grammarDue(): GrammarPoint[] {
+  const ids = duePoints(progress.grammar, grammar.points.map((p) => p.id), new Date());
+  return ids.map((id) => grammar.points.find((p) => p.id === id)!);
+}
+
+/** How many points one review session covers (2 questions each). */
+const REVIEW_POINTS = 5;
 
 /** The list is shown in sets of 10: name, first index, end index. */
 const GRAMMAR_SETS: [string, number, number][] = [
@@ -916,6 +937,15 @@ function renderGrammarList() {
         <p class="sub">${grammar.points.length} key patterns · ${done} practised · read a note, then practise it</p>
       </div>
     </header>
+    ${(() => {
+      const due = grammarDue();
+      return due.length
+        ? `<section class="card cta g-review-cta">
+            <div class="cta-text"><h3>Review</h3><p>${due.length} pattern${due.length === 1 ? '' : 's'} to review: <span lang="ko">${due.slice(0, 3).map((p) => esc(p.title)).join(', ')}${due.length > 3 ? ' …' : ''}</span></p></div>
+            <a class="btn primary" href="#greview">Review</a>
+          </section>`
+        : '';
+    })()}
     <p class="muted g-intro">Words carry meaning, but the endings and little words stuck to them tell you who did what, when, and why. Start at the top: each one builds on the last.</p>
     ${GRAMMAR_SETS.map(([name, from, to]) => {
       const set = grammar.points.slice(from, to);
@@ -1003,13 +1033,19 @@ function renderGrammarPoint(id: string) {
     </nav>`;
 }
 
-type GQ =
+type GQ = { pid: string } & (
   | { type: 'understand'; ko: string; q: string; options: string[]; answer: number; why: string }
   | { type: 'choose'; ko: string; en: string; options: string[]; answer: number; why: string }
-  | { type: 'build'; q: BuildQ; tiles: string[]; picked: number[] };
+  | { type: 'build'; q: BuildQ; tiles: string[]; picked: number[] }
+);
 
 interface GPractice {
+  /** The point being practised; for a review, the first of the points reviewed. */
   point: GrammarPoint;
+  /** Review: a few questions from each due point, mixed. */
+  review?: GrammarPoint[];
+  /** Per point in a review: questions asked and answered right. */
+  tally?: Record<string, { asked: number; right: number }>;
   items: GQ[];
   i: number;
   stage: 'ask' | 'feedback' | 'done';
@@ -1023,15 +1059,31 @@ let gp: GPractice | null = null;
 function startGrammarPractice(id: string) {
   const point = grammar.points.find((p) => p.id === id);
   if (!point) return renderNotFound();
-  const items: GQ[] = [
-    ...shuffle(point.understand).map((q): GQ => ({ type: 'understand', ko: q.ko, q: q.q, why: q.why, ...shuffledOptions(q.options, q.answer) })),
-    ...shuffle(point.make).map((q): GQ =>
-      q.kind === 'choose'
-        ? { type: 'choose', ko: q.ko, en: q.en, why: q.why, ...shuffledOptions(q.options, q.answer) }
-        : { type: 'build', q, tiles: shuffle([...q.answer, ...q.extra]), picked: [] },
-    ),
-  ];
+  const items: GQ[] = [...shuffle(point.understand).map((q) => understandQ(point, q)), ...shuffle(point.make).map((q) => makeQ(point, q))];
   gp = { point, items, i: 0, stage: 'ask', correct: 0 };
+  renderGrammarPractice();
+}
+
+function understandQ(point: GrammarPoint, q: GrammarPoint['understand'][number]): GQ {
+  return { pid: point.id, type: 'understand', ko: q.ko, q: q.q, why: q.why, ...shuffledOptions(q.options, q.answer) };
+}
+
+function makeQ(point: GrammarPoint, q: GrammarPoint['make'][number]): GQ {
+  return q.kind === 'choose'
+    ? { pid: point.id, type: 'choose', ko: q.ko, en: q.en, why: q.why, ...shuffledOptions(q.options, q.answer) }
+    : { pid: point.id, type: 'build', q, tiles: shuffle([...q.answer, ...q.extra]), picked: [] };
+}
+
+/** Review: one understand and one make question from each due point (most overdue first), mixed. */
+function startGrammarReview() {
+  const due = grammarDue().slice(0, REVIEW_POINTS);
+  if (!due.length) {
+    app.innerHTML = `<section class="card done"><h1>Nothing to review</h1><p>Grammar you've practised comes back here when it's due.</p><a class="btn primary block" href="#grammar">All grammar</a></section>`;
+    return;
+  }
+  const pick = <T,>(xs: T[]) => xs[Math.floor(Math.random() * xs.length)];
+  const items = shuffle(due.flatMap((p) => [understandQ(p, pick(p.understand)), makeQ(p, pick(p.make))]));
+  gp = { point: due[0], review: due, tally: {}, items, i: 0, stage: 'ask', correct: 0 };
   renderGrammarPractice();
 }
 
@@ -1041,6 +1093,12 @@ async function gAnswer(right: boolean, chosen?: number) {
   gp.right = right;
   gp.chosen = chosen;
   if (right) gp.correct++;
+  if (gp.tally) {
+    const pid = gp.items[gp.i].pid;
+    const t = (gp.tally[pid] ??= { asked: 0, right: 0 });
+    t.asked++;
+    if (right) t.right++;
+  }
   renderGrammarPractice();
 }
 
@@ -1055,22 +1113,62 @@ async function gNext() {
     return renderGrammarPractice();
   }
   gp.stage = 'done';
-  const prevBest = progress.grammar?.[gp.point.id]?.best ?? 0;
-  await commit({
-    ...progress,
-    grammar: { ...(progress.grammar ?? {}), [gp.point.id]: { best: Math.max(prevBest, gp.correct), last: new Date().toISOString() } },
-  });
+  const now = new Date();
+  const records = { ...(progress.grammar ?? {}) };
+  if (gp.review && gp.tally) {
+    for (const p of gp.review) {
+      const t = gp.tally[p.id];
+      if (t && records[p.id]) records[p.id] = afterReview(records[p.id], t.right, t.asked, now);
+    }
+  } else {
+    records[gp.point.id] = afterPractice(records[gp.point.id], gp.correct, gp.items.length, now);
+  }
+  await commit({ ...progress, grammar: records });
   renderGrammarPractice();
+}
+
+/** In a review, each question says which pattern it is about. */
+function reviewTag(pid: string): string {
+  if (!gp?.review) return '';
+  const p = grammar.points.find((x) => x.id === pid);
+  return p ? ` · <span lang="ko">${esc(p.title)}</span>` : '';
 }
 
 function renderGrammarPractice() {
   if (!gp) return;
   const total = gp.items.length;
   const head = `<header class="quiz-top">
-      <a class="icon-btn" href="#grammar=${gp.point.id}" aria-label="Close practice">${icon.close()}</a>
+      <a class="icon-btn" href="${gp.review ? '#grammar' : `#grammar=${gp.point.id}`}" aria-label="Close practice">${icon.close()}</a>
       ${bar(gp.i + (gp.stage === 'ask' ? 0 : 1), total, 'Practice progress')}
       <span class="count">${Math.min(gp.i + 1, total)}/${total}</span>
     </header>`;
+
+  if (gp.stage === 'done' && gp.review) {
+    const pct = Math.round((gp.correct / total) * 100);
+    const left = grammarDue().length;
+    app.innerHTML = `${head}
+      <section class="card done">
+        <p class="eyebrow">Grammar review</p>
+        <h1>${pct >= 80 ? 'Great job!' : pct >= 50 ? 'Nice work!' : 'Keep going!'}</h1>
+        <div class="score-ring" style="--p:${pct}"><div><b>${gp.correct}/${total}</b></div></div>
+        <ul class="g-review-list">${gp.review
+          .map((p) => {
+            const t = gp!.tally?.[p.id];
+            const r = progress.grammar?.[p.id];
+            return `<li><a href="#grammar=${p.id}"><b lang="ko">${esc(p.title)}</b><span>${t ? `${t.right}/${t.asked} right` : ''} · next ${r ? dueLabel(r, new Date()) : ''}</span></a></li>`;
+          })
+          .join('')}</ul>
+        <div class="g-done-actions">
+          ${left ? `<a class="btn primary block" href="#greview" id="g-more">Review ${left} more</a>` : ''}
+          <a class="btn block" href="#grammar">All grammar</a>
+        </div>
+      </section>`;
+    app.querySelector('#g-more')?.addEventListener('click', (ev) => {
+      ev.preventDefault();
+      startGrammarReview();
+    });
+    return;
+  }
 
   if (gp.stage === 'done') {
     const pct = Math.round((gp.correct / total) * 100);
@@ -1103,10 +1201,10 @@ function renderGrammarPractice() {
     const koOptions = item.type === 'choose';
     const prompt =
       item.type === 'understand'
-        ? `<p class="eyebrow">Understand</p>
+        ? `<p class="eyebrow">Understand${reviewTag(item.pid)}</p>
            <div class="ko-line"><h2 class="prompt-sentence" lang="ko">${esc(item.ko)}</h2>${speakButton(item.ko.replace(/·/g, ','))}</div>
            <p class="g-q">${esc(item.q)}</p>`
-        : `<p class="eyebrow">Make · fill the gap</p>
+        : `<p class="eyebrow">Make · fill the gap${reviewTag(item.pid)}</p>
            <h2 class="prompt-sentence" lang="ko">${esc(item.ko).replace('___', `<span class="g-gap">${fb ? esc(item.options[item.answer]) : '&nbsp;?&nbsp;'}</span>`)}</h2>
            <p class="context">${esc(item.en)}</p>`;
     body = `${prompt}
@@ -1121,7 +1219,7 @@ function renderGrammarPractice() {
   } else {
     const { q, tiles, picked } = item;
     const answerLine = picked.map((ti) => `<button class="g-tile in" data-unpick="${ti}" ${fb ? 'disabled' : ''} lang="ko">${esc(tiles[ti])}</button>`).join('');
-    body = `<p class="eyebrow">Make · build the sentence</p>
+    body = `<p class="eyebrow">Make · build the sentence${reviewTag(item.pid)}</p>
       <h2 class="prompt-en">${esc(q.en)}</h2>
       <div class="g-answer ${fb ? (gp.right ? 'ok' : 'no') : ''}" aria-label="Your sentence">${answerLine || '<span class="muted">Tap the tiles in order</span>'}</div>
       <div class="g-tiles">${tiles
@@ -1535,10 +1633,10 @@ function renderListenTest() {
 function route(resetScroll = true) {
   const hash = location.hash.slice(1) || 'home';
   const [name, arg] = hash.split('=');
-  document.querySelectorAll<HTMLAnchorElement>('#tabs a').forEach((a) => a.classList.toggle('on', a.dataset.tab === name || (name === 'word' && a.dataset.tab === 'words') || (name === 'gpractice' && a.dataset.tab === 'grammar')));
-  document.body.classList.toggle('in-quiz', name === 'quiz' || name === 'gpractice' || name === 'listen');
+  document.querySelectorAll<HTMLAnchorElement>('#tabs a').forEach((a) => a.classList.toggle('on', a.dataset.tab === name || (name === 'word' && a.dataset.tab === 'words') || ((name === 'gpractice' || name === 'greview') && a.dataset.tab === 'grammar')));
+  document.body.classList.toggle('in-quiz', name === 'quiz' || name === 'gpractice' || name === 'greview' || name === 'listen');
   if (name !== 'quiz') quiz = null;
-  if (name !== 'gpractice') gp = null;
+  if (name !== 'gpractice' && name !== 'greview') gp = null;
   if (name !== 'listen') lt = null;
   if (resetScroll) window.scrollTo(0, 0);
   switch (name) {
@@ -1548,6 +1646,7 @@ function route(resetScroll = true) {
     case 'read': return renderReader();
     case 'grammar': return arg ? renderGrammarPoint(arg) : renderGrammarList();
     case 'gpractice': return startGrammarPractice(arg);
+    case 'greview': return startGrammarReview();
     case 'settings': return renderSettings();
     case 'quiz': return startQuiz(arg === 'extra');
     case 'listen': return startListenTest();

@@ -32,7 +32,7 @@ export interface Progress {
   /** `listening` and `writing` (typed answers) are on unless set to false. */
   settings: { quizSize: number; voice?: string; rate?: number; listening?: boolean; writing?: boolean };
   /** Grammar practice: point id → best score (out of 10) and when it was last practised (ISO). */
-  grammar?: Record<string, { best: number; last: string }>;
+  grammar?: Record<string, { best: number; last: string; due?: string; step?: number }>;
   /** Listening test: best and last score (out of the number of questions), tests taken, last taken (ISO). */
   listenTest?: { best: number; last: number; of: number; taken: number; at: string };
 }
