@@ -4780,7 +4780,75 @@
     "수도/NNG": "water supply",
     "세/NNG": "bill, tax (전기세 = electricity bill)",
     "결/NNG": "condensation (결로)",
-    "곰팡이/NNG": "mould"
+    "곰팡이/NNG": "mould",
+    "영화제/NNG": "film festival",
+    "개최되다/VV": "to be held",
+    "공개되다/VV": "to be made public",
+    "개미/NNG": "ant",
+    "한참/MAG": "for a long time",
+    "시들다/VV": "to wilt",
+    "아동/NNG": "child, children",
+    "인물/NNG": "character, figure",
+    "군인/NNG": "soldier",
+    "듯이/EC": "as if, like",
+    "금고/NNG": "safe",
+    "노른자/NNG": "yolk",
+    "흰자/NNG": "egg white",
+    "주어/NNG": "subject (grammar)",
+    "선정되다/VV": "to be selected",
+    "적용되다/VV": "to apply, to be applied",
+    "실제/NNG": "actual, real",
+    "제한되다/VV": "to be restricted",
+    "식사량/NNG": "amount you eat",
+    "보행자/NNG": "pedestrian",
+    "법규/NNG": "laws, regulations",
+    "납기/NNG": "delivery date",
+    "체온/NNG": "body temperature",
+    "나름/NNB": "depends on",
+    "향상되다/VV": "to improve",
+    "능력/NNG": "ability",
+    "현대/NNG": "modern",
+    "국악/NNG": "Korean traditional music",
+    "재즈/NNG": "jazz",
+    "유연/XR": "flexible",
+    "제/XSN": "system (유연 근무제 = flexible working)",
+    "최대한/MAG": "as much as possible",
+    "거절하다/VV": "to refuse, to turn down",
+    "남해안/NNP": "south coast",
+    "척/NNB": "pretending (-는 척)",
+    "분/XSN": "part (삼분의 일 = one third)",
+    "삶/NNG": "life",
+    "음/ETN": "-ness (noun ending)",
+    "출간되다/VV": "to be published",
+    "출시되다/VV": "to be released",
+    "표시되다/VV": "to be shown, marked",
+    "해소되다/VV": "to be relieved, cleared up",
+    "엄청나다/VA": "to be enormous",
+    "간절히/MAG": "earnestly",
+    "고래/NNG": "whale",
+    "쇼핑몰/NNG": "shopping centre",
+    "미로/NNG": "maze",
+    "급격히/MAG": "sharply",
+    "취재/NNG": "reporting, news gathering",
+    "밝히다/VV": "to reveal, to uncover",
+    "새치기/NNG": "pushing in, queue-jumping",
+    "도자기/NNG": "pottery, ceramics",
+    "집밥/NNG": "home cooking",
+    "조명/NNG": "lighting",
+    "발레리나/NNG": "ballerina",
+    "존경하다/VV": "to respect, to look up to",
+    "꽃향기/NNG": "scent of flowers",
+    "절실히/MAG": "keenly",
+    "안개/NNG": "fog",
+    "이미지/NNG": "image",
+    "능률/NNG": "efficiency",
+    "이끌다/VV": "to lead",
+    "기획/NNG": "planning",
+    "변명/NNG": "excuse",
+    "산길/NNG": "mountain path",
+    "일출/NNG": "sunrise",
+    "지켜보다/VV": "to watch over",
+    "빛나다/VV": "to shine"
   },
   "words": {
     "계세요": [
@@ -9724,6 +9792,149 @@
       {
         "f": "-어요",
         "g": "polite ending"
+      }
+    ],
+    "개최돼요": [
+      {
+        "f": "개최되다",
+        "g": "to be held",
+        "id": "w4136"
+      },
+      {
+        "f": "-어요",
+        "g": "polite ending"
+      }
+    ],
+    "공개될": [
+      {
+        "f": "공개되다",
+        "g": "to be made public",
+        "id": "w4138"
+      },
+      {
+        "f": "-ㄹ",
+        "g": "(future, describes the next word)"
+      }
+    ],
+    "선정됐어요": [
+      {
+        "f": "선정되다",
+        "g": "to be selected",
+        "id": "w4153"
+      },
+      {
+        "f": "-었",
+        "g": "past tense"
+      },
+      {
+        "f": "-어요",
+        "g": "polite ending"
+      }
+    ],
+    "적용돼요": [
+      {
+        "f": "적용되다",
+        "g": "to apply, to be applied",
+        "id": "w4157"
+      },
+      {
+        "f": "-어요",
+        "g": "polite ending"
+      }
+    ],
+    "제한돼요": [
+      {
+        "f": "제한되다",
+        "g": "to be restricted",
+        "id": "w4158"
+      },
+      {
+        "f": "-어요",
+        "g": "polite ending"
+      }
+    ],
+    "향상됐어요": [
+      {
+        "f": "향상되다",
+        "g": "to improve",
+        "id": "w4166"
+      },
+      {
+        "f": "-었",
+        "g": "past tense"
+      },
+      {
+        "f": "-어요",
+        "g": "polite ending"
+      }
+    ],
+    "출간된": [
+      {
+        "f": "출간되다",
+        "g": "to be published",
+        "id": "w4180"
+      },
+      {
+        "f": "-ㄴ",
+        "g": "(past, describes the next word)"
+      }
+    ],
+    "출시될": [
+      {
+        "f": "출시되다",
+        "g": "to be released",
+        "id": "w4181"
+      },
+      {
+        "f": "-ㄹ",
+        "g": "(future, describes the next word)"
+      }
+    ],
+    "표시돼": [
+      {
+        "f": "표시되다",
+        "g": "to be shown",
+        "id": "w4182"
+      },
+      {
+        "f": "-어",
+        "g": "(joins to 있다: is …-ed)"
+      }
+    ],
+    "해소됐어요": [
+      {
+        "f": "해소되다",
+        "g": "to be cleared up",
+        "id": "w4183"
+      },
+      {
+        "f": "-었",
+        "g": "past tense"
+      },
+      {
+        "f": "-어요",
+        "g": "polite ending"
+      }
+    ],
+    "간절히": [
+      {
+        "f": "간절히",
+        "g": "earnestly",
+        "id": "w4188"
+      }
+    ],
+    "급격히": [
+      {
+        "f": "급격히",
+        "g": "sharply",
+        "id": "w4191"
+      }
+    ],
+    "절실히": [
+      {
+        "f": "절실히",
+        "g": "keenly",
+        "id": "w4221"
       }
     ]
   },
