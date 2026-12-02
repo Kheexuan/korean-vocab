@@ -102,6 +102,11 @@ AFTER_NADA = "(-고 나서) after doing"
 GE_DOEDA = "(-게 되다) end up, come to"
 # -든지 straight after a verb stem (가든지 말든지, 타든지 걷든지) offers a choice; after 이다 (언제든지) it means "any … at all".
 OR_DEUNJI = "or, either … or (whichever)"
+# 따르다 after 에 is "according to" (계획에 따라), after an object marker "to follow"; our only entry is "to pour".
+ACCORDING_TO = "(-에 따라) according to, depending on"
+FOLLOW = "to follow"
+# 로 straight after -기 in 기로 하다/했다 is "decide to" (가기로 했어요).
+GIRO_HADA = "decide to (-기로 하다)"
 
 
 def key(m) -> str:
@@ -155,6 +160,13 @@ def main():
                             gloss = GE_DOEDA
                         if k == "든지/EC" and not context.get(x["ko"], {}).get(k) and not (prev and prev["tag"] == "VCP"):
                             gloss = OR_DEUNJI
+                        if k == "따르다/VV" and not own and not context.get(x["ko"], {}).get(k) and prev:
+                            if prev["tag"] == "JKB" and prev["form"] == "에":
+                                gloss = ACCORDING_TO
+                            elif prev["tag"] == "JKO":
+                                gloss = FOLLOW
+                        if k == "로/JKB" and not context.get(x["ko"], {}).get(k) and prev and prev["tag"] == "ETN" and prev["form"] == "기" and ("기로 하" in x["ko"] or "기로 했" in x["ko"] or "기로 해" in x["ko"]):
+                            gloss = GIRO_HADA
                         if gloss is None:
                             todo.setdefault(k, x["ko"])
                             continue
@@ -172,7 +184,7 @@ def main():
                             # Another dictionary word: link only if exactly one entry fits this spelling AND part of speech
                             # (so the subject marker 이 never links to 이 "this").
                             fits = [o for o in by_lemma.get(m["lemma"], []) if m["tag"] in POS_TAGS.get(o["pos"], set())]
-                            if len(fits) == 1:
+                            if len(fits) == 1 and gloss not in (ACCORDING_TO, FOLLOW):
                                 part["id"] = fits[0]["id"]
                             elif related_form and not by_lemma.get(m["lemma"]):
                                 # No entry of its own (e.g. 입원하다 when only 입원 is listed): link to the headword.
