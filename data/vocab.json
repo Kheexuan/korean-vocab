@@ -2,7 +2,7 @@
   "meta": {
     "version": "0.1.0",
     "language": "ko",
-    "title": "Korean core vocabulary — 7630 words",
+    "title": "Korean core vocabulary — 7670 words",
     "description": "Ordered for conversation: survival phrases first, then the most frequent spoken words. Each entry is one word; words spelled the same but with different meanings are separate entries linked by 'related'.",
     "license": "Original glosses and example sentences written for this project. To be verified against NIKL's Basic Korean Dictionary (한국어기초사전, krdict.korean.go.kr) — used for checking only, no dictionary text copied — and approved by a native speaker.",
     "reviewStatus": "All entries are 'draft' until a native Korean speaker approves them.",
@@ -407726,6 +407726,2077 @@
                 }
               ],
               "form": "토너먼트",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7631",
+      "order": 7631,
+      "unit": 383,
+      "tier": "expert",
+      "lemma": "보험료",
+      "pos": "noun",
+      "rom": "boheomnyo",
+      "pron": "보험뇨",
+      "hanja": "保險料",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "insurance premium"
+          ],
+          "examples": [
+            {
+              "ko": "나이에 비해 보험료가 비싼 편이에요.",
+              "en": "The premium is high for my age.",
+              "form": "보험료",
+              "level": "haeyo"
+            },
+            {
+              "ko": "사고가 난 뒤로 보험료가 올랐어요.",
+              "en": "My premium went up after the accident.",
+              "form": "보험료",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "보험료가 왜 이렇게 많이 나왔어요?",
+                  "en": "Why is the premium so high?"
+                },
+                {
+                  "s": "B",
+                  "ko": "보장 범위를 넓혀서 그래요. 다시 확인해 봐야겠어요.",
+                  "en": "We widened the cover. I'll need to check it again."
+                }
+              ],
+              "form": "보험료",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7632",
+      "order": 7632,
+      "unit": 383,
+      "tier": "expert",
+      "lemma": "보험금",
+      "pos": "noun",
+      "rom": "boheomgeum",
+      "hanja": "保險金",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "insurance payout, claim money"
+          ],
+          "examples": [
+            {
+              "ko": "수술비를 보험금으로 받았어요.",
+              "en": "I got the cost of the operation back from the insurance.",
+              "form": "보험금",
+              "level": "haeyo"
+            },
+            {
+              "ko": "보험금을 받으려면 서류가 필요해요.",
+              "en": "You need documents to receive the payout.",
+              "form": "보험금",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "보험금 언제 나와요?",
+                  "en": "When does the insurance pay out?"
+                },
+                {
+                  "s": "B",
+                  "ko": "서류가 들어가는 대로 지급된대요.",
+                  "en": "As soon as the documents go in, apparently."
+                }
+              ],
+              "form": "보험금",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7633",
+      "order": 7633,
+      "unit": 383,
+      "tier": "expert",
+      "lemma": "해지",
+      "pos": "noun",
+      "rom": "haeji",
+      "hanja": "解止",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "cancellation, termination (of a contract)"
+          ],
+          "note": "해지하다 = to cancel",
+          "examples": [
+            {
+              "ko": "안 쓰는 보험을 해지했어요.",
+              "en": "I cancelled an insurance policy I was not using.",
+              "form": "해지",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "중도 해지를 하면 손해를 봐요.",
+              "en": "You lose money if you cancel early.",
+              "form": "해지",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 적금 깰까요?",
+                  "en": "Shall I break this savings plan?"
+                },
+                {
+                  "s": "B",
+                  "ko": "지금 해지하면 이자를 거의 못 받을 테니까 조금 더 기다려요.",
+                  "en": "If you cancel now you'll get almost no interest, so wait a bit longer."
+                }
+              ],
+              "form": "해지",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7634",
+      "order": 7634,
+      "unit": 383,
+      "tier": "expert",
+      "lemma": "약관",
+      "pos": "noun",
+      "rom": "yakgwan",
+      "pron": "약꽌",
+      "hanja": "約款",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "terms and conditions, the small print"
+          ],
+          "examples": [
+            {
+              "ko": "가입하기 전에 약관을 꼼꼼히 읽으세요.",
+              "en": "Read the terms carefully before you sign up.",
+              "form": "약관",
+              "level": "haeyo"
+            },
+            {
+              "ko": "약관에 따라 보상이 안 될 수도 있어요.",
+              "en": "Depending on the terms, you may not be covered.",
+              "form": "약관",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 보험금을 못 받았어요?",
+                  "en": "Why didn't you get the payout?"
+                },
+                {
+                  "s": "B",
+                  "ko": "약관을 제대로 안 읽었더니 해당이 안 된대요.",
+                  "en": "I hadn't read the small print properly, and it turns out I'm not covered."
+                }
+              ],
+              "form": "약관",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7635",
+      "order": 7635,
+      "unit": 383,
+      "tier": "expert",
+      "lemma": "청구",
+      "pos": "noun",
+      "rom": "cheonggu",
+      "hanja": "請求",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "claim, demand (for payment)"
+          ],
+          "note": "청구서 = bill, invoice",
+          "examples": [
+            {
+              "ko": "병원비를 보험사에 청구했어요.",
+              "en": "I claimed the hospital bill from the insurer.",
+              "form": "청구",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "이번 달 카드 청구 금액이 많아요.",
+              "en": "This month's card bill is large.",
+              "form": "청구",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "보험금 청구는 어떻게 해요?",
+                  "en": "How do I make an insurance claim?"
+                },
+                {
+                  "s": "B",
+                  "ko": "앱으로 영수증을 찍어서 보내면 돼요.",
+                  "en": "Just photograph the receipt and send it via the app."
+                }
+              ],
+              "form": "청구",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7636",
+      "order": 7636,
+      "unit": 383,
+      "tier": "expert",
+      "lemma": "실손보험",
+      "pos": "noun",
+      "rom": "silsonboheom",
+      "pron": "실쏜보험",
+      "hanja": "實損保險",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "medical expenses insurance (covering actual costs)"
+          ],
+          "examples": [
+            {
+              "ko": "실손보험 덕분에 병원비 부담이 줄었어요.",
+              "en": "Thanks to medical expenses insurance, hospital bills are easier.",
+              "form": "실손보험",
+              "level": "haeyo"
+            },
+            {
+              "ko": "실손보험은 거의 모든 사람이 들어요.",
+              "en": "Almost everyone has medical expenses insurance.",
+              "form": "실손보험",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "치과 치료도 보험이 돼요?",
+                  "en": "Does insurance cover dental treatment?"
+                },
+                {
+                  "s": "B",
+                  "ko": "실손보험에 따라 다르니까 확인해 봐야겠어요.",
+                  "en": "It depends on the medical-expenses policy, so I'll have to check."
+                }
+              ],
+              "form": "실손보험",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7637",
+      "order": 7637,
+      "unit": 383,
+      "tier": "expert",
+      "lemma": "자동차보험",
+      "pos": "noun",
+      "rom": "jadongchaboheom",
+      "hanja": "自動車保險",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "car insurance"
+          ],
+          "examples": [
+            {
+              "ko": "자동차보험을 갱신할 때가 됐어요.",
+              "en": "It's time to renew the car insurance.",
+              "form": "자동차보험",
+              "level": "haeyo"
+            },
+            {
+              "ko": "사고를 내서 자동차보험료가 올랐어요.",
+              "en": "I had an accident, so my car insurance went up.",
+              "form": "자동차보험",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "새 차 샀다면서요?",
+                  "en": "I hear you bought a new car?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 산 김에 자동차보험도 바꿨어요.",
+                  "en": "Yes, and while I was at it I changed my car insurance too."
+                }
+              ],
+              "form": "자동차보험",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7638",
+      "order": 7638,
+      "unit": 383,
+      "tier": "expert",
+      "lemma": "생명보험",
+      "pos": "noun",
+      "rom": "saengmyeongboheom",
+      "hanja": "生命保險",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "life insurance"
+          ],
+          "examples": [
+            {
+              "ko": "아이가 태어나서 생명보험에 가입했어요.",
+              "en": "I took out life insurance when my child was born.",
+              "form": "생명보험",
+              "level": "haeyo"
+            },
+            {
+              "ko": "생명보험은 가족을 위한 준비예요.",
+              "en": "Life insurance is a way of looking after your family.",
+              "form": "생명보험",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "생명보험 꼭 들어야 해요?",
+                  "en": "Do I really need life insurance?"
+                },
+                {
+                  "s": "B",
+                  "ko": "가족이 있다면 하나쯤은 드는 게 좋아요.",
+                  "en": "If you have a family, it is good to have one."
+                }
+              ],
+              "form": "생명보험",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7639",
+      "order": 7639,
+      "unit": 383,
+      "tier": "expert",
+      "lemma": "피보험자",
+      "pos": "noun",
+      "rom": "piboheomja",
+      "pron": "피보험짜",
+      "hanja": "被保險者",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "the insured (person)"
+          ],
+          "examples": [
+            {
+              "ko": "피보험자 이름을 정확히 쓰세요.",
+              "en": "Write the name of the insured person correctly.",
+              "form": "피보험자",
+              "level": "haeyo"
+            },
+            {
+              "ko": "계약자와 피보험자가 다를 수 있어요.",
+              "en": "The policyholder and the insured can be different people.",
+              "form": "피보험자",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 보험 누구 이름으로 들었어요?",
+                  "en": "Whose name is this insurance in?"
+                },
+                {
+                  "s": "B",
+                  "ko": "제가 내고 피보험자는 아이예요.",
+                  "en": "I pay, and my child is the insured."
+                }
+              ],
+              "form": "피보험자",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7640",
+      "order": 7640,
+      "unit": 383,
+      "tier": "expert",
+      "lemma": "보험설계사",
+      "pos": "noun",
+      "rom": "boheomseolgyesa",
+      "hanja": "保險設計士",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "insurance adviser, insurance agent"
+          ],
+          "examples": [
+            {
+              "ko": "보험설계사와 상담하고 가입했어요.",
+              "en": "I signed up after talking to an insurance adviser.",
+              "form": "보험설계사",
+              "level": "haeyo"
+            },
+            {
+              "ko": "보험설계사가 너무 많은 상품을 권해서 부담스러웠어요.",
+              "en": "The adviser pushed too many products, which was off-putting.",
+              "form": "보험설계사",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "어떤 보험이 좋을까요?",
+                  "en": "Which insurance would be good?"
+                },
+                {
+                  "s": "B",
+                  "ko": "보험설계사한테 물어볼 테니까 잠깐만 기다려요.",
+                  "en": "I'll ask an insurance adviser, so hold on a moment."
+                }
+              ],
+              "form": "보험설계사",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7641",
+      "order": 7641,
+      "unit": 383,
+      "tier": "expert",
+      "lemma": "갱신",
+      "pos": "noun",
+      "rom": "gaengsin",
+      "hanja": "更新",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "renewal; updating (a record)"
+          ],
+          "note": "갱신하다 = to renew; 신기록 갱신 = breaking a record",
+          "examples": [
+            {
+              "ko": "여권을 갱신해야 해요.",
+              "en": "I need to renew my passport.",
+              "form": "갱신",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "그 선수가 세계 기록을 갱신했어요.",
+              "en": "That athlete broke the world record.",
+              "form": "갱신",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "면허증 기한이 지났어요.",
+                  "en": "My licence has expired."
+                },
+                {
+                  "s": "B",
+                  "ko": "지금 바로 갱신해야겠어요.",
+                  "en": "You'll need to renew it right away."
+                }
+              ],
+              "form": "갱신",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7642",
+      "order": 7642,
+      "unit": 383,
+      "tier": "expert",
+      "lemma": "납입",
+      "pos": "noun",
+      "rom": "nabip",
+      "pron": "나빕",
+      "hanja": "納入",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "payment (of premiums or fees)"
+          ],
+          "note": "납입하다 = to pay in",
+          "examples": [
+            {
+              "ko": "보험료 납입 기간이 20년이에요.",
+              "en": "Premiums are paid over twenty years.",
+              "form": "납입",
+              "level": "haeyo"
+            },
+            {
+              "ko": "매달 자동으로 납입돼요.",
+              "en": "It is paid in automatically every month.",
+              "form": "납입",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이번 달 보험료 냈어요?",
+                  "en": "Have you paid this month's premium?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 월급이 들어오는 대로 납입했어요.",
+                  "en": "Yes, I paid it as soon as my salary came in."
+                }
+              ],
+              "form": "납입",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7643",
+      "order": 7643,
+      "unit": 383,
+      "tier": "expert",
+      "lemma": "환급금",
+      "pos": "noun",
+      "rom": "hwangeupgeum",
+      "pron": "환급끔",
+      "hanja": "還給金",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "refund, rebate (of tax or premiums)"
+          ],
+          "examples": [
+            {
+              "ko": "연말정산으로 환급금을 받았어요.",
+              "en": "I got a tax refund from the year-end settlement.",
+              "form": "환급금",
+              "level": "haeyo"
+            },
+            {
+              "ko": "보험을 깨면 환급금이 적어요.",
+              "en": "If you cancel the policy, the refund is small.",
+              "form": "환급금",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "세금 돌려받았어요?",
+                  "en": "Did you get tax back?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 환급금이 생각에 비해 많던데요.",
+                  "en": "Yes, the refund was more than I expected."
+                }
+              ],
+              "form": "환급금",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7644",
+      "order": 7644,
+      "unit": 383,
+      "tier": "expert",
+      "lemma": "중개",
+      "pos": "noun",
+      "rom": "junggae",
+      "hanja": "仲介",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "brokering, agency (between parties)"
+          ],
+          "note": "부동산 중개 = estate agency",
+          "examples": [
+            {
+              "ko": "부동산 중개 수수료를 냈어요.",
+              "en": "I paid the estate agent's fee.",
+              "form": "중개",
+              "level": "haeyo"
+            },
+            {
+              "ko": "그 회사는 중고차 거래를 중개해요.",
+              "en": "That company brokers second-hand car sales.",
+              "form": "중개",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "집은 어떻게 구했어요?",
+                  "en": "How did you find the flat?"
+                },
+                {
+                  "s": "B",
+                  "ko": "중개 앱으로 찾았는데 생각보다 쉽던데요.",
+                  "en": "I found it through an agency app; it was easier than I thought."
+                }
+              ],
+              "form": "중개",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7645",
+      "order": 7645,
+      "unit": 383,
+      "tier": "expert",
+      "lemma": "대출금리",
+      "pos": "noun",
+      "rom": "daechulgeumni",
+      "pron": "대출금니",
+      "hanja": "貸出金利",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "loan interest rate"
+          ],
+          "examples": [
+            {
+              "ko": "대출금리가 올라서 이자 부담이 커졌어요.",
+              "en": "Loan rates rose, so interest payments got heavier.",
+              "form": "대출금리",
+              "level": "haeyo"
+            },
+            {
+              "ko": "은행마다 대출금리가 달라요.",
+              "en": "Loan rates differ from bank to bank.",
+              "form": "대출금리",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "집을 지금 살까요?",
+                  "en": "Shall we buy a house now?"
+                },
+                {
+                  "s": "B",
+                  "ko": "대출금리가 내릴 테니까 조금 기다려 보세요.",
+                  "en": "Loan rates should come down, so wait a little."
+                }
+              ],
+              "form": "대출금리",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7646",
+      "order": 7646,
+      "unit": 383,
+      "tier": "expert",
+      "lemma": "융자",
+      "pos": "noun",
+      "rom": "yungja",
+      "hanja": "融資",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "loan, financing"
+          ],
+          "examples": [
+            {
+              "ko": "은행에서 융자를 받아서 가게를 열었어요.",
+              "en": "I took out a bank loan to open the shop.",
+              "form": "융자",
+              "level": "haeyo"
+            },
+            {
+              "ko": "융자가 끼어 있는 집은 조심하세요.",
+              "en": "Be careful with houses that have loans secured on them.",
+              "form": "융자",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "사업 자금은 어떻게 마련했어요?",
+                  "en": "How did you raise the business funds?"
+                },
+                {
+                  "s": "B",
+                  "ko": "정부 융자를 받았어요.",
+                  "en": "I got a government loan."
+                }
+              ],
+              "form": "융자",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7647",
+      "order": 7647,
+      "unit": 383,
+      "tier": "expert",
+      "lemma": "계좌이체",
+      "pos": "noun",
+      "rom": "gyejwaiche",
+      "hanja": "計座移替",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "bank transfer"
+          ],
+          "examples": [
+            {
+              "ko": "월세를 계좌이체로 보냈어요.",
+              "en": "I sent the rent by bank transfer.",
+              "form": "계좌이체",
+              "level": "haeyo"
+            },
+            {
+              "ko": "계좌이체를 잘못하는 바람에 다른 사람한테 돈이 갔어요.",
+              "en": "I made a transfer error, so the money went to someone else.",
+              "form": "계좌이체",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "현금 없는데 어떡하죠?",
+                  "en": "I've no cash. What shall I do?"
+                },
+                {
+                  "s": "B",
+                  "ko": "계좌이체로 해도 된대요.",
+                  "en": "They say a bank transfer is fine."
+                }
+              ],
+              "form": "계좌이체",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7648",
+      "order": 7648,
+      "unit": 383,
+      "tier": "expert",
+      "lemma": "자동이체",
+      "pos": "noun",
+      "rom": "jadongiche",
+      "hanja": "自動移替",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "direct debit, standing order"
+          ],
+          "examples": [
+            {
+              "ko": "관리비를 자동이체로 내요.",
+              "en": "I pay the service charge by direct debit.",
+              "form": "자동이체",
+              "level": "haeyo"
+            },
+            {
+              "ko": "자동이체를 해 두면 잊어버릴 일이 없어요.",
+              "en": "With a direct debit set up, you never forget to pay.",
+              "form": "자동이체",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "통신비 또 연체됐어요.",
+                  "en": "My phone bill is overdue again."
+                },
+                {
+                  "s": "B",
+                  "ko": "자동이체로 바꾸는 게 좋겠어요.",
+                  "en": "You'd better switch to direct debit."
+                }
+              ],
+              "form": "자동이체",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7649",
+      "order": 7649,
+      "unit": 383,
+      "tier": "expert",
+      "lemma": "체크카드",
+      "pos": "noun",
+      "rom": "chekeukadeu",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "debit card"
+          ],
+          "examples": [
+            {
+              "ko": "체크카드는 통장에 있는 만큼만 쓸 수 있어요.",
+              "en": "With a debit card you can only spend what is in your account.",
+              "form": "체크카드",
+              "level": "haeyo"
+            },
+            {
+              "ko": "용돈을 체크카드로 받아요.",
+              "en": "I get my allowance on a debit card.",
+              "form": "체크카드",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "신용카드 안 써요?",
+                  "en": "Don't you use a credit card?"
+                },
+                {
+                  "s": "B",
+                  "ko": "과소비할 테니까 체크카드만 써요.",
+                  "en": "I'd overspend, so I only use a debit card."
+                }
+              ],
+              "form": "체크카드",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7650",
+      "order": 7650,
+      "unit": 383,
+      "tier": "expert",
+      "lemma": "무이자",
+      "pos": "noun",
+      "rom": "muija",
+      "hanja": "無利子",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "interest-free"
+          ],
+          "note": "무이자 할부 = interest-free instalments",
+          "examples": [
+            {
+              "ko": "노트북을 무이자 할부로 샀어요.",
+              "en": "I bought the laptop on interest-free instalments.",
+              "form": "무이자",
+              "level": "haeyo"
+            },
+            {
+              "ko": "친구한테 무이자로 돈을 빌렸어요.",
+              "en": "I borrowed money from a friend interest-free.",
+              "form": "무이자",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "세 달 할부 하면 이자 붙어요?",
+                  "en": "Is there interest on three monthly instalments?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아니요, 이 카드는 무이자래요.",
+                  "en": "No, this card is interest-free, apparently."
+                }
+              ],
+              "form": "무이자",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7651",
+      "order": 7651,
+      "unit": 384,
+      "tier": "expert",
+      "lemma": "무단횡단",
+      "pos": "noun",
+      "rom": "mudanhoengdan",
+      "hanja": "無斷橫斷",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "jaywalking"
+          ],
+          "examples": [
+            {
+              "ko": "무단횡단을 하다가 사고가 났어요.",
+              "en": "There was an accident while someone was jaywalking.",
+              "form": "무단횡단",
+              "level": "haeyo"
+            },
+            {
+              "ko": "바쁘다고 무단횡단하면 안 돼요.",
+              "en": "Don't jaywalk just because you're in a hurry.",
+              "form": "무단횡단",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "저기로 건너요!",
+                  "en": "Let's cross there!"
+                },
+                {
+                  "s": "B",
+                  "ko": "무단횡단이니까 횡단보도까지 가요.",
+                  "en": "That's jaywalking. Let's go to the crossing."
+                }
+              ],
+              "form": "무단횡단",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7652",
+      "order": 7652,
+      "unit": 384,
+      "tier": "expert",
+      "lemma": "끼어들기",
+      "pos": "noun",
+      "rom": "kkieodeulgi",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "cutting in (traffic)"
+          ],
+          "examples": [
+            {
+              "ko": "끼어들기 때문에 사고가 날 뻔했어요.",
+              "en": "Someone cut in and we nearly had an accident.",
+              "form": "끼어들기",
+              "level": "haeyo"
+            },
+            {
+              "ko": "끼어들기는 단속 대상이에요.",
+              "en": "Cutting in is subject to enforcement.",
+              "form": "끼어들기",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 경적을 울렸어요?",
+                  "en": "Why did you sound the horn?"
+                },
+                {
+                  "s": "B",
+                  "ko": "갑자기 끼어들기를 하는 바람에 놀랐어요.",
+                  "en": "Someone suddenly cut in and I got a fright."
+                }
+              ],
+              "form": "끼어들기",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7653",
+      "order": 7653,
+      "unit": 384,
+      "tier": "expert",
+      "lemma": "중앙선",
+      "pos": "noun",
+      "rom": "jungangseon",
+      "hanja": "中央線",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "centre line (on a road)"
+          ],
+          "examples": [
+            {
+              "ko": "중앙선을 넘으면 큰 사고가 날 수 있어요.",
+              "en": "Crossing the centre line can cause a serious accident.",
+              "form": "중앙선",
+              "level": "haeyo"
+            },
+            {
+              "ko": "노란색 중앙선은 넘으면 안 돼요.",
+              "en": "You mustn't cross a yellow centre line.",
+              "form": "중앙선",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 유턴을 안 해요?",
+                  "en": "Why don't you do a U-turn?"
+                },
+                {
+                  "s": "B",
+                  "ko": "중앙선이 실선이라서 안 돼요.",
+                  "en": "The centre line is solid, so I can't."
+                }
+              ],
+              "form": "중앙선",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7654",
+      "order": 7654,
+      "unit": 384,
+      "tier": "expert",
+      "lemma": "육교",
+      "pos": "noun",
+      "rom": "yukgyo",
+      "pron": "육꾜",
+      "hanja": "陸橋",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "footbridge, overpass"
+          ],
+          "examples": [
+            {
+              "ko": "육교를 건너서 학교에 가요.",
+              "en": "I cross the footbridge to get to school.",
+              "form": "육교",
+              "level": "haeyo"
+            },
+            {
+              "ko": "다리가 불편한 사람에게 육교는 힘들어요.",
+              "en": "Footbridges are hard for people with bad legs.",
+              "form": "육교",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "길 건너편에 어떻게 가요?",
+                  "en": "How do I get across the road?"
+                },
+                {
+                  "s": "B",
+                  "ko": "저기 육교로 건너면 돼요.",
+                  "en": "Use the footbridge over there."
+                }
+              ],
+              "form": "육교",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7655",
+      "order": 7655,
+      "unit": 384,
+      "tier": "expert",
+      "lemma": "지하도",
+      "pos": "noun",
+      "rom": "jihado",
+      "hanja": "地下道",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "underpass, subway (for pedestrians)"
+          ],
+          "examples": [
+            {
+              "ko": "지하도를 통해 길을 건넜어요.",
+              "en": "I crossed the road through the underpass.",
+              "form": "지하도",
+              "level": "haeyo"
+            },
+            {
+              "ko": "비가 많이 와서 지하도가 잠겼어요.",
+              "en": "The underpass flooded in the heavy rain.",
+              "form": "지하도",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "역 출구가 어디예요?",
+                  "en": "Where is the station exit?"
+                },
+                {
+                  "s": "B",
+                  "ko": "지하도로 쭉 가시면 나와요.",
+                  "en": "Go straight through the underpass and you will find it."
+                }
+              ],
+              "form": "지하도",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7656",
+      "order": 7656,
+      "unit": 384,
+      "tier": "expert",
+      "lemma": "범칙금",
+      "pos": "noun",
+      "rom": "beomchikgeum",
+      "pron": "범칙끔",
+      "hanja": "犯則金",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "on-the-spot fine (for a traffic offence)"
+          ],
+          "examples": [
+            {
+              "ko": "신호 위반으로 범칙금을 냈어요.",
+              "en": "I paid a fine for running a red light.",
+              "form": "범칙금",
+              "level": "haeyo"
+            },
+            {
+              "ko": "범칙금을 안 내면 금액이 늘어나요.",
+              "en": "If you do not pay the fine, it goes up.",
+              "form": "범칙금",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "경찰이 왜 세웠어요?",
+                  "en": "Why did the police stop you?"
+                },
+                {
+                  "s": "B",
+                  "ko": "안전벨트를 안 매서 범칙금을 받았어요.",
+                  "en": "I wasn't wearing a seat belt, so I got a fine."
+                }
+              ],
+              "form": "범칙금",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7657",
+      "order": 7657,
+      "unit": 384,
+      "tier": "expert",
+      "lemma": "과태료",
+      "pos": "noun",
+      "rom": "gwataeryo",
+      "hanja": "過怠料",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "penalty charge (administrative fine)"
+          ],
+          "examples": [
+            {
+              "ko": "주차 위반 과태료 고지서가 왔어요.",
+              "en": "A parking penalty notice arrived.",
+              "form": "과태료",
+              "level": "haeyo"
+            },
+            {
+              "ko": "신고를 늦게 해서 과태료를 냈어요.",
+              "en": "I paid a penalty for registering late.",
+              "form": "과태료",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 우편물은 뭐예요?",
+                  "en": "What is this letter?"
+                },
+                {
+                  "s": "B",
+                  "ko": "과속 과태료래요. 조심해야겠어요.",
+                  "en": "It's a speeding penalty. I'll have to be careful."
+                }
+              ],
+              "form": "과태료",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7658",
+      "order": 7658,
+      "unit": 384,
+      "tier": "expert",
+      "lemma": "면허정지",
+      "pos": "noun",
+      "rom": "myeonheojeongji",
+      "hanja": "免許停止",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "driving ban, licence suspension"
+          ],
+          "examples": [
+            {
+              "ko": "음주 운전으로 면허정지를 당했어요.",
+              "en": "I was banned from driving for drink-driving.",
+              "form": "면허정지",
+              "level": "haeyo"
+            },
+            {
+              "ko": "벌점이 쌓이면 면허정지가 돼요.",
+              "en": "Your licence is suspended if penalty points build up.",
+              "form": "면허정지",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "요즘 왜 버스 타요?",
+                  "en": "Why are you taking the bus these days?"
+                },
+                {
+                  "s": "B",
+                  "ko": "면허정지 중이라서 운전을 못 해요.",
+                  "en": "My licence is suspended, so I can't drive."
+                }
+              ],
+              "form": "면허정지",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7659",
+      "order": 7659,
+      "unit": 384,
+      "tier": "expert",
+      "lemma": "견인차",
+      "pos": "noun",
+      "rom": "gyeonincha",
+      "pron": "겨닌차",
+      "hanja": "牽引車",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "tow truck, breakdown truck"
+          ],
+          "examples": [
+            {
+              "ko": "사고 현장에 견인차가 왔어요.",
+              "en": "A tow truck came to the scene of the accident.",
+              "form": "견인차",
+              "level": "haeyo"
+            },
+            {
+              "ko": "불법 주차를 했다가 견인차가 차를 끌고 갔어요.",
+              "en": "I parked illegally and a tow truck took my car.",
+              "form": "견인차",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "차가 고장 났어요.",
+                  "en": "The car has broken down."
+                },
+                {
+                  "s": "B",
+                  "ko": "보험사에 전화하면 견인차를 보내 줄 테니까 기다려요.",
+                  "en": "Call the insurer and they'll send a tow truck, so wait."
+                }
+              ],
+              "form": "견인차",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7660",
+      "order": 7660,
+      "unit": 384,
+      "tier": "expert",
+      "lemma": "비보호",
+      "pos": "noun",
+      "rom": "biboho",
+      "hanja": "非保護",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "unprotected (turn), no signal for turning"
+          ],
+          "note": "비보호 좌회전 = turning left without a green arrow",
+          "examples": [
+            {
+              "ko": "이 교차로는 비보호 좌회전이에요.",
+              "en": "At this junction, left turns are unprotected.",
+              "form": "비보호",
+              "level": "haeyo"
+            },
+            {
+              "ko": "비보호 구간에서는 마주 오는 차를 잘 봐야 해요.",
+              "en": "Watch out for oncoming traffic at unprotected turns.",
+              "form": "비보호",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "지금 좌회전해도 돼요?",
+                  "en": "Can I turn left now?"
+                },
+                {
+                  "s": "B",
+                  "ko": "비보호니까 차가 안 올 때 가세요.",
+                  "en": "It's unprotected, so go when nothing is coming."
+                }
+              ],
+              "form": "비보호",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7661",
+      "order": 7661,
+      "unit": 384,
+      "tier": "expert",
+      "lemma": "주정차",
+      "pos": "noun",
+      "rom": "jujeongcha",
+      "hanja": "駐停車",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "stopping and parking"
+          ],
+          "note": "주정차 금지 = no stopping or parking",
+          "examples": [
+            {
+              "ko": "이곳은 주정차 금지 구역이에요.",
+              "en": "No stopping or parking here.",
+              "form": "주정차",
+              "level": "haeyo"
+            },
+            {
+              "ko": "소화전 앞에는 주정차를 하면 안 돼요.",
+              "en": "You mustn't stop or park in front of a fire hydrant.",
+              "form": "주정차",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "여기 잠깐 세워도 돼요?",
+                  "en": "Can I stop here for a moment?"
+                },
+                {
+                  "s": "B",
+                  "ko": "주정차 단속 카메라가 있던데요.",
+                  "en": "There was a parking enforcement camera, I saw."
+                }
+              ],
+              "form": "주정차",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7662",
+      "order": 7662,
+      "unit": 384,
+      "tier": "expert",
+      "lemma": "불법주차",
+      "pos": "noun",
+      "rom": "bulbeopjucha",
+      "pron": "불뻡주차",
+      "hanja": "不法駐車",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "illegal parking"
+          ],
+          "examples": [
+            {
+              "ko": "불법주차 때문에 길이 좁아졌어요.",
+              "en": "Illegal parking has narrowed the road.",
+              "form": "불법주차",
+              "level": "haeyo"
+            },
+            {
+              "ko": "불법주차한 차를 신고했어요.",
+              "en": "I reported an illegally parked car.",
+              "form": "불법주차",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 소방차가 못 들어가요?",
+                  "en": "Why can't the fire engine get in?"
+                },
+                {
+                  "s": "B",
+                  "ko": "골목에 불법주차가 너무 많아서요.",
+                  "en": "There is too much illegal parking in the alley."
+                }
+              ],
+              "form": "불법주차",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7663",
+      "order": 7663,
+      "unit": 384,
+      "tier": "expert",
+      "lemma": "과속방지턱",
+      "pos": "noun",
+      "rom": "gwasokbangjiteok",
+      "pron": "과속빵지턱",
+      "hanja": "過速防止-",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "speed bump"
+          ],
+          "examples": [
+            {
+              "ko": "과속방지턱 앞에서 속도를 줄이세요.",
+              "en": "Slow down before the speed bump.",
+              "form": "과속방지턱",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "과속방지턱을 못 보는 바람에 차가 덜컹했어요.",
+              "en": "I didn't see the speed bump, so the car jolted.",
+              "form": "과속방지턱",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 이렇게 천천히 가요?",
+                  "en": "Why are you going so slowly?"
+                },
+                {
+                  "s": "B",
+                  "ko": "과속방지턱이 많던데요.",
+                  "en": "There are lots of speed bumps."
+                }
+              ],
+              "form": "과속방지턱",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7664",
+      "order": 7664,
+      "unit": 384,
+      "tier": "expert",
+      "lemma": "어린이보호구역",
+      "pos": "noun",
+      "rom": "eorinibohoguyeok",
+      "hanja": "-保護區域",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "school zone, children's safety zone"
+          ],
+          "examples": [
+            {
+              "ko": "어린이보호구역에서는 시속 30킬로미터로 달려야 해요.",
+              "en": "In school zones you must drive at 30 kilometres an hour.",
+              "form": "어린이보호구역",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "어린이보호구역에서 사고를 내면 처벌이 무거워요.",
+              "en": "Penalties are heavy for accidents in school zones.",
+              "form": "어린이보호구역",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 갑자기 속도를 줄여요?",
+                  "en": "Why are you suddenly slowing down?"
+                },
+                {
+                  "s": "B",
+                  "ko": "어린이보호구역이라서요.",
+                  "en": "It's a school zone."
+                }
+              ],
+              "form": "어린이보호구역",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7665",
+      "order": 7665,
+      "unit": 384,
+      "tier": "expert",
+      "lemma": "단속카메라",
+      "pos": "noun",
+      "rom": "dansokkamera",
+      "hanja": "團束-",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "speed camera, enforcement camera"
+          ],
+          "examples": [
+            {
+              "ko": "단속카메라 앞에서만 속도를 줄이는 사람이 많아요.",
+              "en": "Many people slow down only in front of speed cameras.",
+              "form": "단속카메라",
+              "level": "haeyo"
+            },
+            {
+              "ko": "내비게이션이 단속카메라 위치를 알려 줘요.",
+              "en": "The satnav tells you where the speed cameras are.",
+              "form": "단속카메라",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "과태료가 또 나왔어요.",
+                  "en": "I've got another penalty notice."
+                },
+                {
+                  "s": "B",
+                  "ko": "단속카메라에 찍혔나 봐요. 천천히 다녀야겠어요.",
+                  "en": "You must have been caught on camera. You'll have to slow down."
+                }
+              ],
+              "form": "단속카메라",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7666",
+      "order": 7666,
+      "unit": 384,
+      "tier": "expert",
+      "lemma": "음주단속",
+      "pos": "noun",
+      "rom": "eumjudansok",
+      "hanja": "飮酒團束",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "drink-drive check"
+          ],
+          "examples": [
+            {
+              "ko": "밤에 음주단속을 하고 있었어요.",
+              "en": "They were doing drink-drive checks at night.",
+              "form": "음주단속",
+              "level": "haeyo"
+            },
+            {
+              "ko": "음주단속에 걸려서 면허가 취소됐어요.",
+              "en": "They were caught in a drink-drive check and lost their licence.",
+              "form": "음주단속",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 차들이 줄 서 있어요?",
+                  "en": "Why are the cars queuing?"
+                },
+                {
+                  "s": "B",
+                  "ko": "앞에서 음주단속을 하는 것 같던데요.",
+                  "en": "It looks like a drink-drive check up ahead."
+                }
+              ],
+              "form": "음주단속",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7667",
+      "order": 7667,
+      "unit": 384,
+      "tier": "expert",
+      "lemma": "운전대",
+      "pos": "noun",
+      "rom": "unjeondae",
+      "pron": "운전때",
+      "hanja": "運轉-",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "steering wheel"
+          ],
+          "note": "운전대를 잡다 = to drive, take the wheel",
+          "examples": [
+            {
+              "ko": "운전대를 두 손으로 잡으세요.",
+              "en": "Hold the wheel with both hands.",
+              "form": "운전대",
+              "level": "haeyo"
+            },
+            {
+              "ko": "술 마신 뒤에는 절대 운전대를 잡지 마세요.",
+              "en": "Never get behind the wheel after drinking.",
+              "form": "운전대",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "누가 운전할래요?",
+                  "en": "Who wants to drive?"
+                },
+                {
+                  "s": "B",
+                  "ko": "제가 운전대를 잡을 테니까 쉬세요.",
+                  "en": "I'll take the wheel, so you have a rest."
+                }
+              ],
+              "form": "운전대",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7668",
+      "order": 7668,
+      "unit": 384,
+      "tier": "expert",
+      "lemma": "사이드미러",
+      "pos": "noun",
+      "rom": "saideumireo",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "wing mirror, side mirror"
+          ],
+          "examples": [
+            {
+              "ko": "차선을 바꿀 때는 사이드미러를 보세요.",
+              "en": "Check your wing mirror when changing lanes.",
+              "form": "사이드미러",
+              "level": "haeyo"
+            },
+            {
+              "ko": "좁은 골목에서 사이드미러가 긁혔어요.",
+              "en": "The wing mirror got scraped in a narrow alley.",
+              "form": "사이드미러",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "사이드미러가 왜 접혀 있어요?",
+                  "en": "Why is the wing mirror folded in?"
+                },
+                {
+                  "s": "B",
+                  "ko": "주차하는 김에 접어 놨어요.",
+                  "en": "I folded it in while I was parking."
+                }
+              ],
+              "form": "사이드미러",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7669",
+      "order": 7669,
+      "unit": 384,
+      "tier": "expert",
+      "lemma": "와이퍼",
+      "pos": "noun",
+      "rom": "waipeo",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "windscreen wiper"
+          ],
+          "examples": [
+            {
+              "ko": "비가 와서 와이퍼를 켰어요.",
+              "en": "It was raining, so I turned on the wipers.",
+              "form": "와이퍼",
+              "level": "haeyo"
+            },
+            {
+              "ko": "와이퍼가 낡아서 잘 안 닦여요.",
+              "en": "The wipers are worn, so they do not clear the glass well.",
+              "form": "와이퍼",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "앞이 잘 안 보여요.",
+                  "en": "I can't see out of the front very well."
+                },
+                {
+                  "s": "B",
+                  "ko": "와이퍼를 바꿔야겠어요.",
+                  "en": "We'll have to change the wipers."
+                }
+              ],
+              "form": "와이퍼",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7670",
+      "order": 7670,
+      "unit": 384,
+      "tier": "expert",
+      "lemma": "깜빡이",
+      "pos": "noun",
+      "rom": "kkamppagi",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "indicator (on a car), blinker"
+          ],
+          "note": "깜빡이를 켜다 = to indicate",
+          "examples": [
+            {
+              "ko": "차선을 바꿀 때는 깜빡이를 켜세요.",
+              "en": "Indicate when you change lanes.",
+              "form": "깜빡이",
+              "level": "haeyo"
+            },
+            {
+              "ko": "깜빡이도 안 켜고 끼어들다니 너무해요.",
+              "en": "Cutting in without even indicating — that's too much.",
+              "form": "깜빡이",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 화났어요?",
+                  "en": "Why are you angry?"
+                },
+                {
+                  "s": "B",
+                  "ko": "앞차가 깜빡이를 안 켜는 바람에 부딪칠 뻔했어요.",
+                  "en": "The car in front didn't indicate, so we nearly crashed."
+                }
+              ],
+              "form": "깜빡이",
               "level": "haeyo"
             }
           ]

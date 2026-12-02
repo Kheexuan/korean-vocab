@@ -7606,7 +7606,44 @@
     "원정/NNG": "away (원정경기 = away game)",
     "조별/NNG": "by group (조별리그 = group stage)",
     "탈락/NNG": "elimination",
-    "16/SN": "sixteen"
+    "16/SN": "sixteen",
+    "수술비/NNG": "cost of an operation",
+    "지급되다/VV": "to be paid out",
+    "중도/NNG": "halfway, early (중도 해지 = early cancellation)",
+    "보험금/NNG": "insurance payout",
+    "해당/NNG": "applicable (해당이 되다 = to qualify)",
+    "보험사/NNG": "insurance company",
+    "실손/NNG": "actual loss (실손보험 = medical expenses insurance)",
+    "갱신하다/VV": "to renew",
+    "생명/NNG": "life",
+    "계약자/NNG": "policyholder, contracting party",
+    "설계사/NNG": "planner, adviser (보험설계사 = insurance adviser)",
+    "권하다/VV": "to recommend, urge",
+    "부담스럽다/VA": "to feel pressured, be a burden",
+    "납입되다/VV": "to be paid in",
+    "납입하다/VV": "to pay in",
+    "중개하다/VV": "to broker",
+    "통신비/NNG": "phone and internet bill",
+    "소비하다/VV": "to spend, consume (과소비하다 = to overspend)",
+    "무단/NNG": "without permission",
+    "횡단/NNG": "crossing",
+    "횡단하다/VV": "to cross (a road)",
+    "유턴/NNG": "U-turn",
+    "실선/NNG": "solid line",
+    "고지서/NNG": "bill, notice (of payment)",
+    "벌점/NNG": "penalty points",
+    "견인/NNG": "towing",
+    "좌회전/NNG": "left turn",
+    "구간/NNG": "section, stretch",
+    "마주/MAG": "facing, opposite (마주 오다 = to come towards)",
+    "소화전/NNG": "fire hydrant",
+    "덜컹/MAG": "with a jolt, clunk",
+    "시속/NNG": "speed per hour (시속 30킬로미터 = 30 km/h)",
+    "내비게이션/NNG": "satnav",
+    "과태료/NNG": "penalty charge",
+    "사이드/NNP": "side (사이드미러 = wing mirror)",
+    "미러/NNG": "mirror",
+    "닦이다/VV": "to be wiped, get clean"
   },
   "words": {
     "계세요": [
@@ -25123,6 +25160,462 @@
       {
         "f": "조별리그",
         "g": "group stage"
+      }
+    ],
+    "실손보험": [
+      {
+        "f": "실손보험",
+        "g": "medical expenses insurance (covering actual costs)"
+      }
+    ],
+    "실손보험은": [
+      {
+        "f": "실손보험",
+        "g": "medical expenses insurance (covering actual costs)"
+      },
+      {
+        "f": "은",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "실손보험에": [
+      {
+        "f": "실손보험",
+        "g": "medical expenses insurance (covering actual costs)"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      }
+    ],
+    "자동차보험을": [
+      {
+        "f": "자동차보험",
+        "g": "car insurance"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "생명보험에": [
+      {
+        "f": "생명보험",
+        "g": "life insurance"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      }
+    ],
+    "생명보험은": [
+      {
+        "f": "생명보험",
+        "g": "life insurance"
+      },
+      {
+        "f": "은",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "생명보험": [
+      {
+        "f": "생명보험",
+        "g": "life insurance"
+      }
+    ],
+    "보험설계사와": [
+      {
+        "f": "보험설계사",
+        "g": "insurance adviser, insurance agent"
+      },
+      {
+        "f": "와",
+        "g": "with"
+      }
+    ],
+    "보험설계사가": [
+      {
+        "f": "보험설계사",
+        "g": "insurance adviser, insurance agent"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "보험설계사한테": [
+      {
+        "f": "보험설계사",
+        "g": "insurance adviser, insurance agent"
+      },
+      {
+        "f": "한테",
+        "g": "to (a person, spoken)"
+      }
+    ],
+    "대출금리가": [
+      {
+        "f": "대출금리",
+        "g": "loan interest rate"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "계좌이체로": [
+      {
+        "f": "계좌이체",
+        "g": "bank transfer"
+      },
+      {
+        "f": "로",
+        "g": "by, with (means); toward; (-기로 하다) decide to"
+      }
+    ],
+    "계좌이체를": [
+      {
+        "f": "계좌이체",
+        "g": "bank transfer"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "자동이체로": [
+      {
+        "f": "자동이체",
+        "g": "direct debit, standing order"
+      },
+      {
+        "f": "로",
+        "g": "by, with (means); toward; (-기로 하다) decide to"
+      }
+    ],
+    "자동이체를": [
+      {
+        "f": "자동이체",
+        "g": "direct debit, standing order"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "체크카드는": [
+      {
+        "f": "체크카드",
+        "g": "debit card"
+      },
+      {
+        "f": "는",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "체크카드로": [
+      {
+        "f": "체크카드",
+        "g": "debit card"
+      },
+      {
+        "f": "로",
+        "g": "by, with (means); toward; (-기로 하다) decide to"
+      }
+    ],
+    "체크카드만": [
+      {
+        "f": "체크카드",
+        "g": "debit card"
+      },
+      {
+        "f": "만",
+        "g": "only, just"
+      }
+    ],
+    "무이자": [
+      {
+        "f": "무이자",
+        "g": "interest-free"
+      }
+    ],
+    "무이자로": [
+      {
+        "f": "무이자",
+        "g": "interest-free"
+      },
+      {
+        "f": "로",
+        "g": "by, with (means); toward; (-기로 하다) decide to"
+      }
+    ],
+    "무이자래요": [
+      {
+        "f": "무이자",
+        "g": "interest-free"
+      },
+      {
+        "f": "이다",
+        "g": "to be (is, am, are)"
+      },
+      {
+        "f": "-래요",
+        "g": "they say it is …"
+      }
+    ],
+    "무단횡단을": [
+      {
+        "f": "무단횡단",
+        "g": "jaywalking"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "무단횡단이니까": [
+      {
+        "f": "무단횡단",
+        "g": "jaywalking"
+      },
+      {
+        "f": "이다",
+        "g": "to be (is, am, are)"
+      },
+      {
+        "f": "-니까",
+        "g": "because, since"
+      }
+    ],
+    "중앙선이": [
+      {
+        "f": "중앙선",
+        "g": "centre line (on a road)"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "면허정지를": [
+      {
+        "f": "면허정지",
+        "g": "driving ban, licence suspension"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "면허정지가": [
+      {
+        "f": "면허정지",
+        "g": "driving ban, licence suspension"
+      },
+      {
+        "f": "가",
+        "g": "(with 되다/아니다) marks what something becomes or isn't"
+      }
+    ],
+    "면허정지": [
+      {
+        "f": "면허정지",
+        "g": "driving ban, licence suspension"
+      }
+    ],
+    "견인차가": [
+      {
+        "f": "견인차",
+        "g": "tow truck, breakdown truck"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "견인차를": [
+      {
+        "f": "견인차",
+        "g": "tow truck, breakdown truck"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "비보호": [
+      {
+        "f": "비보호",
+        "g": "unprotected (turn), no signal for turning"
+      }
+    ],
+    "비보호니까": [
+      {
+        "f": "비보호",
+        "g": "unprotected (turn), no signal for turning"
+      },
+      {
+        "f": "이다",
+        "g": "to be (is, am, are)"
+      },
+      {
+        "f": "-니까",
+        "g": "because, since"
+      }
+    ],
+    "불법주차": [
+      {
+        "f": "불법주차",
+        "g": "illegal parking"
+      }
+    ],
+    "불법주차가": [
+      {
+        "f": "불법주차",
+        "g": "illegal parking"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "과속방지턱": [
+      {
+        "f": "과속방지턱",
+        "g": "speed bump"
+      }
+    ],
+    "과속방지턱을": [
+      {
+        "f": "과속방지턱",
+        "g": "speed bump"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "과속방지턱이": [
+      {
+        "f": "과속방지턱",
+        "g": "speed bump"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "어린이보호구역에서는": [
+      {
+        "f": "어린이보호구역",
+        "g": "school zone, children's safety zone"
+      },
+      {
+        "f": "에서",
+        "g": "at, in (where something happens); from"
+      },
+      {
+        "f": "는",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "어린이보호구역에서": [
+      {
+        "f": "어린이보호구역",
+        "g": "school zone, children's safety zone"
+      },
+      {
+        "f": "에서",
+        "g": "at, in (where something happens); from"
+      }
+    ],
+    "어린이보호구역이라서요": [
+      {
+        "f": "어린이보호구역",
+        "g": "school zone, children's safety zone"
+      },
+      {
+        "f": "이다",
+        "g": "to be (is, am, are)"
+      },
+      {
+        "f": "-라서요",
+        "g": "because (it is) …"
+      }
+    ],
+    "단속카메라": [
+      {
+        "f": "단속카메라",
+        "g": "speed camera, enforcement camera"
+      }
+    ],
+    "단속카메라에": [
+      {
+        "f": "단속카메라",
+        "g": "speed camera, enforcement camera"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      }
+    ],
+    "음주단속을": [
+      {
+        "f": "음주단속",
+        "g": "drink-drive check"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "음주단속에": [
+      {
+        "f": "음주단속",
+        "g": "drink-drive check"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      }
+    ],
+    "사이드미러를": [
+      {
+        "f": "사이드미러",
+        "g": "wing mirror, side mirror"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "사이드미러가": [
+      {
+        "f": "사이드미러",
+        "g": "wing mirror, side mirror"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "끼어들기": [
+      {
+        "f": "끼어들기",
+        "g": "cutting in (traffic)",
+        "id": "w7652"
+      }
+    ],
+    "끼어들기를": [
+      {
+        "f": "끼어들기",
+        "g": "cutting in (traffic)",
+        "id": "w7652"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
       }
     ]
   },
