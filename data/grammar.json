@@ -1753,6 +1753,10 @@
     {
      "f": "-지",
      "g": "not"
+    },
+    {
+     "f": "않다",
+     "g": "not"
     }
    ],
    "avoid": [
@@ -9463,6 +9467,1899 @@
       "먹는지"
      ],
      "why": "뭐 + -(으)ㄹ지 = what to …"
+    }
+   ]
+  },
+  {
+   "id": "ieyo",
+   "title": "이에요 / 예요",
+   "pattern": "Noun + 이에요 (after a consonant) / 예요 (after a vowel)",
+   "meaning": "Is, am, are: says what something or someone is (\"It's a book\", \"I'm a student\").",
+   "explain": [
+    "After a consonant use 이에요 (학생이에요, 책상이에요); after a vowel use 예요 (의사예요, 커피예요).",
+    "It joins straight onto the noun with no space: 저는 회사원이에요 (I'm an office worker).",
+    "As a question, just raise your voice: 이거 뭐예요? (What is this?) 학생이에요? (Are you a student?)",
+    "Past: 이었어요 after a consonant, 였어요 after a vowel: 어제는 일요일이었어요 (Yesterday was Sunday).",
+    "\"Is not\" uses a different verb: 아니에요 (학생이 아니에요 = I'm not a student). Casual: 이야 / 야."
+   ],
+   "forms": [
+    {
+     "when": "After a consonant",
+     "add": "이에요",
+     "eg": "학생이에요 · 물이에요"
+    },
+    {
+     "when": "After a vowel",
+     "add": "예요",
+     "eg": "의사예요 · 커피예요"
+    },
+    {
+     "when": "Past",
+     "add": "이었어요 / 였어요",
+     "eg": "학생이었어요 · 의사였어요"
+    },
+    {
+     "when": "Not",
+     "add": "이/가 아니에요",
+     "eg": "학생이 아니에요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "저는 대학생이에요.",
+     "en": "I'm a university student."
+    },
+    {
+     "ko": "이 가방은 제 거예요.",
+     "en": "This bag is mine."
+    },
+    {
+     "ko": "화장실이 어디예요?",
+     "en": "Where is the toilet?"
+    },
+    {
+     "ko": "어제가 제 생일이었어요.",
+     "en": "Yesterday was my birthday."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-예요",
+     "g": "is"
+    },
+    {
+     "f": "-에요",
+     "g": "is"
+    },
+    {
+     "f": "이에요"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "저는 간호사예요.",
+     "q": "What does the speaker say?",
+     "options": [
+      "I'm a nurse.",
+      "I want to be a nurse.",
+      "I need a nurse."
+     ],
+     "answer": 0,
+     "why": "간호사예요 = (I) am a nurse."
+    },
+    {
+     "ko": "이게 얼마예요?",
+     "q": "What is the speaker asking?",
+     "options": [
+      "How much is this?",
+      "What is this?",
+      "Where is this?"
+     ],
+     "answer": 0,
+     "why": "얼마 = how much; 예요 = is."
+    },
+    {
+     "ko": "여기는 제 방이에요.",
+     "q": "What does it mean?",
+     "options": [
+      "This is my room.",
+      "My room is over there.",
+      "This is your room."
+     ],
+     "answer": 0,
+     "why": "제 방이에요 = (it) is my room."
+    },
+    {
+     "ko": "그 사람은 선생님이 아니에요.",
+     "q": "What do we learn?",
+     "options": [
+      "That person isn't a teacher.",
+      "That person is a teacher.",
+      "That person was a teacher."
+     ],
+     "answer": 0,
+     "why": "이/가 아니에요 = is not."
+    },
+    {
+     "ko": "어렸을 때 꿈이 가수였어요.",
+     "q": "What does it mean?",
+     "options": [
+      "My childhood dream was to be a singer.",
+      "I am a singer now.",
+      "I dream of meeting a singer."
+     ],
+     "answer": 0,
+     "why": "였어요 = was (past of 예요)."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "제 이름은 김민수___.",
+     "en": "My name is Kim Minsu.",
+     "options": [
+      "예요",
+      "이에요",
+      "이요",
+      "가요"
+     ],
+     "answer": 0,
+     "why": "수 ends in a vowel, so 예요."
+    },
+    {
+     "kind": "choose",
+     "ko": "이건 한국 음식___.",
+     "en": "This is Korean food.",
+     "options": [
+      "이에요",
+      "예요",
+      "에요",
+      "이요"
+     ],
+     "answer": 0,
+     "why": "식 ends in a consonant (ㄱ), so 이에요."
+    },
+    {
+     "kind": "choose",
+     "ko": "지난주 금요일이 시험___.",
+     "en": "The exam was last Friday.",
+     "options": [
+      "이었어요",
+      "였어요",
+      "이에요",
+      "있어요"
+     ],
+     "answer": 0,
+     "why": "험 ends in a consonant, and it is past: 이었어요."
+    },
+    {
+     "kind": "build",
+     "en": "This is my friend.",
+     "answer": [
+      "이 사람은",
+      "제 친구예요."
+     ],
+     "extra": [
+      "친구이에요."
+     ],
+     "why": "구 ends in a vowel: 친구예요, not 친구이에요."
+    },
+    {
+     "kind": "build",
+     "en": "I'm not Japanese.",
+     "answer": [
+      "저는",
+      "일본 사람이",
+      "아니에요."
+     ],
+     "extra": [
+      "일본 사람예요."
+     ],
+     "why": "\"Not\" is N이/가 아니에요."
+    }
+   ]
+  },
+  {
+   "id": "hamnida",
+   "title": "-ㅂ니다 / -습니다",
+   "pattern": "Stem + ㅂ니다 (after a vowel) / 습니다 (after a consonant)",
+   "meaning": "The formal polite style: news, announcements, presentations, the army and speaking to a group.",
+   "explain": [
+    "After a vowel add ㅂ니다 (가다 → 갑니다, 하다 → 합니다); after a consonant add 습니다 (먹다 → 먹습니다).",
+    "ㄹ stems drop the ㄹ: 살다 → 삽니다, 만들다 → 만듭니다.",
+    "Questions end in -ㅂ니까 / -습니까: 어디에 갑니까? (Where are you going?)",
+    "Past: -았/었습니다 (갔습니다, 먹었습니다). Nouns: 입니다 (학생입니다).",
+    "Everyday talk uses -아요/어요. You hear -습니다 in shops (감사합니다), on the underground, at work meetings and on the news."
+   ],
+   "forms": [
+    {
+     "when": "After a vowel",
+     "add": "-ㅂ니다",
+     "eg": "갑니다 · 합니다"
+    },
+    {
+     "when": "After a consonant",
+     "add": "-습니다",
+     "eg": "먹습니다 · 좋습니다"
+    },
+    {
+     "when": "Question",
+     "add": "-ㅂ니까 / -습니까",
+     "eg": "갑니까? · 있습니까?"
+    },
+    {
+     "when": "Noun",
+     "add": "입니다",
+     "eg": "학생입니다"
+    },
+    {
+     "when": "Past",
+     "add": "-았/었습니다",
+     "eg": "갔습니다 · 먹었습니다"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "처음 뵙겠습니다. 저는 이민지입니다.",
+     "en": "Nice to meet you. I'm Lee Minji."
+    },
+    {
+     "ko": "이번 역은 시청역입니다.",
+     "en": "This stop is City Hall."
+    },
+    {
+     "ko": "오늘 회의를 시작하겠습니다.",
+     "en": "I'll start today's meeting."
+    },
+    {
+     "ko": "질문이 있습니까?",
+     "en": "Are there any questions?"
+    }
+   ],
+   "tags": [
+    {
+     "f": "-ㅂ니다"
+    },
+    {
+     "f": "-습니다"
+    },
+    {
+     "f": "-ㅂ니까"
+    },
+    {
+     "f": "-습니까"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "문이 닫힙니다.",
+     "q": "Where would you most likely hear this?",
+     "options": [
+      "An announcement on a train",
+      "A chat with a close friend",
+      "A text to your younger sibling"
+     ],
+     "answer": 0,
+     "why": "-ㅂ니다 is the formal style used in announcements."
+    },
+    {
+     "ko": "감사합니다.",
+     "q": "What does it mean?",
+     "options": [
+      "Thank you.",
+      "I'm sorry.",
+      "Goodbye."
+     ],
+     "answer": 0,
+     "why": "감사하다 + ㅂ니다: the formal \"thank you\"."
+    },
+    {
+     "ko": "내일 다시 연락드리겠습니다.",
+     "q": "What will the speaker do?",
+     "options": [
+      "Get in touch again tomorrow",
+      "Meet you tomorrow",
+      "Call you right now"
+     ],
+     "answer": 0,
+     "why": "연락드리다 = get in touch (humble); -겠습니다 = will (formal)."
+    },
+    {
+     "ko": "이 자리에 앉아도 됩니까?",
+     "q": "What is the speaker asking?",
+     "options": [
+      "May I sit here?",
+      "Is this seat taken?",
+      "Where should I sit?"
+     ],
+     "answer": 0,
+     "why": "-아도 되다 = may; -ㅂ니까 makes it a formal question."
+    },
+    {
+     "ko": "저희 팀은 작년에 매출이 올랐습니다.",
+     "q": "What does it mean?",
+     "options": [
+      "Our team's sales went up last year.",
+      "Our team's sales will go up.",
+      "Our team's sales fell last year."
+     ],
+     "answer": 0,
+     "why": "올랐습니다 = went up (past, formal)."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "저는 서울에 ___.",
+     "en": "I live in Seoul. (formal)",
+     "options": [
+      "삽니다",
+      "살습니다",
+      "사습니다",
+      "살ㅂ니다"
+     ],
+     "answer": 0,
+     "why": "ㄹ stems drop the ㄹ: 살다 → 삽니다."
+    },
+    {
+     "kind": "choose",
+     "ko": "이 김치는 아주 ___.",
+     "en": "This kimchi is very spicy. (formal)",
+     "options": [
+      "맵습니다",
+      "맵ㅂ니다",
+      "매웁니다",
+      "맵니다"
+     ],
+     "answer": 0,
+     "why": "맵 ends in a consonant: 습니다."
+    },
+    {
+     "kind": "choose",
+     "ko": "회의는 몇 시에 ___?",
+     "en": "What time does the meeting start? (formal)",
+     "options": [
+      "시작합니까",
+      "시작합니다",
+      "시작해요까",
+      "시작습니까"
+     ],
+     "answer": 0,
+     "why": "A formal question ends in -ㅂ니까."
+    },
+    {
+     "kind": "build",
+     "en": "I am the manager. (formal)",
+     "answer": [
+      "제가",
+      "팀장입니다."
+     ],
+     "extra": [
+      "팀장습니다."
+     ],
+     "why": "Nouns take 입니다."
+    },
+    {
+     "kind": "build",
+     "en": "We will do our best. (formal)",
+     "answer": [
+      "최선을",
+      "다하겠습니다."
+     ],
+     "extra": [
+      "다하겠ㅂ니다."
+     ],
+     "why": "-겠 ends in a consonant, so 습니다."
+    }
+   ]
+  },
+  {
+   "id": "banmal",
+   "title": "반말: -아/어, -야",
+   "pattern": "Polite -아요/어요 without 요 · Noun + 야 (after a vowel) / 이야 (after a consonant)",
+   "meaning": "Casual speech (반말): for close friends, younger people and family.",
+   "explain": [
+    "Most verbs: drop the 요 from the polite form. 가요 → 가, 먹어요 → 먹어, 했어요 → 했어.",
+    "Nouns: 이에요/예요 becomes 이야/야. 학생이에요 → 학생이야, 친구예요 → 친구야.",
+    "Questions are the same words with a rising voice: 밥 먹었어? (Have you eaten?)",
+    "Only use it with people who use it with you, or who are clearly younger. With strangers, staff and older people use -아요/어요.",
+    "Friends often suggest moving to 반말: 우리 말 놓을까요? (Shall we speak casually?)"
+   ],
+   "forms": [
+    {
+     "when": "Verb (polite → casual)",
+     "add": "-아요/어요 → -아/어",
+     "eg": "가요 → 가 · 먹어요 → 먹어"
+    },
+    {
+     "when": "Past",
+     "add": "-았어요/었어요 → -았어/었어",
+     "eg": "갔어 · 먹었어"
+    },
+    {
+     "when": "Noun after a vowel",
+     "add": "야",
+     "eg": "친구야 · 뭐야?"
+    },
+    {
+     "when": "Noun after a consonant",
+     "add": "이야",
+     "eg": "학생이야 · 내 동생이야"
+    },
+    {
+     "when": "Not",
+     "add": "아니야",
+     "eg": "내 거 아니야"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "지금 어디야?",
+     "en": "Where are you now?"
+    },
+    {
+     "ko": "나 배고파. 뭐 먹을래?",
+     "en": "I'm hungry. What do you want to eat?"
+    },
+    {
+     "ko": "어제 영화 재밌었어?",
+     "en": "Was the film good yesterday?"
+    },
+    {
+     "ko": "이거 내 동생이야.",
+     "en": "This is my younger sibling."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-어",
+     "g": "casual ending"
+    },
+    {
+     "f": "-아",
+     "g": "casual ending"
+    },
+    {
+     "f": "-야",
+     "g": "casual"
+    },
+    {
+     "f": "-이야",
+     "g": "casual"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "밥 먹었어?",
+     "q": "Who would you most likely say this to?",
+     "options": [
+      "A close friend",
+      "Your new boss",
+      "A shop assistant"
+     ],
+     "answer": 0,
+     "why": "먹었어 without 요 is 반말: only for close friends or younger people."
+    },
+    {
+     "ko": "그거 내 거 아니야.",
+     "q": "What does it mean?",
+     "options": [
+      "That's not mine.",
+      "That's mine.",
+      "Where is mine?"
+     ],
+     "answer": 0,
+     "why": "아니야 = is not (casual)."
+    },
+    {
+     "ko": "오늘 너무 피곤해.",
+     "q": "What does it mean?",
+     "options": [
+      "I'm really tired today.",
+      "Are you tired today?",
+      "I wasn't tired today."
+     ],
+     "answer": 0,
+     "why": "피곤해 = 피곤해요 without 요."
+    },
+    {
+     "ko": "우리 이제 말 놓을까요?",
+     "q": "What is the speaker suggesting?",
+     "options": [
+      "Speaking casually from now on",
+      "Stopping talking",
+      "Speaking more formally"
+     ],
+     "answer": 0,
+     "why": "말을 놓다 = drop the polite endings and use 반말."
+    },
+    {
+     "ko": "이게 뭐야?",
+     "q": "What does it mean?",
+     "options": [
+      "What is this?",
+      "Where is this?",
+      "Whose is this?"
+     ],
+     "answer": 0,
+     "why": "뭐 + 야 = what is (casual)."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "(to a friend) 내일 시간 ___?",
+     "en": "Are you free tomorrow?",
+     "options": [
+      "있어",
+      "있어요",
+      "있습니까",
+      "있어야"
+     ],
+     "answer": 0,
+     "why": "To a friend: drop the 요 (있어요 → 있어)."
+    },
+    {
+     "kind": "choose",
+     "ko": "(to a friend) 이 사람은 내 동생___.",
+     "en": "This is my younger sibling.",
+     "options": [
+      "이야",
+      "야",
+      "이에요",
+      "예요"
+     ],
+     "answer": 0,
+     "why": "생 ends in a consonant: 이야."
+    },
+    {
+     "kind": "choose",
+     "ko": "(to a friend) 어제 뭐 ___?",
+     "en": "What did you do yesterday?",
+     "options": [
+      "했어",
+      "했어요",
+      "합니다",
+      "해요"
+     ],
+     "answer": 0,
+     "why": "Past casual: 했어요 → 했어."
+    },
+    {
+     "kind": "build",
+     "en": "(to a friend) I'm really busy today.",
+     "answer": [
+      "나",
+      "오늘",
+      "진짜",
+      "바빠."
+     ],
+     "alt": [
+      [
+       "오늘",
+       "나",
+       "진짜",
+       "바빠."
+      ]
+     ],
+     "extra": [
+      "저"
+     ],
+     "why": "In 반말 \"I\" is 나, not 저."
+    },
+    {
+     "kind": "build",
+     "en": "(to a friend) Where are you?",
+     "answer": [
+      "너",
+      "어디야?"
+     ],
+     "extra": [
+      "어디예요?"
+     ],
+     "why": "Noun + 야 for \"is\" in 반말."
+    }
+   ]
+  },
+  {
+   "id": "honorific",
+   "title": "-(으)시-",
+   "pattern": "Stem + 시 (after a vowel) / 으시 (after a consonant) + ending",
+   "meaning": "Shows respect to the person doing the action: older people, customers, your boss.",
+   "explain": [
+    "Put it between the stem and the ending: 가다 → 가세요 (가 + 시 + 어요), 읽다 → 읽으세요.",
+    "Past: -(으)셨어요: 가셨어요, 읽으셨어요.",
+    "You never use it about yourself: 저는 가요, but 선생님은 가세요.",
+    "Some verbs have their own respectful word instead: 먹다/마시다 → 드시다, 자다 → 주무시다, 있다 → 계시다, 말하다 → 말씀하시다.",
+    "Nouns change too: 집 → 댁, 나이 → 연세, 이름 → 성함, and 이/가 → 께서."
+   ],
+   "forms": [
+    {
+     "when": "After a vowel",
+     "add": "-시-",
+     "eg": "가세요 · 오셨어요"
+    },
+    {
+     "when": "After a consonant",
+     "add": "-으시-",
+     "eg": "읽으세요 · 앉으셨어요"
+    },
+    {
+     "when": "Formal",
+     "add": "-(으)십니다",
+     "eg": "가십니다 · 읽으십니다"
+    },
+    {
+     "when": "Own words",
+     "add": "드시다 · 주무시다 · 계시다",
+     "eg": "할머니께서 주무세요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "할아버지께서 신문을 읽으세요.",
+     "en": "Grandad is reading the paper."
+    },
+    {
+     "ko": "사장님은 회의에 가셨어요.",
+     "en": "The boss has gone to a meeting."
+    },
+    {
+     "ko": "어머니가 요리를 잘하세요.",
+     "en": "My mum is a good cook."
+    },
+    {
+     "ko": "손님, 뭘 찾으세요?",
+     "en": "What are you looking for? (to a customer)"
+    }
+   ],
+   "tags": [
+    {
+     "f": "-시",
+     "g": "honorific"
+    },
+    {
+     "f": "-으시",
+     "g": "honorific"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "선생님께서 오셨어요.",
+     "q": "What happened?",
+     "options": [
+      "The teacher has arrived.",
+      "I went to the teacher.",
+      "The teacher will come."
+     ],
+     "answer": 0,
+     "why": "오셨어요 = 오다 + 시 + past: came (respectful)."
+    },
+    {
+     "ko": "아버지는 회사에 다니세요.",
+     "q": "What does it say about the father?",
+     "options": [
+      "He works at a company.",
+      "He is visiting a company.",
+      "He is looking for a job."
+     ],
+     "answer": 0,
+     "why": "다니세요 = 다니다 (go to regularly) + 시 + 어요."
+    },
+    {
+     "ko": "할머니께서 주무세요.",
+     "q": "What is Grandma doing?",
+     "options": [
+      "Sleeping",
+      "Eating",
+      "Reading"
+     ],
+     "answer": 0,
+     "why": "주무시다 is the respectful word for 자다 (sleep)."
+    },
+    {
+     "ko": "사장님이 계세요?",
+     "q": "What is the speaker asking?",
+     "options": [
+      "Is the boss in?",
+      "Is the boss busy?",
+      "Where did the boss go?"
+     ],
+     "answer": 0,
+     "why": "계시다 is the respectful 있다 (be somewhere)."
+    },
+    {
+     "ko": "맛있게 드세요.",
+     "q": "When would you say this?",
+     "options": [
+      "When serving someone food",
+      "When leaving work",
+      "When paying"
+     ],
+     "answer": 0,
+     "why": "드시다 = eat (respectful): \"Enjoy your meal.\""
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "부장님이 지금 책을 ___.",
+     "en": "The manager is reading a book now.",
+     "options": [
+      "읽으세요",
+      "읽세요",
+      "읽어요세요",
+      "읽으요"
+     ],
+     "answer": 0,
+     "why": "읽 ends in a consonant: 으시 → 읽으세요."
+    },
+    {
+     "kind": "choose",
+     "ko": "할아버지께서 어제 병원에 ___.",
+     "en": "Grandad went to the hospital yesterday.",
+     "options": [
+      "가셨어요",
+      "갔으세요",
+      "가시어요",
+      "가었어요"
+     ],
+     "answer": 0,
+     "why": "Past honorific: 가 + 셨어요."
+    },
+    {
+     "kind": "choose",
+     "ko": "저는 학생이고 제 어머니는 선생님___.",
+     "en": "I'm a student and my mum is a teacher.",
+     "options": [
+      "이세요",
+      "이에요세요",
+      "세요",
+      "이셔요요"
+     ],
+     "answer": 0,
+     "why": "Noun + 이세요: respectful \"is\"."
+    },
+    {
+     "kind": "build",
+     "en": "Grandma is eating. (respectful)",
+     "answer": [
+      "할머니께서",
+      "진지를",
+      "드세요."
+     ],
+     "extra": [
+      "먹으세요."
+     ],
+     "why": "드시다 replaces 먹다 for elders; 진지 is the respectful word for a meal."
+    },
+    {
+     "kind": "build",
+     "en": "I'm going home now. (about yourself)",
+     "answer": [
+      "저는",
+      "이제",
+      "집에",
+      "가요."
+     ],
+     "extra": [
+      "가세요."
+     ],
+     "why": "Never use -시- about yourself."
+    }
+   ]
+  },
+  {
+   "id": "deul",
+   "title": "들",
+   "pattern": "Noun + 들",
+   "meaning": "Plural: more than one person or thing (\"students\", \"friends\").",
+   "explain": [
+    "Add 들 to a noun: 학생 → 학생들, 친구 → 친구들, 사람 → 사람들.",
+    "It is often left out when the number is clear: 사과 세 개 (three apples), not 사과들 세 개.",
+    "It is used most with people: 아이들, 여러분들, 선생님들.",
+    "It can also go on other words to show the action was done by several people: 많이들 드세요 (Everyone, eat up)."
+   ],
+   "forms": [
+    {
+     "when": "Any noun",
+     "add": "들",
+     "eg": "학생들 · 친구들 · 사람들"
+    },
+    {
+     "when": "With particles",
+     "add": "들 + 이/은/을",
+     "eg": "아이들이 · 친구들을"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "친구들하고 같이 여행을 갔어요.",
+     "en": "I went on a trip with my friends."
+    },
+    {
+     "ko": "사람들이 줄을 서 있어요.",
+     "en": "People are queueing."
+    },
+    {
+     "ko": "아이들이 공원에서 놀고 있어요.",
+     "en": "The children are playing in the park."
+    },
+    {
+     "ko": "여러분들, 잘 들으세요.",
+     "en": "Everyone, please listen carefully."
+    }
+   ],
+   "tags": [
+    {
+     "f": "들",
+     "g": "plural"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "학생들이 교실에 있어요.",
+     "q": "How many students are there?",
+     "options": [
+      "More than one",
+      "Exactly one",
+      "None"
+     ],
+     "answer": 0,
+     "why": "들 makes it plural: students."
+    },
+    {
+     "ko": "동료들이랑 점심을 먹었어요.",
+     "q": "Who did the speaker have lunch with?",
+     "options": [
+      "Colleagues",
+      "One colleague",
+      "Family"
+     ],
+     "answer": 0,
+     "why": "동료들 = colleagues."
+    },
+    {
+     "ko": "우리 아이들은 벌써 자요.",
+     "q": "What does it mean?",
+     "options": [
+      "Our children are already asleep.",
+      "Our child is still awake.",
+      "The children want to sleep."
+     ],
+     "answer": 0,
+     "why": "아이들 = children."
+    },
+    {
+     "ko": "많이들 드세요.",
+     "q": "Who is the speaker talking to?",
+     "options": [
+      "Several people at a meal",
+      "One close friend",
+      "A waiter"
+     ],
+     "answer": 0,
+     "why": "들 on 많이 shows the speaker means everyone."
+    },
+    {
+     "ko": "그 사람들 처음 봤어요.",
+     "q": "What does it mean?",
+     "options": [
+      "I saw those people for the first time.",
+      "I saw that person once.",
+      "I've never met them."
+     ],
+     "answer": 0,
+     "why": "사람들 = people."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "공원에 ___이 많아요.",
+     "en": "There are lots of people in the park.",
+     "options": [
+      "사람들",
+      "사람",
+      "사람을",
+      "사람도"
+     ],
+     "answer": 0,
+     "why": "\"People\" in general: 사람들."
+    },
+    {
+     "kind": "choose",
+     "ko": "저는 친구___하고 노래방에 갔어요.",
+     "en": "I went to karaoke with my friends.",
+     "options": [
+      "들",
+      "를",
+      "이",
+      "도"
+     ],
+     "answer": 0,
+     "why": "Friends (plural): 친구들."
+    },
+    {
+     "kind": "choose",
+     "ko": "사과 세 ___ 주세요.",
+     "en": "Three apples, please.",
+     "options": [
+      "개",
+      "개들",
+      "들",
+      "사람"
+     ],
+     "answer": 0,
+     "why": "With a number and counter, 들 is not needed."
+    },
+    {
+     "kind": "build",
+     "en": "The children are singing.",
+     "answer": [
+      "아이들이",
+      "노래를",
+      "불러요."
+     ],
+     "extra": [
+      "아이를"
+     ],
+     "why": "Children doing the action: 아이들 + 이."
+    },
+    {
+     "kind": "build",
+     "en": "I met my colleagues.",
+     "answer": [
+      "동료들을",
+      "만났어요."
+     ],
+     "extra": [
+      "동료들이"
+     ],
+     "why": "Colleagues are the object: 들 + 을."
+    }
+   ]
+  },
+  {
+   "id": "gi",
+   "title": "-기",
+   "pattern": "Verb stem + 기",
+   "meaning": "Turns a verb into a noun: \"doing\", \"to do\" (수영하기 = swimming).",
+   "explain": [
+    "Add 기 to any stem: 읽다 → 읽기 (reading), 걷다 → 걷기 (walking).",
+    "With adjectives about how easy something is: -기 쉽다 / 어렵다 / 좋다 / 편하다. 이 책은 읽기 쉬워요 (This book is easy to read).",
+    "Hobbies and likes: 제 취미는 요리하기예요. 노래하기를 좋아해요. (-는 것 means the same and is common in speech.)",
+    "Fixed patterns build on it: -기 전에 (before), -기 때문에 (because), -기로 하다 (decide to), -기 시작하다 (start to).",
+    "Lists and to-do notes often use -기: 우유 사기, 숙제하기."
+   ],
+   "forms": [
+    {
+     "when": "Any verb",
+     "add": "-기",
+     "eg": "읽기 · 쓰기 · 듣기"
+    },
+    {
+     "when": "Easy / hard",
+     "add": "-기 쉽다 / 어렵다",
+     "eg": "찾기 어려워요"
+    },
+    {
+     "when": "Start",
+     "add": "-기 시작하다",
+     "eg": "비가 오기 시작했어요"
+    },
+    {
+     "when": "Decide",
+     "add": "-기로 하다",
+     "eg": "가기로 했어요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "제 취미는 사진 찍기예요.",
+     "en": "My hobby is taking photos."
+    },
+    {
+     "ko": "이 동네는 살기 좋아요.",
+     "en": "This neighbourhood is a good place to live."
+    },
+    {
+     "ko": "갑자기 비가 오기 시작했어요.",
+     "en": "It suddenly started to rain."
+    },
+    {
+     "ko": "주말에 같이 등산하기로 했어요.",
+     "en": "We decided to go hiking together at the weekend."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-기",
+     "g": "noun"
+    },
+    {
+     "f": "-기",
+     "g": "(-기"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "한국어는 말하기가 제일 어려워요.",
+     "q": "What is hardest for the speaker?",
+     "options": [
+      "Speaking",
+      "Reading",
+      "Writing"
+     ],
+     "answer": 0,
+     "why": "말하기 = speaking."
+    },
+    {
+     "ko": "이 신발은 신기 편해요.",
+     "q": "What does it say about the shoes?",
+     "options": [
+      "They're comfortable to wear.",
+      "They're cheap.",
+      "They're hard to put on."
+     ],
+     "answer": 0,
+     "why": "-기 편하다 = comfortable to (do)."
+    },
+    {
+     "ko": "내년부터 운동하기로 했어요.",
+     "q": "What did the speaker decide?",
+     "options": [
+      "To start exercising next year",
+      "To stop exercising",
+      "To exercise today"
+     ],
+     "answer": 0,
+     "why": "-기로 하다 = decide to."
+    },
+    {
+     "ko": "여기서는 택시 잡기가 힘들어요.",
+     "q": "What does it mean?",
+     "options": [
+      "It's hard to get a taxi here.",
+      "There are lots of taxis here.",
+      "It's easy to get a taxi here."
+     ],
+     "answer": 0,
+     "why": "잡기가 힘들다 = hard to catch."
+    },
+    {
+     "ko": "아기가 걷기 시작했어요.",
+     "q": "What happened?",
+     "options": [
+      "The baby started walking.",
+      "The baby stopped walking.",
+      "The baby wants to walk."
+     ],
+     "answer": 0,
+     "why": "-기 시작하다 = start to."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "이 글씨는 ___ 어려워요.",
+     "en": "This handwriting is hard to read.",
+     "options": [
+      "읽기",
+      "읽어",
+      "읽고",
+      "읽는"
+     ],
+     "answer": 0,
+     "why": "-기 어렵다 = hard to (do)."
+    },
+    {
+     "kind": "choose",
+     "ko": "제 취미는 영화 ___예요.",
+     "en": "My hobby is watching films.",
+     "options": [
+      "보기",
+      "봐",
+      "보고",
+      "보면"
+     ],
+     "answer": 0,
+     "why": "A hobby as a noun: 보기."
+    },
+    {
+     "kind": "choose",
+     "ko": "다음 달부터 일본어를 ___로 했어요.",
+     "en": "I've decided to learn Japanese from next month.",
+     "options": [
+      "배우기",
+      "배워",
+      "배우고",
+      "배울"
+     ],
+     "answer": 0,
+     "why": "-기로 하다 = decide to."
+    },
+    {
+     "kind": "build",
+     "en": "This house is good to live in.",
+     "answer": [
+      "이 집은",
+      "살기",
+      "좋아요."
+     ],
+     "extra": [
+      "살고"
+     ],
+     "why": "-기 좋다 = good for (doing)."
+    },
+    {
+     "kind": "build",
+     "en": "It started to snow.",
+     "answer": [
+      "눈이",
+      "오기",
+      "시작했어요."
+     ],
+     "extra": [
+      "와서"
+     ],
+     "why": "-기 시작하다 = start to."
+    }
+   ]
+  },
+  {
+   "id": "ttaemune",
+   "title": "때문에",
+   "pattern": "Noun + 때문에 · Verb/adjective + 기 때문에",
+   "meaning": "Because of, due to: gives the reason, often for something you didn't want.",
+   "explain": [
+    "After a noun: 비 때문에 (because of the rain), 일 때문에 (because of work).",
+    "After a verb or adjective, add 기 first: 바쁘기 때문에 (because I'm busy), 비가 왔기 때문에 (because it rained).",
+    "It sounds a bit firmer and more written than -아서/어서. In chat -아서/어서 or -니까 are more common.",
+    "Like -아서/어서, don't use it with \"let's\" or \"please\": say 비가 오니까 우산 가져가세요, not 비가 오기 때문에 ….",
+    "때문이에요 at the end: 늦은 건 차가 막혔기 때문이에요 (I was late because the traffic was bad)."
+   ],
+   "forms": [
+    {
+     "when": "Noun",
+     "add": "때문에",
+     "eg": "비 때문에 · 감기 때문에"
+    },
+    {
+     "when": "Verb / adjective",
+     "add": "-기 때문에",
+     "eg": "바쁘기 때문에"
+    },
+    {
+     "when": "Past",
+     "add": "-았/었기 때문에",
+     "eg": "늦었기 때문에"
+    },
+    {
+     "when": "At the end",
+     "add": "때문이에요",
+     "eg": "시험 때문이에요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "눈 때문에 비행기가 취소됐어요.",
+     "en": "The flight was cancelled because of the snow."
+    },
+    {
+     "ko": "요즘 일 때문에 너무 바빠요.",
+     "en": "I'm really busy with work these days."
+    },
+    {
+     "ko": "어제 늦게 잤기 때문에 피곤해요.",
+     "en": "I'm tired because I went to bed late."
+    },
+    {
+     "ko": "제가 화난 건 그 말 때문이에요.",
+     "en": "It's what you said that made me angry."
+    }
+   ],
+   "tags": [
+    {
+     "f": "때문",
+     "id": "w1778"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "감기 때문에 학교에 못 갔어요.",
+     "q": "Why didn't the speaker go to school?",
+     "options": [
+      "Because of a cold",
+      "Because of the weather",
+      "Because of homework"
+     ],
+     "answer": 0,
+     "why": "감기 때문에 = because of a cold."
+    },
+    {
+     "ko": "사람이 많기 때문에 일찍 가야 해요.",
+     "q": "Why should we go early?",
+     "options": [
+      "Because there'll be lots of people",
+      "Because it closes early",
+      "Because it is far"
+     ],
+     "answer": 0,
+     "why": "많기 때문에 = because there are many."
+    },
+    {
+     "ko": "길이 막혔기 때문에 늦었어요.",
+     "q": "What happened?",
+     "options": [
+      "The traffic made the speaker late.",
+      "The speaker got lost.",
+      "The speaker was early."
+     ],
+     "answer": 0,
+     "why": "막혔기 때문에 = because the road was blocked."
+    },
+    {
+     "ko": "너 때문에 웃었어.",
+     "q": "What does it mean?",
+     "options": [
+      "You made me laugh.",
+      "I laughed at you.",
+      "You didn't laugh."
+     ],
+     "answer": 0,
+     "why": "너 때문에 = because of you."
+    },
+    {
+     "ko": "이사한 건 회사 때문이에요.",
+     "q": "Why did the speaker move house?",
+     "options": [
+      "Because of work",
+      "Because of the rent",
+      "Because of family"
+     ],
+     "answer": 0,
+     "why": "회사 때문이에요 = it is because of the company."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "비 ___ 경기가 취소됐어요.",
+     "en": "The match was cancelled because of the rain.",
+     "options": [
+      "때문에",
+      "기 때문에",
+      "때문이",
+      "때문해서"
+     ],
+     "answer": 0,
+     "why": "After a noun: 때문에 directly."
+    },
+    {
+     "kind": "choose",
+     "ko": "시험이 ___ 때문에 주말에도 공부해요.",
+     "en": "I study at weekends too because I have exams.",
+     "options": [
+      "있기",
+      "있어",
+      "있는",
+      "있고"
+     ],
+     "answer": 0,
+     "why": "After a verb: -기 때문에."
+    },
+    {
+     "kind": "choose",
+     "ko": "어제 많이 ___ 때문에 다리가 아파요.",
+     "en": "My legs hurt because I walked a lot yesterday.",
+     "options": [
+      "걸었기",
+      "걷기",
+      "걸어서",
+      "걸은"
+     ],
+     "answer": 0,
+     "why": "Past reason: -았/었기 때문에."
+    },
+    {
+     "kind": "build",
+     "en": "I couldn't sleep because of the noise.",
+     "answer": [
+      "소음 때문에",
+      "잠을",
+      "못 잤어요."
+     ],
+     "alt": [
+      [
+       "잠을",
+       "소음 때문에",
+       "못 잤어요."
+      ]
+     ],
+     "extra": [
+      "소음 때문이에요"
+     ],
+     "why": "Noun + 때문에 gives the reason."
+    },
+    {
+     "kind": "build",
+     "en": "It's because of the weather.",
+     "answer": [
+      "날씨",
+      "때문이에요."
+     ],
+     "extra": [
+      "때문에요."
+     ],
+     "why": "At the end of a sentence: 때문이에요."
+    }
+   ]
+  },
+  {
+   "id": "iraseo",
+   "title": "(이)라서",
+   "pattern": "Noun + 라서 (after a vowel) / 이라서 (after a consonant)",
+   "meaning": "Because it is (a noun): \"because it's the weekend\", \"because I'm a student\".",
+   "explain": [
+    "It is -아서/어서 for nouns: 주말이라서 (because it's the weekend), 휴가라서 (because it's the holidays).",
+    "After a vowel 라서, after a consonant 이라서: 친구라서, 학생이라서.",
+    "Negative: 아니라서 (because it isn't): 제 거 아니라서 몰라요.",
+    "Like -아서/어서, it doesn't go with \"let's\" or \"please\": use (이)니까 there (주말이니까 같이 놀자)."
+   ],
+   "forms": [
+    {
+     "when": "After a vowel",
+     "add": "라서",
+     "eg": "휴가라서 · 처음이라서"
+    },
+    {
+     "when": "After a consonant",
+     "add": "이라서",
+     "eg": "주말이라서 · 학생이라서"
+    },
+    {
+     "when": "Not",
+     "add": "이/가 아니라서",
+     "eg": "제 거 아니라서"
+    },
+    {
+     "when": "Polite reply",
+     "add": "(이)라서요",
+     "eg": "처음이라서요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "주말이라서 사람이 많아요.",
+     "en": "It's busy because it's the weekend."
+    },
+    {
+     "ko": "처음이라서 좀 떨려요.",
+     "en": "I'm a bit nervous because it's my first time."
+    },
+    {
+     "ko": "학생이라서 할인을 받았어요.",
+     "en": "I got a discount because I am a student."
+    },
+    {
+     "ko": "제 우산이 아니라서 못 빌려드려요.",
+     "en": "I can't lend it to you because it isn't my umbrella."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-라서",
+     "g": "because"
+    },
+    {
+     "f": "-라",
+     "g": "because"
+    },
+    {
+     "f": "-이라서"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "휴일이라서 가게가 문을 닫았어요.",
+     "q": "Why is the shop closed?",
+     "options": [
+      "Because it's a holiday",
+      "Because it's late",
+      "Because it moved"
+     ],
+     "answer": 0,
+     "why": "휴일이라서 = because it is a holiday."
+    },
+    {
+     "ko": "외국인이라서 잘 몰라요.",
+     "q": "Why does the speaker not know well?",
+     "options": [
+      "Because they're a foreigner",
+      "Because they're new at work",
+      "Because they're young"
+     ],
+     "answer": 0,
+     "why": "외국인이라서 = because (I) am a foreigner."
+    },
+    {
+     "ko": "퇴근 시간이라서 길이 막혀요.",
+     "q": "Why is the traffic bad?",
+     "options": [
+      "It's rush hour.",
+      "There was an accident.",
+      "It's raining."
+     ],
+     "answer": 0,
+     "why": "퇴근 시간이라서 = because it is going-home time."
+    },
+    {
+     "ko": "혼자라서 좀 심심했어요.",
+     "q": "What does it mean?",
+     "options": [
+      "I was a bit bored because I was alone.",
+      "I liked being alone.",
+      "I was with friends."
+     ],
+     "answer": 0,
+     "why": "혼자라서 = because (I was) alone."
+    },
+    {
+     "ko": "전공이 아니라서 잘 모르겠어요.",
+     "q": "What does it mean?",
+     "options": [
+      "I'm not sure, because it isn't my subject.",
+      "It's my subject, so I know it.",
+      "I'm studying it now."
+     ],
+     "answer": 0,
+     "why": "아니라서 = because it isn't."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "오늘은 금요일___ 기분이 좋아요.",
+     "en": "I'm in a good mood because it's Friday.",
+     "options": [
+      "이라서",
+      "라서",
+      "이어서",
+      "해서"
+     ],
+     "answer": 0,
+     "why": "일 ends in a consonant: 이라서."
+    },
+    {
+     "kind": "choose",
+     "ko": "방학___ 학교에 안 가요.",
+     "en": "I don't go to school because it's the school holidays.",
+     "options": [
+      "이라서",
+      "라서",
+      "이니까서",
+      "여서"
+     ],
+     "answer": 0,
+     "why": "학 ends in a consonant: 이라서."
+    },
+    {
+     "kind": "choose",
+     "ko": "친구 생일___ 선물을 샀어요.",
+     "en": "I bought a present because it's my friend's birthday.",
+     "options": [
+      "이라서",
+      "라서",
+      "이야서",
+      "해서"
+     ],
+     "answer": 0,
+     "why": "일 ends in a consonant: 이라서."
+    },
+    {
+     "kind": "build",
+     "en": "I'm nervous because it's my first time.",
+     "answer": [
+      "처음이라서",
+      "긴장돼요."
+     ],
+     "extra": [
+      "처음라서"
+     ],
+     "why": "음 ends in a consonant: 이라서."
+    },
+    {
+     "kind": "build",
+     "en": "It's cheap because it's a sale.",
+     "answer": [
+      "세일이라서",
+      "싸요."
+     ],
+     "extra": [
+      "세일해서요"
+     ],
+     "why": "Noun reason: (이)라서."
+    }
+   ]
+  },
+  {
+   "id": "ja",
+   "title": "-자",
+   "pattern": "Verb stem + 자",
+   "meaning": "\"Let's …\" in casual speech (반말): the casual form of -(으)ㅂ시다 / -아요/어요.",
+   "explain": [
+    "Add 자 to any stem: 가다 → 가자, 먹다 → 먹자, 하다 → 하자.",
+    "Only for friends and younger people. Politely say -아요/어요 (같이 가요) or ask with -(으)ㄹ까요? (같이 갈까요?).",
+    "\"Let's not\" is -지 말자: 오늘은 싸우지 말자.",
+    "A suggestion as a question: -(으)ㄹ래? (뭐 먹을래?) or -ㄹ까? (갈까?).",
+    "Reported: -자고 하다 (친구가 같이 가자고 했어요 = My friend said we should go together)."
+   ],
+   "forms": [
+    {
+     "when": "Any verb",
+     "add": "-자",
+     "eg": "가자 · 먹자 · 하자"
+    },
+    {
+     "when": "Let's not",
+     "add": "-지 말자",
+     "eg": "가지 말자"
+    },
+    {
+     "when": "Polite",
+     "add": "-아요/어요 · -(으)ㅂ시다",
+     "eg": "같이 가요 · 갑시다"
+    },
+    {
+     "when": "Reported",
+     "add": "-자고 하다",
+     "eg": "가자고 했어요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "배고파. 밥 먹자.",
+     "en": "I'm hungry. Let's eat."
+    },
+    {
+     "ko": "내일 영화 보자.",
+     "en": "Let's see a film tomorrow."
+    },
+    {
+     "ko": "늦었어. 빨리 가자.",
+     "en": "We're late. Let's go, quick."
+    },
+    {
+     "ko": "우리 이제 싸우지 말자.",
+     "en": "Let's not fight any more."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-자",
+     "g": "let's"
+    },
+    {
+     "f": "-자고"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "주말에 같이 놀자.",
+     "q": "What is the speaker suggesting?",
+     "options": [
+      "Hanging out together at the weekend",
+      "Working at the weekend",
+      "Not meeting at the weekend"
+     ],
+     "answer": 0,
+     "why": "놀자 = let's hang out."
+    },
+    {
+     "ko": "그 얘기는 하지 말자.",
+     "q": "What does it mean?",
+     "options": [
+      "Let's not talk about that.",
+      "Let's talk about that.",
+      "Don't you want to talk?"
+     ],
+     "answer": 0,
+     "why": "-지 말자 = let's not."
+    },
+    {
+     "ko": "피곤하면 좀 쉬자.",
+     "q": "What is the speaker suggesting?",
+     "options": [
+      "Having a rest",
+      "Going home",
+      "Working harder"
+     ],
+     "answer": 0,
+     "why": "쉬자 = let's rest."
+    },
+    {
+     "ko": "친구가 같이 여행 가자고 했어요.",
+     "q": "What did the friend say?",
+     "options": [
+      "That they should travel together",
+      "That they went travelling",
+      "That they can't travel"
+     ],
+     "answer": 0,
+     "why": "-자고 하다 reports a \"let's\"."
+    },
+    {
+     "ko": "자, 시작하자!",
+     "q": "What does it mean?",
+     "options": [
+      "Right, let's start!",
+      "Let's sleep!",
+      "Let's stop!"
+     ],
+     "answer": 0,
+     "why": "시작하자 = let's start."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "(to a friend) 날씨 좋은데 산책 ___.",
+     "en": "The weather's nice. Let's go for a walk.",
+     "options": [
+      "하자",
+      "해자",
+      "할자",
+      "하세요"
+     ],
+     "answer": 0,
+     "why": "하다 → 하자."
+    },
+    {
+     "kind": "choose",
+     "ko": "(to a friend) 오늘은 술 마시지 ___.",
+     "en": "Let's not drink today.",
+     "options": [
+      "말자",
+      "않자",
+      "안자",
+      "못자"
+     ],
+     "answer": 0,
+     "why": "\"Let's not\" is -지 말자."
+    },
+    {
+     "kind": "choose",
+     "ko": "(to a friend) 우리 저녁에 치킨 ___.",
+     "en": "Let's have chicken tonight.",
+     "options": [
+      "먹자",
+      "먹어자",
+      "먹으자",
+      "먹죠자"
+     ],
+     "answer": 0,
+     "why": "Just add 자 to the stem: 먹자."
+    },
+    {
+     "kind": "build",
+     "en": "(to a friend) Let's meet tomorrow.",
+     "answer": [
+      "내일",
+      "만나자."
+     ],
+     "extra": [
+      "만나요자."
+     ],
+     "why": "만나다 → 만나자."
+    },
+    {
+     "kind": "build",
+     "en": "My friend said we should eat together.",
+     "answer": [
+      "친구가",
+      "같이",
+      "먹자고",
+      "했어요."
+     ],
+     "extra": [
+      "먹자요"
+     ],
+     "why": "Reported \"let's\": -자고 하다."
+    }
+   ]
+  },
+  {
+   "id": "mada-jjeum-ssik",
+   "title": "마다 · 쯤 · 씩",
+   "pattern": "Noun + 마다 (every) · time/amount + 쯤 (about) · amount + 씩 (each)",
+   "meaning": "Three little words for how often and how much: every, about, each.",
+   "explain": [
+    "마다 = every: 날마다 (every day), 주말마다 (every weekend), 사람마다 달라요 (it differs from person to person).",
+    "쯤 = about, around (times, amounts, places): 세 시쯤 (around three), 만 원쯤 (about 10,000 won), 이쯤 (around here).",
+    "씩 = each, at a time: 하나씩 (one each, one at a time), 하루에 두 번씩 (twice a day), 조금씩 (little by little).",
+    "They often come together: 일주일에 세 번씩 (three times a week), 한 시간쯤 (for about an hour)."
+   ],
+   "forms": [
+    {
+     "when": "Every",
+     "add": "마다",
+     "eg": "날마다 · 아침마다 · 사람마다"
+    },
+    {
+     "when": "About",
+     "add": "쯤",
+     "eg": "세 시쯤 · 열 명쯤 · 언제쯤"
+    },
+    {
+     "when": "Each, at a time",
+     "add": "씩",
+     "eg": "하나씩 · 두 개씩 · 조금씩"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "저는 아침마다 커피를 마셔요.",
+     "en": "I drink coffee every morning."
+    },
+    {
+     "ko": "여섯 시쯤 도착할 거예요.",
+     "en": "I'll arrive at about six."
+    },
+    {
+     "ko": "한 사람에 두 개씩 가져가세요.",
+     "en": "Take two each, please."
+    },
+    {
+     "ko": "한국어 실력이 조금씩 늘고 있어요.",
+     "en": "My Korean is getting better little by little."
+    }
+   ],
+   "tags": [
+    {
+     "f": "마다"
+    },
+    {
+     "f": "쯤"
+    },
+    {
+     "f": "쯤",
+     "id": "w1225"
+    },
+    {
+     "f": "씩"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "주말마다 등산을 가요.",
+     "q": "How often does the speaker go hiking?",
+     "options": [
+      "Every weekend",
+      "Some weekends",
+      "Once a month"
+     ],
+     "answer": 0,
+     "why": "마다 = every."
+    },
+    {
+     "ko": "집에서 회사까지 30분쯤 걸려요.",
+     "q": "How long is the trip?",
+     "options": [
+      "About 30 minutes",
+      "Exactly 30 minutes",
+      "More than an hour"
+     ],
+     "answer": 0,
+     "why": "쯤 = about."
+    },
+    {
+     "ko": "이 약은 하루에 세 번씩 드세요.",
+     "q": "How should you take the medicine?",
+     "options": [
+      "Three times a day",
+      "Three tablets at once",
+      "Every three days"
+     ],
+     "answer": 0,
+     "why": "세 번씩 = three times (each day)."
+    },
+    {
+     "ko": "사람마다 생각이 달라요.",
+     "q": "What does it mean?",
+     "options": [
+      "Everyone thinks differently.",
+      "Nobody agrees with me.",
+      "People think the same."
+     ],
+     "answer": 0,
+     "why": "사람마다 = for each person."
+    },
+    {
+     "ko": "언제쯤 끝나요?",
+     "q": "What is the speaker asking?",
+     "options": [
+      "Roughly when it will finish",
+      "Exactly when it started",
+      "Why it is taking so long"
+     ],
+     "answer": 0,
+     "why": "언제쯤 = around when."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "저는 날___ 일기를 써요.",
+     "en": "I write a diary every day.",
+     "options": [
+      "마다",
+      "쯤",
+      "씩",
+      "도"
+     ],
+     "answer": 0,
+     "why": "Every day: 날마다."
+    },
+    {
+     "kind": "choose",
+     "ko": "다섯 시___ 만날까요?",
+     "en": "Shall we meet at about five?",
+     "options": [
+      "쯤",
+      "마다",
+      "씩",
+      "만"
+     ],
+     "answer": 0,
+     "why": "About (a time): 쯤."
+    },
+    {
+     "kind": "choose",
+     "ko": "사탕을 한 명에 하나___ 나눠 줬어요.",
+     "en": "I gave out one sweet to each person.",
+     "options": [
+      "씩",
+      "마다",
+      "쯤",
+      "만"
+     ],
+     "answer": 0,
+     "why": "One each: 하나씩."
+    },
+    {
+     "kind": "build",
+     "en": "I go to the gym three times a week.",
+     "answer": [
+      "일주일에",
+      "세 번씩",
+      "헬스장에",
+      "가요."
+     ],
+     "alt": [
+      [
+       "헬스장에",
+       "일주일에",
+       "세 번씩",
+       "가요."
+      ]
+     ],
+     "extra": [
+      "세 번마다"
+     ],
+     "why": "So many times (per week): 씩."
+    },
+    {
+     "kind": "build",
+     "en": "About ten people came.",
+     "answer": [
+      "열 명쯤",
+      "왔어요."
+     ],
+     "extra": [
+      "열 명씩"
+     ],
+     "why": "About (an amount): 쯤."
     }
    ]
   }

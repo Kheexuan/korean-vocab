@@ -13,9 +13,9 @@ function seeded(seed: number) {
 }
 
 describe('grammar data', () => {
-  it('has 50 points with unique ids and full content', () => {
-    expect(points).toHaveLength(50);
-    expect(new Set(points.map((p) => p.id)).size).toBe(50);
+  it('has 60 points with unique ids and full content', () => {
+    expect(points).toHaveLength(60);
+    expect(new Set(points.map((p) => p.id)).size).toBe(60);
     for (const p of points) {
       expect(p.explain.length, p.id).toBeGreaterThan(0);
       expect(p.examples.length, p.id).toBeGreaterThanOrEqual(3);
@@ -76,6 +76,17 @@ describe('pointForPart', () => {
     expect(pointForPart({ f: '만', g: 'only, just' }, points)?.id).toBe('man');
     expect(pointForPart({ f: '-래요', g: 'they say it is …' }, points)?.id).toBe('daeyo');
     expect(pointForPart({ f: '-ㄹ래요', g: "do you want to …? / I'll … (polite)" }, points)?.id).toBe('lraeyo');
+  });
+
+  it('links the set 6 patterns and not their look-alikes', () => {
+    expect(pointForPart({ f: '-어', g: 'casual ending (반말)' }, points)?.id).toBe('banmal');
+    expect(pointForPart({ f: '-어', g: 'joins two verbs (-아/어)' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '-예요', g: 'is (polite)' }, points)?.id).toBe('ieyo');
+    expect(pointForPart({ f: '-시', g: 'honorific (shows respect)' }, points)?.id).toBe('honorific');
+    expect(pointForPart({ f: '-자', g: "let's … (casual)" }, points)?.id).toBe('ja');
+    expect(pointForPart({ f: '-자', g: 'as soon as, when' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '때문', g: '(때문에) because of', id: 'w1778' }, points)?.id).toBe('ttaemune');
+    expect(pointForPart({ f: '않다', g: '(-지 않다) not' }, points)?.id).toBe('negation');
   });
 });
 
