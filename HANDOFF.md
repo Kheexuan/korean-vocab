@@ -55,7 +55,7 @@ Read this first when starting new work on Korean Daily Words. The README has set
 2. **Intermediate tier:** complete (units 93–285; the 5,690-word target is reached). **Expert tier:** started, units 286–290 (100 words), next unit 291. The target is 5,690 words in total (TOPIK 3–4), with milestones in `data/levels.json`. Same batch pipeline; set `tier: 'intermediate'` on each unit. 
 3. **Grammar:** 30 points built. Set 3 (2026-12-02): -는데, -네요, -(으)러 가다, -(으)려고, 보다 comparisons, -지 마세요, -아/어 보다, -기 전에/-(으)ㄴ 후에, -(으)면서, -(으)ㄹ 때. Ideas: set 4 (-죠, -거든요, -잖아요, -다가, -(으)ㄹ게요 vs -(으)ㄹ래요, reported speech -대요), spaced review of grammar questions, a grammar point per unit.
 4. **Reader improvements:** the Reader is built. Ideas: saved texts, a stronger analyser (a Kiwi WASM build) for rare endings, choosing the right meaning for homographs from context.
-5. **Small tidy-ups:** British and American spelling are mixed in units 1–45 (Mom/Mum, color/colour, movie/film).
+5. **Small tidy-ups:** done 2026-12-02 for mom/mum, movie/film, color/colour, vacation/holiday, soccer/football in English text (glosses list the British word first). Left on purpose: "Seoul Arts Center" (a name), "apartment block" for 아파트, and American words kept second in glosses (휴대폰 "mobile phone, cell phone").
 6. **Later:** a native App Store app (Expo) that reuses `data/` and `core/`, once paying for the Apple developer account is worth it.
 
 ## Lessons from the first session (what went wrong — don't repeat)
