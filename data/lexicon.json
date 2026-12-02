@@ -7683,7 +7683,30 @@
     "유구/NNG": "opening (주유구 = fuel filler)",
     "계기판/NNG": "dashboard, instrument panel",
     "화살표/NNG": "arrow",
-    "오일/NNG": "oil"
+    "오일/NNG": "oil",
+    "서/NNG": "document, letter (품의서 = approval request)",
+    "분장/NNG": "division (of duties)",
+    "날인하다/VV": "to stamp with a seal",
+    "일지/NNG": "log, journal",
+    "용지/NNG": "paper (for a purpose)",
+    "증빙하다/VV": "to prove, support with evidence",
+    "결재하다/VV": "to sign off, approve",
+    "경위/NNG": "circumstances, how it happened",
+    "사내/NNG": "in-house, within the company",
+    "파견/NNG": "dispatch, posting (파견직 = agency work)",
+    "식기/NNG": "tableware, dishes",
+    "세척기/NNG": "washer (machine)",
+    "건조대/NNG": "drying rack",
+    "들여놓다/VV": "to bring inside",
+    "엉키다/VV": "to get tangled",
+    "빗다/VV": "to comb, brush (hair)",
+    "집게/NNG": "tongs, clip, peg",
+    "집다/VV": "to pick up, pinch, clip",
+    "솔/NNG": "brush",
+    "고이다/VV": "to collect, pool (water)",
+    "유연제/NNG": "softener",
+    "바퀴벌레/NNG": "cockroach",
+    "덫/NNG": "trap"
   },
   "words": {
     "계세요": [
@@ -26098,6 +26121,427 @@
       {
         "f": "-면",
         "g": "if"
+      }
+    ],
+    "품의서를": [
+      {
+        "f": "품의서",
+        "g": "approval request",
+        "id": "w7711"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "재직증명서가": [
+      {
+        "f": "재직증명서",
+        "g": "certificate of employment"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "재직증명서를": [
+      {
+        "f": "재직증명서",
+        "g": "certificate of employment"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "경력증명서를": [
+      {
+        "f": "경력증명서",
+        "g": "certificate of work experience (from a former employer)"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "경력증명서만": [
+      {
+        "f": "경력증명서",
+        "g": "certificate of work experience (from a former employer)"
+      },
+      {
+        "f": "만",
+        "g": "only, just"
+      }
+    ],
+    "업무분장이": [
+      {
+        "f": "업무분장",
+        "g": "division of duties, assignment of tasks"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "업무분장표를": [
+      {
+        "f": "업무분장",
+        "g": "division of duties, assignment of tasks"
+      },
+      {
+        "f": "표",
+        "g": "ticket"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "업무일지를": [
+      {
+        "f": "업무일지",
+        "g": "work log, daily work report"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "업무일지에": [
+      {
+        "f": "업무일지",
+        "g": "work log, daily work report"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      }
+    ],
+    "경위서를": [
+      {
+        "f": "경위서",
+        "g": "written account of what happened (an incident report)"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "야근수당이": [
+      {
+        "f": "야근수당",
+        "g": "overtime pay (for working late)"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "야근수당을": [
+      {
+        "f": "야근수당",
+        "g": "overtime pay (for working late)"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "야근수당이라도": [
+      {
+        "f": "야근수당",
+        "g": "overtime pay (for working late)"
+      },
+      {
+        "f": "이다",
+        "g": "to be (is, am, are)"
+      },
+      {
+        "f": "-라도",
+        "g": "even, at least"
+      }
+    ],
+    "사내규정에": [
+      {
+        "f": "사내규정",
+        "g": "company rules, internal regulations"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      }
+    ],
+    "사내규정이": [
+      {
+        "f": "사내규정",
+        "g": "company rules, internal regulations"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "수습기간은": [
+      {
+        "f": "수습기간",
+        "g": "probation period (for a new employee)"
+      },
+      {
+        "f": "은",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "수습기간": [
+      {
+        "f": "수습기간",
+        "g": "probation period (for a new employee)"
+      }
+    ],
+    "수습기간이라서": [
+      {
+        "f": "수습기간",
+        "g": "probation period (for a new employee)"
+      },
+      {
+        "f": "이다",
+        "g": "to be (is, am, are)"
+      },
+      {
+        "f": "-라서",
+        "g": "because it is"
+      }
+    ],
+    "파견직이라서": [
+      {
+        "f": "파견직",
+        "g": "agency work, temporary placement (sent by an agency)"
+      },
+      {
+        "f": "이다",
+        "g": "to be (is, am, are)"
+      },
+      {
+        "f": "-라서",
+        "g": "because it is"
+      }
+    ],
+    "식기세척기가": [
+      {
+        "f": "식기세척기",
+        "g": "dishwasher"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "식기세척기에": [
+      {
+        "f": "식기세척기",
+        "g": "dishwasher"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      }
+    ],
+    "식기세척기": [
+      {
+        "f": "식기세척기",
+        "g": "dishwasher"
+      }
+    ],
+    "빨래건조대를": [
+      {
+        "f": "빨래건조대",
+        "g": "clothes airer, drying rack"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "빨래건조대가": [
+      {
+        "f": "빨래건조대",
+        "g": "clothes airer, drying rack"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "다리미판을": [
+      {
+        "f": "다리미판",
+        "g": "ironing board"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "다리미판은": [
+      {
+        "f": "다리미판",
+        "g": "ironing board"
+      },
+      {
+        "f": "은",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "다리미판에": [
+      {
+        "f": "다리미판",
+        "g": "ironing board"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      }
+    ],
+    "빨래집게로": [
+      {
+        "f": "빨래집게",
+        "g": "clothes peg"
+      },
+      {
+        "f": "로",
+        "g": "by, with (means); toward; (-기로 하다) decide to"
+      }
+    ],
+    "빨래집게를": [
+      {
+        "f": "빨래집게",
+        "g": "clothes peg"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "대걸레로": [
+      {
+        "f": "대걸레",
+        "g": "mop (with a long handle)"
+      },
+      {
+        "f": "로",
+        "g": "by, with (means); toward; (-기로 하다) decide to"
+      }
+    ],
+    "대걸레를": [
+      {
+        "f": "대걸레",
+        "g": "mop (with a long handle)"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "현관매트에": [
+      {
+        "f": "현관매트",
+        "g": "doormat"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      }
+    ],
+    "현관매트가": [
+      {
+        "f": "현관매트",
+        "g": "doormat"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "현관매트만": [
+      {
+        "f": "현관매트",
+        "g": "doormat"
+      },
+      {
+        "f": "만",
+        "g": "only, just"
+      }
+    ],
+    "변기솔로": [
+      {
+        "f": "변기솔",
+        "g": "toilet brush"
+      },
+      {
+        "f": "로",
+        "g": "by, with (means); toward; (-기로 하다) decide to"
+      }
+    ],
+    "변기솔은": [
+      {
+        "f": "변기솔",
+        "g": "toilet brush"
+      },
+      {
+        "f": "은",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "변기솔이": [
+      {
+        "f": "변기솔",
+        "g": "toilet brush"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "모기향을": [
+      {
+        "f": "모기향",
+        "g": "mosquito coil"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "모기향": [
+      {
+        "f": "모기향",
+        "g": "mosquito coil"
+      }
+    ],
+    "섬유유연제를": [
+      {
+        "f": "섬유유연제",
+        "g": "fabric softener"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "섬유유연제": [
+      {
+        "f": "섬유유연제",
+        "g": "fabric softener"
+      }
+    ],
+    "쥐덫을": [
+      {
+        "f": "쥐덫",
+        "g": "mousetrap"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
       }
     ]
   },

@@ -2,7 +2,7 @@
   "meta": {
     "version": "0.1.0",
     "language": "ko",
-    "title": "Korean core vocabulary — 7710 words",
+    "title": "Korean core vocabulary — 7750 words",
     "description": "Ordered for conversation: survival phrases first, then the most frequent spoken words. Each entry is one word; words spelled the same but with different meanings are separate entries linked by 'related'.",
     "license": "Original glosses and example sentences written for this project. To be verified against NIKL's Basic Korean Dictionary (한국어기초사전, krdict.korean.go.kr) — used for checking only, no dictionary text copied — and approved by a native speaker.",
     "reviewStatus": "All entries are 'draft' until a native Korean speaker approves them.",
@@ -411869,6 +411869,2058 @@
                 }
               ],
               "form": "엔진오일",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7711",
+      "order": 7711,
+      "unit": 387,
+      "tier": "expert",
+      "lemma": "품의서",
+      "pos": "noun",
+      "rom": "pumuiseo",
+      "pron": "푸미서",
+      "hanja": "稟議書",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "approval request (internal document asking for sign-off)"
+          ],
+          "examples": [
+            {
+              "ko": "장비를 사려면 먼저 품의서를 올려야 해요.",
+              "en": "To buy equipment, you have to submit an approval request first.",
+              "form": "품의서",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "품의서가 승인되는 대로 주문할게요.",
+              "en": "I'll order as soon as the approval request goes through.",
+              "form": "품의서",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "노트북 언제 바꿔 줘요?",
+                  "en": "When will they replace my laptop?"
+                },
+                {
+                  "s": "B",
+                  "ko": "품의서를 올렸으니까 결재만 기다리면 돼요.",
+                  "en": "I've put in the request, so we just wait for sign-off."
+                }
+              ],
+              "form": "품의서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7712",
+      "order": 7712,
+      "unit": 387,
+      "tier": "expert",
+      "lemma": "직인",
+      "pos": "noun",
+      "rom": "jigin",
+      "hanja": "職印",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "official seal (of an office or company)"
+          ],
+          "examples": [
+            {
+              "ko": "계약서에 회사 직인이 찍혀 있어요.",
+              "en": "The company seal is stamped on the contract.",
+              "form": "직인",
+              "level": "haeyo"
+            },
+            {
+              "ko": "직인이 없는 서류는 받을 수 없어요.",
+              "en": "We can't accept documents without the official seal.",
+              "form": "직인",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 증명서 그냥 내면 돼요?",
+                  "en": "Can I just hand in this certificate?"
+                },
+                {
+                  "s": "B",
+                  "ko": "직인을 받아야 할 테니까 총무팀에 먼저 가세요.",
+                  "en": "It'll need the official seal, so go to general affairs first."
+                }
+              ],
+              "form": "직인",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7713",
+      "order": 7713,
+      "unit": 387,
+      "tier": "expert",
+      "lemma": "인감",
+      "pos": "noun",
+      "rom": "ingam",
+      "hanja": "印鑑",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "registered seal (personal seal on record)"
+          ],
+          "note": "인감증명서 = certificate of a registered seal",
+          "examples": [
+            {
+              "ko": "집을 살 때 인감이 필요해요.",
+              "en": "You need your registered seal when you buy a house.",
+              "form": "인감",
+              "level": "haeyo"
+            },
+            {
+              "ko": "인감은 금고에 넣어 두었어요.",
+              "en": "I put the registered seal in the safe.",
+              "form": "인감",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "도장 아무거나 찍어도 돼요?",
+                  "en": "Can I stamp it with any seal?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아니요, 등록한 인감으로 찍어야 해요.",
+                  "en": "No, you have to use your registered seal."
+                }
+              ],
+              "form": "인감",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7714",
+      "order": 7714,
+      "unit": 387,
+      "tier": "expert",
+      "lemma": "재직증명서",
+      "pos": "noun",
+      "rom": "jaejikjeungmyeongseo",
+      "pron": "재직쯩명서",
+      "hanja": "在職證明書",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "certificate of employment"
+          ],
+          "examples": [
+            {
+              "ko": "대출을 받으려면 재직증명서가 필요해요.",
+              "en": "You need a certificate of employment to get a loan.",
+              "form": "재직증명서",
+              "level": "haeyo"
+            },
+            {
+              "ko": "인사팀에서 재직증명서를 떼 왔어요.",
+              "en": "I got a certificate of employment from HR.",
+              "form": "재직증명서",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "은행에 뭘 가져가야 해요?",
+                  "en": "What do I need to take to the bank?"
+                },
+                {
+                  "s": "B",
+                  "ko": "신분증이랑 재직증명서를 가져가세요.",
+                  "en": "Take your ID card and a certificate of employment."
+                }
+              ],
+              "form": "재직증명서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7715",
+      "order": 7715,
+      "unit": 387,
+      "tier": "expert",
+      "lemma": "경력증명서",
+      "pos": "noun",
+      "rom": "gyeongnyeokjeungmyeongseo",
+      "pron": "경녁쯩명서",
+      "hanja": "經歷證明書",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "certificate of work experience (from a former employer)"
+          ],
+          "examples": [
+            {
+              "ko": "이직할 때 경력증명서를 냈어요.",
+              "en": "I handed in a certificate of experience when I changed jobs.",
+              "form": "경력증명서",
+              "level": "haeyo"
+            },
+            {
+              "ko": "전 회사에 경력증명서를 요청했어요.",
+              "en": "I asked my old company for a certificate of experience.",
+              "form": "경력증명서",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "서류 다 준비했어요?",
+                  "en": "Have you got all the documents ready?"
+                },
+                {
+                  "s": "B",
+                  "ko": "경력증명서만 나오는 대로 낼게요.",
+                  "en": "I'll hand them in as soon as the experience certificate comes."
+                }
+              ],
+              "form": "경력증명서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7716",
+      "order": 7716,
+      "unit": 387,
+      "tier": "expert",
+      "lemma": "업무분장",
+      "pos": "noun",
+      "rom": "eommubunjang",
+      "pron": "엄무분장",
+      "hanja": "業務分掌",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "division of duties, assignment of tasks"
+          ],
+          "examples": [
+            {
+              "ko": "새 팀장이 오고 업무분장이 바뀌었어요.",
+              "en": "The duties were reassigned when the new team leader came.",
+              "form": "업무분장",
+              "level": "haeyo"
+            },
+            {
+              "ko": "업무분장이 확실해야 일이 빨라요.",
+              "en": "Work goes faster when duties are clearly divided.",
+              "form": "업무분장",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 일은 누가 하는 거예요?",
+                  "en": "Whose job is this?"
+                },
+                {
+                  "s": "B",
+                  "ko": "업무분장표를 보니까 제 일이더라고요.",
+                  "en": "I checked the duty chart, and it turns out it's mine."
+                }
+              ],
+              "form": "업무분장",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7717",
+      "order": 7717,
+      "unit": 387,
+      "tier": "expert",
+      "lemma": "서식",
+      "pos": "noun",
+      "rom": "seosik",
+      "hanja": "書式",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "(document) format, form template"
+          ],
+          "examples": [
+            {
+              "ko": "보고서는 정해진 서식에 맞춰 써야 해요.",
+              "en": "Reports must follow the set format.",
+              "form": "서식",
+              "level": "haeyo"
+            },
+            {
+              "ko": "신청서 서식은 홈페이지에서 받을 수 있어요.",
+              "en": "You can download the application form template from the website.",
+              "form": "서식",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이렇게 써도 돼요?",
+                  "en": "Can I write it like this?"
+                },
+                {
+                  "s": "B",
+                  "ko": "서식이 바뀌었으니까 새 걸로 다시 써야겠어요.",
+                  "en": "The template has changed, so you'll need to redo it on the new one."
+                }
+              ],
+              "form": "서식",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7718",
+      "order": 7718,
+      "unit": 387,
+      "tier": "expert",
+      "lemma": "날인",
+      "pos": "noun",
+      "rom": "narin",
+      "hanja": "捺印",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "stamping (with a seal), sealing"
+          ],
+          "note": "서명 또는 날인 = signature or seal",
+          "examples": [
+            {
+              "ko": "서류 끝에 서명이나 날인을 해 주세요.",
+              "en": "Please sign or stamp at the end of the document.",
+              "form": "날인",
+              "level": "haeyo"
+            },
+            {
+              "ko": "날인이 빠져서 서류가 돌아왔어요.",
+              "en": "The document came back because the seal was missing.",
+              "form": "날인",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "어디에 도장을 찍어요?",
+                  "en": "Where do I put my stamp?"
+                },
+                {
+                  "s": "B",
+                  "ko": "이름 옆에 날인하시면 돼요.",
+                  "en": "Just stamp it next to your name."
+                }
+              ],
+              "form": "날인",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7719",
+      "order": 7719,
+      "unit": 387,
+      "tier": "expert",
+      "lemma": "업무일지",
+      "pos": "noun",
+      "rom": "eommuilji",
+      "pron": "엄무일찌",
+      "hanja": "業務日誌",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "work log, daily work report"
+          ],
+          "examples": [
+            {
+              "ko": "퇴근하기 전에 업무일지를 써요.",
+              "en": "I write my work log before I leave.",
+              "form": "업무일지",
+              "level": "haeyo"
+            },
+            {
+              "ko": "업무일지를 보면 지난달 일을 알 수 있어요.",
+              "en": "You can see what was done last month from the work log.",
+              "form": "업무일지",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "어제 뭐 했는지 기억나요?",
+                  "en": "Can you remember what you did yesterday?"
+                },
+                {
+                  "s": "B",
+                  "ko": "업무일지에 다 적어 놓았을 테니까 볼게요.",
+                  "en": "I'll have written it all in the work log, so I'll check."
+                }
+              ],
+              "form": "업무일지",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7720",
+      "order": 7720,
+      "unit": 387,
+      "tier": "expert",
+      "lemma": "비품",
+      "pos": "noun",
+      "rom": "bipum",
+      "hanja": "備品",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "office supplies, equipment (kept on hand)"
+          ],
+          "examples": [
+            {
+              "ko": "볼펜 같은 비품은 저 서랍에 있어요.",
+              "en": "Supplies like pens are in that drawer.",
+              "form": "비품",
+              "level": "haeyo"
+            },
+            {
+              "ko": "비품을 신청하려면 이 양식을 쓰세요.",
+              "en": "Use this form to request supplies.",
+              "form": "비품",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "복사 용지가 떨어졌어요.",
+                  "en": "We've run out of copier paper."
+                },
+                {
+                  "s": "B",
+                  "ko": "비품 주문하는 김에 같이 시킬게요.",
+                  "en": "I'll add it while I'm ordering supplies."
+                }
+              ],
+              "form": "비품",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7721",
+      "order": 7721,
+      "unit": 387,
+      "tier": "expert",
+      "lemma": "호봉",
+      "pos": "noun",
+      "rom": "hobong",
+      "hanja": "號俸",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "pay grade, salary step (by length of service)"
+          ],
+          "examples": [
+            {
+              "ko": "공무원은 해마다 호봉이 올라요.",
+              "en": "Civil servants go up a pay step every year.",
+              "form": "호봉",
+              "level": "haeyo"
+            },
+            {
+              "ko": "경력에 따라 호봉이 정해져요.",
+              "en": "Your pay grade is set according to your experience.",
+              "form": "호봉",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "월급이 좀 올랐네요?",
+                  "en": "Has your pay gone up a bit?"
+                },
+                {
+                  "s": "B",
+                  "ko": "호봉이 하나 올랐을 뿐이에요.",
+                  "en": "I just went up one pay step, that is all."
+                }
+              ],
+              "form": "호봉",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7722",
+      "order": 7722,
+      "unit": 387,
+      "tier": "expert",
+      "lemma": "증빙",
+      "pos": "noun",
+      "rom": "jeungbing",
+      "hanja": "證憑",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "proof, supporting evidence (e.g. receipts)"
+          ],
+          "note": "증빙 서류 = supporting documents",
+          "examples": [
+            {
+              "ko": "출장비를 받으려면 증빙 서류가 있어야 해요.",
+              "en": "You need supporting documents to claim travel expenses.",
+              "form": "증빙",
+              "level": "haeyo"
+            },
+            {
+              "ko": "영수증이 없으면 증빙이 안 돼요.",
+              "en": "Without a receipt there's no proof.",
+              "form": "증빙",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "영수증을 잃어버렸어요.",
+                  "en": "I've lost the receipt."
+                },
+                {
+                  "s": "B",
+                  "ko": "카드 내역으로 증빙할 수 있는지 물어볼게요.",
+                  "en": "I'll ask whether the card statement can count as proof."
+                }
+              ],
+              "form": "증빙",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7723",
+      "order": 7723,
+      "unit": 387,
+      "tier": "expert",
+      "lemma": "전결",
+      "pos": "noun",
+      "rom": "jeongyeol",
+      "hanja": "專決",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "delegated sign-off (approved at a lower level without going higher)"
+          ],
+          "examples": [
+            {
+              "ko": "이 정도 금액은 팀장 전결로 처리돼요.",
+              "en": "Amounts like this are signed off by the team leader alone.",
+              "form": "전결",
+              "level": "haeyo"
+            },
+            {
+              "ko": "전결 규정을 보면 누가 결재하는지 알 수 있어요.",
+              "en": "The delegation rules show who signs off on what.",
+              "form": "전결",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "사장님 결재까지 받아야 돼요?",
+                  "en": "Do we need the CEO to sign it?"
+                },
+                {
+                  "s": "B",
+                  "ko": "금액이 작으니까 부장님 전결이면 돼요.",
+                  "en": "It's a small amount, so the department head can sign it off."
+                }
+              ],
+              "form": "전결",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7724",
+      "order": 7724,
+      "unit": 387,
+      "tier": "expert",
+      "lemma": "경위서",
+      "pos": "noun",
+      "rom": "gyeongwiseo",
+      "hanja": "經緯書",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "written account of what happened (an incident report)"
+          ],
+          "examples": [
+            {
+              "ko": "사고가 나서 경위서를 써야 해요.",
+              "en": "There was an accident, so I have to write an incident report.",
+              "form": "경위서",
+              "level": "haeyo"
+            },
+            {
+              "ko": "경위서에 시간 순서대로 적었어요.",
+              "en": "I wrote the report in time order.",
+              "form": "경위서",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 경위서를 써요?",
+                  "en": "Why are you writing an incident report?"
+                },
+                {
+                  "s": "B",
+                  "ko": "제 실수로 서버가 멈췄다니 써야죠.",
+                  "en": "The server went down because of my mistake, so I have to."
+                }
+              ],
+              "form": "경위서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7725",
+      "order": 7725,
+      "unit": 387,
+      "tier": "expert",
+      "lemma": "시말서",
+      "pos": "noun",
+      "rom": "simalseo",
+      "hanja": "始末書",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "written apology and explanation (disciplinary)"
+          ],
+          "examples": [
+            {
+              "ko": "지각을 많이 해서 시말서를 썼어요.",
+              "en": "I was late so often that I had to write a letter of apology.",
+              "form": "시말서",
+              "level": "haeyo"
+            },
+            {
+              "ko": "시말서를 세 번 쓰면 징계를 받아요.",
+              "en": "Three written warnings and you face disciplinary action.",
+              "form": "시말서",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "시말서까지 썼다고요?",
+                  "en": "You even had to write a letter of apology?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 이번에는 정말 조심해야겠어요.",
+                  "en": "Yes, I'd really better be careful this time."
+                }
+              ],
+              "form": "시말서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7726",
+      "order": 7726,
+      "unit": 387,
+      "tier": "expert",
+      "lemma": "당직",
+      "pos": "noun",
+      "rom": "dangjik",
+      "hanja": "當直",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "(night or weekend) duty, being on call"
+          ],
+          "note": "당직을 서다 = to be on duty",
+          "examples": [
+            {
+              "ko": "오늘 밤에 당직이라서 회사에 있어야 해요.",
+              "en": "I'm on duty tonight, so I have to stay at the office.",
+              "form": "당직",
+              "level": "haeyo"
+            },
+            {
+              "ko": "병원에는 당직 의사가 항상 있어요.",
+              "en": "There's always a doctor on duty at the hospital.",
+              "form": "당직",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "주말에 만날 수 있어요?",
+                  "en": "Can we meet at the weekend?"
+                },
+                {
+                  "s": "B",
+                  "ko": "토요일에 당직을 서야 해서 일요일이 좋겠어요.",
+                  "en": "I'm on duty on Saturday, so Sunday would be better."
+                }
+              ],
+              "form": "당직",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7727",
+      "order": 7727,
+      "unit": 387,
+      "tier": "expert",
+      "lemma": "야근수당",
+      "pos": "noun",
+      "rom": "yageunsudang",
+      "hanja": "夜勤手當",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "overtime pay (for working late)"
+          ],
+          "examples": [
+            {
+              "ko": "야근수당이 제대로 안 나왔어요.",
+              "en": "I wasn't paid the overtime I was owed.",
+              "form": "야근수당",
+              "level": "haeyo"
+            },
+            {
+              "ko": "그 회사는 야근수당을 잘 주는 편이에요.",
+              "en": "That company tends to pay overtime properly.",
+              "form": "야근수당",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "요즘 매일 야근하네요.",
+                  "en": "You've been working late every day."
+                },
+                {
+                  "s": "B",
+                  "ko": "야근수당이라도 나오는 대로 맛있는 거 사 먹을래요.",
+                  "en": "As soon as the overtime pay comes in, I'm treating myself to something nice."
+                }
+              ],
+              "form": "야근수당",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7728",
+      "order": 7728,
+      "unit": 387,
+      "tier": "expert",
+      "lemma": "사내규정",
+      "pos": "noun",
+      "rom": "sanaegyujeong",
+      "hanja": "社內規程",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "company rules, internal regulations"
+          ],
+          "examples": [
+            {
+              "ko": "사내규정에 따라 휴가를 신청해야 해요.",
+              "en": "You have to apply for leave according to company rules.",
+              "form": "사내규정",
+              "level": "haeyo"
+            },
+            {
+              "ko": "사내규정이 바뀌어서 공지가 왔어요.",
+              "en": "A notice came round because the company rules changed.",
+              "form": "사내규정",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "반바지 입고 출근해도 돼요?",
+                  "en": "Can I wear shorts to work?"
+                },
+                {
+                  "s": "B",
+                  "ko": "사내규정에 비해 분위기는 자유로운 편이에요.",
+                  "en": "The atmosphere is more relaxed than the rules suggest."
+                }
+              ],
+              "form": "사내규정",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7729",
+      "order": 7729,
+      "unit": 387,
+      "tier": "expert",
+      "lemma": "수습기간",
+      "pos": "noun",
+      "rom": "suseupgigan",
+      "pron": "수습끼간",
+      "hanja": "修習期間",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "probation period (for a new employee)"
+          ],
+          "examples": [
+            {
+              "ko": "수습기간은 삼 개월이에요.",
+              "en": "The probation period is three months.",
+              "form": "수습기간",
+              "level": "haeyo"
+            },
+            {
+              "ko": "수습기간 동안에는 월급이 조금 적어요.",
+              "en": "Pay is a little lower during probation.",
+              "form": "수습기간",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "새 직장은 어때요?",
+                  "en": "How's the new job?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아직 수습기간이라서 긴장한 채로 일해요.",
+                  "en": "I'm still on probation, so I work on edge."
+                }
+              ],
+              "form": "수습기간",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7730",
+      "order": 7730,
+      "unit": 387,
+      "tier": "expert",
+      "lemma": "파견직",
+      "pos": "noun",
+      "rom": "pagyeonjik",
+      "hanja": "派遣職",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "agency work, temporary placement (sent by an agency)"
+          ],
+          "examples": [
+            {
+              "ko": "파견직으로 일 년 동안 이 회사에서 일했어요.",
+              "en": "I worked at this company for a year as an agency worker.",
+              "form": "파견직",
+              "level": "haeyo"
+            },
+            {
+              "ko": "파견직은 정규직에 비해 안정성이 낮아요.",
+              "en": "Agency work is less secure than permanent jobs.",
+              "form": "파견직",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 회사 직원이에요?",
+                  "en": "Are you employed by this company?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아니요, 파견직이라서 소속은 다른 회사예요.",
+                  "en": "No, I'm from an agency, so I belong to another company."
+                }
+              ],
+              "form": "파견직",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7731",
+      "order": 7731,
+      "unit": 388,
+      "tier": "expert",
+      "lemma": "식기세척기",
+      "pos": "noun",
+      "rom": "sikgisecheokgi",
+      "pron": "식끼세척끼",
+      "hanja": "食器洗滌機",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "dishwasher"
+          ],
+          "examples": [
+            {
+              "ko": "식기세척기가 있어서 설거지가 편해요.",
+              "en": "Washing up is easy because we have a dishwasher.",
+              "form": "식기세척기",
+              "level": "haeyo"
+            },
+            {
+              "ko": "다 먹은 그릇은 식기세척기에 넣어 주세요.",
+              "en": "Put your finished dishes in the dishwasher.",
+              "form": "식기세척기",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "설거지 제가 할까요?",
+                  "en": "Shall I do the washing-up?"
+                },
+                {
+                  "s": "B",
+                  "ko": "식기세척기 돌릴 테니까 그냥 두세요.",
+                  "en": "I'll run the dishwasher, so just leave it."
+                }
+              ],
+              "form": "식기세척기",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7732",
+      "order": 7732,
+      "unit": 388,
+      "tier": "expert",
+      "lemma": "귀마개",
+      "pos": "noun",
+      "rom": "gwimagae",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "earplugs; earmuffs"
+          ],
+          "examples": [
+            {
+              "ko": "옆집이 시끄러워서 귀마개를 끼고 자요.",
+              "en": "The neighbours are noisy, so I sleep with earplugs in.",
+              "form": "귀마개",
+              "level": "haeyo"
+            },
+            {
+              "ko": "겨울에는 털 귀마개를 해요.",
+              "en": "In winter I wear fluffy earmuffs.",
+              "form": "귀마개",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "비행기에서 잘 잤어요?",
+                  "en": "Did you sleep well on the plane?"
+                },
+                {
+                  "s": "B",
+                  "ko": "귀마개를 가져올걸 그랬어요.",
+                  "en": "I should have brought earplugs."
+                }
+              ],
+              "form": "귀마개",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7733",
+      "order": 7733,
+      "unit": 388,
+      "tier": "expert",
+      "lemma": "송곳",
+      "pos": "noun",
+      "rom": "songgot",
+      "pron": "송곧",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "awl, gimlet (for poking holes)"
+          ],
+          "examples": [
+            {
+              "ko": "송곳으로 벨트에 구멍을 하나 더 뚫었어요.",
+              "en": "I made another hole in my belt with an awl.",
+              "form": "송곳",
+              "level": "haeyo"
+            },
+            {
+              "ko": "송곳 끝이 날카로우니까 조심하세요.",
+              "en": "The tip of the awl is sharp, so be careful.",
+              "form": "송곳",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "종이 묶음에 구멍을 어떻게 내요?",
+                  "en": "How do I make a hole in a stack of paper?"
+                },
+                {
+                  "s": "B",
+                  "ko": "송곳으로 뚫으면 돼요.",
+                  "en": "Just poke through it with an awl."
+                }
+              ],
+              "form": "송곳",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7734",
+      "order": 7734,
+      "unit": 388,
+      "tier": "expert",
+      "lemma": "빨래건조대",
+      "pos": "noun",
+      "rom": "ppallaegeonjodae",
+      "hanja": "--乾燥臺",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "clothes airer, drying rack"
+          ],
+          "examples": [
+            {
+              "ko": "빨래건조대를 베란다에 펼쳤어요.",
+              "en": "I set up the clothes airer on the balcony.",
+              "form": "빨래건조대",
+              "level": "haeyo"
+            },
+            {
+              "ko": "빨래건조대가 꽉 차서 더 널 데가 없어요.",
+              "en": "The airer is full, so there's nowhere left to hang things.",
+              "form": "빨래건조대",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "비 오는데 빨래 어떡해요?",
+                  "en": "It's raining — what about the washing?"
+                },
+                {
+                  "s": "B",
+                  "ko": "빨래건조대를 안으로 들여놓는 김에 창문도 닫을게요.",
+                  "en": "I'll close the windows while I'm bringing the airer inside."
+                }
+              ],
+              "form": "빨래건조대",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7735",
+      "order": 7735,
+      "unit": 388,
+      "tier": "expert",
+      "lemma": "다리미판",
+      "pos": "noun",
+      "rom": "darimipan",
+      "hanja": "---板",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "ironing board"
+          ],
+          "examples": [
+            {
+              "ko": "다리미판을 펴고 셔츠를 다렸어요.",
+              "en": "I set up the ironing board and ironed a shirt.",
+              "form": "다리미판",
+              "level": "haeyo"
+            },
+            {
+              "ko": "다리미판은 세탁실에 세워 두었어요.",
+              "en": "I stood the ironing board up in the utility room.",
+              "form": "다리미판",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "바닥에서 다려도 돼요?",
+                  "en": "Can I iron on the floor?"
+                },
+                {
+                  "s": "B",
+                  "ko": "다리미판에 비해 불편할 거예요.",
+                  "en": "It'll be awkward compared with an ironing board."
+                }
+              ],
+              "form": "다리미판",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7736",
+      "order": 7736,
+      "unit": 388,
+      "tier": "expert",
+      "lemma": "분무기",
+      "pos": "noun",
+      "rom": "bunmugi",
+      "hanja": "噴霧器",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "spray bottle, sprayer"
+          ],
+          "examples": [
+            {
+              "ko": "분무기로 화분에 물을 뿌렸어요.",
+              "en": "I sprayed the plants with the spray bottle.",
+              "form": "분무기",
+              "level": "haeyo"
+            },
+            {
+              "ko": "다림질할 때 분무기로 물을 조금 뿌려요.",
+              "en": "I spray a little water when ironing.",
+              "form": "분무기",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "머리가 다 엉켰어요.",
+                  "en": "My hair is all tangled."
+                },
+                {
+                  "s": "B",
+                  "ko": "분무기로 물을 뿌리고 빗어 보세요.",
+                  "en": "Spray some water on it and try brushing it."
+                }
+              ],
+              "form": "분무기",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7737",
+      "order": 7737,
+      "unit": 388,
+      "tier": "expert",
+      "lemma": "빨래집게",
+      "pos": "noun",
+      "rom": "ppallaejipge",
+      "pron": "빨래집께",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "clothes peg"
+          ],
+          "examples": [
+            {
+              "ko": "바람이 불어서 빨래집게로 단단히 집었어요.",
+              "en": "It was windy, so I pegged the washing firmly.",
+              "form": "빨래집게",
+              "level": "haeyo"
+            },
+            {
+              "ko": "빨래집게로 과자 봉지를 집어 두었어요.",
+              "en": "I closed the crisp packet with a clothes peg.",
+              "form": "빨래집게",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "양말이 바닥에 떨어져 있어요.",
+                  "en": "There's a sock on the ground."
+                },
+                {
+                  "s": "B",
+                  "ko": "빨래집게를 안 집은 채로 널었나 봐요.",
+                  "en": "I must have hung it without a peg."
+                }
+              ],
+              "form": "빨래집게",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7738",
+      "order": 7738,
+      "unit": 388,
+      "tier": "expert",
+      "lemma": "먼지떨이",
+      "pos": "noun",
+      "rom": "meonjitteori",
+      "pron": "먼지떠리",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "feather duster, duster"
+          ],
+          "examples": [
+            {
+              "ko": "먼지떨이로 책장 위를 털었어요.",
+              "en": "I dusted the top of the bookcase with a duster.",
+              "form": "먼지떨이",
+              "level": "haeyo"
+            },
+            {
+              "ko": "먼지떨이로 털면 먼지가 날려요.",
+              "en": "Dust flies about when you use a feather duster.",
+              "form": "먼지떨이",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "선반에 먼지가 많아요.",
+                  "en": "There's lots of dust on the shelf."
+                },
+                {
+                  "s": "B",
+                  "ko": "먼지떨이 가지고 올 테니까 잠깐만요.",
+                  "en": "I'll get the duster, hold on a moment."
+                }
+              ],
+              "form": "먼지떨이",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7739",
+      "order": 7739,
+      "unit": 388,
+      "tier": "expert",
+      "lemma": "대걸레",
+      "pos": "noun",
+      "rom": "daegeolle",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "mop (with a long handle)"
+          ],
+          "examples": [
+            {
+              "ko": "대걸레로 거실 바닥을 닦았어요.",
+              "en": "I mopped the living room floor.",
+              "form": "대걸레",
+              "level": "haeyo"
+            },
+            {
+              "ko": "대걸레를 빨아서 햇볕에 말렸어요.",
+              "en": "I washed the mop and dried it in the sun.",
+              "form": "대걸레",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "물을 쏟았어요!",
+                  "en": "I've spilt some water!"
+                },
+                {
+                  "s": "B",
+                  "ko": "대걸레로 닦으면 돼요. 걱정하지 마세요.",
+                  "en": "We'll just mop it up. Don't worry."
+                }
+              ],
+              "form": "대걸레",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7740",
+      "order": 7740,
+      "unit": 388,
+      "tier": "expert",
+      "lemma": "쓰레받기",
+      "pos": "noun",
+      "rom": "sseurebatgi",
+      "pron": "쓰레받끼",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "dustpan"
+          ],
+          "examples": [
+            {
+              "ko": "빗자루로 쓸어서 쓰레받기에 담았어요.",
+              "en": "I swept it up with the broom and into the dustpan.",
+              "form": "쓰레받기",
+              "level": "haeyo"
+            },
+            {
+              "ko": "쓰레받기가 깨져서 새로 샀어요.",
+              "en": "The dustpan broke, so I bought a new one.",
+              "form": "쓰레받기",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "유리 조각은 어떻게 치워요?",
+                  "en": "How do I clear up the broken glass?"
+                },
+                {
+                  "s": "B",
+                  "ko": "손으로 줍지 말고 쓰레받기에 쓸어 담으세요.",
+                  "en": "Don't pick it up by hand; sweep it into the dustpan."
+                }
+              ],
+              "form": "쓰레받기",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7741",
+      "order": 7741,
+      "unit": 388,
+      "tier": "expert",
+      "lemma": "건전지",
+      "pos": "noun",
+      "rom": "geonjeonji",
+      "hanja": "乾電池",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "battery (dry cell, e.g. AA)"
+          ],
+          "examples": [
+            {
+              "ko": "리모컨 건전지가 다 됐어요.",
+              "en": "The remote control batteries have run out.",
+              "form": "건전지",
+              "level": "haeyo"
+            },
+            {
+              "ko": "다 쓴 건전지는 따로 버려야 해요.",
+              "en": "Used batteries must be thrown away separately.",
+              "form": "건전지",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "시계가 멈췄어요.",
+                  "en": "The clock has stopped."
+                },
+                {
+                  "s": "B",
+                  "ko": "건전지를 갈아야겠어요.",
+                  "en": "I'll have to change the battery."
+                }
+              ],
+              "form": "건전지",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7742",
+      "order": 7742,
+      "unit": 388,
+      "tier": "expert",
+      "lemma": "현관매트",
+      "pos": "noun",
+      "rom": "hyeongwanmaeteu",
+      "hanja": "玄關--",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "doormat"
+          ],
+          "examples": [
+            {
+              "ko": "현관매트에 신발을 털고 들어오세요.",
+              "en": "Wipe your shoes on the doormat before you come in.",
+              "form": "현관매트",
+              "level": "haeyo"
+            },
+            {
+              "ko": "현관매트가 낡아서 바꿨어요.",
+              "en": "The doormat was worn out, so I replaced it.",
+              "form": "현관매트",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "현관이 깔끔해졌네요.",
+                  "en": "The entrance looks tidier."
+                },
+                {
+                  "s": "B",
+                  "ko": "현관매트만 새로 깔았을 뿐이에요.",
+                  "en": "I only put down a new doormat."
+                }
+              ],
+              "form": "현관매트",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7743",
+      "order": 7743,
+      "unit": 388,
+      "tier": "expert",
+      "lemma": "변기솔",
+      "pos": "noun",
+      "rom": "byeongisol",
+      "hanja": "便器-",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "toilet brush"
+          ],
+          "examples": [
+            {
+              "ko": "변기솔로 변기를 깨끗이 닦았어요.",
+              "en": "I scrubbed the toilet clean with the toilet brush.",
+              "form": "변기솔",
+              "level": "haeyo"
+            },
+            {
+              "ko": "변기솔은 자주 바꾸는 게 좋아요.",
+              "en": "It's best to change the toilet brush often.",
+              "form": "변기솔",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "화장실 청소 다 했어요?",
+                  "en": "Have you finished cleaning the bathroom?"
+                },
+                {
+                  "s": "B",
+                  "ko": "변기솔이 없어서 사 오는 대로 할게요.",
+                  "en": "There's no toilet brush, so I'll do it as soon as I've bought one."
+                }
+              ],
+              "form": "변기솔",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7744",
+      "order": 7744,
+      "unit": 388,
+      "tier": "expert",
+      "lemma": "하수구",
+      "pos": "noun",
+      "rom": "hasugu",
+      "hanja": "下水溝",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "drain, sewer (outside)"
+          ],
+          "examples": [
+            {
+              "ko": "비가 많이 와서 하수구가 넘쳤어요.",
+              "en": "It rained so much that the drain overflowed.",
+              "form": "하수구",
+              "level": "haeyo"
+            },
+            {
+              "ko": "하수구에서 냄새가 올라와요.",
+              "en": "There's a smell coming up from the drain.",
+              "form": "하수구",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "길에 물이 고였어요.",
+                  "en": "There's water pooling in the street."
+                },
+                {
+                  "s": "B",
+                  "ko": "하수구가 낙엽으로 막혔다니 구청에 신고해야겠어요.",
+                  "en": "If the drain is blocked with leaves, I'd better report it to the district office."
+                }
+              ],
+              "form": "하수구",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7745",
+      "order": 7745,
+      "unit": 388,
+      "tier": "expert",
+      "lemma": "모기향",
+      "pos": "noun",
+      "rom": "mogihyang",
+      "hanja": "--香",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "mosquito coil"
+          ],
+          "examples": [
+            {
+              "ko": "캠핑장에서 모기향을 피웠어요.",
+              "en": "We lit a mosquito coil at the campsite.",
+              "form": "모기향",
+              "level": "haeyo"
+            },
+            {
+              "ko": "모기향 냄새가 방에 가득해요.",
+              "en": "The room is full of the smell of the mosquito coil.",
+              "form": "모기향",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "모기가 너무 많아요.",
+                  "en": "There are so many mosquitoes."
+                },
+                {
+                  "s": "B",
+                  "ko": "모기향을 피울 테니까 창문을 닫아 주세요.",
+                  "en": "I'll light a mosquito coil, so please shut the window."
+                }
+              ],
+              "form": "모기향",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7746",
+      "order": 7746,
+      "unit": 388,
+      "tier": "expert",
+      "lemma": "섬유유연제",
+      "pos": "noun",
+      "rom": "seomyuyuyeonje",
+      "pron": "서뮤유연제",
+      "hanja": "纖維柔軟劑",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "fabric softener"
+          ],
+          "examples": [
+            {
+              "ko": "섬유유연제를 넣으면 빨래가 부드러워요.",
+              "en": "Fabric softener makes the washing soft.",
+              "form": "섬유유연제",
+              "level": "haeyo"
+            },
+            {
+              "ko": "섬유유연제 향이 너무 강해요.",
+              "en": "The fabric softener smells too strong.",
+              "form": "섬유유연제",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "수건에서 좋은 냄새가 나요.",
+                  "en": "The towels smell nice."
+                },
+                {
+                  "s": "B",
+                  "ko": "섬유유연제를 바꾼 김에 수건도 새로 샀어요.",
+                  "en": "I bought new towels while I was switching fabric softener."
+                }
+              ],
+              "form": "섬유유연제",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7747",
+      "order": 7747,
+      "unit": 388,
+      "tier": "expert",
+      "lemma": "표백제",
+      "pos": "noun",
+      "rom": "pyobaekje",
+      "pron": "표백쩨",
+      "hanja": "漂白劑",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "bleach"
+          ],
+          "examples": [
+            {
+              "ko": "흰 수건은 표백제로 빨아요.",
+              "en": "I wash white towels with bleach.",
+              "form": "표백제",
+              "level": "haeyo"
+            },
+            {
+              "ko": "표백제를 다른 세제와 섞으면 위험해요.",
+              "en": "It's dangerous to mix bleach with other cleaning products.",
+              "form": "표백제",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "셔츠에 얼룩이 생겼어요.",
+                  "en": "There's a stain on my shirt."
+                },
+                {
+                  "s": "B",
+                  "ko": "색깔 옷에 표백제를 쓰다니, 큰일 날 뻔했어요.",
+                  "en": "Using bleach on coloured clothes? That was nearly a disaster."
+                }
+              ],
+              "form": "표백제",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7748",
+      "order": 7748,
+      "unit": 388,
+      "tier": "expert",
+      "lemma": "살충제",
+      "pos": "noun",
+      "rom": "salchungje",
+      "hanja": "殺蟲劑",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "insect spray, insecticide"
+          ],
+          "examples": [
+            {
+              "ko": "바퀴벌레가 나와서 살충제를 뿌렸어요.",
+              "en": "A cockroach appeared, so I sprayed insecticide.",
+              "form": "살충제",
+              "level": "haeyo"
+            },
+            {
+              "ko": "살충제를 뿌린 뒤에는 환기를 하세요.",
+              "en": "Air the room after spraying insecticide.",
+              "form": "살충제",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "부엌에 개미가 있어요.",
+                  "en": "There are ants in the kitchen."
+                },
+                {
+                  "s": "B",
+                  "ko": "살충제를 뿌리기 전에 음식은 치워야겠어요.",
+                  "en": "I'd better put the food away before spraying."
+                }
+              ],
+              "form": "살충제",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7749",
+      "order": 7749,
+      "unit": 388,
+      "tier": "expert",
+      "lemma": "쥐덫",
+      "pos": "noun",
+      "rom": "jwideot",
+      "pron": "쥐덛",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "mousetrap"
+          ],
+          "examples": [
+            {
+              "ko": "창고에 쥐덫을 놓았어요.",
+              "en": "I set a mousetrap in the storeroom.",
+              "form": "쥐덫",
+              "level": "haeyo"
+            },
+            {
+              "ko": "쥐덫에 쥐가 한 마리 걸렸어요.",
+              "en": "One mouse got caught in the trap.",
+              "form": "쥐덫",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "밤에 뭔가 긁는 소리가 나요.",
+                  "en": "Something is scratching at night."
+                },
+                {
+                  "s": "B",
+                  "ko": "쥐인지도 몰라요. 쥐덫을 놓아 봐야겠어요.",
+                  "en": "It might be a mouse. I ought to set a trap."
+                }
+              ],
+              "form": "쥐덫",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7750",
+      "order": 7750,
+      "unit": 388,
+      "tier": "expert",
+      "lemma": "방석",
+      "pos": "noun",
+      "rom": "bangseok",
+      "hanja": "方席",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "floor cushion, seat cushion"
+          ],
+          "examples": [
+            {
+              "ko": "바닥이 차가우니까 방석에 앉으세요.",
+              "en": "The floor is cold, so sit on a cushion.",
+              "form": "방석",
+              "level": "haeyo"
+            },
+            {
+              "ko": "손님이 오셔서 방석을 꺼냈어요.",
+              "en": "Guests came, so I brought out the floor cushions.",
+              "form": "방석",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "의자가 딱딱해요.",
+                  "en": "The chair is hard."
+                },
+                {
+                  "s": "B",
+                  "ko": "방석을 깔고 앉는 게 어때요?",
+                  "en": "Why not put a cushion on it?"
+                }
+              ],
+              "form": "방석",
               "level": "haeyo"
             }
           ]
