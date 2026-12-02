@@ -149,17 +149,51 @@ export function buildSentenceQuestion(card: CardRef, pool: CardRef[], context: E
   return { card, direction: 'sentence', prompt: context.ko, context, options, answerIndex: options.indexOf(answer) };
 }
 
-/** How a quiz question is asked: read the sentence, pick the Korean word, or hear the sentence only. */
-export type Mode = 'sentence' | 'en-ko' | 'listen';
+/**
+ * How a quiz question is asked: read the sentence, pick the Korean word, hear the sentence only,
+ * or type the Korean word from its English meaning (using the word, not just recognising it).
+ */
+export type Mode = 'sentence' | 'en-ko' | 'listen' | 'write';
 
 /**
- * New words are always asked as a sentence to read. Words already quizzed are split evenly between
- * reading and picking the Korean word; with listening on, about 1 in 4 is heard instead of read.
+ * New words are always asked as a sentence to read. Words already quizzed are split between
+ * reading and picking the Korean word; with listening on, about 1 in 4 is heard instead of read;
+ * with writing on, about 3 in 10 of the rest ask you to type the word.
  */
-export function pickMode(isNew: boolean, listening: boolean, rng: Rng = Math.random): Mode {
+export function pickMode(isNew: boolean, listening: boolean, rng: Rng = Math.random, writing = false): Mode {
   if (isNew) return 'sentence';
   const r = rng();
   if (listening && r < 0.25) return 'listen';
   const rest = listening ? (r - 0.25) / 0.75 : r;
-  return rest < 0.5 ? 'sentence' : 'en-ko';
+  if (!writing) return rest < 0.5 ? 'sentence' : 'en-ko';
+  return rest < 0.35 ? 'sentence' : rest < 0.7 ? 'en-ko' : 'write';
+}
+
+/** Hangul only: drops spaces, punctuation and anything typed in Latin letters. */
+export function normaliseKo(text: string): string {
+  return text.normalize('NFC').replace(/[^가-힣ㄱ-ㆎ]/g, '');
+}
+
+export type TypedResult = { verdict: 'right' } | { verdict: 'also'; lemma: string } | { verdict: 'wrong' };
+
+const plainGloss = (g: string) => g.toLowerCase().replace(/\([^)]*\)/g, '').replace(/\s+/g, ' ').trim();
+
+/**
+ * Checks a typed answer for a write question. The dictionary form is right; another word in the
+ * app with exactly the same English meaning (a true synonym for the prompt) counts as right too,
+ * and the learner is shown which word was wanted. `related` is not used: it also links opposites.
+ */
+export function checkTyped(typed: string, card: CardRef, pool: CardRef[]): TypedResult {
+  const t = normaliseKo(typed);
+  if (!t) return { verdict: 'wrong' };
+  if (t === normaliseKo(card.entry.lemma)) return { verdict: 'right' };
+  const wanted = new Set(card.sense.gloss.map(plainGloss));
+  const other = pool.find((o) => o.entry.id !== card.entry.id && normaliseKo(o.entry.lemma) === t && o.sense.gloss.some((g) => wanted.has(plainGloss(g))));
+  return other ? { verdict: 'also', lemma: other.entry.lemma } : { verdict: 'wrong' };
+}
+
+/** First syllable of the word, as a hint (phrases keep their spaces out of it). */
+export function typedHint(lemma: string): string {
+  const first = [...lemma.trim()][0] ?? '';
+  return `${first}${'○'.repeat(Math.max([...lemma.replace(/\s/g, '')].length - 1, 0))}`;
 }

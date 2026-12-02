@@ -400,3 +400,18 @@ button.row-item, label.row-item { cursor: pointer; }
 .listen-box { display: flex; gap: 10px; justify-content: center; margin: 18px 0 6px; flex-wrap: wrap; }
 .listen-box .btn { min-width: 120px; }
 .listen-play .icon { width: 18px; height: 18px; }
+
+/* Home: progress per level */
+.level-rows { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 2px; font-size: 0.84rem; color: var(--muted); }
+.level-rows li { display: flex; justify-content: space-between; gap: 8px; padding: 3px 0; }
+.level-rows li.on { color: var(--ink); font-weight: 700; }
+
+/* Quiz: type the Korean word */
+.write-form { display: grid; gap: 10px; margin-top: 14px; }
+.write-input { width: 100%; font: inherit; font-size: 1.35rem; font-weight: 700; text-align: center; padding: 12px 14px; border-radius: var(--r-md); border: 1.5px solid var(--line); background: var(--card); color: var(--ink); -webkit-appearance: none; appearance: none; }
+.write-input:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+.write-input.ok { border-color: var(--ok); background: var(--ok-soft); }
+.write-input.no { border-color: var(--no); background: var(--no-soft); }
+.write-actions { display: flex; gap: 8px; }
+.write-actions .btn { flex: 1; }
+.write-hint { text-align: center; color: var(--muted); font-size: 1.05rem; letter-spacing: 0.1em; }

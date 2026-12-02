@@ -22,6 +22,8 @@ Read this first when starting new work on Korean Daily Words. The README has set
 - Grammar tab (trial, 2026-11-30; design in `docs/superpowers/specs/2026-11-30-grammar-trial-design.md`): 20 points in `data/grammar.json` (set 2 added 2026-12-02; the list shows sets of 10 via `GRAMMAR_SETS` in `web/src/main.ts`), logic in `core/grammar.ts`. Each point has a note, forms, hand-written examples, real app sentences (found through the breakdown tags, learned words first), and 10 practice questions (5 understand, 5 make: fill-the-gap or build-from-tiles). Best score per point is saved as `progress.grammar`. Breakdown parts matching a point's `tags` link to `#grammar=<id>` (in word pages and the Reader sheet). To add a point: add it to `data/grammar.json` with `tags` that match `data/breakdown.json` parts (`require` limits the real examples to sentences containing a string, e.g. 거예 for the future); the tests check answers, tiles and tag coverage (at least 50 matching parts per point). `tools/breakdown.py` glosses 있다 after -어/-아 as "(-어 있다) be in a state", so only real -고 있다 links to that note.
 - Quiz: Korean → English questions ask for the whole sentence's meaning; wrong options come from words on the same topic.
 - Listening questions (2026-11-30): about 1 in 4 questions for words already quizzed plays the sentence without showing it (Play / Slower buttons); the Korean and its breakdown appear after answering. `pickMode` in `core/quiz.ts` chooses the question type; Settings → Listening questions turns it off (`settings.listening`). It needs a Korean voice on the device and uses the phone's synthetic voice, not recordings.
+- Typing questions (2026-12-02): about 1 in 5 review questions (mode `write` in `pickMode`) shows the English meaning and example and asks for the Korean dictionary form. `checkTyped` in `core/quiz.ts` ignores spaces and punctuation and also accepts another word whose gloss is exactly the same (not `related`, which links opposites such as 가다/오다), saying which word was wanted. Hint (first syllable) grades a right answer as Hard. Settings → Typing questions (`settings.writing`).
+- Home (2026-12-02) shows the level of the next unit to study, counting learned words in that level and all before it (targets are cumulative), plus a learned/total row for each level.
 
 ## How to add or change words
 
@@ -46,8 +48,10 @@ Read this first when starting new work on Korean Daily Words. The README has set
 
 ## Possible next steps
 
+0. **Audio test (user request, 2026-12-02):** a standalone listening test (hear Korean, answer), beyond the 1-in-4 listening questions in the quiz. Not started.
+
 1. **Native-speaker review:** have a Korean speaker check the sentences, then set `"review": "approved"`. The app shows the approved count in Settings.
-2. **Intermediate tier:** complete (units 93–285; the 5,690-word target is reached). **Expert tier:** started, units 286–290 (100 words), next unit 291. The target is 5,690 words in total (TOPIK 3–4), with milestones in `data/levels.json`. Same batch pipeline; set `tier: 'intermediate'` on each unit. The Home screen still shows Beginner progress only.
+2. **Intermediate tier:** complete (units 93–285; the 5,690-word target is reached). **Expert tier:** started, units 286–290 (100 words), next unit 291. The target is 5,690 words in total (TOPIK 3–4), with milestones in `data/levels.json`. Same batch pipeline; set `tier: 'intermediate'` on each unit. 
 3. **Grammar:** 20 points built (the learner liked the 10-point trial and asked for more). Ideas: set 3 (-는데, -네요, -(으)러 가다, -(으)려고, -기 전에/-(으)ㄴ 후에, 보다 comparisons, -지 마세요 in depth), spaced review of grammar questions, a grammar point per unit.
 4. **Reader improvements:** the Reader is built. Ideas: saved texts, a stronger analyser (a Kiwi WASM build) for rare endings, choosing the right meaning for homographs from context.
 5. **Small tidy-ups:** British and American spelling are mixed in units 1–45 (Mom/Mum, color/colour, movie/film).

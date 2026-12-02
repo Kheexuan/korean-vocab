@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { hashString, pickWord, slotKey } from './pick';
-import { buildQuestion, buildSentenceQuestion, conflicts, pickMode, unitTopics } from './quiz';
+import { buildQuestion, buildSentenceQuestion, checkTyped, conflicts, pickMode, typedHint, unitTopics } from './quiz';
 import { emptyProgress, isChecked, isMastered, isMature, knownWordIds, planSession, Rating, review, setLearned, State } from './srs';
 import { allCards, dialogueExample, type Levels, type Vocab } from './types';
 
@@ -225,13 +225,13 @@ describe('streak', () => {
 describe('listening questions', () => {
   const count = (isNew: boolean, listening: boolean) => {
     const rng = seeded(7);
-    const n = { sentence: 0, 'en-ko': 0, listen: 0 };
+    const n = { sentence: 0, 'en-ko': 0, listen: 0, write: 0 };
     for (let i = 0; i < 2000; i++) n[pickMode(isNew, listening, rng)]++;
     return n;
   };
 
   it('never asks a new word by sound alone', () => {
-    expect(count(true, true)).toEqual({ sentence: 2000, 'en-ko': 0, listen: 0 });
+    expect(count(true, true)).toEqual({ sentence: 2000, 'en-ko': 0, listen: 0, write: 0 });
   });
 
   it('asks no listening questions when listening is switched off', () => {
@@ -247,5 +247,49 @@ describe('listening questions', () => {
     expect(n.listen).toBeLessThan(600);
     expect(n.sentence).toBeGreaterThan(600);
     expect(n['en-ko']).toBeGreaterThan(600);
+  });
+});
+
+describe('typed (write) questions', () => {
+  const count = (isNew: boolean, listening: boolean, writing: boolean) => {
+    const rng = seeded(11);
+    const n = { sentence: 0, 'en-ko': 0, listen: 0, write: 0 };
+    for (let i = 0; i < 2000; i++) n[pickMode(isNew, listening, rng, writing)]++;
+    return n;
+  };
+
+  it('never asks a new word to be typed, and none when writing is off', () => {
+    expect(count(true, true, true).write).toBe(0);
+    expect(count(false, true, false).write).toBe(0);
+  });
+
+  it('makes about 1 in 5 review questions a typed one, keeping the other kinds', () => {
+    const n = count(false, true, true);
+    expect(n.write).toBeGreaterThan(330);
+    expect(n.write).toBeLessThan(570);
+    expect(n.listen).toBeGreaterThan(400);
+    expect(n.sentence).toBeGreaterThan(350);
+    expect(n['en-ko']).toBeGreaterThan(350);
+  });
+
+  const card = (lemma: string) => cards.find((c) => c.entry.lemma === lemma)!;
+
+  it('accepts the dictionary form, ignoring spaces and punctuation', () => {
+    expect(checkTyped('가다', card('가다'), cards).verdict).toBe('right');
+    expect(checkTyped(' 가 다. ', card('가다'), cards).verdict).toBe('right');
+    expect(checkTyped('', card('가다'), cards).verdict).toBe('wrong');
+    expect(checkTyped('오다', card('가다'), cards).verdict).toBe('wrong');
+  });
+
+  it('counts a word with the same meaning as also right and names it, but not an opposite', () => {
+    const no = cards.find((c) => c.entry.lemma === '아니요' && c.sense.gloss.includes('no'))!;
+    expect(checkTyped('아니', no, cards)).toEqual({ verdict: 'also', lemma: '아니' });
+    // 가다 and 오다 are linked as related words, but 오다 is not an answer for "to go".
+    expect(checkTyped('오다', card('가다'), cards).verdict).toBe('wrong');
+  });
+
+  it('hints with the first syllable only', () => {
+    expect(typedHint('공부하다')).toBe('공○○○');
+    expect(typedHint('물')).toBe('물');
   });
 });

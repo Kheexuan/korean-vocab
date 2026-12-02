@@ -1,6 +1,6 @@
 import './style.css';
 import { pickWord } from '../../core/pick';
-import { buildQuestion, buildSentenceQuestion, glossText, pickMode, unitTopics, type Question, type Topics } from '../../core/quiz';
+import { buildQuestion, buildSentenceQuestion, checkTyped, glossText, pickMode, typedHint, unitTopics, type Question, type Topics, type TypedResult } from '../../core/quiz';
 import { isChecked, isMastered, isMature, knownWordIds, planSession, Rating, review, setLearned, streak, type Progress } from '../../core/srs';
 import { analyse, buildIndex, type ReaderIndex, type Token } from '../../core/reader';
 import { allCards, dialogueExample, type CardRef, type Dialogue, type Entry, type Example, type Levels, type Vocab } from '../../core/types';
@@ -183,14 +183,27 @@ function renderHome() {
   const word = pickWord(vocab.entries, now);
   const session = planSession(cards, progress, now);
   const total = session.due.length + session.fresh.length;
-  const tier = levels.tiers[0];
-  const tierEntries = vocab.entries.filter((e) => e.tier === tier.id);
+  // The unit to continue: the first one with words not yet learned.
+  const unit = levels.units.find((u) => vocab.entries.some((e) => e.unit === u.id && !isChecked(e, progress)));
+  // The level you're on is the one that unit belongs to. Level targets are cumulative
+  // (Intermediate's 5,690 includes Beginner), so progress counts every level up to it.
+  const withWords = levels.tiers.filter((t) => vocab.entries.some((e) => e.tier === t.id));
+  const tier = levels.tiers.find((t) => t.id === unit?.tier) ?? withWords[withWords.length - 1] ?? levels.tiers[0];
+  const upTo = new Set(levels.tiers.slice(0, levels.tiers.indexOf(tier) + 1).map((t) => t.id));
+  const tierEntries = vocab.entries.filter((e) => upTo.has(e.tier));
   const learned = tierEntries.filter((e) => isChecked(e, progress)).length;
   const checkedTotal = Object.keys(progress.learned).length;
   const days = streak(progress, now);
   const next = tier.milestones.find((m) => m.words > learned) ?? tier.milestones[tier.milestones.length - 1];
-  // The unit to continue: the first one with words not yet learned.
-  const unit = levels.units.find((u) => vocab.entries.some((e) => e.unit === u.id && !isChecked(e, progress)));
+  const levelRows = withWords.length > 1
+    ? `<ul class="level-rows">${withWords
+        .map((t) => {
+          const es = vocab.entries.filter((e) => e.tier === t.id);
+          const n = es.filter((e) => isChecked(e, progress)).length;
+          return `<li class="${t === tier ? 'on' : ''}"><span>${esc(t.name)}</span><span>${n.toLocaleString()} / ${es.length.toLocaleString()}</span></li>`;
+        })
+        .join('')}</ul>`
+    : '';
   const unitWords = unit ? vocab.entries.filter((e) => e.unit === unit.id) : [];
   const unitLeft = unitWords.filter((e) => !isChecked(e, progress)).length;
   const firstEx = word.senses[0].examples[0];
@@ -253,6 +266,7 @@ function renderHome() {
       </div>
       ${bar(learned, tier.targetWords, `${tier.name} progress`)}
       <p class="milestone"><b>Next: ${next.words.toLocaleString()} words.</b> ${esc(next.goal)}</p>
+      ${levelRows}
       ${
         unit
           ? `<a class="unit-link" href="#words=${unit.id}">
@@ -574,6 +588,12 @@ function renderSettings() {
           .map((on) => `<button role="radio" aria-checked="${(progress.settings.listening !== false) === on}" data-listen="${on}">${on ? 'On' : 'Off'}</button>`)
           .join('')}</div>
       </div>
+      <div class="row-stack">
+        <div class="row-text"><b>Typing questions</b><span>About 1 in 5 review questions shows the English and asks you to type the Korean word. Needs a Korean keyboard.</span></div>
+        <div class="segmented" role="radiogroup" aria-label="Typing questions">${[true, false]
+          .map((on) => `<button role="radio" aria-checked="${(progress.settings.writing !== false) === on}" data-write="${on}">${on ? 'On' : 'Off'}</button>`)
+          .join('')}</div>
+      </div>
     </div>
 
     <p class="section-label">Pronunciation</p>
@@ -630,6 +650,12 @@ function renderSettings() {
   app.querySelectorAll<HTMLButtonElement>('[data-listen]').forEach((b) =>
     b.addEventListener('click', async () => {
       await commit({ ...progress, settings: { ...progress.settings, listening: b.dataset.listen === 'true' } });
+      renderSettings();
+    }),
+  );
+  app.querySelectorAll<HTMLButtonElement>('[data-write]').forEach((b) =>
+    b.addEventListener('click', async () => {
+      await commit({ ...progress, settings: { ...progress.settings, writing: b.dataset.write === 'true' } });
       renderSettings();
     }),
   );
@@ -1147,6 +1173,11 @@ interface QuizState {
   dialogue?: Dialogue;
   /** Listening question: the sentence is only heard, and shown after answering. */
   listen?: boolean;
+  /** Write question: the learner types the Korean word for the English meaning. */
+  write?: boolean;
+  typed?: string;
+  typedResult?: TypedResult;
+  hint?: boolean;
   stage: 'intro' | 'ask' | 'feedback' | 'done';
   chosen?: number;
   answered: number;
@@ -1182,17 +1213,21 @@ function nextQuestion() {
   quiz.current = item;
   // Korean → English questions ask for the meaning of the whole sentence; English → Korean asks for the word;
   // listening questions play the sentence without showing it.
-  const mode = pickMode(item.isNew, listeningOn(), Math.random);
+  const mode = pickMode(item.isNew, listeningOn(), Math.random, progress.settings.writing !== false);
   quiz.listen = mode === 'listen';
+  quiz.write = mode === 'write';
+  quiz.typed = undefined;
+  quiz.typedResult = undefined;
+  quiz.hint = false;
   // Words you already know well are asked inside a real conversation line instead of a basic sentence.
   const dialogues = item.card.sense.dialogues ?? [];
   quiz.dialogue = isMature(item.card.key, progress) && dialogues.length ? dialogues[Math.floor(Math.random() * dialogues.length)] : undefined;
-  if (mode !== 'en-ko') {
+  if (mode !== 'en-ko' && mode !== 'write') {
     const examples = item.card.sense.examples;
     const context = quiz.dialogue ? dialogueExample(quiz.dialogue) : examples[Math.floor(Math.random() * examples.length)];
     quiz.question = buildSentenceQuestion(item.card, cards, context, Math.random, 4, topics, !!quiz.dialogue);
   } else {
-    quiz.question = buildQuestion(item.card, cards, mode, Math.random, 4, topics);
+    quiz.question = buildQuestion(item.card, cards, 'en-ko', Math.random, 4, topics);
     if (quiz.dialogue) quiz.question.context = dialogueExample(quiz.dialogue);
   }
   quiz.chosen = undefined;
@@ -1217,6 +1252,22 @@ async function answer(index: number) {
   // Extra practice doesn't change the schedule; real sessions do.
   if (!quiz.extra) await commit(review(progress, q.card.key, right ? Rating.Good : Rating.Again, new Date()));
   // Ask a missed card again later in this session (at most twice).
+  if (!right && quiz.current.tries < 2) quiz.queue.push({ ...quiz.current, isNew: false, tries: quiz.current.tries + 1 });
+  renderQuiz();
+}
+
+/** Write question: grade the typed word. A hint still counts, but the word comes back sooner. */
+async function answerTyped(text: string) {
+  if (!quiz?.question || !quiz.current || quiz.stage !== 'ask') return;
+  const q = quiz.question;
+  const result = checkTyped(text, q.card, cards);
+  const right = result.verdict !== 'wrong';
+  quiz.typed = text;
+  quiz.typedResult = result;
+  quiz.stage = 'feedback';
+  quiz.answered++;
+  if (right) quiz.correct++;
+  if (!quiz.extra) await commit(review(progress, q.card.key, right ? (quiz.hint ? Rating.Hard : Rating.Good) : Rating.Again, new Date()));
   if (!right && quiz.current.tries < 2) quiz.queue.push({ ...quiz.current, isNew: false, tries: quiz.current.tries + 1 });
   renderQuiz();
 }
@@ -1260,24 +1311,43 @@ function renderQuiz() {
     ? `<p class="eyebrow">${quiz.dialogue ? 'In conversation · what does it mean here?' : 'What does it mean here?'}</p>
        <h2 class="lemma" lang="ko">${esc(entry.lemma)}</h2>
        <p class="context ko" lang="ko">${highlight(q.context)}</p>`
+    : quiz.write
+      ? `<p class="eyebrow">Type the Korean word</p>
+       <h2 class="prompt-en">${esc(q.prompt)}</h2>
+       <p class="context">${esc(q.context.en)}</p>`
     : `<p class="eyebrow">Which Korean word fits?</p>
        <h2 class="prompt-en">${esc(q.prompt)}</h2>
        <p class="context">${esc(q.context.en)}</p>`;
 
-  const right = fb && quiz.chosen === q.answerIndex;
-  app.innerHTML = `${head}
-    <section class="card q-card">
-      ${prompt}
-      <div class="options ${koPrompt ? '' : 'ko-options'}">${q.options
+  const tr = quiz.typedResult;
+  const right = fb && (quiz.write ? tr?.verdict !== 'wrong' : quiz.chosen === q.answerIndex);
+  const answerArea = quiz.write
+    ? `<form class="write-form" id="write-form" autocomplete="off">
+        <input class="write-input ${fb ? (right ? 'ok' : 'no') : ''}" id="write-input" lang="ko" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="한국어로" aria-label="Korean word" value="${esc(quiz.typed ?? '')}" ${fb ? 'disabled' : ''}>
+        ${quiz.hint ? `<p class="write-hint" lang="ko" aria-label="Hint">${esc(typedHint(entry.lemma))}</p>` : ''}
+        ${fb ? '' : `<div class="write-actions">
+            ${quiz.hint ? '' : '<button type="button" class="btn" id="write-hint">Hint</button>'}
+            <button type="button" class="btn" id="write-skip">I don't know</button>
+            <button type="submit" class="btn primary">Check</button>
+          </div>`}
+      </form>`
+    : `<div class="options ${koPrompt ? '' : 'ko-options'}">${q.options
         .map((o, i) => {
           const cls = fb ? (i === q.answerIndex ? 'right' : i === quiz!.chosen ? 'wrong' : 'dim') : '';
           return `<button class="option ${cls}" data-i="${i}" ${fb ? 'disabled' : ''} ${koPrompt ? '' : 'lang="ko"'}><span class="key">${'ABCD'[i]}</span><span>${esc(o)}</span></button>`;
         })
-        .join('')}</div>
+        .join('')}</div>`;
+  const alsoNote = tr?.verdict === 'also' ? `<p class="g-right"><span lang="ko">${esc(tr.lemma)}</span> also means this. The word here was <b lang="ko">${esc(entry.lemma)}</b>.</p>` : '';
+  const missNote = fb && quiz.write && !right ? `<p class="g-right">Answer: <b lang="ko">${esc(entry.lemma)}</b></p>` : '';
+  app.innerHTML = `${head}
+    <section class="card q-card">
+      ${prompt}
+      ${answerArea}
       ${
         fb
           ? `<div class="feedback ${right ? 'ok' : 'no'}">
               <p class="verdict">${right ? icon.check() + ' Correct' : icon.close() + ' Not quite'}</p>
+              ${alsoNote}${missNote}
               ${wordHeader(entry, false)}
               <p class="gloss">${esc(glossText(sense.gloss))}</p>
               ${quiz.dialogue ? `<ul class="dialogues">${dialogueHtml(quiz.dialogue)}</ul>` : `<ul class="examples">${exampleHtml(q.context)}</ul>`}
@@ -1290,6 +1360,26 @@ function renderQuiz() {
 
   app.querySelectorAll<HTMLButtonElement>('.option').forEach((b) => b.addEventListener('click', () => answer(Number(b.dataset.i))));
   app.querySelector('#next')?.addEventListener('click', nextQuestion);
+  const input = app.querySelector<HTMLInputElement>('#write-input');
+  app.querySelector('#write-form')?.addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    if (input?.value.trim()) answerTyped(input.value);
+    else input?.focus();
+  });
+  app.querySelector('#write-skip')?.addEventListener('click', () => answerTyped(''));
+  app.querySelector('#write-hint')?.addEventListener('click', () => {
+    if (!quiz) return;
+    quiz.typed = input?.value ?? '';
+    quiz.hint = true;
+    renderQuiz();
+  });
+  if (!fb && input) {
+    input.addEventListener('input', () => {
+      if (quiz) quiz.typed = input.value;
+    });
+    input.focus();
+    input.setSelectionRange(input.value.length, input.value.length);
+  }
   app.querySelector('#listen-play')?.addEventListener('click', () => speak(q.context.ko));
   app.querySelector('#listen-slow')?.addEventListener('click', () => speakKorean(q.context.ko, { ...progress.settings, rate: 0.6 }));
   if (fb && !koPrompt && right) speak(entry.lemma);
