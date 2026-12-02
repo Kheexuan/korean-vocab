@@ -56,6 +56,20 @@ export function speakKorean(text: string, prefs: VoicePrefs) {
   speechSynthesis.speak(u);
 }
 
+/** Plays several sentences one after another (a conversation), without cutting the first short. */
+export function speakKoreanLines(texts: string[], prefs: VoicePrefs) {
+  if (!voicesSupported()) return;
+  speechSynthesis.cancel();
+  const v = pickVoice(prefs);
+  for (const text of texts) {
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'ko-KR';
+    if (v) u.voice = v;
+    u.rate = prefs.rate ?? 0.9;
+    speechSynthesis.speak(u);
+  }
+}
+
 /** Voices load asynchronously on some browsers; call back when the list changes. */
 export function onVoicesChanged(cb: () => void) {
   if (!voicesSupported()) return;

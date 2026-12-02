@@ -415,3 +415,10 @@ button.row-item, label.row-item { cursor: pointer; }
 .write-actions { display: flex; gap: 8px; }
 .write-actions .btn { flex: 1; }
 .write-hint { text-align: center; color: var(--muted); font-size: 1.05rem; letter-spacing: 0.1em; }
+
+/* Listening test: what was said, shown after answering */
+.lt-reveal { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 8px; }
+.lt-reveal li { padding: 9px 11px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r-sm); }
+.lt-reveal .ko { font-size: 1.05rem; }
+.lt-reveal .ko b { color: var(--muted); font-size: 0.8rem; margin-right: 4px; }
+.lt-reveal .en { color: var(--muted); font-size: 0.88rem; margin-top: 2px; }

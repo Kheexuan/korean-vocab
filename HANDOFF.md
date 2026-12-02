@@ -23,6 +23,7 @@ Read this first when starting new work on Korean Daily Words. The README has set
 - Quiz: Korean → English questions ask for the whole sentence's meaning; wrong options come from words on the same topic.
 - Listening questions (2026-11-30): about 1 in 4 questions for words already quizzed plays the sentence without showing it (Play / Slower buttons); the Korean and its breakdown appear after answering. `pickMode` in `core/quiz.ts` chooses the question type; Settings → Listening questions turns it off (`settings.listening`). It needs a Korean voice on the device and uses the phone's synthetic voice, not recordings.
 - Typing questions (2026-12-02): about 1 in 5 review questions (mode `write` in `pickMode`) shows the English meaning and example and asks for the Korean dictionary form. `checkTyped` in `core/quiz.ts` ignores spaces and punctuation and also accepts another word whose gloss is exactly the same (not `related`, which links opposites such as 가다/오다), saying which word was wanted. Hint (first syllable) grades a right answer as Hard. Settings → Typing questions (`settings.writing`).
+- Listening test (2026-12-02): Home → Listening test (`#listen`). `core/listentest.ts` builds 10 items (4 word, 3 sentence, 3 dialogue, `TEST_PLAN`). Word items pick 3 lemmas with the same syllable count closest in jamo (`jamoDistance`) and exclude any with the same `soundKey` (finals reduced to the 7 heard sounds) as the word or its `pron`. Dialogue items play lines 1–2 (`speakKoreanLines` in `web/src/voice.ts`) and ask for the reply's meaning. Source: learned words, or the current unit and two before it when fewer than 20 are learned. Score saved as `progress.listenTest` (not the FSRS schedule).
 - Home (2026-12-02) shows the level of the next unit to study, counting learned words in that level and all before it (targets are cumulative), plus a learned/total row for each level.
 
 ## How to add or change words
@@ -48,7 +49,7 @@ Read this first when starting new work on Korean Daily Words. The README has set
 
 ## Possible next steps
 
-0. **Audio test (user request, 2026-12-02):** a standalone listening test (hear Korean, answer), beyond the 1-in-4 listening questions in the quiz. Not started.
+0. **Listening test:** built 2026-12-02 (the user's "audio test" request). Ideas: choose a level or unit to test, a dictation question (type what you hear), longer conversations.
 
 1. **Native-speaker review:** have a Korean speaker check the sentences, then set `"review": "approved"`. The app shows the approved count in Settings.
 2. **Intermediate tier:** complete (units 93–285; the 5,690-word target is reached). **Expert tier:** started, units 286–290 (100 words), next unit 291. The target is 5,690 words in total (TOPIK 3–4), with milestones in `data/levels.json`. Same batch pipeline; set `tier: 'intermediate'` on each unit. 

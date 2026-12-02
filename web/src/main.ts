@@ -6,7 +6,8 @@ import { analyse, buildIndex, type ReaderIndex, type Token } from '../../core/re
 import { allCards, dialogueExample, type CardRef, type Dialogue, type Entry, type Example, type Levels, type Vocab } from '../../core/types';
 import { checkOrder, findExamples, pointForPart, shuffle, shuffledOptions, type BuildQ, type Grammar, type GrammarPoint } from '../../core/grammar';
 import { icon } from './icons';
-import { koreanVoices, onVoicesChanged, quality, speakKorean, voicesSupported } from './voice';
+import { koreanVoices, onVoicesChanged, quality, speakKorean, speakKoreanLines, voicesSupported } from './voice';
+import { buildListenTest, type ListenItem } from '../../core/listentest';
 import { loadProgress, normalise, requestPersistence, saveProgress } from './store';
 
 const app = document.getElementById('app')!;
@@ -257,6 +258,18 @@ function renderHome() {
             ? '<a class="btn primary" href="#quiz">Start quiz</a>'
             : '<a class="btn" href="#quiz=extra">Practise</a>'
       }
+    </section>
+
+    <section class="card cta">
+      <div class="cta-text">
+        <h3>Listening test</h3>
+        <p>${
+          progress.listenTest
+            ? `10 questions by ear · last ${progress.listenTest.last}/${progress.listenTest.of}, best ${progress.listenTest.best}/${progress.listenTest.of}`
+            : '10 questions by ear: words, sentences and short conversations.'
+        }</p>
+      </div>
+      <a class="btn" href="#listen">Start</a>
     </section>
 
     <section class="card path">
@@ -1385,15 +1398,147 @@ function renderQuiz() {
   if (fb && !koPrompt && right) speak(entry.lemma);
 }
 
+// ---------- listening test ----------
+
+interface ListenTest {
+  items: ListenItem[];
+  i: number;
+  chosen?: number;
+  score: number;
+  done: boolean;
+}
+
+let lt: ListenTest | null = null;
+
+const LISTEN_PROMPT: Record<ListenItem['kind'], string> = {
+  word: 'Which word did you hear?',
+  sentence: 'What does the sentence mean?',
+  dialogue: 'Two people talk. What did the second one mean?',
+};
+
+/** Words to test: the learned ones, or (with fewer than 20 learned) the unit you're on and the two before it. */
+function listenSource(): CardRef[] {
+  const learned = cards.filter((c) => progress.learned[c.entry.id]);
+  if (new Set(learned.map((c) => c.entry.id)).size >= 20) return learned;
+  const unit = levels.units.find((u) => vocab.entries.some((e) => e.unit === u.id && !isChecked(e, progress)));
+  const hi = unit?.id ?? levels.units[levels.units.length - 1].id;
+  const near = cards.filter((c) => c.entry.unit <= hi && c.entry.unit >= hi - 2);
+  return [...new Set([...learned, ...near])];
+}
+
+function startListenTest() {
+  if (!voicesSupported() || !koreanVoices().length) {
+    app.innerHTML = `<section class="card done">
+        <h1>Listening test</h1>
+        <p>This test needs a Korean voice on this device. On iPhone, add one in Settings → Accessibility → Spoken Content → Voices → Korean, then choose it under Voice in this app's Settings.</p>
+        <a class="btn primary block" href="#settings">Open Settings</a>
+      </section>`;
+    return;
+  }
+  lt = { items: buildListenTest(listenSource(), cards, Math.random, topics), i: 0, score: 0, done: false };
+  renderListenTest();
+  playListen();
+}
+
+function playListen(rate?: number) {
+  const item = lt?.items[lt.i];
+  if (item) speakKoreanLines(item.audio, rate ? { ...progress.settings, rate } : progress.settings);
+}
+
+async function answerListen(index: number) {
+  if (!lt || lt.chosen !== undefined) return;
+  lt.chosen = index;
+  if (index === lt.items[lt.i].answerIndex) lt.score++;
+  renderListenTest();
+}
+
+async function nextListen() {
+  if (!lt) return;
+  lt.i++;
+  lt.chosen = undefined;
+  if (lt.i >= lt.items.length) {
+    lt.done = true;
+    const prev = progress.listenTest;
+    const of = lt.items.length;
+    await commit({
+      ...progress,
+      listenTest: { best: Math.max(prev?.of === of ? prev.best : 0, lt.score), last: lt.score, of, taken: (prev?.taken ?? 0) + 1, at: new Date().toISOString() },
+    });
+    return renderListenTest();
+  }
+  renderListenTest();
+  playListen();
+}
+
+function renderListenTest() {
+  if (!lt) return;
+  const total = lt.items.length;
+  const fb = lt.chosen !== undefined;
+  const head = `<header class="quiz-top">
+      <a class="icon-btn" href="#home" aria-label="Close test">${icon.close()}</a>
+      ${bar(lt.i + (fb || lt.done ? 1 : 0), Math.max(total, 1), 'Test progress')}
+      <span class="count">${Math.min(lt.i + 1, total)}/${total}</span>
+    </header>`;
+
+  if (lt.done || !total) {
+    const pct = total ? Math.round((lt.score / total) * 100) : 0;
+    app.innerHTML = `${head}
+      <section class="card done">
+        <h1>${!total ? 'Not enough words yet' : pct >= 80 ? 'Great listening!' : pct >= 50 ? 'Good effort!' : 'Keep listening!'}</h1>
+        ${total ? `<div class="score-ring" style="--p:${pct}"><div><b>${lt.score}/${total}</b></div></div><p>Best so far: ${progress.listenTest?.best ?? lt.score}/${total}</p>` : '<p>Learn a few more words first.</p>'}
+        <button class="btn primary block" id="lt-again">Take another test</button>
+        <a class="btn block" href="#home">Back home</a>
+      </section>`;
+    app.querySelector('#lt-again')?.addEventListener('click', startListenTest);
+    return;
+  }
+
+  const item = lt.items[lt.i];
+  const ko = item.kind === 'word';
+  const right = fb && lt.chosen === item.answerIndex;
+  app.innerHTML = `${head}
+    <section class="card q-card">
+      <p class="eyebrow">Listen · ${esc(LISTEN_PROMPT[item.kind])}</p>
+      <div class="listen-box">
+        <button class="btn primary listen-play" id="lt-play">${icon.speaker()} ${fb ? 'Play again' : 'Play'}</button>
+        <button class="btn listen-slow" id="lt-slow">Slower</button>
+      </div>
+      <div class="options ${ko ? 'ko-options' : ''}">${item.options
+        .map((o, i) => {
+          const cls = fb ? (i === item.answerIndex ? 'right' : i === lt!.chosen ? 'wrong' : 'dim') : '';
+          return `<button class="option ${cls}" data-li="${i}" ${fb ? 'disabled' : ''} ${ko ? 'lang="ko"' : ''}><span class="key">${'ABCD'[i]}</span><span>${esc(o)}</span></button>`;
+        })
+        .join('')}</div>
+      ${
+        fb
+          ? `<div class="feedback ${right ? 'ok' : 'no'}">
+              <p class="verdict">${right ? icon.check() + ' Correct' : icon.close() + ' Not quite'}</p>
+              <ul class="lt-reveal">${item.reveal
+                .map((l) => `<li><div class="ko-line"><p class="ko" lang="ko">${item.kind === 'dialogue' ? `<b>${l.s}</b> ` : ''}${esc(l.ko)}</p>${speakButton(l.ko)}</div><p class="en">${esc(l.en)}</p></li>`)
+                .join('')}</ul>
+              <a class="more-link" href="#word=${item.card.entry.id}">${esc(item.card.entry.lemma)}: all examples →</a>
+            </div>`
+          : ''
+      }
+    </section>
+    ${fb ? `<div class="next-bar"><button class="btn primary block" id="lt-next">${lt.i + 1 < total ? 'Next' : 'See score'}</button></div>` : ''}`;
+
+  app.querySelectorAll<HTMLButtonElement>('[data-li]').forEach((b) => b.addEventListener('click', () => answerListen(Number(b.dataset.li))));
+  app.querySelector('#lt-play')?.addEventListener('click', () => playListen());
+  app.querySelector('#lt-slow')?.addEventListener('click', () => playListen(0.6));
+  app.querySelector('#lt-next')?.addEventListener('click', nextListen);
+}
+
 // ---------- router ----------
 
 function route(resetScroll = true) {
   const hash = location.hash.slice(1) || 'home';
   const [name, arg] = hash.split('=');
   document.querySelectorAll<HTMLAnchorElement>('#tabs a').forEach((a) => a.classList.toggle('on', a.dataset.tab === name || (name === 'word' && a.dataset.tab === 'words') || (name === 'gpractice' && a.dataset.tab === 'grammar')));
-  document.body.classList.toggle('in-quiz', name === 'quiz' || name === 'gpractice');
+  document.body.classList.toggle('in-quiz', name === 'quiz' || name === 'gpractice' || name === 'listen');
   if (name !== 'quiz') quiz = null;
   if (name !== 'gpractice') gp = null;
+  if (name !== 'listen') lt = null;
   if (resetScroll) window.scrollTo(0, 0);
   switch (name) {
     case 'home': return renderHome();
@@ -1404,6 +1549,7 @@ function route(resetScroll = true) {
     case 'gpractice': return startGrammarPractice(arg);
     case 'settings': return renderSettings();
     case 'quiz': return startQuiz(arg === 'extra');
+    case 'listen': return startListenTest();
     default: return renderNotFound();
   }
 }
