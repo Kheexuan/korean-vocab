@@ -4718,7 +4718,69 @@
     "모레/NNG": "the day after tomorrow",
     "당일치기/NNG": "day trip",
     "배송되다/VV": "to be delivered",
-    "추억/NNG": "memory (of the past)"
+    "추억/NNG": "memory (of the past)",
+    "진료/NNG": "treatment, consultation",
+    "맥/NNG": "pulse",
+    "짚다/VV": "to feel (맥을 짚다 = to take a pulse)",
+    "쇼팽/NNP": "Chopin",
+    "설계하다/VV": "to design",
+    "특이하다/VA": "to be unusual",
+    "프랑스/NNP": "France",
+    "순찰하다/VV": "to patrol",
+    "제약/NNG": "pharmaceuticals",
+    "느낌/NNG": "feel, feeling",
+    "살리다/VV": "to bring out, to save",
+    "훈련하다/VV": "to train",
+    "매콤하다/VA": "to be a bit spicy",
+    "양치/NNG": "brushing your teeth",
+    "솥/NNG": "pot (밥솥 = rice cooker)",
+    "젓다/VV": "to stir, to beat",
+    "전동/NNP": "electric",
+    "생/XPN": "fresh (생크림 = fresh cream)",
+    "다지다/VV": "to chop finely",
+    "묻히다/VV": "to put on, to apply",
+    "철/NNG": "steel, iron",
+    "밀폐/NNG": "airtight",
+    "찬장/NNG": "cupboard",
+    "스피커/NNG": "speaker",
+    "스크린/NNG": "screen",
+    "사진첩/NNG": "photo album, gallery",
+    "캡처하다/VV": "to capture, to screenshot",
+    "저장/NNG": "storage, saving",
+    "클라우드/NNP": "the cloud",
+    "바탕/NNG": "background",
+    "설정/NNG": "settings",
+    "톱니바퀴/NNG": "gear (wheel)",
+    "블루투스/NNP": "Bluetooth",
+    "전자/NNG": "electronic (전자책 = e-book)",
+    "날리다/VV": "to fly (a drone, a kite)",
+    "촬영하다/VV": "to film",
+    "자율/NNG": "self-, autonomous",
+    "가상/NNG": "virtual",
+    "현실/NNG": "reality",
+    "기기/NNG": "device",
+    "강의/NNG": "lecture",
+    "구독료/NNG": "subscription fee",
+    "경기장/NNG": "stadium",
+    "수비/NNG": "defence",
+    "실점하다/VV": "to concede (a goal)",
+    "퇴장하다/VV": "to leave, to be sent off",
+    "뽑히다/VV": "to be picked",
+    "메달/NNG": "medal",
+    "종목/NNG": "event, sport",
+    "양궁/NNG": "archery",
+    "쇼트트랙/NNP": "short-track skating",
+    "일등/NNG": "first place",
+    "결정전/NNG": "deciding match",
+    "참가하다/VV": "to take part",
+    "복지사/NNG": "welfare worker",
+    "식품/NNG": "food (products)",
+    "씌우다/VV": "to cover",
+    "표시/NNG": "mark, sign",
+    "수도/NNG": "water supply",
+    "세/NNG": "bill, tax (전기세 = electricity bill)",
+    "결/NNG": "condensation (결로)",
+    "곰팡이/NNG": "mould"
   },
   "words": {
     "계세요": [
@@ -6395,12 +6457,9 @@
     ],
     "관중석이": [
       {
-        "f": "관중",
-        "g": "spectators, crowd"
-      },
-      {
-        "f": "석",
-        "g": "seat"
+        "f": "관중석",
+        "g": "the stands, spectator seats",
+        "id": "w4111"
       },
       {
         "f": "이",
@@ -9094,6 +9153,577 @@
       {
         "f": "역",
         "g": "station"
+      }
+    ],
+    "치과의사가": [
+      {
+        "f": "치과의사",
+        "g": "dentist",
+        "id": "w4039"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "치과의사라서": [
+      {
+        "f": "치과의사",
+        "g": "dentist",
+        "id": "w4039"
+      },
+      {
+        "f": "이다",
+        "g": "to be (is, am, are)"
+      },
+      {
+        "f": "-라서",
+        "g": "because it is"
+      }
+    ],
+    "치과의사한테": [
+      {
+        "f": "치과의사",
+        "g": "dentist",
+        "id": "w4039"
+      },
+      {
+        "f": "한테",
+        "g": "to (a person, spoken)"
+      }
+    ],
+    "택배기사님이": [
+      {
+        "f": "택배기사",
+        "g": "delivery driver, courier",
+        "id": "w4046"
+      },
+      {
+        "f": "님",
+        "g": "polite title (shows respect)"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "택배기사님들이": [
+      {
+        "f": "택배기사",
+        "g": "delivery driver, courier",
+        "id": "w4046"
+      },
+      {
+        "f": "님",
+        "g": "polite title (shows respect)"
+      },
+      {
+        "f": "들",
+        "g": "plural marker (-s)"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "택배기사님한테": [
+      {
+        "f": "택배기사",
+        "g": "delivery driver, courier",
+        "id": "w4046"
+      },
+      {
+        "f": "님",
+        "g": "polite title (shows respect)"
+      },
+      {
+        "f": "한테",
+        "g": "to (a person, spoken)"
+      }
+    ],
+    "운동선수가": [
+      {
+        "f": "운동선수",
+        "g": "athlete, sportsperson",
+        "id": "w4055"
+      },
+      {
+        "f": "가",
+        "g": "(with 되다/아니다) marks what something becomes or isn't"
+      }
+    ],
+    "운동선수였어요": [
+      {
+        "f": "운동선수",
+        "g": "athlete, sportsperson",
+        "id": "w4055"
+      },
+      {
+        "f": "이다",
+        "g": "to be (is, am, are)"
+      },
+      {
+        "f": "-었",
+        "g": "past tense"
+      },
+      {
+        "f": "-어요",
+        "g": "polite ending"
+      }
+    ],
+    "뒤집개": [
+      {
+        "f": "뒤집개",
+        "g": "spatula, fish slice (for turning food)",
+        "id": "w4063"
+      }
+    ],
+    "밀폐용기에": [
+      {
+        "f": "밀폐용기",
+        "g": "airtight container",
+        "id": "w4074"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      }
+    ],
+    "밀폐용기": [
+      {
+        "f": "밀폐용기",
+        "g": "airtight container",
+        "id": "w4074"
+      }
+    ],
+    "스크린샷으로": [
+      {
+        "f": "스크린샷",
+        "g": "screenshot",
+        "id": "w4077"
+      },
+      {
+        "f": "으로",
+        "g": "to, toward; by (means)"
+      }
+    ],
+    "스크린샷을": [
+      {
+        "f": "스크린샷",
+        "g": "screenshot",
+        "id": "w4077"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "저장공간이": [
+      {
+        "f": "저장공간",
+        "g": "storage space (on a device)",
+        "id": "w4079"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "저장공간을": [
+      {
+        "f": "저장공간",
+        "g": "storage space (on a device)",
+        "id": "w4079"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "첨부파일을": [
+      {
+        "f": "첨부파일",
+        "g": "attachment (to an email)",
+        "id": "w4083"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "첨부파일은": [
+      {
+        "f": "첨부파일",
+        "g": "attachment (to an email)",
+        "id": "w4083"
+      },
+      {
+        "f": "은",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "첨부파일이": [
+      {
+        "f": "첨부파일",
+        "g": "attachment (to an email)",
+        "id": "w4083"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "바탕화면에": [
+      {
+        "f": "바탕화면",
+        "g": "desktop (on a computer)",
+        "id": "w4084"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      }
+    ],
+    "바탕화면을": [
+      {
+        "f": "바탕화면",
+        "g": "desktop (on a computer)",
+        "id": "w4084"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "스마트워치로": [
+      {
+        "f": "스마트워치",
+        "g": "smartwatch",
+        "id": "w4088"
+      },
+      {
+        "f": "로",
+        "g": "by, with (means); toward; (-기로 하다) decide to"
+      }
+    ],
+    "스마트워치": [
+      {
+        "f": "스마트워치",
+        "g": "smartwatch",
+        "id": "w4088"
+      }
+    ],
+    "자율주행": [
+      {
+        "f": "자율주행",
+        "g": "self-driving",
+        "id": "w4090"
+      }
+    ],
+    "가상현실": [
+      {
+        "f": "가상현실",
+        "g": "virtual reality, VR",
+        "id": "w4091"
+      }
+    ],
+    "가상현실로": [
+      {
+        "f": "가상현실",
+        "g": "virtual reality, VR",
+        "id": "w4091"
+      },
+      {
+        "f": "로",
+        "g": "by, with (means); toward; (-기로 하다) decide to"
+      }
+    ],
+    "비번": [
+      {
+        "f": "비번",
+        "g": "password (casual, short for 비밀번호)",
+        "id": "w4095"
+      }
+    ],
+    "준결승에": [
+      {
+        "f": "준결승",
+        "g": "semi-final",
+        "id": "w4097"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      }
+    ],
+    "준결승에서": [
+      {
+        "f": "준결승",
+        "g": "semi-final",
+        "id": "w4097"
+      },
+      {
+        "f": "에서",
+        "g": "at, in (where something happens); from"
+      }
+    ],
+    "준결승": [
+      {
+        "f": "준결승",
+        "g": "semi-final",
+        "id": "w4097"
+      }
+    ],
+    "국가대표로": [
+      {
+        "f": "국가대표",
+        "g": "national team (player)",
+        "id": "w4101"
+      },
+      {
+        "f": "로",
+        "g": "by, with (means); toward; (-기로 하다) decide to"
+      }
+    ],
+    "국가대표": [
+      {
+        "f": "국가대표",
+        "g": "national team (player)",
+        "id": "w4101"
+      }
+    ],
+    "국가대표가": [
+      {
+        "f": "국가대표",
+        "g": "national team (player)",
+        "id": "w4101"
+      },
+      {
+        "f": "가",
+        "g": "(with 되다/아니다) marks what something becomes or isn't"
+      }
+    ],
+    "신기록을": [
+      {
+        "f": "신기록",
+        "g": "new record",
+        "id": "w4107"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "신기록이": [
+      {
+        "f": "신기록",
+        "g": "new record",
+        "id": "w4107"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "자유여행으로": [
+      {
+        "f": "자유여행",
+        "g": "independent travel (not a package tour)",
+        "id": "w4117"
+      },
+      {
+        "f": "으로",
+        "g": "to, toward; by (means)"
+      }
+    ],
+    "자유여행은": [
+      {
+        "f": "자유여행",
+        "g": "independent travel (not a package tour)",
+        "id": "w4117"
+      },
+      {
+        "f": "은",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "자유여행이에요": [
+      {
+        "f": "자유여행",
+        "g": "independent travel (not a package tour)",
+        "id": "w4117"
+      },
+      {
+        "f": "이다",
+        "g": "to be (is, am, are)"
+      },
+      {
+        "f": "-에요",
+        "g": "is (polite)"
+      }
+    ],
+    "사회복지사가": [
+      {
+        "f": "사회복지사",
+        "g": "social worker",
+        "id": "w4118"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "사회복지사": [
+      {
+        "f": "사회복지사",
+        "g": "social worker",
+        "id": "w4118"
+      }
+    ],
+    "사회복지사로": [
+      {
+        "f": "사회복지사",
+        "g": "social worker",
+        "id": "w4118"
+      },
+      {
+        "f": "로",
+        "g": "by, with (means); toward; (-기로 하다) decide to"
+      }
+    ],
+    "반찬통에": [
+      {
+        "f": "반찬통",
+        "g": "side-dish container, food tub",
+        "id": "w4124"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      }
+    ],
+    "반찬통을": [
+      {
+        "f": "반찬통",
+        "g": "side-dish container, food tub",
+        "id": "w4124"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "반찬통": [
+      {
+        "f": "반찬통",
+        "g": "side-dish container, food tub",
+        "id": "w4124"
+      }
+    ],
+    "가스비가": [
+      {
+        "f": "가스비",
+        "g": "gas bill",
+        "id": "w4129"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "가스비를": [
+      {
+        "f": "가스비",
+        "g": "gas bill",
+        "id": "w4129"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "가스비": [
+      {
+        "f": "가스비",
+        "g": "gas bill",
+        "id": "w4129"
+      }
+    ],
+    "수도세는": [
+      {
+        "f": "수도세",
+        "g": "water bill (casual)",
+        "id": "w4131"
+      },
+      {
+        "f": "는",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "수도세가": [
+      {
+        "f": "수도세",
+        "g": "water bill (casual)",
+        "id": "w4131"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "수도세": [
+      {
+        "f": "수도세",
+        "g": "water bill (casual)",
+        "id": "w4131"
+      }
+    ],
+    "결로가": [
+      {
+        "f": "결로",
+        "g": "condensation (on windows and walls)",
+        "id": "w4133"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "결로": [
+      {
+        "f": "결로",
+        "g": "condensation (on windows and walls)",
+        "id": "w4133"
+      }
+    ],
+    "결로예요": [
+      {
+        "f": "결로",
+        "g": "condensation (on windows and walls)",
+        "id": "w4133"
+      },
+      {
+        "f": "이다",
+        "g": "to be (is, am, are)"
+      },
+      {
+        "f": "-예요",
+        "g": "is (polite)"
+      }
+    ],
+    "퇴장당했어요": [
+      {
+        "f": "퇴장당하다",
+        "g": "to be sent off",
+        "id": "w4099"
+      },
+      {
+        "f": "-었",
+        "g": "past tense"
+      },
+      {
+        "f": "-어요",
+        "g": "polite ending"
       }
     ]
   },
