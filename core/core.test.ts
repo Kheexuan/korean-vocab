@@ -88,7 +88,7 @@ describe('quiz distractors are close in meaning', () => {
     }
     // Small units can run out of same-type words, so a few fall back to nearby units.
     expect(near / total).toBeGreaterThan(0.75);
-  }, 60_000);
+  }, 180_000); // grows with the word list
 
   it('a body word gets body-related wrong options (피부 skin)', () => {
     const q = buildQuestion(byLemma('피부'), cards, 'ko-en', seeded(1), 4, topics);
@@ -125,7 +125,7 @@ describe('sentence questions', () => {
         });
       }
     }
-  }, 120_000);
+  }, 360_000); // every example of every card: grows with the word list
 
   it('uses sentences about the same topic (피부 skin → body words)', () => {
     const card = byLemma('피부');
