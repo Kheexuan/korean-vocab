@@ -8,6 +8,7 @@ import { afterPractice, afterReview, checkOrder, dueLabel, duePoints, findExampl
 import { icon } from './icons';
 import { koreanVoices, onVoicesChanged, quality, speakConversation, speakKorean, speakKoreanLines, stopSpeaking, voicesSupported } from './voice';
 import { buildListenTest, type ListenItem } from '../../core/listentest';
+import { exportReview, nextToReview, reviewSentences, type Reviews } from '../../core/review';
 import { loadProgress, normalise, requestPersistence, saveProgress } from './store';
 
 const app = document.getElementById('app')!;
@@ -660,6 +661,7 @@ function renderSettings() {
     <div class="group">
       <div class="row-item">${row(icon.book(), 'Words', 'Ordered by how often they come up in conversation', `<span class="value">${vocab.entries.length}</span>`)}</div>
       <div class="row-item">${row(icon.check(), 'Checked by a native speaker', 'Unreviewed entries are marked Draft', `<span class="value">${approved}/${vocab.entries.length}</span>`)}</div>
+      <a class="row-item" href="#review">${row(icon.bubbles(), 'Review sentences', 'For a Korean speaker: check the sentences and send back a file', `<span class="value">${Object.keys(progress.reviews ?? {}).length} done</span>${icon.chevron()}`)}</a>
     </div>
     <p class="foot-note">Saved on this phone${persisted ? ' · protected storage' : ''} · data v${esc(vocab.meta.version)}</p>`;
 
@@ -725,7 +727,7 @@ function renderSettings() {
   });
   app.querySelector('#reset')!.addEventListener('click', async () => {
     if (!confirm('Delete all your progress on this phone? This cannot be undone unless you exported a backup.')) return;
-    await commit({ version: 1, cards: {}, days: {}, learned: {}, settings: progress.settings });
+    await commit({ version: 1, cards: {}, days: {}, learned: {}, settings: progress.settings, ...(progress.reviews ? { reviews: progress.reviews } : {}) });
     renderSettings();
   });
 }
@@ -1730,13 +1732,119 @@ function renderTalks() {
   });
 }
 
+// ---------- native-speaker review ----------
+
+interface ReviewState {
+  /** Entry being checked, or none for the start page. */
+  id?: string;
+  flagged: Set<string>;
+  note: string;
+  /** Skipped in this visit only. */
+  skipped: Set<string>;
+}
+
+let rv: ReviewState = { flagged: new Set(), note: '', skipped: new Set() };
+
+function reviewsDone(): Reviews {
+  return (progress.reviews ?? {}) as Reviews;
+}
+
+function renderReviewStart() {
+  const done = reviewsDone();
+  const ok = Object.values(done).filter((v) => v.ok).length;
+  const bad = Object.keys(done).length - ok;
+  const approved = vocab.entries.filter((e) => e.review === 'approved').length;
+  app.innerHTML = `
+    <header class="sub-top"><a class="back-link" href="#settings">${icon.back()} Settings</a></header>
+    <header class="page-head"><div><h1>Review sentences</h1><p class="sub">For a Korean speaker · ${approved}/${vocab.entries.length} words checked so far</p></div></header>
+    <section class="card">
+      <p>이 앱의 예문은 아직 원어민 검토를 받지 않았어요. 단어마다 예문과 대화가 자연스러운지 봐 주세요.</p>
+      <p class="muted">These sentences haven't been checked by a native speaker yet. For each word, tap <b>All natural</b>, or tap any sentence that sounds wrong (grammar, word choice, politeness, or the English meaning), add a note if you like, and save. When you've done some, export the file and send it back.</p>
+      <p class="rv-count">This phone: <b>${ok}</b> natural · <b>${bad}</b> with problems</p>
+      <div class="g-done-actions">
+        <a class="btn primary block" href="#review=next">${Object.keys(done).length ? 'Continue' : 'Start'}</a>
+        ${Object.keys(done).length ? '<button class="btn block" id="rv-export">Export review file</button>' : ''}
+      </div>
+    </section>`;
+  app.querySelector('#rv-export')?.addEventListener('click', () => {
+    const data = exportReview(vocab.entries, reviewsDone(), new Date());
+    const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+    const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: `korean-review-${new Date().toISOString().slice(0, 10)}.json` });
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  });
+}
+
+function startReview(arg?: string) {
+  if (!arg) return renderReviewStart();
+  const e = nextToReview(vocab.entries, reviewsDone(), rv.skipped);
+  if (!e) {
+    app.innerHTML = `<section class="card done"><h1>All done</h1><p>Every word on this phone has been checked. Export the file from the start page.</p><a class="btn primary block" href="#review">Back</a></section>`;
+    return;
+  }
+  rv = { ...rv, id: e.id, flagged: new Set(), note: '' };
+  renderReviewEntry();
+}
+
+function renderReviewEntry() {
+  const e = vocab.entries.find((x) => x.id === rv.id);
+  if (!e) return renderReviewStart();
+  const sentences = reviewSentences(e);
+  const left = vocab.entries.filter((x) => x.review !== 'approved' && !reviewsDone()[x.id]).length;
+  app.innerHTML = `
+    <header class="quiz-top">
+      <a class="icon-btn" href="#review" aria-label="Stop reviewing">${icon.close()}</a>
+      <span class="rv-left">${left.toLocaleString()} words left</span>
+    </header>
+    <section class="card">
+      <p class="eyebrow">Unit ${e.unit} · tap a sentence that sounds wrong</p>
+      ${wordHeader(e, false)}
+      <p class="meta">${esc(e.rom)} · ${esc(e.senses.map((s) => glossText(s.gloss)).join(' / '))}</p>
+      <ul class="rv-list">${sentences
+        .map(
+          (s) => `<li><button class="rv-item ${rv.flagged.has(s.key) ? 'bad' : ''}" data-rv="${esc(s.key)}" aria-pressed="${rv.flagged.has(s.key)}">
+            <span class="ko" lang="ko">${esc(s.ko)}</span><span class="en">${esc(s.en)}</span>
+          </button></li>`,
+        )
+        .join('')}</ul>
+      <label class="rv-note">Note (optional) · 메모<textarea id="rv-note" rows="2" placeholder="e.g. 더 자연스러운 표현: …">${esc(rv.note)}</textarea></label>
+    </section>
+    <div class="next-bar talk-bar">
+      <button class="btn block" id="rv-skip">Skip</button>
+      <button class="btn primary block" id="rv-save">${rv.flagged.size ? `Save ${rv.flagged.size} problem${rv.flagged.size === 1 ? '' : 's'}` : 'All natural'}</button>
+    </div>`;
+  app.querySelectorAll<HTMLButtonElement>('[data-rv]').forEach((b) =>
+    b.addEventListener('click', () => {
+      const k = b.dataset.rv!;
+      if (rv.flagged.has(k)) rv.flagged.delete(k);
+      else rv.flagged.add(k);
+      rv.note = app.querySelector<HTMLTextAreaElement>('#rv-note')!.value;
+      const y = window.scrollY;
+      renderReviewEntry();
+      window.scrollTo(0, y);
+    }),
+  );
+  app.querySelector('#rv-skip')!.addEventListener('click', () => {
+    rv.skipped.add(e.id);
+    window.scrollTo(0, 0);
+    startReview('next');
+  });
+  app.querySelector('#rv-save')!.addEventListener('click', async () => {
+    const note = app.querySelector<HTMLTextAreaElement>('#rv-note')!.value.trim();
+    const verdict = { ok: rv.flagged.size === 0 && !note, flagged: [...rv.flagged], ...(note ? { note } : {}), at: new Date().toISOString() };
+    await commit({ ...progress, reviews: { ...(progress.reviews ?? {}), [e.id]: verdict } });
+    window.scrollTo(0, 0);
+    startReview('next');
+  });
+}
+
 // ---------- router ----------
 
 function route(resetScroll = true) {
   const hash = location.hash.slice(1) || 'home';
   const [name, arg] = hash.split('=');
-  document.querySelectorAll<HTMLAnchorElement>('#tabs a').forEach((a) => a.classList.toggle('on', a.dataset.tab === name || (name === 'word' && a.dataset.tab === 'words') || ((name === 'gpractice' || name === 'greview') && a.dataset.tab === 'grammar')));
-  document.body.classList.toggle('in-quiz', name === 'quiz' || name === 'gpractice' || name === 'greview' || name === 'listen' || name === 'talks');
+  document.querySelectorAll<HTMLAnchorElement>('#tabs a').forEach((a) => a.classList.toggle('on', a.dataset.tab === name || (name === 'word' && a.dataset.tab === 'words') || ((name === 'gpractice' || name === 'greview') && a.dataset.tab === 'grammar') || (name === 'review' && a.dataset.tab === 'settings')));
+  document.body.classList.toggle('in-quiz', name === 'quiz' || name === 'gpractice' || name === 'greview' || name === 'listen' || name === 'talks' || (name === 'review' && !!arg));
   // Leaving a page stops a conversation that is still playing, and forgets its play buttons.
   stopSpeaking();
   talkRegistry.clear();
@@ -1757,6 +1865,7 @@ function route(resetScroll = true) {
     case 'quiz': return startQuiz(arg === 'extra');
     case 'listen': return startListenTest();
     case 'talks': return startTalks();
+    case 'review': return startReview(arg);
     default: return renderNotFound();
   }
 }

@@ -35,6 +35,8 @@ export interface Progress {
   grammar?: Record<string, { best: number; last: string; due?: string; step?: number }>;
   /** Listening test: best and last score (out of the number of questions), tests taken, last taken (ISO). */
   listenTest?: { best: number; last: number; of: number; taken: number; at: string };
+  /** Native-speaker review done on this phone: entry id → verdict (see core/review.ts). */
+  reviews?: Record<string, { ok: boolean; flagged: string[]; note?: string; at: string }>;
 }
 
 export const emptyProgress = (): Progress => ({ version: 1, cards: {}, days: {}, learned: {}, settings: { quizSize: 20 } });

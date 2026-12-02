@@ -443,3 +443,14 @@ button.row-item, label.row-item { cursor: pointer; }
 .listen-cta .cta-btns { flex: 1; }
 .listen-cta .cta-btns .btn { flex: 1; }
 .path .path-top b { white-space: nowrap; }
+
+/* Native-speaker review */
+.rv-count { margin: 10px 0 14px; }
+.rv-left { margin-left: auto; color: var(--muted); font-size: 0.84rem; font-weight: 700; }
+.rv-list { list-style: none; padding: 0; margin: 12px 0; display: grid; gap: 8px; }
+.rv-item { width: 100%; text-align: left; font: inherit; color: inherit; display: grid; gap: 3px; padding: 10px 12px; border-radius: var(--r-md); border: 1.5px solid var(--line); background: var(--raise); cursor: pointer; }
+.rv-item .ko { font-size: 1.05rem; }
+.rv-item .en { color: var(--muted); font-size: 0.86rem; }
+.rv-item.bad { border-color: var(--no); background: var(--no-soft); }
+.rv-note { display: grid; gap: 6px; font-size: 0.84rem; color: var(--muted); }
+.rv-note textarea { font: inherit; font-size: 1rem; color: var(--ink); background: var(--raise); border: 1px solid var(--line); border-radius: var(--r-md); padding: 9px 11px; resize: vertical; }
