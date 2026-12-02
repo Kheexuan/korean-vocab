@@ -5676,6 +5676,1911 @@
      "why": "Consonant stem + 을 때."
     }
    ]
+  },
+  {
+   "id": "jyo",
+   "title": "-죠 (-지요)",
+   "pattern": "Stem + 죠",
+   "meaning": "…, right? / …, isn't it? Checking something the listener probably agrees with; also a friendly statement or soft suggestion.",
+   "explain": [
+    "Add 죠 to any stem: 춥다 → 춥죠, 가다 → 가죠. It is short for -지요. Nouns: 이죠 after a consonant (학생이죠), 죠 after a vowel (친구죠).",
+    "As a question, it expects a yes: 오늘 덥죠? (It's hot today, isn't it?)",
+    "As a statement, it sounds friendly and sure, as if the listener knows it too: 그럼요, 알죠 (Of course I know).",
+    "It can also be a soft suggestion: 이제 시작하죠 (Let's get started, shall we).",
+    "With a question word it softens the question: 이름이 뭐죠? (What was your name again?). Past: -았죠/-었죠 (어제 재미있었죠?)."
+   ],
+   "forms": [
+    {
+     "when": "Any stem",
+     "add": "-죠",
+     "eg": "춥다 → 춥죠 · 가다 → 가죠"
+    },
+    {
+     "when": "ㄹ stem (keeps ㄹ)",
+     "add": "-죠",
+     "eg": "알다 → 알죠 · 멀다 → 멀죠"
+    },
+    {
+     "when": "Past",
+     "add": "-았죠 / -었죠",
+     "eg": "갔죠 · 좋았죠"
+    },
+    {
+     "when": "Noun",
+     "add": "-(이)죠",
+     "eg": "학생이죠 · 친구죠"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "오늘 날씨 정말 좋죠?",
+     "en": "The weather's lovely today, isn't it?"
+    },
+    {
+     "ko": "어제 파티 재미있었죠?",
+     "en": "The party yesterday was fun, wasn't it?"
+    },
+    {
+     "ko": "그럼요, 당연히 알죠.",
+     "en": "Of course I know."
+    },
+    {
+     "ko": "자, 이제 시작하죠.",
+     "en": "Right, let's get started."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-죠",
+     "g": "right?"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "한국어 공부 재미있죠?",
+     "q": "What does the speaker expect?",
+     "options": [
+      "That you'll agree it's fun",
+      "That you'll say it's boring",
+      "Nothing: it is an open question"
+     ],
+     "answer": 0,
+     "why": "-죠? checks something the speaker expects you to agree with."
+    },
+    {
+     "ko": "내일 회의가 몇 시죠?",
+     "q": "What is the speaker doing?",
+     "options": [
+      "Asking, softly, what time the meeting is",
+      "Telling you the meeting time",
+      "Cancelling the meeting"
+     ],
+     "answer": 0,
+     "why": "With a question word, -죠 softens the question."
+    },
+    {
+     "ko": "김치 좋아해요? — 그럼요, 좋아하죠.",
+     "q": "How does the second speaker feel about kimchi?",
+     "options": [
+      "They like it, of course.",
+      "They don't like it.",
+      "They've never tried it."
+     ],
+     "answer": 0,
+     "why": "좋아하죠 = of course I like it."
+    },
+    {
+     "ko": "자, 이제 출발하죠.",
+     "q": "What does it mean?",
+     "options": [
+      "Right, let's set off.",
+      "We set off a while ago.",
+      "Shall I set off on my own?"
+     ],
+     "answer": 0,
+     "why": "-죠 can be a soft suggestion."
+    },
+    {
+     "ko": "어제 많이 추웠죠?",
+     "q": "What is the speaker saying?",
+     "options": [
+      "It was really cold yesterday, wasn't it?",
+      "Will it be cold tomorrow?",
+      "It wasn't cold yesterday."
+     ],
+     "answer": 0,
+     "why": "Past + 죠?: checking a shared experience."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "오늘 정말 ___?",
+     "en": "It's really hot today, isn't it?",
+     "options": [
+      "덥죠",
+      "더워죠",
+      "덥으죠",
+      "더운죠"
+     ],
+     "answer": 0,
+     "why": "Add 죠 to the stem 덥: 덥죠."
+    },
+    {
+     "kind": "choose",
+     "ko": "이 노래 ___?",
+     "en": "You know this song, right?",
+     "options": [
+      "알죠",
+      "아죠",
+      "알으죠",
+      "알아죠"
+     ],
+     "answer": 0,
+     "why": "ㄹ stems keep ㄹ before 죠: 알죠."
+    },
+    {
+     "kind": "choose",
+     "ko": "어제 영화 ___?",
+     "en": "The film yesterday was fun, wasn't it?",
+     "options": [
+      "재미있었죠",
+      "재미있죠었",
+      "재미있었어죠",
+      "재미있는죠"
+     ],
+     "answer": 0,
+     "why": "Past: 있었 + 죠."
+    },
+    {
+     "kind": "choose",
+     "ko": "저 사람이 ___?",
+     "en": "Who is that, again?",
+     "options": [
+      "누구죠",
+      "누구이죠",
+      "누구예죠",
+      "누구죠요"
+     ],
+     "answer": 0,
+     "why": "누구 ends in a vowel, so just 죠."
+    },
+    {
+     "kind": "build",
+     "en": "Right, let's get started.",
+     "answer": [
+      "자,",
+      "이제",
+      "시작하죠."
+     ],
+     "extra": [
+      "시작했죠."
+     ],
+     "why": "A soft suggestion with -죠."
+    }
+   ]
+  },
+  {
+   "id": "geodeun-janha",
+   "title": "-거든요 and -잖아요",
+   "pattern": "Stem + 거든요 · Stem + 잖아요",
+   "meaning": "Explaining in conversation: -거든요 gives a reason the listener didn't know (\"…, you see\"); -잖아요 reminds them of something they already know (\"…, you know\").",
+   "explain": [
+    "Both go on any stem: 바쁘다 → 바쁘거든요 / 바쁘잖아요, 있다 → 있거든요 / 있잖아요. Past: 갔거든요 · 갔잖아요. Nouns: 이거든요 / 이잖아요 after a consonant (주말이잖아요), 거든요 / 잖아요 after a vowel (친구거든요).",
+    "-거든요: new information that explains: 오늘 못 가요. 약속이 있거든요 (I can't come today. I've got plans, you see).",
+    "-잖아요: shared information, as a reminder: 내일 시험이잖아요 (It's the exam tomorrow, remember?). Used too often it can sound pushy.",
+    "-거든요 can also set up a story: 제가 어제 시장에 갔거든요. 그런데 … (So I went to the market yesterday, and …).",
+    "Casual: -거든, -잖아 (바쁘거든, 알잖아)."
+   ],
+   "forms": [
+    {
+     "when": "Reason you didn't know",
+     "add": "-거든요",
+     "eg": "바쁘거든요 · 있거든요"
+    },
+    {
+     "when": "Reminder (you know it)",
+     "add": "-잖아요",
+     "eg": "바쁘잖아요 · 있잖아요"
+    },
+    {
+     "when": "Past",
+     "add": "-았거든요 / -었잖아요",
+     "eg": "갔거든요 · 말했잖아요"
+    },
+    {
+     "when": "Noun",
+     "add": "-(이)거든요 / -(이)잖아요",
+     "eg": "친구거든요 · 주말이잖아요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "오늘은 일찍 가야 해요. 약속이 있거든요.",
+     "en": "I have to leave early today. I've got plans, you see."
+    },
+    {
+     "ko": "우산 가져가세요. 비가 오잖아요.",
+     "en": "Take an umbrella. It's raining, see?"
+    },
+    {
+     "ko": "괜찮아요. 저 매운 거 잘 먹거든요.",
+     "en": "It's fine. I'm good with spicy food, you see."
+    },
+    {
+     "ko": "왜 그렇게 놀라요? 제가 말했잖아요.",
+     "en": "Why are you so surprised? I told you, didn't I?"
+    }
+   ],
+   "tags": [
+    {
+     "f": "-거든요"
+    },
+    {
+     "f": "-거든"
+    },
+    {
+     "f": "-잖아요"
+    },
+    {
+     "f": "-잖아"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "늦어서 미안해요. 차가 많이 막혔거든요.",
+     "q": "What is the speaker doing?",
+     "options": [
+      "Explaining why they were late",
+      "Reminding you about traffic you saw",
+      "Asking about the traffic"
+     ],
+     "answer": 0,
+     "why": "-거든요 gives a reason you didn't know."
+    },
+    {
+     "ko": "제가 아까 말했잖아요.",
+     "q": "What does the speaker mean?",
+     "options": [
+      "I told you earlier, remember?",
+      "I'll tell you later.",
+      "I didn't say anything."
+     ],
+     "answer": 0,
+     "why": "-잖아요 reminds you of something you already know."
+    },
+    {
+     "ko": "내일 시험이 있거든요 · 내일 시험이 있잖아요",
+     "q": "Which one reminds the listener of something they already know?",
+     "options": [
+      "내일 시험이 있잖아요",
+      "내일 시험이 있거든요",
+      "Both"
+     ],
+     "answer": 0,
+     "why": "-잖아요 = as you know; -거든요 = new information."
+    },
+    {
+     "ko": "저 한국에서 오 년 살았거든요.",
+     "q": "Why might someone say this?",
+     "options": [
+      "To explain why their Korean is good",
+      "To ask if you've lived in Korea",
+      "To say they've never been to Korea"
+     ],
+     "answer": 0,
+     "why": "-거든요 gives background that explains something."
+    },
+    {
+     "ko": "주말이잖아요. 좀 쉬세요.",
+     "q": "What does it mean?",
+     "options": [
+      "It's the weekend, you know. Have a rest.",
+      "Is it the weekend? Have a rest.",
+      "It isn't the weekend yet."
+     ],
+     "answer": 0,
+     "why": "Noun + 이잖아요: a reminder."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "오늘은 못 가요. 일이 ___.",
+     "en": "I can't come today. I've got a lot of work, you see.",
+     "options": [
+      "많거든요",
+      "많잖거든요",
+      "많으거든요",
+      "많아거든요"
+     ],
+     "answer": 0,
+     "why": "A reason the listener didn't know: 많 + 거든요."
+    },
+    {
+     "kind": "choose",
+     "ko": "우산 가져가세요. 비가 ___.",
+     "en": "Take an umbrella. It's raining, see?",
+     "options": [
+      "오잖아요",
+      "오거든요",
+      "오잔아요",
+      "와잖아요"
+     ],
+     "answer": 0,
+     "why": "The listener can see the rain too, so -잖아요."
+    },
+    {
+     "kind": "choose",
+     "ko": "어제 왜 안 왔어요? — 몸이 좀 ___.",
+     "en": "Why didn't you come yesterday? — I wasn't feeling well, you see.",
+     "options": [
+      "아팠거든요",
+      "아프거든요었",
+      "아팠잖거든요",
+      "아파거든요"
+     ],
+     "answer": 0,
+     "why": "Past + 거든요: 아팠거든요."
+    },
+    {
+     "kind": "choose",
+     "ko": "제가 매운 거 못 먹는 거 ___!",
+     "en": "You know I can't eat spicy food!",
+     "options": [
+      "알잖아요",
+      "알거든요",
+      "아잖아요",
+      "알았잖거든요"
+     ],
+     "answer": 0,
+     "why": "Something the listener already knows: -잖아요."
+    },
+    {
+     "kind": "build",
+     "en": "It's the weekend, you know. Have a rest.",
+     "answer": [
+      "주말이잖아요.",
+      "좀",
+      "쉬세요."
+     ],
+     "extra": [
+      "주말이거든요."
+     ],
+     "why": "A reminder: 주말이잖아요."
+    }
+   ]
+  },
+  {
+   "id": "daeyo",
+   "title": "-대요 (they say …)",
+   "pattern": "Statement + 대요 · Noun + (이)래요",
+   "meaning": "Passing on what someone else said or what you heard: \"they say …\", \"apparently …\".",
+   "explain": [
+    "It is short for -다고 해요. Adjectives and 있다/없다: add 대요 (춥다 → 춥대요, 맛있다 → 맛있대요). Verbs: ㄴ대요 after a vowel (가다 → 간대요), 는대요 after a consonant (먹다 → 먹는대요).",
+    "Nouns: 래요 after a vowel (친구래요), 이래요 after a consonant (학생이래요). Past: -았대요/-었대요 (갔대요).",
+    "Use it for news, the weather and what other people told you: 내일 비가 온대요 (Apparently it's going to rain tomorrow).",
+    "The full form is -다고 해요 / -다고 했어요: 친구가 바쁘다고 했어요 (My friend said they were busy).",
+    "Casual: -대, -ㄴ대 (춥대, 간대). Don't mix it up with -(으)ㄹ래요 (do you want to …?)."
+   ],
+   "forms": [
+    {
+     "when": "Adjective, 있다, 없다",
+     "add": "-대요",
+     "eg": "춥대요 · 맛있대요"
+    },
+    {
+     "when": "Verb, vowel stem",
+     "add": "-ㄴ대요",
+     "eg": "간대요 · 온대요"
+    },
+    {
+     "when": "Verb, consonant stem",
+     "add": "-는대요",
+     "eg": "먹는대요 · 읽는대요"
+    },
+    {
+     "when": "Past",
+     "add": "-았대요 / -었대요",
+     "eg": "갔대요 · 좋았대요"
+    },
+    {
+     "when": "Noun",
+     "add": "-(이)래요",
+     "eg": "친구래요 · 학생이래요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "내일 비가 온대요.",
+     "en": "Apparently it's going to rain tomorrow."
+    },
+    {
+     "ko": "그 식당 정말 맛있대요.",
+     "en": "They say that restaurant is really good."
+    },
+    {
+     "ko": "민수 씨는 다음 달에 결혼한대요.",
+     "en": "Apparently Minsu is getting married next month."
+    },
+    {
+     "ko": "저분이 새 선생님이래요.",
+     "en": "They say that's the new teacher."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-대요",
+     "g": "they say"
+    },
+    {
+     "f": "-ㄴ대요",
+     "g": "they say"
+    },
+    {
+     "f": "-는대요",
+     "g": "they say"
+    },
+    {
+     "f": "-래요",
+     "g": "they say"
+    },
+    {
+     "f": "-대",
+     "g": "they say"
+    },
+    {
+     "f": "-ㄴ대",
+     "g": "they say"
+    },
+    {
+     "f": "-래",
+     "g": "they say"
+    },
+    {
+     "f": "-다고",
+     "g": "that"
+    },
+    {
+     "f": "-라고",
+     "g": "that"
+    },
+    {
+     "f": "-ㄴ다고",
+     "g": "that"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "주말에 눈이 많이 온대요.",
+     "q": "How does the speaker know?",
+     "options": [
+      "Someone, or the news, said so",
+      "They can see the snow now",
+      "They're guessing"
+     ],
+     "answer": 0,
+     "why": "-ㄴ대요 passes on what was said."
+    },
+    {
+     "ko": "지수 씨가 오늘 못 온대요.",
+     "q": "What does it mean?",
+     "options": [
+      "Jisu says they can't come today.",
+      "Jisu can't come, I think.",
+      "Can Jisu come today?"
+     ],
+     "answer": 0,
+     "why": "못 온대요 = (they) say they can't come."
+    },
+    {
+     "ko": "그 영화 재미없대요.",
+     "q": "What did the speaker hear?",
+     "options": [
+      "That the film isn't good",
+      "That the film is good",
+      "Nothing about the film"
+     ],
+     "answer": 0,
+     "why": "재미없 + 대요."
+    },
+    {
+     "ko": "같이 갈래요? · 같이 간대요.",
+     "q": "Which one passes on what someone said?",
+     "options": [
+      "같이 간대요.",
+      "같이 갈래요?",
+      "Both"
+     ],
+     "answer": 0,
+     "why": "-ㄴ대요 = they say; -ㄹ래요? = do you want to?"
+    },
+    {
+     "ko": "저분이 사장님이래요.",
+     "q": "What does it mean?",
+     "options": [
+      "Apparently that's the boss.",
+      "Is that the boss?",
+      "I want to be the boss."
+     ],
+     "answer": 0,
+     "why": "Noun + 이래요 = they say it's …"
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "뉴스에서 내일 ___.",
+     "en": "The news says it'll be cold tomorrow.",
+     "options": [
+      "춥대요",
+      "추운대요",
+      "춥는대요",
+      "추워대요"
+     ],
+     "answer": 0,
+     "why": "춥다 is an adjective: 춥 + 대요."
+    },
+    {
+     "kind": "choose",
+     "ko": "친구가 오늘 늦게 ___.",
+     "en": "My friend says they're coming late today.",
+     "options": [
+      "온대요",
+      "오대요",
+      "오는대요",
+      "왔대요"
+     ],
+     "answer": 0,
+     "why": "오다 is a verb with a vowel stem: 온대요."
+    },
+    {
+     "kind": "choose",
+     "ko": "동생이 지금 밥을 ___.",
+     "en": "My younger sibling says they're eating now.",
+     "options": [
+      "먹는대요",
+      "먹대요",
+      "먹은대요",
+      "먹을래요"
+     ],
+     "answer": 0,
+     "why": "A verb with a consonant stem: 먹는대요."
+    },
+    {
+     "kind": "choose",
+     "ko": "저 사람이 유명한 ___.",
+     "en": "Apparently that person is a famous singer.",
+     "options": [
+      "가수래요",
+      "가수대요",
+      "가수이래요",
+      "가수는대요"
+     ],
+     "answer": 0,
+     "why": "A noun ending in a vowel + 래요."
+    },
+    {
+     "kind": "build",
+     "en": "Apparently it's going to rain tomorrow.",
+     "answer": [
+      "내일",
+      "비가",
+      "온대요."
+     ],
+     "extra": [
+      "올래요."
+     ],
+     "why": "오다 → 온대요."
+    }
+   ]
+  },
+  {
+   "id": "lraeyo",
+   "title": "-(으)ㄹ래요",
+   "pattern": "Verb stem + (으)ㄹ래요",
+   "meaning": "Asking what someone wants to do (\"Do you want to …?\") or saying what you'll do (\"I think I'll …\"). Friendly and casual-polite.",
+   "explain": [
+    "Vowel stem: ㄹ래요 (가다 → 갈래요). Consonant stem: 을래요 (먹다 → 먹을래요). ㄹ stems just add 래요 (놀다 → 놀래요).",
+    "As a question it offers or invites: 커피 마실래요? (Do you want some coffee?)",
+    "As an answer it says what you've decided: 저는 비빔밥 먹을래요 (I'll have the bibimbap).",
+    "Statements are about \"I\" and questions about \"you\". With someone senior, -(으)시겠어요? is safer.",
+    "Casual: -(으)ㄹ래 (같이 갈래?). Don't mix it up with -대요 / -래요, which pass on what someone said."
+   ],
+   "forms": [
+    {
+     "when": "Vowel stem",
+     "add": "-ㄹ래요",
+     "eg": "갈래요 · 마실래요"
+    },
+    {
+     "when": "Consonant stem",
+     "add": "-을래요",
+     "eg": "먹을래요 · 앉을래요"
+    },
+    {
+     "when": "ㄹ stem",
+     "add": "-래요",
+     "eg": "놀래요 · 만들래요"
+    },
+    {
+     "when": "Casual",
+     "add": "-(으)ㄹ래",
+     "eg": "갈래? · 먹을래?"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "주말에 같이 영화 볼래요?",
+     "en": "Do you want to see a film together at the weekend?"
+    },
+    {
+     "ko": "뭐 마실래요?",
+     "en": "What would you like to drink?"
+    },
+    {
+     "ko": "저는 그냥 집에서 쉴래요.",
+     "en": "I think I'll just rest at home."
+    },
+    {
+     "ko": "여기 앉을래요?",
+     "en": "Do you want to sit here?"
+    }
+   ],
+   "tags": [
+    {
+     "f": "-ㄹ래요"
+    },
+    {
+     "f": "-을래요"
+    },
+    {
+     "f": "-ㄹ래"
+    },
+    {
+     "f": "-을래"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "점심 같이 먹을래요?",
+     "q": "What is the speaker doing?",
+     "options": [
+      "Inviting you to have lunch together",
+      "Saying they've already eaten",
+      "Asking when lunch is"
+     ],
+     "answer": 0,
+     "why": "-을래요? invites."
+    },
+    {
+     "ko": "뭐 마실래요? — 저는 녹차 마실래요.",
+     "q": "What does the second speaker decide?",
+     "options": [
+      "To have green tea",
+      "To have coffee",
+      "Not to drink anything"
+     ],
+     "answer": 0,
+     "why": "-ㄹ래요 as an answer = I'll have …"
+    },
+    {
+     "ko": "오늘은 피곤해서 일찍 잘래요.",
+     "q": "What will the speaker do?",
+     "options": [
+      "Go to bed early",
+      "Stay up late",
+      "Go out"
+     ],
+     "answer": 0,
+     "why": "잘래요 = I think I'll sleep."
+    },
+    {
+     "ko": "산책할래요? · 산책했어요?",
+     "q": "Which one is an invitation to go for a walk?",
+     "options": [
+      "산책할래요?",
+      "산책했어요?",
+      "Both"
+     ],
+     "answer": 0,
+     "why": "-ㄹ래요? invites; 했어요? asks about the past."
+    },
+    {
+     "ko": "이거 한번 입어 볼래요?",
+     "q": "What does it mean?",
+     "options": [
+      "Do you want to try this on?",
+      "I tried this on.",
+      "Can I try this on?"
+     ],
+     "answer": 0,
+     "why": "-어 보다 (try) + -ㄹ래요? (do you want to)."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "주말에 같이 등산 ___?",
+     "en": "Do you want to go hiking together at the weekend?",
+     "options": [
+      "갈래요",
+      "가을래요",
+      "간대요",
+      "갔을래요"
+     ],
+     "answer": 0,
+     "why": "Vowel stem 가 + ㄹ래요."
+    },
+    {
+     "kind": "choose",
+     "ko": "저는 비빔밥 ___.",
+     "en": "I'll have the bibimbap.",
+     "options": [
+      "먹을래요",
+      "먹래요",
+      "먹는대요",
+      "먹을래서"
+     ],
+     "answer": 0,
+     "why": "Consonant stem 먹 + 을래요."
+    },
+    {
+     "kind": "choose",
+     "ko": "공원에서 ___?",
+     "en": "Do you want to hang out in the park?",
+     "options": [
+      "놀래요",
+      "놀을래요",
+      "노을래요",
+      "논대요"
+     ],
+     "answer": 0,
+     "why": "ㄹ stems just add 래요: 놀래요."
+    },
+    {
+     "kind": "choose",
+     "ko": "여기 ___?",
+     "en": "Do you want to sit here?",
+     "options": [
+      "앉을래요",
+      "앉래요",
+      "앉는대요",
+      "앉아래요"
+     ],
+     "answer": 0,
+     "why": "Consonant stem 앉 + 을래요."
+    },
+    {
+     "kind": "build",
+     "en": "What would you like to drink?",
+     "answer": [
+      "뭐",
+      "마실래요?"
+     ],
+     "extra": [
+      "마신대요?"
+     ],
+     "why": "Asking what someone wants: -ㄹ래요?"
+    }
+   ]
+  },
+  {
+   "id": "daga",
+   "title": "-다가",
+   "pattern": "Verb stem + 다가",
+   "meaning": "While doing …, then something else: one action is interrupted by, or changes into, another.",
+   "explain": [
+    "Add 다가 to any verb stem: 가다 → 가다가, 먹다 → 먹다가. In speech it is often cut to 다: 자다 깼어요 (I woke up in the middle of the night).",
+    "The first action stops, or something happens in the middle of it: 공부하다가 잠이 들었어요 (I fell asleep while studying).",
+    "The same person does both.",
+    "Past + 다가 (-았다가/-었다가) means you did something fully, then undid or changed it: 학교에 갔다가 왔어요 (I went to school and came back), 창문을 열었다가 닫았어요 (I opened the window, then shut it).",
+    "Compare -(으)면서: both at the same time. -다가: one switches to the other."
+   ],
+   "forms": [
+    {
+     "when": "Any verb stem",
+     "add": "-다가",
+     "eg": "가다가 · 먹다가"
+    },
+    {
+     "when": "Done, then changed",
+     "add": "-았다가 / -었다가",
+     "eg": "갔다가 · 입었다가"
+    },
+    {
+     "when": "Short (speech)",
+     "add": "-다",
+     "eg": "자다 깼어요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "집에 가다가 친구를 만났어요.",
+     "en": "I ran into a friend on my way home."
+    },
+    {
+     "ko": "영화를 보다가 잠들었어요.",
+     "en": "I fell asleep while watching a film."
+    },
+    {
+     "ko": "쭉 가다가 왼쪽으로 가세요.",
+     "en": "Go straight on, then turn left."
+    },
+    {
+     "ko": "옷을 샀다가 환불했어요.",
+     "en": "I bought the clothes and then got a refund."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-다가"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "밥을 먹다가 전화를 받았어요.",
+     "q": "What happened?",
+     "options": [
+      "I answered a call in the middle of eating.",
+      "I ate after the call.",
+      "I ate and talked all evening."
+     ],
+     "answer": 0,
+     "why": "-다가: eating was interrupted."
+    },
+    {
+     "ko": "공부하다가 잠이 들었어요.",
+     "q": "What does it mean?",
+     "options": [
+      "I fell asleep while studying.",
+      "I studied after sleeping.",
+      "I couldn't sleep, so I studied."
+     ],
+     "answer": 0,
+     "why": "-다가: studying turned into sleeping."
+    },
+    {
+     "ko": "도서관에 갔다가 왔어요.",
+     "q": "Where is the speaker now?",
+     "options": [
+      "Back from the library",
+      "At the library",
+      "On the way to the library"
+     ],
+     "answer": 0,
+     "why": "Past + 다가: went and came back."
+    },
+    {
+     "ko": "이 길로 쭉 가다가 오른쪽으로 가세요.",
+     "q": "What are the directions?",
+     "options": [
+      "Go straight along this road, then go right.",
+      "Turn right now.",
+      "Go right and then straight on."
+     ],
+     "answer": 0,
+     "why": "-다가 in directions: do this, then that."
+    },
+    {
+     "ko": "음악을 들으면서 공부해요 · 음악을 듣다가 공부해요",
+     "q": "Which one means doing both at the same time?",
+     "options": [
+      "음악을 들으면서 공부해요",
+      "음악을 듣다가 공부해요",
+      "Both"
+     ],
+     "answer": 0,
+     "why": "-(으)면서 = at the same time; -다가 = one switches to the other."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "학교에 ___ 친구를 만났어요.",
+     "en": "I ran into a friend on my way to school.",
+     "options": [
+      "가다가",
+      "가다고",
+      "가고",
+      "가서"
+     ],
+     "answer": 0,
+     "why": "On the way (in the middle of going): 가다가."
+    },
+    {
+     "kind": "choose",
+     "ko": "텔레비전을 ___ 잠이 들었어요.",
+     "en": "I fell asleep while watching TV.",
+     "options": [
+      "보다가",
+      "봤다가",
+      "보러",
+      "보니까"
+     ],
+     "answer": 0,
+     "why": "Watching turned into sleeping: 보다가."
+    },
+    {
+     "kind": "choose",
+     "ko": "창문을 ___ 추워서 닫았어요.",
+     "en": "I opened the window, but it was cold, so I shut it again.",
+     "options": [
+      "열었다가",
+      "열다가",
+      "열러",
+      "열면"
+     ],
+     "answer": 0,
+     "why": "Done, then undone: past + 다가."
+    },
+    {
+     "kind": "choose",
+     "ko": "일을 ___ 잠깐 쉬었어요.",
+     "en": "I stopped work for a short break.",
+     "options": [
+      "하다가",
+      "하다고",
+      "하러",
+      "했다가는"
+     ],
+     "answer": 0,
+     "why": "In the middle of working: 하다가."
+    },
+    {
+     "kind": "build",
+     "en": "Go straight on, then turn left.",
+     "answer": [
+      "쭉",
+      "가다가",
+      "왼쪽으로",
+      "가세요."
+     ],
+     "extra": [
+      "가면서"
+     ],
+     "why": "Directions with -다가."
+    }
+   ]
+  },
+  {
+   "id": "a-juda",
+   "title": "-아/어 주다 (드리다)",
+   "pattern": "Verb stem + 아/어 주다 / 아/어 드리다",
+   "meaning": "Doing something for someone; asking someone to do something for you.",
+   "explain": [
+    "Same stem change as -아요/-어요: 사다 → 사 주다, 읽다 → 읽어 주다, 하다 → 해 주다.",
+    "Asking for help: -아/어 주세요 (please … for me): 사진 좀 찍어 주세요 (Could you take a photo for me?). More polite: -아/어 주시겠어요?",
+    "Offering: -아/어 줄게요 (I'll do it for you): 제가 도와줄게요.",
+    "Doing something for someone senior uses 드리다 instead of 주다: 할머니께 전화를 해 드렸어요 (I called my grandmother). A polite offer: 도와드릴까요? (Shall I help you?)",
+    "도와주다 and 도와드리다 are written as one word."
+   ],
+   "forms": [
+    {
+     "when": "ㅏ or ㅗ stem",
+     "add": "-아 주다",
+     "eg": "사 주다 · 봐 주다"
+    },
+    {
+     "when": "Other stems",
+     "add": "-어 주다",
+     "eg": "읽어 주다 · 기다려 주다"
+    },
+    {
+     "when": "하다",
+     "add": "해 주다",
+     "eg": "설명해 주다 · 말해 주다"
+    },
+    {
+     "when": "For someone senior",
+     "add": "-아/어 드리다",
+     "eg": "도와드리다 · 해 드리다"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "사진 좀 찍어 주세요.",
+     "en": "Could you take a photo for me?"
+    },
+    {
+     "ko": "친구가 생일 선물을 사 줬어요.",
+     "en": "My friend bought me a birthday present."
+    },
+    {
+     "ko": "제가 가방 들어 드릴게요.",
+     "en": "Let me carry your bag for you."
+    },
+    {
+     "ko": "잠깐만 기다려 주세요.",
+     "en": "Please wait a moment."
+    }
+   ],
+   "tags": [
+    {
+     "f": "주다",
+     "g": "(-아/어 주다)",
+     "id": "w015"
+    },
+    {
+     "f": "주다",
+     "g": "do something for someone",
+     "id": "w015"
+    },
+    {
+     "f": "드리다",
+     "g": "(-어 드리다)",
+     "id": "w1192"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "창문 좀 닫아 주세요.",
+     "q": "What is the speaker asking?",
+     "options": [
+      "Could you close the window?",
+      "Shall I close the window?",
+      "Why is the window closed?"
+     ],
+     "answer": 0,
+     "why": "-아 주세요 = please … for me."
+    },
+    {
+     "ko": "엄마가 케이크를 만들어 줬어요.",
+     "q": "What happened?",
+     "options": [
+      "Mum made a cake for me.",
+      "I made a cake for Mum.",
+      "Mum and I bought a cake."
+     ],
+     "answer": 0,
+     "why": "만들어 줬어요 = made it for me."
+    },
+    {
+     "ko": "제가 도와드릴까요?",
+     "q": "What is the speaker doing?",
+     "options": [
+      "Politely offering to help",
+      "Asking for help",
+      "Refusing to help"
+     ],
+     "answer": 0,
+     "why": "도와드릴까요? = shall I help you? (polite)"
+    },
+    {
+     "ko": "할머니께 편지를 읽어 드렸어요.",
+     "q": "Who read the letter?",
+     "options": [
+      "I did, for my grandmother.",
+      "My grandmother did, for me.",
+      "Nobody did."
+     ],
+     "answer": 0,
+     "why": "드리다: I did it for someone senior."
+    },
+    {
+     "ko": "천천히 말해 주시겠어요?",
+     "q": "What does it mean?",
+     "options": [
+      "Could you speak slowly, please?",
+      "I'll speak slowly.",
+      "Why are you speaking slowly?"
+     ],
+     "answer": 0,
+     "why": "-아/어 주시겠어요? = a very polite request."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "이것 좀 ___ 주세요.",
+     "en": "Could you explain this for me?",
+     "options": [
+      "설명해",
+      "설명하",
+      "설명해서",
+      "설명하고"
+     ],
+     "answer": 0,
+     "why": "하다 → 해 주세요."
+    },
+    {
+     "kind": "choose",
+     "ko": "잠깐만 ___ 주세요.",
+     "en": "Please wait a moment.",
+     "options": [
+      "기다려",
+      "기다리",
+      "기다려서",
+      "기다리고"
+     ],
+     "answer": 0,
+     "why": "기다리다 → 기다려 주세요."
+    },
+    {
+     "kind": "choose",
+     "ko": "제가 할머니 짐을 들어 ___.",
+     "en": "I'll carry my grandmother's bags for her.",
+     "options": [
+      "드릴게요",
+      "받을게요",
+      "주세요",
+      "드세요"
+     ],
+     "answer": 0,
+     "why": "For someone senior: 드리다."
+    },
+    {
+     "kind": "choose",
+     "ko": "친구가 저녁을 ___ 줬어요.",
+     "en": "My friend bought me dinner.",
+     "options": [
+      "사",
+      "사서",
+      "사고",
+      "샀어"
+     ],
+     "answer": 0,
+     "why": "사다 → 사 주다."
+    },
+    {
+     "kind": "build",
+     "en": "Could you take a photo for me?",
+     "answer": [
+      "사진",
+      "좀",
+      "찍어",
+      "주세요."
+     ],
+     "extra": [
+      "찍고"
+     ],
+     "why": "찍다 → 찍어 주세요."
+    }
+   ]
+  },
+  {
+   "id": "a-do",
+   "title": "-아/어도 (되다)",
+   "pattern": "Stem + 아/어도 · -아/어도 돼요?",
+   "meaning": "Even if, even though; with 되다, asking for or giving permission (\"Is it OK if …?\", \"You can …\").",
+   "explain": [
+    "Same stem change as -아요/-어요: 가다 → 가도, 먹다 → 먹어도, 하다 → 해도. Nouns: 이어도 after a consonant, 여도 after a vowel (학생이어도, 친구여도).",
+    "Even if, even though: 비가 와도 갈 거예요 (I'll go even if it rains). 아무리 … -아/어도 = no matter how: 아무리 바빠도 밥은 먹어요.",
+    "Permission: -아/어도 돼요? (May I …?): 여기 앉아도 돼요? The answer: 네, 앉아도 돼요.",
+    "Saying no: -(으)면 안 돼요 (You mustn't): 여기서 사진 찍으면 안 돼요.",
+    "-아/어도 괜찮아요 is a softer way to give permission: 내일 와도 괜찮아요."
+   ],
+   "forms": [
+    {
+     "when": "ㅏ or ㅗ stem",
+     "add": "-아도",
+     "eg": "가도 · 봐도"
+    },
+    {
+     "when": "Other stems",
+     "add": "-어도",
+     "eg": "먹어도 · 있어도"
+    },
+    {
+     "when": "하다",
+     "add": "해도",
+     "eg": "공부해도 · 말해도"
+    },
+    {
+     "when": "Permission",
+     "add": "-아/어도 돼요(?)",
+     "eg": "앉아도 돼요? · 가도 돼요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "여기 앉아도 돼요?",
+     "en": "May I sit here?"
+    },
+    {
+     "ko": "비가 와도 축구를 할 거예요.",
+     "en": "We'll play football even if it rains."
+    },
+    {
+     "ko": "아무리 바빠도 아침은 먹어요.",
+     "en": "However busy I am, I eat breakfast."
+    },
+    {
+     "ko": "창문 열어도 괜찮아요?",
+     "en": "Is it OK if I open the window?"
+    }
+   ],
+   "tags": [
+    {
+     "f": "-어도"
+    },
+    {
+     "f": "-아도"
+    }
+   ],
+   "exclude": [
+    {
+     "f": "그러다"
+    },
+    {
+     "f": "그렇다"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "이거 먹어도 돼요?",
+     "q": "What is the speaker asking?",
+     "options": [
+      "Can I eat this?",
+      "Do you want to eat this?",
+      "Did you eat this?"
+     ],
+     "answer": 0,
+     "why": "-어도 돼요? = may I?"
+    },
+    {
+     "ko": "피곤해도 숙제는 해야 해요.",
+     "q": "What does it mean?",
+     "options": [
+      "Even if you're tired, you have to do your homework.",
+      "You're tired, so skip the homework.",
+      "Do your homework, then rest."
+     ],
+     "answer": 0,
+     "why": "-아/어도 = even if."
+    },
+    {
+     "ko": "사진 찍어도 돼요? — 아니요, 찍으면 안 돼요.",
+     "q": "What is the answer?",
+     "options": [
+      "No, you can't take photos.",
+      "Yes, go ahead.",
+      "They'll take the photo for you."
+     ],
+     "answer": 0,
+     "why": "-(으)면 안 돼요 = you mustn't."
+    },
+    {
+     "ko": "아무리 연습해도 어려워요.",
+     "q": "What does the speaker mean?",
+     "options": [
+      "However much I practise, it is hard.",
+      "If I practise, it gets easy.",
+      "I don't practise because it's hard."
+     ],
+     "answer": 0,
+     "why": "아무리 … -아/어도 = no matter how."
+    },
+    {
+     "ko": "내일 와도 괜찮아요.",
+     "q": "What is the speaker saying?",
+     "options": [
+      "It's fine if you come tomorrow.",
+      "You must come tomorrow.",
+      "Don't come tomorrow."
+     ],
+     "answer": 0,
+     "why": "-아/어도 괜찮아요 = it's OK if."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "여기서 사진을 ___ 돼요?",
+     "en": "May I take photos here?",
+     "options": [
+      "찍어도",
+      "찍고",
+      "찍아도",
+      "찍어서"
+     ],
+     "answer": 0,
+     "why": "찍다 → 찍어도 돼요?"
+    },
+    {
+     "kind": "choose",
+     "ko": "비가 ___ 갈 거예요.",
+     "en": "I'll go even if it rains.",
+     "options": [
+      "와도",
+      "오도",
+      "와서",
+      "오면"
+     ],
+     "answer": 0,
+     "why": "오다 → 와도."
+    },
+    {
+     "kind": "choose",
+     "ko": "아무리 ___ 다 못 먹어요.",
+     "en": "However hungry I am, I can't eat it all.",
+     "options": [
+      "배고파도",
+      "배고프도",
+      "배고파서",
+      "배고프면"
+     ],
+     "answer": 0,
+     "why": "배고프다 → 배고파 → 배고파도."
+    },
+    {
+     "kind": "choose",
+     "ko": "여기에 차를 세우면 ___.",
+     "en": "You mustn't park here.",
+     "options": [
+      "안 돼요",
+      "돼요",
+      "안 해도 돼요",
+      "돼도"
+     ],
+     "answer": 0,
+     "why": "No permission: -(으)면 안 돼요."
+    },
+    {
+     "kind": "build",
+     "en": "May I sit here?",
+     "answer": [
+      "여기",
+      "앉아도",
+      "돼요?"
+     ],
+     "extra": [
+      "앉으면"
+     ],
+     "why": "앉다 → 앉아도 돼요?"
+    }
+   ]
+  },
+  {
+   "id": "geot-gatda",
+   "title": "-(으)ㄴ/는/(으)ㄹ 것 같다",
+   "pattern": "Modifier + 것 같다 (거 같다 in speech)",
+   "meaning": "It seems, I think: a guess, or a soft way of giving an opinion.",
+   "explain": [
+    "Verb, now: -는 것 같아요 (비가 오는 것 같아요, It seems to be raining). Adjective, now: -(으)ㄴ 것 같아요 (비싼 것 같아요, It seems expensive).",
+    "A guess about the future or something you can't see: -(으)ㄹ 것 같아요 (비가 올 것 같아요, It looks like it'll rain).",
+    "Verb, already happened: -(으)ㄴ 것 같아요 (벌써 간 것 같아요, I think they've already gone).",
+    "Koreans often use it to soften an opinion, even a clear one: 이게 더 좋은 것 같아요 (I think this one's better).",
+    "In speech 것 becomes 거: 맛있는 거 같아요. On its own, 같다 means \"the same\": 두 사진이 같아요."
+   ],
+   "forms": [
+    {
+     "when": "Verb (now)",
+     "add": "-는 것 같다",
+     "eg": "오는 것 같아요 · 먹는 것 같아요"
+    },
+    {
+     "when": "Adjective (now)",
+     "add": "-(으)ㄴ 것 같다",
+     "eg": "비싼 것 같아요 · 좋은 것 같아요"
+    },
+    {
+     "when": "Guess (future)",
+     "add": "-(으)ㄹ 것 같다",
+     "eg": "올 것 같아요 · 늦을 것 같아요"
+    },
+    {
+     "when": "Verb (past)",
+     "add": "-(으)ㄴ 것 같다",
+     "eg": "간 것 같아요 · 먹은 것 같아요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "하늘을 보니까 비가 올 것 같아요.",
+     "en": "Looking at the sky, I think it's going to rain."
+    },
+    {
+     "ko": "이 옷이 좀 작은 것 같아요.",
+     "en": "I think these clothes are a bit small."
+    },
+    {
+     "ko": "다들 벌써 집에 간 것 같아요.",
+     "en": "I think everyone's already gone home."
+    },
+    {
+     "ko": "길이 막혀서 조금 늦을 것 같아요.",
+     "en": "The traffic's bad, so I think I'll be a bit late."
+    }
+   ],
+   "tags": [
+    {
+     "f": "같다",
+     "g": "(-ㄴ 것 같다)",
+     "id": "w048"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "오늘 좀 늦을 것 같아요.",
+     "q": "What is the speaker saying?",
+     "options": [
+      "I think I'll be a bit late today.",
+      "I was late today.",
+      "Don't be late today."
+     ],
+     "answer": 0,
+     "why": "-(으)ㄹ 것 같아요 = a guess about what will happen."
+    },
+    {
+     "ko": "이 식당 맛있는 것 같아요.",
+     "q": "How is the speaker giving their view?",
+     "options": [
+      "Softly, as \"I think\"",
+      "As something they've never tried",
+      "As a complaint"
+     ],
+     "answer": 0,
+     "why": "것 같아요 softens an opinion."
+    },
+    {
+     "ko": "밖에 비가 오는 것 같아요.",
+     "q": "What does it mean?",
+     "options": [
+      "It seems to be raining outside.",
+      "It will definitely rain.",
+      "It rained yesterday."
+     ],
+     "answer": 0,
+     "why": "Verb now: -는 것 같아요."
+    },
+    {
+     "ko": "이 두 사진이 같아요 · 이 사진이 좋은 것 같아요",
+     "q": "In which one does 같다 mean \"the same\"?",
+     "options": [
+      "이 두 사진이 같아요",
+      "이 사진이 좋은 것 같아요",
+      "Both"
+     ],
+     "answer": 0,
+     "why": "After 것, 같다 means \"it seems\"; on its own, \"the same\"."
+    },
+    {
+     "ko": "친구가 벌써 떠난 것 같아요.",
+     "q": "What does the speaker think?",
+     "options": [
+      "Their friend has already left.",
+      "Their friend will leave soon.",
+      "Their friend is leaving now."
+     ],
+     "answer": 0,
+     "why": "Verb, already happened: -(으)ㄴ 것 같아요."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "하늘이 어두워요. 비가 ___ 것 같아요.",
+     "en": "The sky's dark. It looks like it's going to rain.",
+     "options": [
+      "올",
+      "오는",
+      "온",
+      "와"
+     ],
+     "answer": 0,
+     "why": "A guess about the future: -(으)ㄹ 것 같아요."
+    },
+    {
+     "kind": "choose",
+     "ko": "이 신발이 좀 ___ 것 같아요.",
+     "en": "I think these shoes are a bit small.",
+     "options": [
+      "작은",
+      "작는",
+      "작아",
+      "작다"
+     ],
+     "answer": 0,
+     "why": "Adjective, now: -은 것 같아요."
+    },
+    {
+     "kind": "choose",
+     "ko": "옆집에서 파티를 ___ 것 같아요.",
+     "en": "It sounds like they're having a party next door.",
+     "options": [
+      "하는",
+      "한",
+      "할",
+      "해"
+     ],
+     "answer": 0,
+     "why": "Verb happening now: -는 것 같아요."
+    },
+    {
+     "kind": "choose",
+     "ko": "다들 벌써 집에 ___ 것 같아요.",
+     "en": "I think everyone's already gone home.",
+     "options": [
+      "간",
+      "가는",
+      "갈",
+      "가"
+     ],
+     "answer": 0,
+     "why": "Verb, already happened: -(으)ㄴ 것 같아요."
+    },
+    {
+     "kind": "build",
+     "en": "I think this one's better.",
+     "answer": [
+      "이게",
+      "더",
+      "좋은",
+      "것",
+      "같아요."
+     ],
+     "extra": [
+      "좋는"
+     ],
+     "why": "Adjective + (으)ㄴ 것 같아요."
+    }
+   ]
+  },
+  {
+   "id": "ryeomyeon",
+   "title": "-(으)려면",
+   "pattern": "Verb stem + (으)려면",
+   "meaning": "If you want to …, (you need to / you should) …",
+   "explain": [
+    "Vowel or ㄹ stem: add 려면 (가다 → 가려면, 만들다 → 만들려면). Consonant stem: 으려면 (받다 → 받으려면).",
+    "It is -(으)려고 (intending to) + -면 (if). The second part says what is needed: 명동에 가려면 사 호선을 타세요 (To get to Myeongdong, take line four).",
+    "Common endings after it: -아/어야 해요 (have to), -(으)세요, -(으)면 돼요 (you just need to): 표를 사려면 저기에서 줄을 서야 해요.",
+    "Asking for directions or advice: 시청에 가려면 어떻게 가요? (How do I get to City Hall?)"
+   ],
+   "forms": [
+    {
+     "when": "Vowel stem",
+     "add": "-려면",
+     "eg": "가려면 · 배우려면"
+    },
+    {
+     "when": "ㄹ stem",
+     "add": "-려면",
+     "eg": "만들려면 · 살려면"
+    },
+    {
+     "when": "Consonant stem",
+     "add": "-으려면",
+     "eg": "받으려면 · 찾으려면"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "명동에 가려면 어디에서 내려요?",
+     "en": "Where do I get off for Myeongdong?"
+    },
+    {
+     "ko": "한국어를 잘하려면 매일 연습해야 해요.",
+     "en": "If you want to be good at Korean, you have to practise every day."
+    },
+    {
+     "ko": "환불을 받으려면 영수증이 있어야 해요.",
+     "en": "You need the receipt to get a refund."
+    },
+    {
+     "ko": "일찍 도착하려면 지금 출발해야 해요.",
+     "en": "If we want to get there early, we need to leave now."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-려면"
+    },
+    {
+     "f": "-으려면"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "시청에 가려면 어떻게 가야 돼요?",
+     "q": "What is the speaker asking?",
+     "options": [
+      "How to get to City Hall",
+      "Whether City Hall is open",
+      "Where they are now"
+     ],
+     "answer": 0,
+     "why": "-(으)려면 = if you want to (go)."
+    },
+    {
+     "ko": "살을 빼려면 운동을 해야 해요.",
+     "q": "What does it mean?",
+     "options": [
+      "To lose weight, you have to exercise.",
+      "If you exercise, you'll gain weight.",
+      "Exercise, then you can eat."
+     ],
+     "answer": 0,
+     "why": "-려면 … -아야 해요 = to …, you have to …"
+    },
+    {
+     "ko": "표를 사려면 저기에서 줄을 서세요.",
+     "q": "Why should you queue over there?",
+     "options": [
+      "To buy a ticket",
+      "To get a refund",
+      "To meet a friend"
+     ],
+     "answer": 0,
+     "why": "사려면 = if you want to buy."
+    },
+    {
+     "ko": "비자를 받으려면 서류가 필요해요.",
+     "q": "What do you need to get a visa?",
+     "options": [
+      "Documents",
+      "Nothing",
+      "A ticket"
+     ],
+     "answer": 0,
+     "why": "받으려면 = to get."
+    },
+    {
+     "ko": "늦지 않으려면 택시를 타세요.",
+     "q": "Why should you take a taxi?",
+     "options": [
+      "So you won't be late",
+      "Because you're already late",
+      "Because taxis are cheap"
+     ],
+     "answer": 0,
+     "why": "-지 않으려면 = if you don't want to …"
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "공항에 ___ 몇 번 버스를 타야 해요?",
+     "en": "Which bus do I take to get to the airport?",
+     "options": [
+      "가려면",
+      "가면서",
+      "가려고",
+      "가니까"
+     ],
+     "answer": 0,
+     "why": "If you want to go: 가려면."
+    },
+    {
+     "kind": "choose",
+     "ko": "케이크를 ___ 밀가루가 필요해요.",
+     "en": "You need flour to make a cake.",
+     "options": [
+      "만들려면",
+      "만들으려면",
+      "만드려면",
+      "만들어서"
+     ],
+     "answer": 0,
+     "why": "ㄹ stems keep ㄹ and add 려면."
+    },
+    {
+     "kind": "choose",
+     "ko": "장학금을 ___ 성적이 좋아야 해요.",
+     "en": "To get a scholarship, your grades need to be good.",
+     "options": [
+      "받으려면",
+      "받려면",
+      "받아려면",
+      "받으러"
+     ],
+     "answer": 0,
+     "why": "Consonant stem 받 + 으려면."
+    },
+    {
+     "kind": "choose",
+     "ko": "건강해지___ 잘 자야 해요.",
+     "en": "If you want to get healthier, you need to sleep well.",
+     "options": [
+      "려면",
+      "으려면",
+      "러",
+      "면서"
+     ],
+     "answer": 0,
+     "why": "Vowel stem 건강해지 + 려면."
+    },
+    {
+     "kind": "build",
+     "en": "If you want to be good at Korean, practise every day.",
+     "answer": [
+      "한국어를",
+      "잘하려면",
+      "매일",
+      "연습하세요."
+     ],
+     "extra": [
+      "잘하려고"
+     ],
+     "why": "-려면 + what to do."
+    }
+   ]
+  },
+  {
+   "id": "dongan",
+   "title": "동안 / -는 동안",
+   "pattern": "Noun + 동안 · Verb stem + 는 동안",
+   "meaning": "During, for (a length of time), while.",
+   "explain": [
+    "Noun + 동안: 방학 동안 (during the holidays). Length of time + 동안: 삼 년 동안 (for three years).",
+    "Verb stem + 는 동안: while (something is going on): 제가 요리하는 동안 청소 좀 해 주세요 (While I cook, could you do some cleaning?).",
+    "Unlike -(으)면서, the two parts can be done by different people.",
+    "For a finished stretch of time, 동안 often goes with the past: 이 년 동안 한국에서 살았어요 (I lived in Korea for two years).",
+    "오랫동안 = for a long time; 그동안 = in the meantime, all this time (both one word)."
+   ],
+   "forms": [
+    {
+     "when": "Noun",
+     "add": "동안",
+     "eg": "방학 동안 · 회의 동안"
+    },
+    {
+     "when": "Length of time",
+     "add": "동안",
+     "eg": "삼 년 동안 · 한 시간 동안"
+    },
+    {
+     "when": "Verb",
+     "add": "-는 동안",
+     "eg": "자는 동안 · 기다리는 동안"
+    },
+    {
+     "when": "One word",
+     "add": "오랫동안 / 그동안",
+     "eg": "오랫동안 · 그동안"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "방학 동안 뭐 할 거예요?",
+     "en": "What are you going to do over the holidays?"
+    },
+    {
+     "ko": "삼 년 동안 한국어를 배웠어요.",
+     "en": "I learned Korean for three years."
+    },
+    {
+     "ko": "제가 요리하는 동안 상 좀 차려 주세요.",
+     "en": "While I'm cooking, could you set the table?"
+    },
+    {
+     "ko": "기다리는 동안 커피 마실래요?",
+     "en": "Do you want a coffee while you wait?"
+    }
+   ],
+   "tags": [
+    {
+     "f": "동안",
+     "id": "w418"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "일 년 동안 일본에서 살았어요.",
+     "q": "How long did the speaker live in Japan?",
+     "options": [
+      "For a year",
+      "A year ago",
+      "From next year"
+     ],
+     "answer": 0,
+     "why": "Length of time + 동안 = for."
+    },
+    {
+     "ko": "아기가 자는 동안 책을 읽었어요.",
+     "q": "When did the speaker read?",
+     "options": [
+      "While the baby was sleeping",
+      "Before the baby slept",
+      "After the baby woke up"
+     ],
+     "answer": 0,
+     "why": "-는 동안 = while."
+    },
+    {
+     "ko": "제가 요리하는 동안 동생이 청소했어요 · 제가 요리하면서 동생이 청소했어요",
+     "q": "Which one is natural, with two different people?",
+     "options": [
+      "제가 요리하는 동안 동생이 청소했어요",
+      "제가 요리하면서 동생이 청소했어요",
+      "Both"
+     ],
+     "answer": 0,
+     "why": "-(으)면서 needs one person; -는 동안 doesn't."
+    },
+    {
+     "ko": "그동안 잘 지냈어요?",
+     "q": "What does it mean?",
+     "options": [
+      "Have you been well all this time?",
+      "Will you be well?",
+      "Were you well yesterday?"
+     ],
+     "answer": 0,
+     "why": "그동안 = all this time."
+    },
+    {
+     "ko": "회의 동안 휴대폰을 꺼 주세요.",
+     "q": "When should phones be off?",
+     "options": [
+      "During the meeting",
+      "After the meeting",
+      "Only before the meeting"
+     ],
+     "answer": 0,
+     "why": "Noun + 동안 = during."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "방학 ___ 아르바이트를 했어요.",
+     "en": "I had a part-time job during the holidays.",
+     "options": [
+      "동안",
+      "때문에",
+      "부터",
+      "보다"
+     ],
+     "answer": 0,
+     "why": "Noun + 동안 = during."
+    },
+    {
+     "kind": "choose",
+     "ko": "제가 ___ 동안 여기서 기다려 주세요.",
+     "en": "Please wait here while I'm shopping.",
+     "options": [
+      "쇼핑하는",
+      "쇼핑한",
+      "쇼핑할",
+      "쇼핑해"
+     ],
+     "answer": 0,
+     "why": "Verb + 는 동안."
+    },
+    {
+     "kind": "choose",
+     "ko": "두 시간 ___ 운동했어요.",
+     "en": "I exercised for two hours.",
+     "options": [
+      "동안",
+      "전에",
+      "후에",
+      "때"
+     ],
+     "answer": 0,
+     "why": "Length of time + 동안 = for."
+    },
+    {
+     "kind": "choose",
+     "ko": "친구를 ___ 동안 책을 읽었어요.",
+     "en": "I read a book while waiting for my friend.",
+     "options": [
+      "기다리는",
+      "기다린",
+      "기다려",
+      "기다리기"
+     ],
+     "answer": 0,
+     "why": "Verb + 는 동안."
+    },
+    {
+     "kind": "build",
+     "en": "What are you going to do over the holidays?",
+     "answer": [
+      "방학",
+      "동안",
+      "뭐",
+      "할",
+      "거예요?"
+     ],
+     "extra": [
+      "때문에"
+     ],
+     "why": "Noun + 동안."
+    }
+   ]
   }
  ]
 }

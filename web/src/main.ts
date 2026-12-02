@@ -925,7 +925,8 @@ const GRAMMAR_SETS: [string, number, number][] = [
   ['Set 1 · Building sentences', 0, 10],
   ['Set 2 · Saying more', 10, 20],
   ['Set 3 · Connecting and reacting', 20, 30],
-  ['More patterns', 30, Infinity],
+  ['Set 4 · Sounding natural', 30, 40],
+  ['More patterns', 40, Infinity],
 ];
 
 function renderGrammarList() {

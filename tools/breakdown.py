@@ -94,6 +94,8 @@ STATE_ISSDA = "(-어 있다) be in a state (앉아 있다 = be sitting)"
 # (비가 오나 봐요, 바쁜가 봐요). Both are 보다/VX.
 SEEM_BODA = "(-나 보다) it seems, must be"
 SEEM_ENDINGS = ("나", "ㄴ가", "은가", "는가", "가")
+# 같다 means "the same" on its own but "it seems, I think" after 것/거 (비가 올 것 같아요).
+SEEM_GATDA = "(-ㄴ 것 같다) it seems, I think"
 
 
 def key(m) -> str:
@@ -139,6 +141,8 @@ def main():
                             gloss = STATE_ISSDA
                         if k == "보다/VX" and not context.get(x["ko"], {}).get(k) and prev and prev["tag"].startswith("E") and prev["form"] in SEEM_ENDINGS:
                             gloss = SEEM_BODA
+                        if k == "같다/VA" and not context.get(x["ko"], {}).get(k) and prev and prev["lemma"] in ("것", "거"):
+                            gloss = SEEM_GATDA
                         if gloss is None:
                             todo.setdefault(k, x["ko"])
                             continue
