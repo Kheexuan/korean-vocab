@@ -5180,7 +5180,54 @@
     "캠프파이어/NNG": "campfire",
     "증인/NNG": "witness",
     "다툼/NNG": "dispute, quarrel",
-    "재채기/NNG": "sneeze"
+    "재채기/NNG": "sneeze",
+    "렌탈하다/VV": "to rent",
+    "이슬/NNG": "dew",
+    "라벨/NNG": "label",
+    "꽃집/NNG": "florist's",
+    "사리/NNG": "extra noodles",
+    "술안주/NNG": "food to go with drinks",
+    "전복/NNG": "abalone",
+    "춘천/NNP": "Chuncheon (a city)",
+    "먹다/VX": "(-어 먹다) to do for yourself (to eat)",
+    "밥도둑/NNG": "\"rice thief\" (a dish that makes you eat lots of rice)",
+    "백반/NNG": "set meal (rice, soup and side dishes)",
+    "해장/NNG": "curing a hangover",
+    "얼큰하다/VA": "to be hot and spicy (soup)",
+    "버섯/NNG": "mushroom",
+    "해파리/NNG": "jellyfish",
+    "발효시키다/VV": "to ferment",
+    "쓰리다/VA": "to ache, to burn (stomach)",
+    "터지다/VV": "to burst",
+    "잇몸/NNG": "gums",
+    "등산하다/VA": "to go hiking",
+    "수면/NNG": "sleep, sedation (수면 내시경 = sedated endoscopy)",
+    "병가/NNG": "sick leave",
+    "입원/NNG": "admission (to hospital)",
+    "원무/NNG": "hospital admin",
+    "시험장/NNG": "exam venue",
+    "만기되다/VV": "to mature, to expire",
+    "할부/NNG": "instalments",
+    "비행기표/NNG": "plane ticket",
+    "뒤꿈치/NNG": "heel",
+    "국자/NNG": "ladle",
+    "고다/VV": "to snore (골다)",
+    "저리다/VA": "to go numb, to have pins and needles",
+    "프러포즈/NNG": "proposal",
+    "정시/NNG": "on time",
+    "퍼레이드/NNG": "parade",
+    "탈출/NNG": "escape",
+    "감옥/NNG": "prison",
+    "낙엽/NNG": "fallen leaves",
+    "빗자루/NNG": "broom",
+    "헉헉거리다/VV": "to pant",
+    "망가지다/VV": "to break, to be ruined",
+    "홍수/NNG": "flood",
+    "졸졸/MAG": "closely (following)",
+    "길고양이/NNP": "stray cat",
+    "반짝이다/VV": "to twinkle, to glitter",
+    "말다툼/NNG": "argument",
+    "공연장/NNG": "concert hall, venue"
   },
   "words": {
     "계세요": [
@@ -11795,6 +11842,186 @@
       {
         "f": "가",
         "g": "subject marker"
+      }
+    ],
+    "끊어졌어요": [
+      {
+        "f": "끊어지다",
+        "g": "to be cut off, to snap",
+        "id": "w4824"
+      },
+      {
+        "f": "-었",
+        "g": "past tense"
+      },
+      {
+        "f": "-어요",
+        "g": "polite ending"
+      }
+    ],
+    "고는": [
+      {
+        "f": "골다",
+        "g": "to snore",
+        "id": "w4801"
+      },
+      {
+        "f": "-는",
+        "g": "(describes the next word)"
+      }
+    ],
+    "만화책을": [
+      {
+        "f": "만화책",
+        "g": "comic book, manga",
+        "id": "w4748"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "전복죽을": [
+      {
+        "f": "전복죽",
+        "g": "abalone porridge",
+        "id": "w4761"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "컵라면으로": [
+      {
+        "f": "컵라면",
+        "g": "cup noodles, pot noodle",
+        "id": "w4767"
+      },
+      {
+        "f": "으로",
+        "g": "to, toward; by (means)"
+      }
+    ],
+    "컵라면": [
+      {
+        "f": "컵라면",
+        "g": "cup noodles, pot noodle",
+        "id": "w4767"
+      }
+    ],
+    "감기약을": [
+      {
+        "f": "감기약",
+        "g": "cold medicine",
+        "id": "w4778"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "원무과로": [
+      {
+        "f": "원무과",
+        "g": "hospital admin desk (admissions and payments)",
+        "id": "w4783"
+      },
+      {
+        "f": "로",
+        "g": "by, with (means); toward; (-기로 하다) decide to"
+      }
+    ],
+    "회원권이": [
+      {
+        "f": "회원권",
+        "g": "membership (card or pass)",
+        "id": "w4788"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "기본요금만": [
+      {
+        "f": "기본요금",
+        "g": "basic fare, minimum charge",
+        "id": "w4789"
+      },
+      {
+        "f": "만",
+        "g": "only, just"
+      }
+    ],
+    "밥값이": [
+      {
+        "f": "밥값",
+        "g": "money for a meal, the cost of a meal",
+        "id": "w4794"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "밥값은": [
+      {
+        "f": "밥값",
+        "g": "money for a meal, the cost of a meal",
+        "id": "w4794"
+      },
+      {
+        "f": "은",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "되찾을": [
+      {
+        "f": "되찾다",
+        "g": "to get back, to regain, to recover",
+        "id": "w4808"
+      },
+      {
+        "f": "-을",
+        "g": "that will … (future, possibility)"
+      }
+    ],
+    "까진": [
+      {
+        "f": "까지다",
+        "g": "to be grazed",
+        "id": "w4796"
+      },
+      {
+        "f": "-ㄴ",
+        "g": "(past, describes the next word)"
+      }
+    ],
+    "발효시켜서": [
+      {
+        "f": "발효시키다",
+        "g": "to ferment",
+        "id": "w4774"
+      },
+      {
+        "f": "-어서",
+        "g": "by …ing, and"
+      }
+    ],
+    "빈속이라서": [
+      {
+        "f": "빈속",
+        "g": "empty stomach",
+        "id": "w4775"
+      },
+      {
+        "f": "이다",
+        "g": "to be"
+      },
+      {
+        "f": "-라서",
+        "g": "because (it is)"
       }
     ]
   },
