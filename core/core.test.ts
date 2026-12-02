@@ -46,6 +46,14 @@ describe('quiz distractors never include another correct answer', () => {
 
   it('builds 4 distinct options with exactly one right answer, for every card and direction', () => {
     const rng = seeded(42);
+    // Which cards show each option text, built once instead of scanning every card per option.
+    const ownersOf = { 'ko-en': new Map<string, typeof cards>(), 'en-ko': new Map<string, typeof cards>() };
+    for (const c of cards)
+      for (const [dir, text] of [['ko-en', c.sense.gloss.join(', ')], ['en-ko', c.entry.lemma]] as const) {
+        const m = ownersOf[dir];
+        if (!m.has(text)) m.set(text, []);
+        m.get(text)!.push(c);
+      }
     for (const card of cards) {
       for (const dir of ['ko-en', 'en-ko'] as const) {
         const q = buildQuestion(card, cards, dir, rng, 4, topics);
@@ -55,7 +63,7 @@ describe('quiz distractors never include another correct answer', () => {
         // No wrong option may belong to a card that conflicts with the asked card.
         q.options.forEach((opt, i) => {
           if (i === q.answerIndex) return;
-          const owners = cards.filter((c) => (dir === 'ko-en' ? c.sense.gloss.join(', ') : c.entry.lemma) === opt);
+          const owners = ownersOf[dir].get(opt) ?? [];
           expect(owners.some((o) => conflicts(card, o)), `${card.key} ${dir}: "${opt}"`).toBe(false);
         });
       }

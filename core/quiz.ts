@@ -42,12 +42,20 @@ function overlaps(a: Set<string>, b: Set<string>): boolean {
   return false;
 }
 
+// Gloss word sets are asked for again and again (every card against every other), so keep them.
+const glossCache = new WeakMap<string[], Set<string>>();
+function cachedGlossWords(gloss: string[]): Set<string> {
+  let words = glossCache.get(gloss);
+  if (!words) glossCache.set(gloss, (words = glossWords(gloss)));
+  return words;
+}
+
 /** True when `other` could also be a right answer for `card`, so it must not be a distractor. */
 export function conflicts(card: CardRef, other: CardRef): boolean {
   if (other.entry.id === card.entry.id) return true;
   if (other.entry.lemma === card.entry.lemma) return true;
   if (card.entry.related?.includes(other.entry.id) || other.entry.related?.includes(card.entry.id)) return true;
-  return overlaps(glossWords(card.sense.gloss), glossWords(other.sense.gloss));
+  return overlaps(cachedGlossWords(card.sense.gloss), cachedGlossWords(other.sense.gloss));
 }
 
 function shuffle<T>(items: T[], rng: Rng): T[] {
