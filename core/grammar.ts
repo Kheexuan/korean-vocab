@@ -46,7 +46,7 @@ export function tagMatches(tag: GrammarTag, part: Part): boolean {
 
 /** The grammar point a breakdown part belongs to, if any. */
 export function pointForPart(part: Part, points: GrammarPoint[]): GrammarPoint | undefined {
-  return points.find((p) => p.tags.some((t) => tagMatches(t, part)));
+  return points.find((p) => p.tags.some((t) => tagMatches(t, part)) && !(p.exclude ?? []).some((t) => tagMatches(t, part)));
 }
 
 export interface FoundExample { key: string; ko: string; en: string; word: string }

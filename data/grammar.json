@@ -8311,6 +8311,12 @@
      ],
      "why": "Direction: 으로."
     }
+   ],
+   "exclude": [
+    {
+     "f": "로",
+     "g": "decide to (-기로"
+    }
    ]
   },
   {
@@ -15076,6 +15082,1860 @@
       "쉬도록"
      ],
      "why": "-든지 -든지 하세요."
+    }
+   ]
+  },
+  {
+   "id": "pyeon",
+   "title": "-(으)ㄴ/는 편이다",
+   "pattern": "Modifier + 편이다",
+   "meaning": "Tend to, be fairly, be on the … side (a softened description).",
+   "explain": [
+    "It softens a statement: instead of \"I am tall\", say 키가 큰 편이에요 (I am on the tall side).",
+    "Adjectives take -(으)ㄴ: 비싼 편이에요. Verbs for habits take -는: 자주 먹는 편이에요 (I tend to eat it often).",
+    "Past: -(으)ㄴ 편이었어요 (was fairly), or for verbs -는 편이었어요 (used to tend to).",
+    "It is common with 잘, 많이, 자주, 일찍 and with comparisons: 다른 사람보다 빠른 편이에요."
+   ],
+   "forms": [
+    {
+     "when": "Adjective",
+     "add": "-(으)ㄴ 편이다",
+     "eg": "비싼 편이에요 · 많은 편이에요"
+    },
+    {
+     "when": "Verb (habit)",
+     "add": "-는 편이다",
+     "eg": "자주 가는 편이에요"
+    },
+    {
+     "when": "Past",
+     "add": "-(으)ㄴ/는 편이었다",
+     "eg": "조용한 편이었어요"
+    },
+    {
+     "when": "Negative",
+     "add": "안 -는 편이다",
+     "eg": "잘 안 먹는 편이에요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "저는 아침을 일찍 먹는 편이에요.",
+     "en": "I tend to have breakfast early."
+    },
+    {
+     "ko": "이 식당은 가격이 비싼 편이에요.",
+     "en": "This restaurant is on the expensive side."
+    },
+    {
+     "ko": "동생은 말이 없는 편이에요.",
+     "en": "My younger sibling is fairly quiet."
+    },
+    {
+     "ko": "어렸을 때는 키가 작은 편이었어요.",
+     "en": "I was quite short as a child."
+    }
+   ],
+   "tags": [
+    {
+     "f": "편",
+     "g": "tendency"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "저는 잠이 많은 편이에요.",
+     "q": "What is the speaker saying?",
+     "options": [
+      "They tend to sleep a lot",
+      "They never sleep",
+      "They slept a lot yesterday"
+     ],
+     "answer": 0,
+     "why": "-은 편이다 = tend to, be on the … side."
+    },
+    {
+     "ko": "그 영화는 긴 편이에요.",
+     "q": "How long is the film?",
+     "options": [
+      "Rather long",
+      "Very short",
+      "Exactly two hours"
+     ],
+     "answer": 0,
+     "why": "긴 편이다 = fairly long."
+    },
+    {
+     "ko": "운동을 자주 하는 편이에요.",
+     "q": "How often does the speaker exercise?",
+     "options": [
+      "Quite often",
+      "Never",
+      "Once in their life"
+     ],
+     "answer": 0,
+     "why": "-는 편이다 with a verb = tend to."
+    },
+    {
+     "ko": "이 동네는 조용한 편이었어요.",
+     "q": "When was the neighbourhood quiet?",
+     "options": [
+      "In the past",
+      "Now",
+      "In the future"
+     ],
+     "answer": 0,
+     "why": "-ㄴ 편이었다 = was fairly."
+    },
+    {
+     "ko": "매운 음식을 잘 못 먹는 편이에요.",
+     "q": "What is true about the speaker?",
+     "options": [
+      "They tend not to handle spicy food well",
+      "They love very spicy food",
+      "They cook spicy food"
+     ],
+     "answer": 0,
+     "why": "못 먹는 편이다 = tend not to manage."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "저는 커피를 많이 마시는 ___이에요.",
+     "en": "I tend to drink a lot of coffee.",
+     "options": [
+      "편",
+      "척",
+      "바람",
+      "정도"
+     ],
+     "answer": 0,
+     "why": "Tend to: -는 편이다."
+    },
+    {
+     "kind": "choose",
+     "ko": "이 가방은 좀 무거___ 편이에요.",
+     "en": "This bag is on the heavy side.",
+     "options": [
+      "운",
+      "는",
+      "을",
+      "던"
+     ],
+     "answer": 0,
+     "why": "무겁다 → 무거운 편이에요."
+    },
+    {
+     "kind": "choose",
+     "ko": "그 사람은 말을 빨리 하___ 편이에요.",
+     "en": "That person tends to talk fast.",
+     "options": [
+      "는",
+      "ㄴ",
+      "ㄹ",
+      "던"
+     ],
+     "answer": 0,
+     "why": "A verb habit takes -는."
+    },
+    {
+     "kind": "build",
+     "en": "This flat is on the small side.",
+     "answer": [
+      "이",
+      "집은",
+      "작은",
+      "편이에요."
+     ],
+     "extra": [
+      "작는"
+     ],
+     "why": "작다 → 작은 편이에요."
+    },
+    {
+     "kind": "build",
+     "en": "I tend to get up early.",
+     "answer": [
+      "저는",
+      "일찍",
+      "일어나는",
+      "편이에요."
+     ],
+     "extra": [
+      "일어난다"
+     ],
+     "why": "Verb habit: 일어나는 편이에요."
+    }
+   ]
+  },
+  {
+   "id": "giro-hada",
+   "title": "-기로 하다",
+   "pattern": "Verb stem + 기로 하다",
+   "meaning": "Decide to, agree to, plan to (a decision that has been made).",
+   "explain": [
+    "It reports a decision: 운동하기로 했어요 (I decided to exercise). Usually in the past: -기로 했어요.",
+    "With others it means \"agreed to\": 내일 만나기로 했어요 (We agreed to meet tomorrow).",
+    "Negative decision: 안 -기로 하다 or -지 않기로 하다: 술을 안 마시기로 했어요.",
+    "-기로 되다 means \"it has been arranged\" (decided by others): 다음 주에 출장 가기로 됐어요."
+   ],
+   "forms": [
+    {
+     "when": "Decided",
+     "add": "-기로 했어요",
+     "eg": "가기로 했어요 · 먹기로 했어요"
+    },
+    {
+     "when": "Agreed together",
+     "add": "-기로 했어요",
+     "eg": "같이 하기로 했어요"
+    },
+    {
+     "when": "Decided not to",
+     "add": "안 -기로 / -지 않기로",
+     "eg": "안 사기로 했어요"
+    },
+    {
+     "when": "Arranged",
+     "add": "-기로 되다",
+     "eg": "만나기로 돼 있어요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "올해부터 매일 운동하기로 했어요.",
+     "en": "I've decided to exercise every day from this year."
+    },
+    {
+     "ko": "친구랑 토요일에 영화 보기로 했어요.",
+     "en": "My friend and I agreed to see a film on Saturday."
+    },
+    {
+     "ko": "돈을 아끼려고 외식을 안 하기로 했어요.",
+     "en": "I've decided not to eat out, to save money."
+    },
+    {
+     "ko": "회의는 다음 주로 미루기로 했어요.",
+     "en": "We decided to put the meeting off to next week."
+    }
+   ],
+   "tags": [
+    {
+     "f": "로",
+     "g": "decide to (-기로"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "주말에 등산하기로 했어요.",
+     "q": "What has happened?",
+     "options": [
+      "A decision to go hiking was made",
+      "They went hiking yesterday",
+      "They hate hiking"
+     ],
+     "answer": 0,
+     "why": "-기로 했어요 = decided to."
+    },
+    {
+     "ko": "담배를 끊기로 했어요.",
+     "q": "What did the speaker decide?",
+     "options": [
+      "To quit smoking",
+      "To start smoking",
+      "To buy cigarettes"
+     ],
+     "answer": 0,
+     "why": "끊기로 하다 = decide to quit."
+    },
+    {
+     "ko": "세 시에 역에서 만나기로 했어요.",
+     "q": "What did they agree?",
+     "options": [
+      "To meet at the station at three",
+      "To go by train",
+      "To leave at three"
+     ],
+     "answer": 0,
+     "why": "만나기로 하다 = agree to meet."
+    },
+    {
+     "ko": "올해는 여행을 안 가기로 했어요.",
+     "q": "What is the plan this year?",
+     "options": [
+      "Not to travel",
+      "To travel a lot",
+      "To move house"
+     ],
+     "answer": 0,
+     "why": "안 가기로 하다 = decide not to go."
+    },
+    {
+     "ko": "다음 달에 이사하기로 돼 있어요.",
+     "q": "What is true?",
+     "options": [
+      "A move is arranged for next month",
+      "They moved last month",
+      "They do not want to move"
+     ],
+     "answer": 0,
+     "why": "-기로 되다 = it has been arranged."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "내일부터 일찍 자___ 했어요.",
+     "en": "I've decided to go to bed early from tomorrow.",
+     "options": [
+      "기로",
+      "도록",
+      "려고",
+      "느라"
+     ],
+     "answer": 0,
+     "why": "Decision: -기로 하다."
+    },
+    {
+     "kind": "choose",
+     "ko": "친구랑 같이 공부하기로 ___.",
+     "en": "My friend and I agreed to study together.",
+     "options": [
+      "했어요",
+      "봤어요",
+      "줬어요",
+      "놨어요"
+     ],
+     "answer": 0,
+     "why": "-기로 했어요."
+    },
+    {
+     "kind": "choose",
+     "ko": "돈을 아끼려고 커피를 안 사___ 했어요.",
+     "en": "I've decided not to buy coffee to save money.",
+     "options": [
+      "기로",
+      "게",
+      "자마자",
+      "는데"
+     ],
+     "answer": 0,
+     "why": "Negative decision: 안 사기로 했어요."
+    },
+    {
+     "kind": "build",
+     "en": "We've decided to go to Jeju.",
+     "answer": [
+      "제주도에",
+      "가기로",
+      "했어요."
+     ],
+     "extra": [
+      "가도록"
+     ],
+     "why": "가다 + 기로 하다."
+    },
+    {
+     "kind": "build",
+     "en": "I've decided not to eat late at night.",
+     "answer": [
+      "밤늦게",
+      "안",
+      "먹기로",
+      "했어요."
+     ],
+     "extra": [
+      "먹느라"
+     ],
+     "why": "안 + 먹기로 하다."
+    }
+   ]
+  },
+  {
+   "id": "wihae",
+   "title": "-을/를 위해(서) · -기 위해(서)",
+   "pattern": "Noun + 을/를 위해(서) · Verb + 기 위해(서)",
+   "meaning": "For (the sake of), in order to.",
+   "explain": [
+    "After a noun it means \"for\": 가족을 위해서 일해요 (I work for my family).",
+    "After a verb, add -기: 살을 빼기 위해서 운동해요 (I exercise in order to lose weight).",
+    "Before a noun use 위한: 아이들을 위한 책 (a book for children).",
+    "It is more formal than -(으)려고. In speech, -(으)려고 is common for everyday purposes."
+   ],
+   "forms": [
+    {
+     "when": "Noun",
+     "add": "을/를 위해(서)",
+     "eg": "건강을 위해서"
+    },
+    {
+     "when": "Verb",
+     "add": "-기 위해(서)",
+     "eg": "합격하기 위해서"
+    },
+    {
+     "when": "Before a noun",
+     "add": "을/를 위한",
+     "eg": "학생을 위한 장학금"
+    },
+    {
+     "when": "Formal",
+     "add": "-기 위하여",
+     "eg": "평화를 위하여"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "건강을 위해서 매일 걸어요.",
+     "en": "I walk every day for my health."
+    },
+    {
+     "ko": "시험에 합격하기 위해 열심히 공부했어요.",
+     "en": "I studied hard to pass the exam."
+    },
+    {
+     "ko": "부모님을 위해 저녁을 준비했어요.",
+     "en": "I made dinner for my parents."
+    },
+    {
+     "ko": "어린이를 위한 도서관이 생겼어요.",
+     "en": "A library for children has opened."
+    }
+   ],
+   "tags": [
+    {
+     "f": "위하다",
+     "g": "(N을 위해서)"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "가족을 위해서 열심히 일해요.",
+     "q": "Who does the speaker work hard for?",
+     "options": [
+      "Their family",
+      "Themselves only",
+      "Their boss"
+     ],
+     "answer": 0,
+     "why": "가족을 위해서 = for the family."
+    },
+    {
+     "ko": "돈을 모으기 위해 아르바이트를 해요.",
+     "q": "Why does the speaker work part-time?",
+     "options": [
+      "To save money",
+      "To meet people",
+      "To kill time"
+     ],
+     "answer": 0,
+     "why": "-기 위해 = in order to."
+    },
+    {
+     "ko": "환경을 위해 플라스틱을 줄였어요.",
+     "q": "Why did they cut plastic?",
+     "options": [
+      "For the environment",
+      "To save time",
+      "Because it is ugly"
+     ],
+     "answer": 0,
+     "why": "환경을 위해 = for the environment."
+    },
+    {
+     "ko": "노인을 위한 프로그램이에요.",
+     "q": "Who is the programme for?",
+     "options": [
+      "Older people",
+      "Children",
+      "Students"
+     ],
+     "answer": 0,
+     "why": "노인을 위한 = for older people."
+    },
+    {
+     "ko": "일찍 도착하기 위해서 택시를 탔어요.",
+     "q": "Why did they take a taxi?",
+     "options": [
+      "To arrive early",
+      "Because it was cheap",
+      "To sleep"
+     ],
+     "answer": 0,
+     "why": "도착하기 위해서 = in order to arrive."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "건강을 ___ 담배를 끊었어요.",
+     "en": "I quit smoking for my health.",
+     "options": [
+      "위해서",
+      "대해서",
+      "따라서",
+      "덕분에"
+     ],
+     "answer": 0,
+     "why": "For: 을/를 위해서."
+    },
+    {
+     "kind": "choose",
+     "ko": "살을 빼___ 위해서 운동해요.",
+     "en": "I exercise to lose weight.",
+     "options": [
+      "기",
+      "고",
+      "게",
+      "면"
+     ],
+     "answer": 0,
+     "why": "Verb + 기 위해서."
+    },
+    {
+     "kind": "choose",
+     "ko": "아이들을 ___ 책을 샀어요.",
+     "en": "I bought books for the children.",
+     "options": [
+      "위한",
+      "위해",
+      "위하고",
+      "위할"
+     ],
+     "answer": 0,
+     "why": "Before a noun (책): 위한."
+    },
+    {
+     "kind": "build",
+     "en": "I saved money to travel.",
+     "answer": [
+      "여행하기",
+      "위해서",
+      "돈을",
+      "모았어요."
+     ],
+     "extra": [
+      "여행하는"
+     ],
+     "why": "여행하다 + 기 위해서."
+    },
+    {
+     "kind": "build",
+     "en": "It's a present for my friend.",
+     "answer": [
+      "친구를",
+      "위한",
+      "선물이에요."
+     ],
+     "extra": [
+      "위해서"
+     ],
+     "why": "을/를 위한 + noun."
+    }
+   ]
+  },
+  {
+   "id": "daehae",
+   "title": "-에 대해(서) · -에 대한",
+   "pattern": "Noun + 에 대해(서) / 에 대한",
+   "meaning": "About, regarding, on (a topic).",
+   "explain": [
+    "It names a topic: 한국 역사에 대해서 배워요 (I learn about Korean history).",
+    "Before a noun use 에 대한: 환경에 대한 책 (a book about the environment).",
+    "에 관해(서) is a more formal synonym.",
+    "It is common with 알다, 이야기하다, 생각하다, 질문하다, 조사하다."
+   ],
+   "forms": [
+    {
+     "when": "About",
+     "add": "에 대해(서)",
+     "eg": "문제에 대해서"
+    },
+    {
+     "when": "Before a noun",
+     "add": "에 대한",
+     "eg": "영화에 대한 의견"
+    },
+    {
+     "when": "Formal",
+     "add": "에 관해(서) · 에 관한",
+     "eg": "정책에 관한 보고서"
+    },
+    {
+     "when": "Short",
+     "add": "에 대해",
+     "eg": "그것에 대해 몰라요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "한국 문화에 대해서 더 알고 싶어요.",
+     "en": "I want to know more about Korean culture."
+    },
+    {
+     "ko": "그 문제에 대해 이야기해 봐요.",
+     "en": "Let's talk about that problem."
+    },
+    {
+     "ko": "환경에 대한 책을 읽었어요.",
+     "en": "I read a book about the environment."
+    },
+    {
+     "ko": "제 계획에 대해서 어떻게 생각해요?",
+     "en": "What do you think about my plan?"
+    }
+   ],
+   "tags": [
+    {
+     "f": "대하다",
+     "g": "(N에 대해서)",
+     "id": "w3246"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "회의에서 예산에 대해 이야기했어요.",
+     "q": "What was discussed at the meeting?",
+     "options": [
+      "The budget",
+      "The weather",
+      "Lunch"
+     ],
+     "answer": 0,
+     "why": "예산에 대해 = about the budget."
+    },
+    {
+     "ko": "그 사람에 대해서 아는 게 없어요.",
+     "q": "What does the speaker know about that person?",
+     "options": [
+      "Nothing",
+      "A lot",
+      "Their name only"
+     ],
+     "answer": 0,
+     "why": "에 대해서 = about."
+    },
+    {
+     "ko": "역사에 대한 다큐멘터리예요.",
+     "q": "What is the documentary about?",
+     "options": [
+      "History",
+      "Science",
+      "Sport"
+     ],
+     "answer": 0,
+     "why": "에 대한 + noun = about."
+    },
+    {
+     "ko": "이 문제에 대해 어떻게 생각해요?",
+     "q": "What is the speaker asking?",
+     "options": [
+      "Your opinion on the problem",
+      "Where the problem is",
+      "Who caused the problem"
+     ],
+     "answer": 0,
+     "why": "어떻게 생각해요 = what do you think."
+    },
+    {
+     "ko": "여행에 대한 정보를 찾고 있어요.",
+     "q": "What information is the speaker looking for?",
+     "options": [
+      "About travel",
+      "About work",
+      "About food"
+     ],
+     "answer": 0,
+     "why": "여행에 대한 정보 = information about travel."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "한국 음식___ 대해서 알려 주세요.",
+     "en": "Tell me about Korean food.",
+     "options": [
+      "에",
+      "을",
+      "이",
+      "로"
+     ],
+     "answer": 0,
+     "why": "Topic: 에 대해서."
+    },
+    {
+     "kind": "choose",
+     "ko": "경제에 ___ 책을 샀어요.",
+     "en": "I bought a book about the economy.",
+     "options": [
+      "대한",
+      "대해서",
+      "대하고",
+      "대할"
+     ],
+     "answer": 0,
+     "why": "Before a noun: 에 대한."
+    },
+    {
+     "kind": "choose",
+     "ko": "그 영화에 대해 어떻게 ___?",
+     "en": "What do you think about that film?",
+     "options": [
+      "생각해요",
+      "생각나요",
+      "생각돼요",
+      "생각해 봐요"
+     ],
+     "answer": 0,
+     "why": "Asking an opinion: 어떻게 생각해요?"
+    },
+    {
+     "kind": "build",
+     "en": "Let's talk about the plan.",
+     "answer": [
+      "계획에",
+      "대해서",
+      "이야기해요."
+     ],
+     "extra": [
+      "계획을"
+     ],
+     "why": "Noun + 에 대해서."
+    },
+    {
+     "kind": "build",
+     "en": "I'm writing a report on climate change.",
+     "answer": [
+      "기후",
+      "변화에",
+      "대한",
+      "보고서를",
+      "써요."
+     ],
+     "extra": [
+      "대해"
+     ],
+     "why": "에 대한 + 보고서."
+    }
+   ]
+  },
+  {
+   "id": "deokbune",
+   "title": "덕분에 · -(으)ㄴ 덕분에",
+   "pattern": "Noun + 덕분에 · Modifier + 덕분에",
+   "meaning": "Thanks to (a good result).",
+   "explain": [
+    "It gives a cause with a good result: 친구 덕분에 길을 찾았어요 (I found the way thanks to my friend).",
+    "After a verb, use the past modifier: 도와준 덕분에 (thanks to your help).",
+    "덕분이에요 ends a sentence: 다 선생님 덕분이에요 (It is all thanks to you, teacher).",
+    "For a bad result use 때문에 or 탓에: 비 때문에 늦었어요."
+   ],
+   "forms": [
+    {
+     "when": "Noun",
+     "add": "덕분에",
+     "eg": "친구 덕분에"
+    },
+    {
+     "when": "Verb (past)",
+     "add": "-(으)ㄴ 덕분에",
+     "eg": "열심히 한 덕분에"
+    },
+    {
+     "when": "End of sentence",
+     "add": "덕분이에요",
+     "eg": "여러분 덕분이에요"
+    },
+    {
+     "when": "Bad result instead",
+     "add": "때문에 · 탓에",
+     "eg": "사고 때문에"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "친구 덕분에 이사를 쉽게 했어요.",
+     "en": "Thanks to my friend, moving was easy."
+    },
+    {
+     "ko": "열심히 연습한 덕분에 대회에서 이겼어요.",
+     "en": "I won the contest thanks to practising hard."
+    },
+    {
+     "ko": "날씨가 좋은 덕분에 경치가 잘 보였어요.",
+     "en": "Thanks to the good weather, we had a clear view."
+    },
+    {
+     "ko": "이게 다 여러분 덕분이에요.",
+     "en": "It's all thanks to you all."
+    }
+   ],
+   "tags": [
+    {
+     "f": "덕분",
+     "id": "w1777"
+    },
+    {
+     "f": "덕분"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "선생님 덕분에 시험에 합격했어요.",
+     "q": "Why did the speaker pass?",
+     "options": [
+      "Thanks to the teacher",
+      "In spite of the teacher",
+      "Because the test was easy"
+     ],
+     "answer": 0,
+     "why": "덕분에 = thanks to."
+    },
+    {
+     "ko": "지도 앱 덕분에 길을 안 잃었어요.",
+     "q": "How did the speaker not get lost?",
+     "options": [
+      "Thanks to a map app",
+      "They asked someone",
+      "They stayed home"
+     ],
+     "answer": 0,
+     "why": "N 덕분에 = thanks to N."
+    },
+    {
+     "ko": "일찍 출발한 덕분에 차가 안 막혔어요.",
+     "q": "Why was there no traffic?",
+     "options": [
+      "They set off early",
+      "It was a holiday",
+      "They took the train"
+     ],
+     "answer": 0,
+     "why": "-ㄴ 덕분에 = thanks to having done."
+    },
+    {
+     "ko": "다 여러분 덕분이에요.",
+     "q": "What is the speaker doing?",
+     "options": [
+      "Thanking people",
+      "Blaming people",
+      "Asking for help"
+     ],
+     "answer": 0,
+     "why": "덕분이에요 = it is thanks to."
+    },
+    {
+     "ko": "운동한 덕분에 건강해졌어요.",
+     "q": "What made the speaker healthier?",
+     "options": [
+      "Exercise",
+      "Medicine",
+      "Sleep"
+     ],
+     "answer": 0,
+     "why": "운동한 덕분에 = thanks to exercising."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "친구 ___ 숙제를 끝냈어요.",
+     "en": "I finished my homework thanks to my friend.",
+     "options": [
+      "덕분에",
+      "때문에도",
+      "대신에",
+      "마다"
+     ],
+     "answer": 0,
+     "why": "Good result: 덕분에."
+    },
+    {
+     "kind": "choose",
+     "ko": "일찍 일어___ 덕분에 버스를 탔어요.",
+     "en": "I caught the bus thanks to getting up early.",
+     "options": [
+      "난",
+      "나는",
+      "날",
+      "나서"
+     ],
+     "answer": 0,
+     "why": "Past modifier: 일어난 덕분에."
+    },
+    {
+     "kind": "choose",
+     "ko": "도와주셔서 감사해요. 다 선생님 ___.",
+     "en": "Thank you for your help. It is all thanks to you.",
+     "options": [
+      "덕분이에요",
+      "때문이에요",
+      "대신이에요",
+      "정도예요"
+     ],
+     "answer": 0,
+     "why": "덕분이에요 ends the sentence."
+    },
+    {
+     "kind": "build",
+     "en": "Thanks to the rain, it got cooler.",
+     "answer": [
+      "비",
+      "덕분에",
+      "시원해졌어요."
+     ],
+     "extra": [
+      "비가"
+     ],
+     "why": "Noun + 덕분에."
+    },
+    {
+     "kind": "build",
+     "en": "Thanks to your help, it went well.",
+     "answer": [
+      "도와준",
+      "덕분에",
+      "잘",
+      "됐어요."
+     ],
+     "extra": [
+      "도와주는"
+     ],
+     "why": "도와주다 → 도와준 덕분에."
+    }
+   ]
+  },
+  {
+   "id": "e-ttara",
+   "title": "-에 따라(서) · -에 따르면",
+   "pattern": "Noun + 에 따라(서) / 에 따르면",
+   "meaning": "According to, depending on; according to (a source).",
+   "explain": [
+    "It shows that one thing varies with another: 날씨에 따라 계획이 바뀌어요 (Plans change depending on the weather).",
+    "It can also mean \"following, in line with\": 규칙에 따라 처리했어요 (We dealt with it according to the rules).",
+    "에 따르면 cites a source, usually with a reported ending: 뉴스에 따르면 비가 온대요 (According to the news, it will rain).",
+    "Before a noun use 에 따른: 나이에 따른 차이 (differences by age)."
+   ],
+   "forms": [
+    {
+     "when": "Depending on",
+     "add": "에 따라(서)",
+     "eg": "사람에 따라"
+    },
+    {
+     "when": "In line with",
+     "add": "에 따라",
+     "eg": "규정에 따라"
+    },
+    {
+     "when": "According to (source)",
+     "add": "에 따르면 … -대요",
+     "eg": "조사에 따르면"
+    },
+    {
+     "when": "Before a noun",
+     "add": "에 따른",
+     "eg": "변화에 따른 문제"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "가격은 크기에 따라 달라요.",
+     "en": "The price depends on the size."
+    },
+    {
+     "ko": "사람에 따라 생각이 다를 수 있어요.",
+     "en": "Opinions can differ from person to person."
+    },
+    {
+     "ko": "일기 예보에 따르면 내일 눈이 온대요.",
+     "en": "According to the forecast, it will snow tomorrow."
+    },
+    {
+     "ko": "안내에 따라 질서 있게 나가 주세요.",
+     "en": "Please leave in an orderly way, following the instructions."
+    }
+   ],
+   "tags": [
+    {
+     "f": "따르다",
+     "g": "(-에 따라)"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "계절에 따라 메뉴가 바뀌어요.",
+     "q": "When does the menu change?",
+     "options": [
+      "With the seasons",
+      "Every day",
+      "Never"
+     ],
+     "answer": 0,
+     "why": "에 따라 = depending on."
+    },
+    {
+     "ko": "뉴스에 따르면 물가가 올랐대요.",
+     "q": "Where did the speaker hear this?",
+     "options": [
+      "The news",
+      "A friend",
+      "A shop"
+     ],
+     "answer": 0,
+     "why": "에 따르면 = according to (a source)."
+    },
+    {
+     "ko": "규칙에 따라 벌금을 냈어요.",
+     "q": "Why was a fine paid?",
+     "options": [
+      "Because the rules say so",
+      "By choice",
+      "By mistake"
+     ],
+     "answer": 0,
+     "why": "규칙에 따라 = according to the rules."
+    },
+    {
+     "ko": "나이에 따라 요금이 달라요.",
+     "q": "What affects the fee?",
+     "options": [
+      "Age",
+      "Time of day",
+      "Weather"
+     ],
+     "answer": 0,
+     "why": "나이에 따라 = depending on age."
+    },
+    {
+     "ko": "조사에 따르면 사람들이 운동을 더 해요.",
+     "q": "What is the source of the claim?",
+     "options": [
+      "A survey",
+      "A rumour",
+      "The speaker"
+     ],
+     "answer": 0,
+     "why": "조사에 따르면 = according to a survey."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "날씨___ 따라 일정이 바뀔 수 있어요.",
+     "en": "The schedule may change depending on the weather.",
+     "options": [
+      "에",
+      "를",
+      "가",
+      "로"
+     ],
+     "answer": 0,
+     "why": "Noun + 에 따라."
+    },
+    {
+     "kind": "choose",
+     "ko": "신문에 ___ 사고가 났대요.",
+     "en": "According to the paper, there was an accident.",
+     "options": [
+      "따르면",
+      "따라서",
+      "대해서",
+      "위해서"
+     ],
+     "answer": 0,
+     "why": "Source: 에 따르면."
+    },
+    {
+     "kind": "choose",
+     "ko": "사람에 ___ 입맛이 달라요.",
+     "en": "Tastes differ from person to person.",
+     "options": [
+      "따라",
+      "대해",
+      "비해",
+      "위해"
+     ],
+     "answer": 0,
+     "why": "Depending on: 에 따라."
+    },
+    {
+     "kind": "build",
+     "en": "The price depends on the quality.",
+     "answer": [
+      "품질에",
+      "따라",
+      "가격이",
+      "달라요."
+     ],
+     "extra": [
+      "품질을"
+     ],
+     "why": "Noun + 에 따라."
+    },
+    {
+     "kind": "build",
+     "en": "According to the forecast, it'll rain.",
+     "answer": [
+      "예보에",
+      "따르면",
+      "비가",
+      "온대요."
+     ],
+     "extra": [
+      "예보를"
+     ],
+     "why": "에 따르면 + -대요."
+    }
+   ]
+  },
+  {
+   "id": "jeongdo",
+   "title": "정도 · -(으)ㄹ 정도로",
+   "pattern": "Number + 정도 · Modifier + 정도(로)",
+   "meaning": "About, around (an amount); to the extent that, so … that.",
+   "explain": [
+    "After a number or time it means \"about\": 30분 정도 걸려요 (It takes about thirty minutes).",
+    "After -(으)ㄹ it shows degree: 눈물이 날 정도로 웃었어요 (I laughed so much I cried).",
+    "-(으)ㄹ 정도이다 ends a sentence: 걷기 힘들 정도예요 (It is so bad it is hard to walk).",
+    "어느 정도 = to some extent; 이 정도 = this much."
+   ],
+   "forms": [
+    {
+     "when": "About (amount)",
+     "add": "정도",
+     "eg": "한 시간 정도 · 만 원 정도"
+    },
+    {
+     "when": "So … that",
+     "add": "-(으)ㄹ 정도로",
+     "eg": "배가 아플 정도로"
+    },
+    {
+     "when": "Ending",
+     "add": "-(으)ㄹ 정도이다",
+     "eg": "믿기 힘들 정도예요"
+    },
+    {
+     "when": "Set phrases",
+     "add": "어느 정도 · 이 정도",
+     "eg": "어느 정도 알아요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "집에서 회사까지 한 시간 정도 걸려요.",
+     "en": "It takes about an hour from home to work."
+    },
+    {
+     "ko": "배가 터질 정도로 많이 먹었어요.",
+     "en": "I ate so much I thought I would burst."
+    },
+    {
+     "ko": "한국어를 어느 정도 할 수 있어요.",
+     "en": "I can speak Korean to some extent."
+    },
+    {
+     "ko": "너무 추워서 손이 얼 정도였어요.",
+     "en": "It was so cold my hands nearly froze."
+    }
+   ],
+   "tags": [
+    {
+     "f": "정도",
+     "id": "w1224"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "열 명 정도 왔어요.",
+     "q": "How many people came?",
+     "options": [
+      "About ten",
+      "Exactly ten",
+      "More than a hundred"
+     ],
+     "answer": 0,
+     "why": "Number + 정도 = about."
+    },
+    {
+     "ko": "눈물이 날 정도로 웃었어요.",
+     "q": "How much did the speaker laugh?",
+     "options": [
+      "So much they cried",
+      "A little",
+      "Not at all"
+     ],
+     "answer": 0,
+     "why": "-ㄹ 정도로 = so much that."
+    },
+    {
+     "ko": "잠을 못 잘 정도로 긴장했어요.",
+     "q": "How nervous was the speaker?",
+     "options": [
+      "So nervous they couldn't sleep",
+      "Slightly",
+      "Not nervous"
+     ],
+     "answer": 0,
+     "why": "-ㄹ 정도로 = to the point that."
+    },
+    {
+     "ko": "어느 정도 이해했어요.",
+     "q": "How much did the speaker understand?",
+     "options": [
+      "To some extent",
+      "Completely",
+      "Nothing"
+     ],
+     "answer": 0,
+     "why": "어느 정도 = to some extent."
+    },
+    {
+     "ko": "이 정도면 충분해요.",
+     "q": "What does the speaker mean?",
+     "options": [
+      "This much is enough",
+      "They need more",
+      "It is too much"
+     ],
+     "answer": 0,
+     "why": "이 정도 = this much."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "역까지 10분 ___ 걸려요.",
+     "en": "It takes about ten minutes to the station.",
+     "options": [
+      "정도",
+      "만큼도",
+      "마다",
+      "부터"
+     ],
+     "answer": 0,
+     "why": "About: number + 정도."
+    },
+    {
+     "kind": "choose",
+     "ko": "다리가 아플 ___ 걸었어요.",
+     "en": "I walked until my legs hurt.",
+     "options": [
+      "정도로",
+      "정도에",
+      "정도가",
+      "정도를"
+     ],
+     "answer": 0,
+     "why": "So … that: -ㄹ 정도로."
+    },
+    {
+     "kind": "choose",
+     "ko": "너무 맛있어서 눈물이 날 ___예요.",
+     "en": "It's so delicious I could cry.",
+     "options": [
+      "정도",
+      "척",
+      "편",
+      "바람"
+     ],
+     "answer": 0,
+     "why": "Ending: -ㄹ 정도이다."
+    },
+    {
+     "kind": "build",
+     "en": "It costs about ten thousand won.",
+     "answer": [
+      "만",
+      "원",
+      "정도",
+      "해요."
+     ],
+     "extra": [
+      "정도로"
+     ],
+     "why": "Amount + 정도."
+    },
+    {
+     "kind": "build",
+     "en": "I was so tired I couldn't walk.",
+     "answer": [
+      "걸을",
+      "수",
+      "없을",
+      "정도로",
+      "피곤했어요."
+     ],
+     "extra": [
+      "정도에"
+     ],
+     "why": "-ㄹ 정도로 + feeling."
+    }
+   ]
+  },
+  {
+   "id": "baram-e",
+   "title": "-는 바람에",
+   "pattern": "Verb stem + 는 바람에",
+   "meaning": "Because (something unexpected happened), so (usually a bad result).",
+   "explain": [
+    "It gives a sudden or unexpected cause for a usually negative result: 차가 막히는 바람에 늦었어요 (I was late because the traffic was bad).",
+    "It always uses -는, even for past events; the tense goes on the final verb.",
+    "The result is a past fact, not a plan or a request: you cannot end with -(으)세요 or -(으)ㅂ시다.",
+    "It is used with verbs, not adjectives."
+   ],
+   "forms": [
+    {
+     "when": "Any verb",
+     "add": "-는 바람에",
+     "eg": "늦게 일어나는 바람에"
+    },
+    {
+     "when": "Result (past)",
+     "add": "-는 바람에 …았/었어요",
+     "eg": "비가 오는 바람에 취소됐어요"
+    },
+    {
+     "when": "Negative cause",
+     "add": "안/못 -는 바람에",
+     "eg": "알람이 안 울리는 바람에"
+    },
+    {
+     "when": "Not with",
+     "add": "adjectives, commands",
+     "eg": "✗ 바쁜 바람에"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "알람이 안 울리는 바람에 지각했어요.",
+     "en": "My alarm didn't go off, so I was late."
+    },
+    {
+     "ko": "갑자기 비가 오는 바람에 옷이 다 젖었어요.",
+     "en": "It suddenly rained, so my clothes got soaked."
+    },
+    {
+     "ko": "휴대폰이 꺼지는 바람에 연락을 못 했어요.",
+     "en": "My phone died, so I couldn't get in touch."
+    },
+    {
+     "ko": "버스를 잘못 타는 바람에 길을 잃었어요.",
+     "en": "I got on the wrong bus, so I got lost."
+    }
+   ],
+   "tags": [
+    {
+     "f": "바람",
+     "g": "(-는 바람에)",
+     "id": "w223"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "차가 막히는 바람에 회의에 늦었어요.",
+     "q": "Why was the speaker late?",
+     "options": [
+      "The traffic was bad",
+      "They overslept",
+      "The meeting moved"
+     ],
+     "answer": 0,
+     "why": "-는 바람에 = because (unexpectedly)."
+    },
+    {
+     "ko": "컴퓨터가 고장 나는 바람에 파일을 잃어버렸어요.",
+     "q": "What happened to the file?",
+     "options": [
+      "It was lost",
+      "It was printed",
+      "It was sent"
+     ],
+     "answer": 0,
+     "why": "Unexpected cause + bad result."
+    },
+    {
+     "ko": "친구가 갑자기 오는 바람에 청소를 못 했어요.",
+     "q": "Why couldn't they clean?",
+     "options": [
+      "A friend turned up suddenly",
+      "They were ill",
+      "They had no time all week"
+     ],
+     "answer": 0,
+     "why": "오는 바람에 = because (they) came."
+    },
+    {
+     "ko": "넘어지는 바람에 다리를 다쳤어요.",
+     "q": "How did the speaker hurt their leg?",
+     "options": [
+      "They fell",
+      "They were hit",
+      "They ran too far"
+     ],
+     "answer": 0,
+     "why": "넘어지는 바람에 = because I fell."
+    },
+    {
+     "ko": "정전이 되는 바람에 엘리베이터가 멈췄어요.",
+     "q": "Why did the lift stop?",
+     "options": [
+      "There was a power cut",
+      "It was full",
+      "It was old"
+     ],
+     "answer": 0,
+     "why": "정전이 되는 바람에 = because of a power cut."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "늦잠을 자___ 바람에 비행기를 놓쳤어요.",
+     "en": "I overslept, so I missed the plane.",
+     "options": [
+      "는",
+      "ㄴ",
+      "ㄹ",
+      "던"
+     ],
+     "answer": 0,
+     "why": "Always -는 바람에."
+    },
+    {
+     "kind": "choose",
+     "ko": "비가 오는 ___ 경기가 취소됐어요.",
+     "en": "It rained, so the match was cancelled.",
+     "options": [
+      "바람에",
+      "덕분에",
+      "대신에",
+      "김에"
+     ],
+     "answer": 0,
+     "why": "Unexpected bad cause: -는 바람에."
+    },
+    {
+     "kind": "choose",
+     "ko": "지갑을 잃어버리는 바람에 집에 ___.",
+     "en": "I lost my wallet, so I had to walk home.",
+     "options": [
+      "걸어왔어요",
+      "걸어오세요",
+      "걸어옵시다",
+      "걸어올래요"
+     ],
+     "answer": 0,
+     "why": "The result is a past fact."
+    },
+    {
+     "kind": "build",
+     "en": "The bus broke down, so I was late.",
+     "answer": [
+      "버스가",
+      "고장",
+      "나는",
+      "바람에",
+      "늦었어요."
+     ],
+     "extra": [
+      "난"
+     ],
+     "why": "Always -는 before 바람에."
+    },
+    {
+     "kind": "build",
+     "en": "I sneezed, so I spilled the coffee.",
+     "answer": [
+      "재채기를",
+      "하는",
+      "바람에",
+      "커피를",
+      "쏟았어요."
+     ],
+     "extra": [
+      "한"
+     ],
+     "why": "하다 → 하는 바람에."
+    }
+   ]
+  },
+  {
+   "id": "cheok",
+   "title": "-(으)ㄴ/는 척하다",
+   "pattern": "Modifier + 척하다 (or 체하다)",
+   "meaning": "Pretend to, act as if.",
+   "explain": [
+    "It describes pretending: 자는 척했어요 (I pretended to be asleep).",
+    "Verbs in the present take -는, adjectives take -(으)ㄴ: 바쁜 척해요 (acts busy). For a past action use -(으)ㄴ: 본 척했어요 (pretended to have seen).",
+    "척 can also stand alone: 모르는 척 (pretending not to know), with 하다 dropped or replaced by 을 하다.",
+    "체하다 means the same and is a little more formal. Fixed phrases: 잘난 척하다 (show off), 아는 척하다 (act like you know; say hello)."
+   ],
+   "forms": [
+    {
+     "when": "Verb, present",
+     "add": "-는 척하다",
+     "eg": "자는 척 · 듣는 척"
+    },
+    {
+     "when": "Adjective",
+     "add": "-(으)ㄴ 척하다",
+     "eg": "아픈 척 · 괜찮은 척"
+    },
+    {
+     "when": "Verb, past",
+     "add": "-(으)ㄴ 척하다",
+     "eg": "먹은 척 · 본 척"
+    },
+    {
+     "when": "Noun",
+     "add": "인 척하다",
+     "eg": "학생인 척"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "엄마가 들어오자 자는 척했어요.",
+     "en": "When my mum came in, I pretended to be asleep."
+    },
+    {
+     "ko": "하나도 안 아픈 척하지 마세요.",
+     "en": "Don't pretend it doesn't hurt at all."
+    },
+    {
+     "ko": "그 사람은 다 아는 척해요.",
+     "en": "That person acts like they know everything."
+    },
+    {
+     "ko": "길에서 친구를 보고 못 본 척했어요.",
+     "en": "I saw my friend in the street and pretended I had not."
+    }
+   ],
+   "tags": [
+    {
+     "f": "척",
+     "g": "pretending"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "바쁜 척하면서 전화를 안 받아요.",
+     "q": "What is the person doing?",
+     "options": [
+      "Pretending to be busy",
+      "Really very busy",
+      "Calling someone"
+     ],
+     "answer": 0,
+     "why": "바쁜 척 = acting busy."
+    },
+    {
+     "ko": "숙제를 한 척했어요.",
+     "q": "Did the speaker do the homework?",
+     "options": [
+      "No, they pretended",
+      "Yes, all of it",
+      "Some of it"
+     ],
+     "answer": 0,
+     "why": "한 척 = pretended to have done."
+    },
+    {
+     "ko": "괜찮은 척했지만 사실 속상했어요.",
+     "q": "How did the speaker really feel?",
+     "options": [
+      "Upset",
+      "Fine",
+      "Excited"
+     ],
+     "answer": 0,
+     "why": "괜찮은 척 = acting fine."
+    },
+    {
+     "ko": "모르는 척 넘어갔어요.",
+     "q": "What did the speaker do?",
+     "options": [
+      "Let it pass, pretending not to know",
+      "Asked about it",
+      "Got angry"
+     ],
+     "answer": 0,
+     "why": "모르는 척 = pretending not to know."
+    },
+    {
+     "ko": "그 사람은 부자인 척해요.",
+     "q": "What is the person doing?",
+     "options": [
+      "Pretending to be rich",
+      "Becoming rich",
+      "Giving money away"
+     ],
+     "answer": 0,
+     "why": "Noun + 인 척하다."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "선생님이 오자 공부하___ 척했어요.",
+     "en": "When the teacher came, I pretended to study.",
+     "options": [
+      "는",
+      "ㄴ",
+      "ㄹ",
+      "던"
+     ],
+     "answer": 0,
+     "why": "Present verb: -는 척."
+    },
+    {
+     "kind": "choose",
+     "ko": "하나도 안 무서운 ___했어요.",
+     "en": "I pretended I wasn't scared at all.",
+     "options": [
+      "척",
+      "편",
+      "바람",
+      "정도"
+     ],
+     "answer": 0,
+     "why": "Pretend: -ㄴ 척하다."
+    },
+    {
+     "kind": "choose",
+     "ko": "밥을 다 먹___ 척했어요.",
+     "en": "I pretended to have eaten it all.",
+     "options": [
+      "은",
+      "는",
+      "을",
+      "던"
+     ],
+     "answer": 0,
+     "why": "Past action: -은 척."
+    },
+    {
+     "kind": "build",
+     "en": "Don't pretend to be ill.",
+     "answer": [
+      "아픈",
+      "척하지",
+      "마세요."
+     ],
+     "extra": [
+      "아프는"
+     ],
+     "why": "아프다 (adjective) → 아픈 척."
+    },
+    {
+     "kind": "build",
+     "en": "I pretended not to hear.",
+     "answer": [
+      "못",
+      "들은",
+      "척했어요."
+     ],
+     "extra": [
+      "듣는"
+     ],
+     "why": "Past: 들은 척."
+    }
+   ]
+  },
+  {
+   "id": "deonde",
+   "title": "-던데(요)",
+   "pattern": "Stem + 던데(요)",
+   "meaning": "(I noticed that) …, you know; … but (recalling something you saw or heard).",
+   "explain": [
+    "It shares something you noticed earlier, often to hint at a reaction: 그 식당 맛있던데요 (That restaurant was good, I found).",
+    "Mid-sentence it sets the background, like -는데, but from your own observation: 밖이 춥던데 코트 입어요 (It was cold out, so wear a coat).",
+    "It often softens disagreement: 아까는 괜찮다고 하던데요? (But earlier you said it was fine?).",
+    "It is related to -더라고요; -던데요 sounds a little more like you expect a response."
+   ],
+   "forms": [
+    {
+     "when": "End (polite)",
+     "add": "-던데요",
+     "eg": "맛있던데요 · 많던데요"
+    },
+    {
+     "when": "Mid-sentence",
+     "add": "-던데",
+     "eg": "비가 오던데 우산 가져가요"
+    },
+    {
+     "when": "Past result",
+     "add": "-았/었던데요",
+     "eg": "벌써 끝났던데요"
+    },
+    {
+     "when": "Reported",
+     "add": "-다던데요 / -라던데요",
+     "eg": "바쁘다던데요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "그 영화 생각보다 재미있던데요.",
+     "en": "That film was more fun than I expected."
+    },
+    {
+     "ko": "밖에 바람이 많이 불던데 따뜻하게 입으세요.",
+     "en": "It was very windy out, so dress warmly."
+    },
+    {
+     "ko": "가게에 가 보니 벌써 문을 닫았던데요.",
+     "en": "I went to the shop and it had already closed."
+    },
+    {
+     "ko": "그 친구는 다음 주에 이사한다던데요.",
+     "en": "I heard that friend is moving next week."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-던데"
+    },
+    {
+     "f": "-던데요"
+    },
+    {
+     "f": "-라던데"
+    },
+    {
+     "f": "-다던데"
+    },
+    {
+     "f": "-다던데요"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "그 카페 분위기가 좋던데요.",
+     "q": "How does the speaker know?",
+     "options": [
+      "They noticed it themselves",
+      "They own the café",
+      "They guessed"
+     ],
+     "answer": 0,
+     "why": "-던데요 = I noticed that …."
+    },
+    {
+     "ko": "밖에 비가 오던데 우산 있어요?",
+     "q": "Why does the speaker ask about an umbrella?",
+     "options": [
+      "They noticed it was raining",
+      "They lost an umbrella",
+      "It is sunny"
+     ],
+     "answer": 0,
+     "why": "-던데 sets the background you noticed."
+    },
+    {
+     "ko": "아까 사장님이 찾으시던데요.",
+     "q": "What is the speaker telling you?",
+     "options": [
+      "The boss was looking for you earlier",
+      "The boss left",
+      "The boss is on holiday"
+     ],
+     "answer": 0,
+     "why": "찾으시던데요 = (I noticed) they were looking."
+    },
+    {
+     "ko": "식당에 사람이 많던데 다른 데 갈까요?",
+     "q": "Why suggest somewhere else?",
+     "options": [
+      "The restaurant looked busy",
+      "It was closed",
+      "The food was bad"
+     ],
+     "answer": 0,
+     "why": "-던데 + suggestion."
+    },
+    {
+     "ko": "그 사람 결혼했다던데요.",
+     "q": "How does the speaker know?",
+     "options": [
+      "They heard it",
+      "They were at the wedding",
+      "They guessed"
+     ],
+     "answer": 0,
+     "why": "-다던데요 = I heard that …."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "그 식당 음식이 정말 맛있___.",
+     "en": "The food at that restaurant was really good, I found.",
+     "options": [
+      "던데요",
+      "을게요",
+      "을래요",
+      "자고요"
+     ],
+     "answer": 0,
+     "why": "Recalling: -던데요."
+    },
+    {
+     "kind": "choose",
+     "ko": "밖이 춥___ 코트 입고 가세요.",
+     "en": "It was cold out, so wear a coat.",
+     "options": [
+      "던데",
+      "도록",
+      "자마자",
+      "느라"
+     ],
+     "answer": 0,
+     "why": "Background you noticed: -던데."
+    },
+    {
+     "kind": "choose",
+     "ko": "친구가 내일 온___.",
+     "en": "I heard the friend is coming tomorrow.",
+     "options": [
+      "다던데요",
+      "던데요",
+      "더니요",
+      "더라도"
+     ],
+     "answer": 0,
+     "why": "Reported: -ㄴ다던데요."
+    },
+    {
+     "kind": "build",
+     "en": "The shop was already closed, I saw.",
+     "answer": [
+      "가게가",
+      "벌써",
+      "닫았던데요."
+     ],
+     "extra": [
+      "닫았을게요."
+     ],
+     "why": "Past result: 닫았던데요."
+    },
+    {
+     "kind": "build",
+     "en": "There were a lot of people, so let's go elsewhere.",
+     "answer": [
+      "사람이",
+      "많던데",
+      "다른",
+      "데",
+      "가요."
+     ],
+     "extra": [
+      "많도록"
+     ],
+     "why": "많다 + 던데."
     }
    ]
   }

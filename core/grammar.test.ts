@@ -13,9 +13,9 @@ function seeded(seed: number) {
 }
 
 describe('grammar data', () => {
-  it('has 80 points with unique ids and full content', () => {
-    expect(points).toHaveLength(80);
-    expect(new Set(points.map((p) => p.id)).size).toBe(80);
+  it('has 90 points with unique ids and full content', () => {
+    expect(points).toHaveLength(90);
+    expect(new Set(points.map((p) => p.id)).size).toBe(90);
     for (const p of points) {
       expect(p.explain.length, p.id).toBeGreaterThan(0);
       expect(p.examples.length, p.id).toBeGreaterThanOrEqual(3);
@@ -114,6 +114,19 @@ describe('pointForPart', () => {
     expect(pointForPart({ f: '-을수록', g: 'the more …' }, points)?.id).toBe('surok');
     expect(pointForPart({ f: '-자마자', g: 'as soon as' }, points)?.id).toBe('jamaja');
     expect(pointForPart({ f: '만큼', g: 'as much as' }, points)?.id).toBe('mankeum');
+  });
+
+  it('links the set 9 patterns and not their look-alikes', () => {
+    expect(pointForPart({ f: '로', g: 'decide to (-기로 하다)' }, points)?.id).toBe('giro-hada');
+    expect(pointForPart({ f: '로', g: 'by, with (means); toward; (-기로 하다) decide to' }, points)?.id).toBe('euro');
+    expect(pointForPart({ f: '편', g: 'side, tendency (-ㄴ 편이다 = fairly)' }, points)?.id).toBe('pyeon');
+    expect(pointForPart({ f: '편', g: 'side (whose side someone is on)' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '바람', g: '(-는 바람에) because, as a result of', id: 'w223' }, points)?.id).toBe('baram-e');
+    expect(pointForPart({ f: '바람', g: 'wind', id: 'w223' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '따르다', g: '(-에 따라) according to, depending on' }, points)?.id).toBe('e-ttara');
+    expect(pointForPart({ f: '따르다', g: 'to pour', id: 'w1654' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '척', g: 'pretending (-는 척)' }, points)?.id).toBe('cheok');
+    expect(pointForPart({ f: '-던데요', g: '… (I noticed), you know' }, points)?.id).toBe('deonde');
   });
 });
 
