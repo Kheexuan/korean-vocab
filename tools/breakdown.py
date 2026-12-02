@@ -100,6 +100,8 @@ SEEM_GATDA = "(-ㄴ 것 같다) it seems, I think"
 AFTER_NADA = "(-고 나서) after doing"
 # 되다 right after -게 (가게 되다, 알게 됐어요) means "end up, come to", not "to become".
 GE_DOEDA = "(-게 되다) end up, come to"
+# -든지 straight after a verb stem (가든지 말든지, 타든지 걷든지) offers a choice; after 이다 (언제든지) it means "any … at all".
+OR_DEUNJI = "or, either … or (whichever)"
 
 
 def key(m) -> str:
@@ -151,6 +153,8 @@ def main():
                             gloss = AFTER_NADA
                         if k in ("되다/VV", "되다/VX") and not context.get(x["ko"], {}).get(k) and prev and prev["tag"] == "EC" and prev["form"] == "게":
                             gloss = GE_DOEDA
+                        if k == "든지/EC" and not context.get(x["ko"], {}).get(k) and not (prev and prev["tag"] == "VCP"):
+                            gloss = OR_DEUNJI
                         if gloss is None:
                             todo.setdefault(k, x["ko"])
                             continue

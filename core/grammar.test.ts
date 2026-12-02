@@ -13,9 +13,9 @@ function seeded(seed: number) {
 }
 
 describe('grammar data', () => {
-  it('has 70 points with unique ids and full content', () => {
-    expect(points).toHaveLength(70);
-    expect(new Set(points.map((p) => p.id)).size).toBe(70);
+  it('has 80 points with unique ids and full content', () => {
+    expect(points).toHaveLength(80);
+    expect(new Set(points.map((p) => p.id)).size).toBe(80);
     for (const p of points) {
       expect(p.explain.length, p.id).toBeGreaterThan(0);
       expect(p.examples.length, p.id).toBeGreaterThanOrEqual(3);
@@ -101,6 +101,19 @@ describe('pointForPart', () => {
     expect(pointForPart({ f: '-ㄹ까', g: 'shall we …? (casual)' }, points)?.id).toBe('lkkayo');
     expect(pointForPart({ f: '하다', g: '(-긴 하다) it is … (but)', id: 'w037' }, points)?.id).toBe('gin-hada');
     expect(pointForPart({ f: '하다', g: 'to do', id: 'w037' }, points)).toBeUndefined();
+  });
+
+  it('links the set 8 patterns and not their look-alikes', () => {
+    expect(pointForPart({ f: '되다', g: '(-게 되다) end up, come to', id: 'w040' }, points)?.id).toBe('ge-doeda');
+    expect(pointForPart({ f: '되다', g: 'to become', id: 'w040' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '두다', g: '(-아 두다) keep (in a state), leave', id: 'w2739' }, points)?.id).toBe('a-duda');
+    expect(pointForPart({ f: '놓다', g: '(-아 놓다) do in advance', id: 'w552' }, points)?.id).toBe('a-duda');
+    expect(pointForPart({ f: '놓다', g: 'to put, place', id: 'w552' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '-든지', g: 'or, either … or (whichever)' }, points)?.id).toBe('geona-deunji');
+    expect(pointForPart({ f: '-다면서요', g: 'I heard … — is that right?' }, points)?.id).toBe('damyeonseo');
+    expect(pointForPart({ f: '-을수록', g: 'the more …' }, points)?.id).toBe('surok');
+    expect(pointForPart({ f: '-자마자', g: 'as soon as' }, points)?.id).toBe('jamaja');
+    expect(pointForPart({ f: '만큼', g: 'as much as' }, points)?.id).toBe('mankeum');
   });
 });
 
