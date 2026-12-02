@@ -96,6 +96,8 @@ SEEM_BODA = "(-나 보다) it seems, must be"
 SEEM_ENDINGS = ("나", "ㄴ가", "은가", "는가", "가")
 # 같다 means "the same" on its own but "it seems, I think" after 것/거 (비가 올 것 같아요).
 SEEM_GATDA = "(-ㄴ 것 같다) it seems, I think"
+# 나다 right after -고 (먹고 나서, 하고 나니까) means "after finishing", not "to come out".
+AFTER_NADA = "(-고 나서) after doing"
 
 
 def key(m) -> str:
@@ -143,6 +145,8 @@ def main():
                             gloss = SEEM_BODA
                         if k == "같다/VA" and not context.get(x["ko"], {}).get(k) and prev and prev["lemma"] in ("것", "거"):
                             gloss = SEEM_GATDA
+                        if k in ("나다/VX", "나다/VV") and not context.get(x["ko"], {}).get(k) and prev and prev["tag"] == "EC" and prev["form"] == "고":
+                            gloss = AFTER_NADA
                         if gloss is None:
                             todo.setdefault(k, x["ko"])
                             continue
