@@ -2,7 +2,7 @@
   "meta": {
     "version": "0.1.0",
     "language": "ko",
-    "title": "Korean core vocabulary — 7310 words",
+    "title": "Korean core vocabulary — 7350 words",
     "description": "Ordered for conversation: survival phrases first, then the most frequent spoken words. Each entry is one word; words spelled the same but with different meanings are separate entries linked by 'related'.",
     "license": "Original glosses and example sentences written for this project. To be verified against NIKL's Basic Korean Dictionary (한국어기초사전, krdict.korean.go.kr) — used for checking only, no dictionary text copied — and approved by a native speaker.",
     "reviewStatus": "All entries are 'draft' until a native Korean speaker approves them.",
@@ -391171,6 +391171,2091 @@
                 }
               ],
               "form": "조바심",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7311",
+      "order": 7311,
+      "unit": 367,
+      "tier": "expert",
+      "lemma": "먹이사슬",
+      "pos": "noun",
+      "rom": "meogisaseul",
+      "pron": "머기사슬",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "food chain"
+          ],
+          "examples": [
+            {
+              "ko": "먹이사슬의 맨 위에는 사자가 있어요.",
+              "en": "Lions are at the top of the food chain.",
+              "form": "먹이사슬",
+              "level": "haeyo"
+            },
+            {
+              "ko": "한 종이 사라지면 먹이사슬 전체가 흔들려요.",
+              "en": "When one species disappears, the whole food chain is shaken.",
+              "form": "먹이사슬",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 벌이 줄면 문제예요?",
+                  "en": "Why is it a problem when bees decline?"
+                },
+                {
+                  "s": "B",
+                  "ko": "먹이사슬이 연결돼 있어서 다른 생물도 영향을 받는 편이에요.",
+                  "en": "The food chain is connected, so other creatures tend to be affected."
+                }
+              ],
+              "form": "먹이사슬",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7312",
+      "order": 7312,
+      "unit": 367,
+      "tier": "expert",
+      "lemma": "번식",
+      "pos": "noun",
+      "rom": "beonsik",
+      "hanja": "繁殖",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "breeding, reproduction; (of germs) multiplying"
+          ],
+          "note": "번식하다 = to breed",
+          "examples": [
+            {
+              "ko": "봄은 새들의 번식 철이에요.",
+              "en": "Spring is the breeding season for birds.",
+              "form": "번식",
+              "level": "haeyo"
+            },
+            {
+              "ko": "여름에는 세균이 빨리 번식해요.",
+              "en": "Germs multiply quickly in summer.",
+              "form": "번식",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 음식을 바로 냉장고에 넣어요?",
+                  "en": "Why put the food straight in the fridge?"
+                },
+                {
+                  "s": "B",
+                  "ko": "세균 번식을 막으려고요.",
+                  "en": "To stop germs from multiplying."
+                }
+              ],
+              "form": "번식",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7313",
+      "order": 7313,
+      "unit": 367,
+      "tier": "expert",
+      "lemma": "포식자",
+      "pos": "noun",
+      "rom": "posikja",
+      "pron": "포식짜",
+      "hanja": "捕食者",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "predator"
+          ],
+          "examples": [
+            {
+              "ko": "토끼는 포식자를 피해 굴에 숨어요.",
+              "en": "Rabbits hide in burrows to escape predators.",
+              "form": "포식자",
+              "level": "haeyo"
+            },
+            {
+              "ko": "상어는 바다의 최상위 포식자예요.",
+              "en": "Sharks are top predators of the sea.",
+              "form": "포식자",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 물고기는 왜 색이 화려해요?",
+                  "en": "Why is this fish so colourful?"
+                },
+                {
+                  "s": "B",
+                  "ko": "독이 있다고 포식자에게 경고하는 거래요.",
+                  "en": "Apparently it warns predators that it's poisonous."
+                }
+              ],
+              "form": "포식자",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7314",
+      "order": 7314,
+      "unit": 367,
+      "tier": "expert",
+      "lemma": "개체수",
+      "pos": "noun",
+      "rom": "gaechesu",
+      "pron": "개체쑤",
+      "hanja": "個體數",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "population (of a species), number of individuals"
+          ],
+          "examples": [
+            {
+              "ko": "반달가슴곰 개체수가 늘고 있어요.",
+              "en": "The Asiatic black bear population is growing.",
+              "form": "개체수",
+              "level": "haeyo"
+            },
+            {
+              "ko": "개체수가 너무 줄면 멸종할 수 있어요.",
+              "en": "If numbers fall too far, a species can die out.",
+              "form": "개체수",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 사슴을 보호해요?",
+                  "en": "Why are the deer protected?"
+                },
+                {
+                  "s": "B",
+                  "ko": "개체수가 많이 줄어드는 바람에 보호하기로 했대요.",
+                  "en": "Their numbers dropped sharply, so they decided to protect them."
+                }
+              ],
+              "form": "개체수",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7315",
+      "order": 7315,
+      "unit": 367,
+      "tier": "expert",
+      "lemma": "텃새",
+      "pos": "noun",
+      "rom": "teotsae",
+      "pron": "턷쌔",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "resident (non-migratory) bird"
+          ],
+          "note": "철새 = migratory bird",
+          "examples": [
+            {
+              "ko": "참새는 일 년 내내 사는 텃새예요.",
+              "en": "Sparrows are resident birds that live here all year.",
+              "form": "텃새",
+              "level": "haeyo"
+            },
+            {
+              "ko": "텃새는 겨울에도 남쪽으로 가지 않아요.",
+              "en": "Resident birds don't fly south even in winter.",
+              "form": "텃새",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "까치는 철새예요?",
+                  "en": "Are magpies migratory?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아니요, 까치는 텃새예요.",
+                  "en": "No, magpies are resident birds."
+                }
+              ],
+              "form": "텃새",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7316",
+      "order": 7316,
+      "unit": 367,
+      "tier": "expert",
+      "lemma": "야생동물",
+      "pos": "noun",
+      "rom": "yasaengdongmul",
+      "hanja": "野生動物",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "wild animal, wildlife"
+          ],
+          "examples": [
+            {
+              "ko": "야생동물에게 먹이를 주지 마세요.",
+              "en": "Don't feed the wild animals.",
+              "form": "야생동물",
+              "level": "haeyo"
+            },
+            {
+              "ko": "도로에서 야생동물 사고가 자주 나요.",
+              "en": "Wildlife collisions on roads are common.",
+              "form": "야생동물",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "산에서 멧돼지를 만나면 어떡해요?",
+                  "en": "What do I do if I meet a wild boar on the mountain?"
+                },
+                {
+                  "s": "B",
+                  "ko": "야생동물을 만나면 뛰지 말고 천천히 물러나세요.",
+                  "en": "If you meet a wild animal, don't run. Back away slowly."
+                }
+              ],
+              "form": "야생동물",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7317",
+      "order": 7317,
+      "unit": 367,
+      "tier": "expert",
+      "lemma": "밀렵",
+      "pos": "noun",
+      "rom": "millyeop",
+      "hanja": "密獵",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "poaching"
+          ],
+          "note": "밀렵꾼 = poacher",
+          "examples": [
+            {
+              "ko": "코끼리 밀렵을 막기 위해 단속을 강화했어요.",
+              "en": "Patrols were stepped up to stop elephant poaching.",
+              "form": "밀렵",
+              "level": "haeyo"
+            },
+            {
+              "ko": "밀렵 때문에 호랑이가 거의 사라졌어요.",
+              "en": "Tigers almost vanished because of poaching.",
+              "form": "밀렵",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 상아 거래가 금지됐어요?",
+                  "en": "Why was the ivory trade banned?"
+                },
+                {
+                  "s": "B",
+                  "ko": "밀렵을 줄이려고 금지하기로 했대요.",
+                  "en": "They decided to ban it to cut poaching."
+                }
+              ],
+              "form": "밀렵",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7318",
+      "order": 7318,
+      "unit": 367,
+      "tier": "expert",
+      "lemma": "생물다양성",
+      "pos": "noun",
+      "rom": "saengmuldayangseong",
+      "pron": "생물다양썽",
+      "hanja": "生物多樣性",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "biodiversity"
+          ],
+          "examples": [
+            {
+              "ko": "열대우림은 생물다양성이 가장 높은 곳이에요.",
+              "en": "Rainforests have the highest biodiversity.",
+              "form": "생물다양성",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "생물다양성을 지키는 것이 중요해요.",
+              "en": "Protecting biodiversity is important.",
+              "form": "생물다양성",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "습지를 왜 보호해요?",
+                  "en": "Why protect wetlands?"
+                },
+                {
+                  "s": "B",
+                  "ko": "생물다양성이 풍부한 편이라서 그래요.",
+                  "en": "Because they tend to be rich in biodiversity."
+                }
+              ],
+              "form": "생물다양성",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7319",
+      "order": 7319,
+      "unit": 367,
+      "tier": "expert",
+      "lemma": "외래종",
+      "pos": "noun",
+      "rom": "oeraejong",
+      "hanja": "外來種",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "invasive (non-native) species"
+          ],
+          "examples": [
+            {
+              "ko": "외래종 때문에 토종 물고기가 줄었어요.",
+              "en": "Native fish declined because of invasive species.",
+              "form": "외래종",
+              "level": "haeyo"
+            },
+            {
+              "ko": "황소개구리는 대표적인 외래종이에요.",
+              "en": "The bullfrog is a typical invasive species.",
+              "form": "외래종",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 이 꽃을 뽑아요?",
+                  "en": "Why are you pulling up these flowers?"
+                },
+                {
+                  "s": "B",
+                  "ko": "외래종이라서 다른 식물이 못 자라거든요.",
+                  "en": "They're invasive, so other plants can't grow."
+                }
+              ],
+              "form": "외래종",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7320",
+      "order": 7320,
+      "unit": 367,
+      "tier": "expert",
+      "lemma": "토종",
+      "pos": "noun",
+      "rom": "tojong",
+      "hanja": "土種",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "native species, local breed"
+          ],
+          "examples": [
+            {
+              "ko": "진돗개는 한국 토종 개예요.",
+              "en": "The Jindo is a native Korean dog.",
+              "form": "토종",
+              "level": "haeyo"
+            },
+            {
+              "ko": "토종 씨앗을 지키는 농부들이 있어요.",
+              "en": "Some farmers preserve native seeds.",
+              "form": "토종",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 콩은 어디서 났어요?",
+                  "en": "Where are these beans from?"
+                },
+                {
+                  "s": "B",
+                  "ko": "할머니가 키우신 토종 콩이에요.",
+                  "en": "They are a local variety my grandmother grew."
+                }
+              ],
+              "form": "토종",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7321",
+      "order": 7321,
+      "unit": 367,
+      "tier": "expert",
+      "lemma": "군락",
+      "pos": "noun",
+      "rom": "gullak",
+      "pron": "굴락",
+      "hanja": "群落",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "colony, cluster (of plants)"
+          ],
+          "examples": [
+            {
+              "ko": "산 정상에 철쭉 군락이 있어요.",
+              "en": "There is a mass of azaleas at the summit.",
+              "form": "군락",
+              "level": "haeyo"
+            },
+            {
+              "ko": "이 섬은 희귀 식물 군락지로 유명해요.",
+              "en": "This island is famous for colonies of rare plants.",
+              "form": "군락",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "여기 꽃이 왜 이렇게 많아요?",
+                  "en": "Why are there so many flowers here?"
+                },
+                {
+                  "s": "B",
+                  "ko": "자연적으로 생긴 군락이래요.",
+                  "en": "Apparently it is a natural colony."
+                }
+              ],
+              "form": "군락",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7322",
+      "order": 7322,
+      "unit": 367,
+      "tier": "expert",
+      "lemma": "산호초",
+      "pos": "noun",
+      "rom": "sanhocho",
+      "hanja": "珊瑚礁",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "coral reef"
+          ],
+          "examples": [
+            {
+              "ko": "바다 온도가 올라가서 산호초가 하얗게 변하고 있어요.",
+              "en": "Coral reefs are turning white as sea temperatures rise.",
+              "form": "산호초",
+              "level": "haeyo"
+            },
+            {
+              "ko": "산호초 주변에는 물고기가 많아요.",
+              "en": "There are lots of fish around coral reefs.",
+              "form": "산호초",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "스노클링 어땠어요?",
+                  "en": "How was the snorkelling?"
+                },
+                {
+                  "s": "B",
+                  "ko": "산호초가 정말 예쁘던데요. 사진을 찍을걸 그랬어요.",
+                  "en": "The coral reef was gorgeous. I should have taken photos."
+                }
+              ],
+              "form": "산호초",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7323",
+      "order": 7323,
+      "unit": 367,
+      "tier": "expert",
+      "lemma": "열대우림",
+      "pos": "noun",
+      "rom": "yeoldaeurim",
+      "pron": "열때우림",
+      "hanja": "熱帶雨林",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "tropical rainforest"
+          ],
+          "examples": [
+            {
+              "ko": "열대우림은 지구의 허파라고 불려요.",
+              "en": "Rainforests are called the lungs of the earth.",
+              "form": "열대우림",
+              "level": "haeyo"
+            },
+            {
+              "ko": "개발 때문에 열대우림이 빠르게 사라지고 있어요.",
+              "en": "Rainforests are disappearing fast because of development.",
+              "form": "열대우림",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "아마존에 가 봤어요?",
+                  "en": "Have you been to the Amazon?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 열대우림이라 엄청 습하던데요.",
+                  "en": "Yes, it was a rainforest, so it was incredibly humid."
+                }
+              ],
+              "form": "열대우림",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7324",
+      "order": 7324,
+      "unit": 367,
+      "tier": "expert",
+      "lemma": "침엽수",
+      "pos": "noun",
+      "rom": "chimyeopsu",
+      "pron": "치멉쑤",
+      "hanja": "針葉樹",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "conifer, needle-leaved tree"
+          ],
+          "examples": [
+            {
+              "ko": "소나무는 대표적인 침엽수예요.",
+              "en": "The pine is a typical conifer.",
+              "form": "침엽수",
+              "level": "haeyo"
+            },
+            {
+              "ko": "침엽수는 겨울에도 잎이 푸른 편이에요.",
+              "en": "Conifers tend to stay green in winter.",
+              "form": "침엽수",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 숲은 왜 겨울에도 초록색이에요?",
+                  "en": "Why is this forest green even in winter?"
+                },
+                {
+                  "s": "B",
+                  "ko": "대부분 침엽수라서 그래요.",
+                  "en": "It's mostly conifers."
+                }
+              ],
+              "form": "침엽수",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7325",
+      "order": 7325,
+      "unit": 367,
+      "tier": "expert",
+      "lemma": "활엽수",
+      "pos": "noun",
+      "rom": "hwaryeopsu",
+      "pron": "화렵쑤",
+      "hanja": "闊葉樹",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "broadleaf tree"
+          ],
+          "examples": [
+            {
+              "ko": "가을에는 활엽수 잎이 물들어요.",
+              "en": "Broadleaf trees change colour in autumn.",
+              "form": "활엽수",
+              "level": "haeyo"
+            },
+            {
+              "ko": "참나무는 활엽수예요.",
+              "en": "The oak is a broadleaf tree.",
+              "form": "활엽수",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "단풍은 왜 생겨요?",
+                  "en": "Why do leaves turn red and yellow?"
+                },
+                {
+                  "s": "B",
+                  "ko": "활엽수가 겨울을 준비하면서 잎의 색이 바뀌는 거예요.",
+                  "en": "Broadleaf trees change leaf colour as they get ready for winter."
+                }
+              ],
+              "form": "활엽수",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7326",
+      "order": 7326,
+      "unit": 367,
+      "tier": "expert",
+      "lemma": "광합성",
+      "pos": "noun",
+      "rom": "gwanghapseong",
+      "pron": "광합썽",
+      "hanja": "光合成",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "photosynthesis"
+          ],
+          "examples": [
+            {
+              "ko": "식물은 광합성으로 양분을 만들어요.",
+              "en": "Plants make nutrients through photosynthesis.",
+              "form": "광합성",
+              "level": "haeyo"
+            },
+            {
+              "ko": "햇빛이 부족하면 광합성을 못 해요.",
+              "en": "Without enough sunlight, plants can't photosynthesise.",
+              "form": "광합성",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "화분을 왜 창가에 둬요?",
+                  "en": "Why put the pot plant by the window?"
+                },
+                {
+                  "s": "B",
+                  "ko": "햇빛을 받아야 광합성을 하거든요.",
+                  "en": "It needs sunlight to photosynthesise."
+                }
+              ],
+              "form": "광합성",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7327",
+      "order": 7327,
+      "unit": 367,
+      "tier": "expert",
+      "lemma": "초식동물",
+      "pos": "noun",
+      "rom": "chosikdongmul",
+      "pron": "초식똥물",
+      "hanja": "草食動物",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "herbivore"
+          ],
+          "examples": [
+            {
+              "ko": "소와 말은 초식동물이에요.",
+              "en": "Cows and horses are herbivores.",
+              "form": "초식동물",
+              "level": "haeyo"
+            },
+            {
+              "ko": "초식동물은 눈이 옆에 있는 편이에요.",
+              "en": "Herbivores' eyes tend to be on the sides of their heads.",
+              "form": "초식동물",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "기린은 뭘 먹어요?",
+                  "en": "What do giraffes eat?"
+                },
+                {
+                  "s": "B",
+                  "ko": "초식동물이라서 나뭇잎을 먹어요.",
+                  "en": "They're herbivores, so they eat leaves."
+                }
+              ],
+              "form": "초식동물",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7328",
+      "order": 7328,
+      "unit": 367,
+      "tier": "expert",
+      "lemma": "육식동물",
+      "pos": "noun",
+      "rom": "yuksikdongmul",
+      "pron": "육씩똥물",
+      "hanja": "肉食動物",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "carnivore"
+          ],
+          "examples": [
+            {
+              "ko": "호랑이는 육식동물이에요.",
+              "en": "Tigers are carnivores.",
+              "form": "육식동물",
+              "level": "haeyo"
+            },
+            {
+              "ko": "육식동물은 이빨이 날카로워요.",
+              "en": "Carnivores have sharp teeth.",
+              "form": "육식동물",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "고양이는 채소를 먹어요?",
+                  "en": "Do cats eat vegetables?"
+                },
+                {
+                  "s": "B",
+                  "ko": "육식동물이라서 고기 위주로 먹는 편이에요.",
+                  "en": "They're carnivores, so they mostly eat meat."
+                }
+              ],
+              "form": "육식동물",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7329",
+      "order": 7329,
+      "unit": 367,
+      "tier": "expert",
+      "lemma": "동면",
+      "pos": "noun",
+      "rom": "dongmyeon",
+      "hanja": "冬眠",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "hibernation"
+          ],
+          "note": "동면하다 = to hibernate",
+          "examples": [
+            {
+              "ko": "곰은 겨울에 동면해요.",
+              "en": "Bears hibernate in winter.",
+              "form": "동면",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "개구리는 땅속에서 동면을 해요.",
+              "en": "Frogs hibernate underground.",
+              "form": "동면",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "겨울에 왜 뱀이 안 보여요?",
+                  "en": "Why don't you see snakes in winter?"
+                },
+                {
+                  "s": "B",
+                  "ko": "동면 중이라서 그래요.",
+                  "en": "They're hibernating."
+                }
+              ],
+              "form": "동면",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7330",
+      "order": 7330,
+      "unit": 367,
+      "tier": "expert",
+      "lemma": "천연기념물",
+      "pos": "noun",
+      "rom": "cheonyeongineommul",
+      "pron": "처년기념물",
+      "hanja": "天然紀念物",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "natural monument (protected species or site)"
+          ],
+          "examples": [
+            {
+              "ko": "수달은 천연기념물로 지정됐어요.",
+              "en": "The otter has been designated a natural monument.",
+              "form": "천연기념물",
+              "level": "haeyo"
+            },
+            {
+              "ko": "천연기념물인 나무를 베면 처벌받아요.",
+              "en": "Cutting down a protected tree is punishable.",
+              "form": "천연기념물",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 새를 잡아도 돼요?",
+                  "en": "Can we catch this bird?"
+                },
+                {
+                  "s": "B",
+                  "ko": "절대 안 돼요. 천연기념물이에요.",
+                  "en": "Absolutely not. It's a protected species."
+                }
+              ],
+              "form": "천연기념물",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7331",
+      "order": 7331,
+      "unit": 368,
+      "tier": "expert",
+      "lemma": "어안이 벙벙하다",
+      "pos": "expression",
+      "rom": "eoani beongbeonghada",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be dumbfounded, speechless"
+          ],
+          "examples": [
+            {
+              "ko": "갑자기 해고 통보를 받아서 어안이 벙벙했어요.",
+              "en": "I was dumbfounded to be told I was fired out of the blue.",
+              "form": "어안이 벙벙했어요",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "너무 황당한 말에 어안이 벙벙해요.",
+              "en": "I'm speechless at such absurd words.",
+              "form": "어안이 벙벙해요",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "복권 당첨됐을 때 기분이 어땠어요?",
+                  "en": "How did you feel when you won the lottery?"
+                },
+                {
+                  "s": "B",
+                  "ko": "어안이 벙벙했어요. 믿기지가 않던데요.",
+                  "en": "I was speechless. I couldn't believe it."
+                }
+              ],
+              "form": "어안이 벙벙했어요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7332",
+      "order": 7332,
+      "unit": 368,
+      "tier": "expert",
+      "lemma": "넋을 잃다",
+      "pos": "expression",
+      "rom": "neokseul ilta",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be spellbound, mesmerised; to be in a daze"
+          ],
+          "note": "넋 = soul, spirit",
+          "examples": [
+            {
+              "ko": "야경이 너무 아름다워서 넋을 잃고 봤어요.",
+              "en": "The night view was so beautiful I gazed at it, spellbound.",
+              "form": "넋을 잃고",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "사고 소식에 넋을 잃은 표정이었어요.",
+              "en": "They looked dazed at the news of the accident.",
+              "form": "넋을 잃은",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "공연 어땠어요?",
+                  "en": "How was the show?"
+                },
+                {
+                  "s": "B",
+                  "ko": "다들 넋을 잃고 봤어요.",
+                  "en": "Everyone watched spellbound."
+                }
+              ],
+              "form": "넋을 잃고",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7333",
+      "order": 7333,
+      "unit": 368,
+      "tier": "expert",
+      "lemma": "애간장을 태우다",
+      "pos": "expression",
+      "rom": "aeganjangeul taeuda",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to worry yourself sick, be on tenterhooks; to make someone fret"
+          ],
+          "examples": [
+            {
+              "ko": "연락이 안 돼서 애간장을 태웠어요.",
+              "en": "I couldn't reach them and was worried sick.",
+              "form": "애간장을 태웠어요",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "마지막까지 애간장을 태우는 경기였어요.",
+              "en": "It was a nail-biting match to the very end.",
+              "form": "애간장을 태우는",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "어제 아이가 늦게 들어왔어요?",
+                  "en": "Did your child come home late yesterday?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 전화도 안 받아서 애간장을 태웠어요.",
+                  "en": "Yes, and didn't answer the phone. I was worried sick."
+                }
+              ],
+              "form": "애간장을 태웠어요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7334",
+      "order": 7334,
+      "unit": 368,
+      "tier": "expert",
+      "lemma": "안절부절못하다",
+      "pos": "verb",
+      "rom": "anjeolbujeolmotada",
+      "pron": "안절부절모타다",
+      "forms": [
+        "안절부절못해요",
+        "안절부절못하는",
+        "안절부절못했어요"
+      ],
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be unable to sit still, fidget anxiously"
+          ],
+          "examples": [
+            {
+              "ko": "결과 발표를 기다리며 안절부절못했어요.",
+              "en": "I was on pins and needles waiting for the results.",
+              "form": "안절부절못했어요",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "면접 전에 안절부절못하는 지원자가 많아요.",
+              "en": "Many applicants fidget anxiously before interviews.",
+              "form": "안절부절못하는",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "동생 왜 저래요?",
+                  "en": "What's up with your younger sibling?"
+                },
+                {
+                  "s": "B",
+                  "ko": "시험 결과 때문에 아침부터 안절부절못해요.",
+                  "en": "They've been jittery all morning about the exam results."
+                }
+              ],
+              "form": "안절부절못해요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7335",
+      "order": 7335,
+      "unit": 368,
+      "tier": "expert",
+      "lemma": "기가 차다",
+      "pos": "expression",
+      "rom": "giga chada",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be appalled, flabbergasted (at something absurd)"
+          ],
+          "note": "기가 막히다 is similar",
+          "examples": [
+            {
+              "ko": "그런 변명을 하다니 기가 차요.",
+              "en": "I'm flabbergasted they made such an excuse.",
+              "form": "기가 차요",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "기가 찬 표정으로 쳐다봤어요.",
+              "en": "They stared, appalled.",
+              "form": "기가 찬",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그 사람이 사과했어요?",
+                  "en": "Did that person apologise?"
+                },
+                {
+                  "s": "B",
+                  "ko": "오히려 화를 내서 기가 차서 말도 안 나왔어요.",
+                  "en": "They got angry instead. I was so appalled I was lost for words."
+                }
+              ],
+              "form": "기가 차서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7336",
+      "order": 7336,
+      "unit": 368,
+      "tier": "expert",
+      "lemma": "입이 가볍다",
+      "pos": "expression",
+      "rom": "ibi gabyeopda",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be a blabbermouth, unable to keep a secret"
+          ],
+          "note": "입이 무겁다 = to be discreet",
+          "examples": [
+            {
+              "ko": "그 사람은 입이 가벼워서 비밀을 말하면 안 돼요.",
+              "en": "That person can't keep a secret, so don't tell them anything.",
+              "form": "입이 가벼워서",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "입이 가벼운 사람은 신뢰를 잃기 쉬워요.",
+              "en": "People who gossip easily lose trust.",
+              "form": "입이 가벼운",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 다들 제 비밀을 알아요?",
+                  "en": "How does everyone know my secret?"
+                },
+                {
+                  "s": "B",
+                  "ko": "입이 가벼운 사람한테 말했나 봐요.",
+                  "en": "You must have told a blabbermouth."
+                }
+              ],
+              "form": "입이 가벼운",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7337",
+      "order": 7337,
+      "unit": 368,
+      "tier": "expert",
+      "lemma": "손이 많이 가다",
+      "pos": "expression",
+      "rom": "soni mani gada",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to be fiddly, take a lot of work"
+          ],
+          "examples": [
+            {
+              "ko": "김치는 만드는 데 손이 많이 가요.",
+              "en": "Making kimchi takes a lot of work.",
+              "form": "손이 많이 가요",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "손이 많이 가는 요리는 주말에만 해요.",
+              "en": "I only make fiddly dishes at weekends.",
+              "form": "손이 많이 가는",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "만두 직접 빚어요?",
+                  "en": "Do you make dumplings yourself?"
+                },
+                {
+                  "s": "B",
+                  "ko": "손이 많이 가서 명절에만 빚는 편이에요.",
+                  "en": "They're fiddly, so I usually only make them at the holidays."
+                }
+              ],
+              "form": "손이 많이 가서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7338",
+      "order": 7338,
+      "unit": 368,
+      "tier": "expert",
+      "lemma": "발을 빼다",
+      "pos": "expression",
+      "rom": "bareul ppaeda",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to back out, pull out (of something)"
+          ],
+          "examples": [
+            {
+              "ko": "투자에서 발을 빼기로 했어요.",
+              "en": "I've decided to pull out of the investment.",
+              "form": "발을 빼기로",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "문제가 생기자 그 사람은 슬쩍 발을 뺐어요.",
+              "en": "When problems arose, that person quietly backed out.",
+              "form": "발을 뺐어요",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그 프로젝트 아직 해요?",
+                  "en": "Are you still on that project?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아니요, 너무 위험해 보여서 발을 빼고 나왔어요.",
+                  "en": "No, it looked too risky, so I pulled out."
+                }
+              ],
+              "form": "발을 빼고",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7339",
+      "order": 7339,
+      "unit": 368,
+      "tier": "expert",
+      "lemma": "뒤통수를 치다",
+      "pos": "expression",
+      "rom": "dwitongsureul chida",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to stab someone in the back, betray"
+          ],
+          "note": "뒤통수를 맞다 = to be betrayed",
+          "examples": [
+            {
+              "ko": "믿었던 동료가 뒤통수를 쳤어요.",
+              "en": "A colleague I trusted stabbed me in the back.",
+              "form": "뒤통수를 쳤어요",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "친구한테 뒤통수를 맞은 기분이에요.",
+              "en": "I feel betrayed by my friend.",
+              "form": "뒤통수를 맞은",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그 사람 믿어도 될까요?",
+                  "en": "Can I trust that person?"
+                },
+                {
+                  "s": "B",
+                  "ko": "착한 척하지만 언제 뒤통수를 칠지 몰라요.",
+                  "en": "They act nice, but you never know when they'll betray you."
+                }
+              ],
+              "form": "뒤통수를 칠",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7340",
+      "order": 7340,
+      "unit": 368,
+      "tier": "expert",
+      "lemma": "머리를 식히다",
+      "pos": "expression",
+      "rom": "meorireul sikida",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to clear your head, take a break"
+          ],
+          "examples": [
+            {
+              "ko": "공부하다가 머리를 식히러 산책했어요.",
+              "en": "I went for a walk to clear my head from studying.",
+              "form": "머리를 식히러",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "머리 좀 식히고 다시 생각해 봐요.",
+              "en": "Let's clear our heads and think again.",
+              "form": "머리 좀 식히고",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "주말에 어디 가요?",
+                  "en": "Going anywhere at the weekend?"
+                },
+                {
+                  "s": "B",
+                  "ko": "머리를 식히러 바다에 가기로 했어요.",
+                  "en": "I've decided to go to the sea to clear my head."
+                }
+              ],
+              "form": "머리를 식히러",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7341",
+      "order": 7341,
+      "unit": 368,
+      "tier": "expert",
+      "lemma": "목이 빠지게 기다리다",
+      "pos": "expression",
+      "rom": "mogi ppajige gidarida",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to wait eagerly, impatiently (lit. till your neck stretches out)"
+          ],
+          "examples": [
+            {
+              "ko": "택배를 목이 빠지게 기다렸어요.",
+              "en": "I waited and waited for the parcel.",
+              "form": "목이 빠지게 기다렸어요",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "아이들이 방학을 목이 빠지게 기다려요.",
+              "en": "The children can't wait for the holidays.",
+              "form": "목이 빠지게 기다려요",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "드디어 신작이 나왔어요!",
+                  "en": "The new release is finally out!"
+                },
+                {
+                  "s": "B",
+                  "ko": "정말요? 목이 빠지게 기다렸어요.",
+                  "en": "Really? I've been waiting for ages."
+                }
+              ],
+              "form": "목이 빠지게 기다렸어요",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7342",
+      "order": 7342,
+      "unit": 368,
+      "tier": "expert",
+      "lemma": "눈에 불을 켜다",
+      "pos": "expression",
+      "rom": "nune bureul kyeoda",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "to search hard, go all out (with burning eyes)"
+          ],
+          "examples": [
+            {
+              "ko": "잃어버린 반지를 눈에 불을 켜고 찾았어요.",
+              "en": "I searched high and low for the lost ring.",
+              "form": "눈에 불을 켜고",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "기자들이 눈에 불을 켜고 특종을 찾아요.",
+              "en": "Reporters hunt eagerly for scoops.",
+              "form": "눈에 불을 켜고",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "세일 때 원하는 거 샀어요?",
+                  "en": "Did you get what you wanted in the sale?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 눈에 불을 켜고 찾았거든요.",
+                  "en": "Yes, I searched hard for it."
+                }
+              ],
+              "form": "눈에 불을 켜고",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7343",
+      "order": 7343,
+      "unit": 368,
+      "tier": "expert",
+      "lemma": "겨울잠",
+      "pos": "noun",
+      "rom": "gyeouljam",
+      "pron": "겨울짬",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "hibernation, winter sleep"
+          ],
+          "note": "겨울잠을 자다 = to hibernate",
+          "examples": [
+            {
+              "ko": "다람쥐는 겨울잠을 자요.",
+              "en": "Squirrels hibernate.",
+              "form": "겨울잠",
+              "level": "haeyo"
+            },
+            {
+              "ko": "겨울잠에서 깬 곰이 배가 고파요.",
+              "en": "Bears waking from hibernation are hungry.",
+              "form": "겨울잠",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "요즘 왜 이렇게 졸려요?",
+                  "en": "Why am I so sleepy these days?"
+                },
+                {
+                  "s": "B",
+                  "ko": "겨울이라 겨울잠 자고 싶은 거 아니에요?",
+                  "en": "Maybe it's winter and you want to hibernate?"
+                }
+              ],
+              "form": "겨울잠",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7344",
+      "order": 7344,
+      "unit": 368,
+      "tier": "expert",
+      "lemma": "먹잇감",
+      "pos": "noun",
+      "rom": "meogitgam",
+      "pron": "머기깜",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "prey; (figurative) easy target"
+          ],
+          "examples": [
+            {
+              "ko": "독수리가 먹잇감을 노리고 있어요.",
+              "en": "The eagle is eyeing its prey.",
+              "form": "먹잇감",
+              "level": "haeyo"
+            },
+            {
+              "ko": "노인들이 사기꾼의 먹잇감이 되기 쉬워요.",
+              "en": "Older people easily become targets for fraudsters.",
+              "form": "먹잇감",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "고양이가 왜 낮게 엎드려 있어요?",
+                  "en": "Why is the cat crouching low?"
+                },
+                {
+                  "s": "B",
+                  "ko": "먹잇감을 발견한 것 같아요.",
+                  "en": "It seems to have spotted prey."
+                }
+              ],
+              "form": "먹잇감",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7345",
+      "order": 7345,
+      "unit": 368,
+      "tier": "expert",
+      "lemma": "멸종위기",
+      "pos": "noun",
+      "rom": "myeoljongwigi",
+      "pron": "멸쫑위기",
+      "hanja": "滅種危機",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "(being) endangered, risk of extinction"
+          ],
+          "note": "멸종위기종 = endangered species",
+          "examples": [
+            {
+              "ko": "판다는 한때 멸종위기에 처했었어요.",
+              "en": "Pandas were once endangered.",
+              "form": "멸종위기",
+              "level": "haeyo"
+            },
+            {
+              "ko": "멸종위기 동물을 보호하는 법이 있어요.",
+              "en": "There are laws protecting endangered animals.",
+              "form": "멸종위기",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 이 거북을 만지면 안 돼요?",
+                  "en": "Why mustn't we touch this turtle?"
+                },
+                {
+                  "s": "B",
+                  "ko": "멸종위기 동물이라서 보호받고 있어요.",
+                  "en": "It's an endangered animal, so it's protected."
+                }
+              ],
+              "form": "멸종위기",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7346",
+      "order": 7346,
+      "unit": 368,
+      "tier": "expert",
+      "lemma": "꿀벌",
+      "pos": "noun",
+      "rom": "kkulbeol",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "honeybee"
+          ],
+          "examples": [
+            {
+              "ko": "꿀벌이 꽃가루를 옮겨요.",
+              "en": "Honeybees carry pollen.",
+              "form": "꿀벌",
+              "level": "haeyo"
+            },
+            {
+              "ko": "꿀벌이 사라지면 농사가 어려워져요.",
+              "en": "Farming will suffer if honeybees disappear.",
+              "form": "꿀벌",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "벌한테 쏘였어요.",
+                  "en": "I've been stung by a bee."
+                },
+                {
+                  "s": "B",
+                  "ko": "꿀벌이었으면 침을 빼야 하는데, 병원에 가 볼걸 그랬어요.",
+                  "en": "If it was a honeybee you need to remove the sting. You should have gone to the clinic."
+                }
+              ],
+              "form": "꿀벌",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7347",
+      "order": 7347,
+      "unit": 368,
+      "tier": "expert",
+      "lemma": "기생충",
+      "pos": "noun",
+      "rom": "gisaengchung",
+      "hanja": "寄生蟲",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "parasite"
+          ],
+          "examples": [
+            {
+              "ko": "날생선에는 기생충이 있을 수 있어요.",
+              "en": "Raw fish can contain parasites.",
+              "form": "기생충",
+              "level": "haeyo"
+            },
+            {
+              "ko": "일 년에 한 번 기생충 약을 먹어요.",
+              "en": "I take worming tablets once a year.",
+              "form": "기생충",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "강아지가 왜 살이 빠져요?",
+                  "en": "Why is the puppy losing weight?"
+                },
+                {
+                  "s": "B",
+                  "ko": "기생충이 있을 수도 있으니까 검사해 보세요.",
+                  "en": "It might have parasites, so get it checked."
+                }
+              ],
+              "form": "기생충",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7348",
+      "order": 7348,
+      "unit": 368,
+      "tier": "expert",
+      "lemma": "균류",
+      "pos": "noun",
+      "rom": "gyullyu",
+      "pron": "귤류",
+      "hanja": "菌類",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "fungi"
+          ],
+          "examples": [
+            {
+              "ko": "버섯은 균류에 속해요.",
+              "en": "Mushrooms belong to the fungi.",
+              "form": "균류",
+              "level": "haeyo"
+            },
+            {
+              "ko": "곰팡이도 균류의 한 종류예요.",
+              "en": "Mould is also a kind of fungus.",
+              "form": "균류",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "버섯은 식물이에요?",
+                  "en": "Are mushrooms plants?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아니요, 식물이 아니라 균류예요.",
+                  "en": "No, they're not plants but fungi."
+                }
+              ],
+              "form": "균류",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7349",
+      "order": 7349,
+      "unit": 368,
+      "tier": "expert",
+      "lemma": "미생물",
+      "pos": "noun",
+      "rom": "misaengmul",
+      "hanja": "微生物",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "microorganism, microbe"
+          ],
+          "examples": [
+            {
+              "ko": "김치는 미생물이 발효시켜요.",
+              "en": "Microbes ferment kimchi.",
+              "form": "미생물",
+              "level": "haeyo"
+            },
+            {
+              "ko": "장 속에는 미생물이 많이 살아요.",
+              "en": "Many microbes live in the gut.",
+              "form": "미생물",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "요구르트가 몸에 좋아요?",
+                  "en": "Is yoghurt good for you?"
+                },
+                {
+                  "s": "B",
+                  "ko": "좋은 미생물이 들어 있는 편이라서 좋대요.",
+                  "en": "Apparently yes, since it tends to contain good microbes."
+                }
+              ],
+              "form": "미생물",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w7350",
+      "order": 7350,
+      "unit": 368,
+      "tier": "expert",
+      "lemma": "분해자",
+      "pos": "noun",
+      "rom": "bunhaeja",
+      "hanja": "分解者",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "decomposer"
+          ],
+          "examples": [
+            {
+              "ko": "곰팡이와 세균은 대표적인 분해자예요.",
+              "en": "Moulds and bacteria are typical decomposers.",
+              "form": "분해자",
+              "level": "haeyo"
+            },
+            {
+              "ko": "분해자가 없으면 낙엽이 쌓이기만 해요.",
+              "en": "Without decomposers, fallen leaves would just pile up.",
+              "form": "분해자",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "낙엽은 어디로 사라져요?",
+                  "en": "Where do fallen leaves go?"
+                },
+                {
+                  "s": "B",
+                  "ko": "분해자가 흙으로 돌려보내요.",
+                  "en": "Decomposers return them to the soil."
+                }
+              ],
+              "form": "분해자",
               "level": "haeyo"
             }
           ]
