@@ -4213,7 +4213,71 @@
     "꼬불꼬불하다/VA": "to be curly, winding",
     "경비실/NNG": "security office",
     "처리하다/VV": "to deal with, process",
-    "체육복/NNG": "PE kit"
+    "체육복/NNG": "PE kit",
+    "맨체스터/NNP": "Manchester",
+    "식/NNB": "style (한국식 = Korean-style)",
+    "라멘/NNG": "ramen (Japanese noodles)",
+    "온천/NNG": "hot spring",
+    "스페인/NNP": "Spain",
+    "프랑스어/NNP": "French (language)",
+    "워킹홀리데이/NNP": "working holiday",
+    "베를린/NNP": "Berlin",
+    "남쪽/NNG": "south",
+    "발령/NNG": "posting, transfer (at work)",
+    "오랜/MM": "long (time)",
+    "책임지다/VV": "to take responsibility",
+    "먼저/NNG": "first, before anything else",
+    "종료되다/VV": "to end, to be over",
+    "종료하다/VV": "to end, to close (a program)",
+    "통/NNB": "(counter for calls, letters)",
+    "결근하다/VV": "to miss work",
+    "불참하다/VV": "to not attend",
+    "워크숍/NNG": "workshop, team away day",
+    "점/NNG": "point, the fact that",
+    "양해하다/VV": "to excuse, to understand",
+    "머신/NNG": "machine",
+    "방문객/NNG": "visitor",
+    "임시/NNG": "temporary",
+    "건배하다/VV": "to make a toast",
+    "ㅂ시다/EF": "let's … (formal)",
+    "사/NNG": "speech, words (건배사 = a toast)",
+    "레드/NNG": "red",
+    "화이트/NNG": "white",
+    "해장국/NNG": "hangover soup",
+    "한식집/NNG": "Korean restaurant",
+    "이/NNP": "Lee (a surname)",
+    "일월/NNG": "January",
+    "결정되다/VV": "to be decided",
+    "소개서/NNG": "letter of introduction (자기소개서 = personal statement)",
+    "박서연/NNG": "Park Seoyeon (a name)",
+    "한턱/NNG": "a treat (한턱내다 = to treat people)",
+    "첨부하다/VV": "to attach",
+    "참고/NNG": "reference (참고로 = for your information)",
+    "총무/NNG": "general affairs (총무팀 = admin team)",
+    "조율하다/VV": "to coordinate, to arrange",
+    "견적서/NNG": "written quote",
+    "회식비/NNG": "cost of a work dinner",
+    "법인/NNG": "corporation, company",
+    "경영/NNG": "management",
+    "지원/NNG": "support",
+    "실무자/NNG": "person handling the work",
+    "니까/EF": "because, since",
+    "생산/NNG": "production",
+    "높아지다/VV": "to rise, to get higher",
+    "님/NNG": "-nim (polite title)",
+    "입사하다/VV": "to join a company",
+    "채용하다/VV": "to hire",
+    "공고/NNG": "notice, advert (채용 공고 = job advert)",
+    "육아/NNG": "childcare (육아 휴직 = parental leave)",
+    "휴직하다/VV": "to take leave (from a job)",
+    "정/NNP": "Jeong (a surname)",
+    "복직하다/VV": "to return to work",
+    "퇴직하다/VV": "to retire, to leave a job",
+    "서툴다/VA": "to be clumsy, not yet good at",
+    "동상/NNG": "statue",
+    "만족하다/VA": "to be satisfied",
+    "탕/NNG": "soup",
+    "솜씨/NNG": "skill, knack (음식 솜씨 = cooking skill)"
   },
   "words": {
     "계세요": [
@@ -6962,6 +7026,257 @@
       {
         "f": "복",
         "g": "clothes (체육복 = PE kit)"
+      }
+    ],
+    "본사": [
+      {
+        "f": "본사",
+        "g": "head office"
+      }
+    ],
+    "크루아상을": [
+      {
+        "f": "크루아상",
+        "g": "croissant"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "건배사를": [
+      {
+        "f": "건배사",
+        "g": "a toast (speech)",
+        "id": "w3376"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "탕비실에": [
+      {
+        "f": "탕비실",
+        "g": "office kitchen, pantry",
+        "id": "w3427"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      }
+    ],
+    "탕비실에서": [
+      {
+        "f": "탕비실",
+        "g": "office kitchen, pantry",
+        "id": "w3427"
+      },
+      {
+        "f": "에서",
+        "g": "at, in (where something happens); from"
+      }
+    ],
+    "탕비실이": [
+      {
+        "f": "탕비실",
+        "g": "office kitchen, pantry",
+        "id": "w3427"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "책임질게요": [
+      {
+        "f": "책임지다",
+        "g": "to take responsibility",
+        "id": "w3360"
+      },
+      {
+        "f": "-ㄹ게요",
+        "g": "I'll … (promise)"
+      }
+    ],
+    "한턱낼게요": [
+      {
+        "f": "한턱내다",
+        "g": "to treat (people)",
+        "id": "w3395"
+      },
+      {
+        "f": "-ㄹ게요",
+        "g": "I'll … (promise)"
+      }
+    ],
+    "한턱냈어요": [
+      {
+        "f": "한턱내다",
+        "g": "to treat (people)",
+        "id": "w3395"
+      },
+      {
+        "f": "-었",
+        "g": "past tense"
+      },
+      {
+        "f": "-어요",
+        "g": "polite ending"
+      }
+    ],
+    "한턱내셔야겠네요": [
+      {
+        "f": "한턱내다",
+        "g": "to treat (people)",
+        "id": "w3395"
+      },
+      {
+        "f": "-시",
+        "g": "honorific (shows respect)"
+      },
+      {
+        "f": "-어야",
+        "g": "(-어야 되다) have to"
+      },
+      {
+        "f": "-겠",
+        "g": "must, (I) guess"
+      },
+      {
+        "f": "-네요",
+        "g": "oh, … ! (surprise or compliment)"
+      }
+    ],
+    "지하철역": [
+      {
+        "f": "지하철역",
+        "g": "subway station",
+        "id": "w3354"
+      }
+    ],
+    "지하철역까지": [
+      {
+        "f": "지하철역",
+        "g": "subway station",
+        "id": "w3354"
+      },
+      {
+        "f": "까지",
+        "g": "until, up to"
+      }
+    ],
+    "일정표": [
+      {
+        "f": "일정표",
+        "g": "schedule",
+        "id": "w3365"
+      }
+    ],
+    "술잔을": [
+      {
+        "f": "술잔",
+        "g": "glass (for alcohol)",
+        "id": "w3379"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "자기소개": [
+      {
+        "f": "자기소개",
+        "g": "self-introduction",
+        "id": "w3392"
+      }
+    ],
+    "자기소개를": [
+      {
+        "f": "자기소개",
+        "g": "self-introduction",
+        "id": "w3392"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "법인카드로": [
+      {
+        "f": "법인카드",
+        "g": "company card",
+        "id": "w3403"
+      },
+      {
+        "f": "로",
+        "g": "by, with (means)"
+      }
+    ],
+    "법인카드는": [
+      {
+        "f": "법인카드",
+        "g": "company card",
+        "id": "w3403"
+      },
+      {
+        "f": "는",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "실무자와": [
+      {
+        "f": "실무자",
+        "g": "person handling the work",
+        "id": "w3405"
+      },
+      {
+        "f": "와",
+        "g": "with, and"
+      }
+    ],
+    "생산성이": [
+      {
+        "f": "생산성",
+        "g": "productivity",
+        "id": "w3407"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "칼퇴근할": [
+      {
+        "f": "칼퇴근하다",
+        "g": "to leave work on time",
+        "id": "w3433"
+      },
+      {
+        "f": "-ㄹ",
+        "g": "that will … (future, possibility)"
+      }
+    ],
+    "칼퇴근하는": [
+      {
+        "f": "칼퇴근하다",
+        "g": "to leave work on time",
+        "id": "w3433"
+      },
+      {
+        "f": "-는",
+        "g": "that … (describes a noun, now)"
+      }
+    ],
+    "칼퇴근하자": [
+      {
+        "f": "칼퇴근하다",
+        "g": "to leave work on time",
+        "id": "w3433"
+      },
+      {
+        "f": "-자",
+        "g": "let's … (casual)"
       }
     ]
   },
