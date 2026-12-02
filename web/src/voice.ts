@@ -45,8 +45,26 @@ export function pickVoice(prefs: VoicePrefs): SpeechSynthesisVoice | undefined {
   return list.find((v) => v.voiceURI === prefs.voice) ?? list[0];
 }
 
+/** The voice's name without "(Enhanced)" etc., so two versions of one voice count as the same voice. */
+export function baseName(v: SpeechSynthesisVoice): string {
+  return v.name.replace(/\(.*?\)/g, '').replace(/[-–].*$/, '').trim().toLowerCase();
+}
+
+/**
+ * A second voice for the other speaker in a conversation: the best-ranked Korean voice that is a
+ * different voice from `main` (not just another quality of it). Undefined when there is none.
+ */
+export function partnerVoice(list: SpeechSynthesisVoice[], main: SpeechSynthesisVoice | undefined): SpeechSynthesisVoice | undefined {
+  if (!main) return undefined;
+  return [...list].sort((a, b) => score(b) - score(a)).find((v) => baseName(v) !== baseName(main));
+}
+
+// Each new playback bumps this, so an older conversation stops queueing its next line.
+let playId = 0;
+
 export function speakKorean(text: string, prefs: VoicePrefs) {
   if (!voicesSupported()) return;
+  playId++;
   const u = new SpeechSynthesisUtterance(text);
   u.lang = 'ko-KR';
   const v = pickVoice(prefs);
@@ -56,18 +74,50 @@ export function speakKorean(text: string, prefs: VoicePrefs) {
   speechSynthesis.speak(u);
 }
 
-/** Plays several sentences one after another (a conversation), without cutting the first short. */
+/** Plays several sentences one after another, alternating speakers (A, B, A …). */
 export function speakKoreanLines(texts: string[], prefs: VoicePrefs) {
+  speakConversation(texts.map((ko, i) => ({ s: i % 2 ? 'B' : 'A', ko })), prefs);
+}
+
+/**
+ * Plays a conversation line by line with a short pause between lines. Speaker B gets a different
+ * voice when the device has one, otherwise the same voice a little higher. `onLine` is told which
+ * line is playing, and -1 when it has finished or was stopped.
+ */
+export function speakConversation(lines: { s: string; ko: string }[], prefs: VoicePrefs, onLine?: (i: number) => void) {
   if (!voicesSupported()) return;
   speechSynthesis.cancel();
-  const v = pickVoice(prefs);
-  for (const text of texts) {
-    const u = new SpeechSynthesisUtterance(text);
+  const id = ++playId;
+  const a = pickVoice(prefs);
+  const b = partnerVoice(koreanVoices(), a);
+  let i = 0;
+  const next = () => {
+    if (id !== playId) return onLine?.(-1);
+    if (i >= lines.length) return onLine?.(-1);
+    const line = lines[i];
+    const u = new SpeechSynthesisUtterance(line.ko);
     u.lang = 'ko-KR';
-    if (v) u.voice = v;
+    const voice = line.s === 'B' ? b ?? a : a;
+    if (voice) u.voice = voice;
+    if (line.s === 'B' && !b) u.pitch = 1.25;
     u.rate = prefs.rate ?? 0.9;
+    const done = () => {
+      i++;
+      setTimeout(next, 350);
+    };
+    u.onend = done;
+    u.onerror = done;
+    onLine?.(i);
     speechSynthesis.speak(u);
-  }
+  };
+  next();
+}
+
+/** Stops whatever is playing. */
+export function stopSpeaking() {
+  if (!voicesSupported()) return;
+  playId++;
+  speechSynthesis.cancel();
 }
 
 /** Voices load asynchronously on some browsers; call back when the list changes. */

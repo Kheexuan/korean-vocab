@@ -6,7 +6,7 @@ import { analyse, buildIndex, type ReaderIndex, type Token } from '../../core/re
 import { allCards, dialogueExample, type CardRef, type Dialogue, type Entry, type Example, type Levels, type Vocab } from '../../core/types';
 import { afterPractice, afterReview, checkOrder, dueLabel, duePoints, findExamples, pointForPart, shuffle, shuffledOptions, type BuildQ, type Grammar, type GrammarPoint } from '../../core/grammar';
 import { icon } from './icons';
-import { koreanVoices, onVoicesChanged, quality, speakKorean, speakKoreanLines, voicesSupported } from './voice';
+import { koreanVoices, onVoicesChanged, quality, speakConversation, speakKorean, speakKoreanLines, stopSpeaking, voicesSupported } from './voice';
 import { buildListenTest, type ListenItem } from '../../core/listentest';
 import { loadProgress, normalise, requestPersistence, saveProgress } from './store';
 
@@ -110,9 +110,27 @@ function exampleHtml(ex: Example): string {
     </li>`;
 }
 
+/** Conversations on screen, so a play button can find its lines. Cleared on every page change. */
+const talkRegistry = new Map<string, Dialogue>();
+
+function talkButton(d: Dialogue): string {
+  if (!('speechSynthesis' in window)) return '';
+  const id = `t${talkRegistry.size}`;
+  talkRegistry.set(id, d);
+  return `<button class="talk-play" data-talk="${id}" aria-label="Play the whole conversation">${icon.speaker()} Play conversation</button>`;
+}
+
+/** Plays a conversation and highlights each line as it is spoken. */
+function playTalk(d: Dialogue, box: Element | null, rate?: number) {
+  const lines = box ? [...box.querySelectorAll('.line')] : [];
+  speakConversation(d.lines, rate ? { ...progress.settings, rate } : progress.settings, (i) =>
+    lines.forEach((el, li) => el.classList.toggle('speaking', li === i)),
+  );
+}
+
 function dialogueHtml(d: Dialogue): string {
   return `
-    <li class="dialogue">${d.lines
+    <li class="dialogue">${talkButton(d)}${d.lines
       .map(
         (l) => `<div class="line">
           <span class="who who-${l.s}">${l.s}</span>
@@ -270,16 +288,19 @@ function renderHome() {
         : '';
     })()}
 
-    <section class="card cta">
+    <section class="card cta listen-cta">
       <div class="cta-text">
-        <h3>Listening test</h3>
+        <h3>Listening</h3>
         <p>${
           progress.listenTest
-            ? `10 questions by ear · last ${progress.listenTest.last}/${progress.listenTest.of}, best ${progress.listenTest.best}/${progress.listenTest.of}`
-            : '10 questions by ear: words, sentences and short conversations.'
+            ? `Test: last ${progress.listenTest.last}/${progress.listenTest.of}, best ${progress.listenTest.best}/${progress.listenTest.of}. Or just listen to conversations.`
+            : 'A 10-question test by ear, or just listen to conversations.'
         }</p>
       </div>
-      <a class="btn" href="#listen">Start</a>
+      <div class="cta-btns">
+        <a class="btn" href="#talks">Conversations</a>
+        <a class="btn" href="#listen">Test</a>
+      </div>
     </section>
 
     <section class="card path">
@@ -1629,13 +1650,96 @@ function renderListenTest() {
   app.querySelector('#lt-next')?.addEventListener('click', nextListen);
 }
 
+// ---------- conversations (listen only) ----------
+
+interface TalkSession {
+  list: { entry: Entry; sense: number; d: Dialogue }[];
+  i: number;
+  show: boolean;
+  /** Only conversations of learned words; false when there are none yet and a sample is used. */
+  learned: boolean;
+}
+
+let talks: TalkSession | null = null;
+
+function startTalks() {
+  const all = (only: (e: Entry) => boolean) =>
+    vocab.entries.filter(only).flatMap((entry) => entry.senses.flatMap((s, si) => (s.dialogues ?? []).map((d) => ({ entry, sense: si, d }))));
+  let list = all((e) => !!progress.learned[e.id]);
+  const learned = list.length > 0;
+  // Nothing learned yet: a sample from the first units, so there is something to hear.
+  if (!learned) list = all((e) => e.unit <= 3);
+  talks = { list: shuffle(list), i: 0, show: false, learned };
+  renderTalks();
+  playCurrentTalk();
+}
+
+function playCurrentTalk(rate?: number) {
+  const t = talks?.list[talks.i];
+  if (t) playTalk(t.d, app.querySelector('.talk-card .dialogue'), rate);
+}
+
+function renderTalks() {
+  if (!talks) return;
+  const t = talks.list[talks.i];
+  if (!t) {
+    app.innerHTML = `<section class="card done"><h1>No conversations yet</h1><p>Mark some words as learned to unlock their conversations.</p><a class="btn primary block" href="#words">Choose words</a></section>`;
+    return;
+  }
+  talkRegistry.clear();
+  const placeholder = t.d.lines
+    .map((l) => `<div class="line"><span class="who who-${l.s}">${l.s}</span><div><p class="talk-hidden" aria-label="Hidden line">${'·'.repeat(Math.min(12, Math.max(4, Math.round(l.ko.length / 2))))}</p></div></div>`)
+    .join('');
+  app.innerHTML = `
+    <header class="quiz-top">
+      <a class="icon-btn" href="#home" aria-label="Close">${icon.close()}</a>
+      ${bar(talks.i + 1, talks.list.length, 'Conversations heard')}
+      <span class="count">${talks.i + 1}/${talks.list.length}</span>
+    </header>
+    <section class="card q-card talk-card">
+      <p class="eyebrow">${talks.learned ? 'Listen · a conversation from your words' : 'Listen · sample conversation (learn words to unlock yours)'}</p>
+      <div class="listen-box">
+        <button class="btn primary listen-play" id="talk-play">${icon.speaker()} Play</button>
+        <button class="btn listen-slow" id="talk-slow">Slower</button>
+      </div>
+      ${
+        talks.show
+          ? `<ul class="dialogues">${dialogueHtml(t.d)}</ul>
+             <a class="more-link" href="#word=${t.entry.id}"><span lang="ko">${esc(t.entry.lemma)}</span>: ${esc(glossText(t.entry.senses[t.sense].gloss))} →</a>`
+          : `<ul class="dialogues"><li class="dialogue">${placeholder}</li></ul>`
+      }
+    </section>
+    <div class="next-bar talk-bar">
+      <button class="btn block" id="talk-show">${talks.show ? 'Hide text' : 'Show text'}</button>
+      <button class="btn primary block" id="talk-next">Next</button>
+    </div>`;
+  app.querySelector('#talk-play')!.addEventListener('click', () => playCurrentTalk());
+  app.querySelector('#talk-slow')!.addEventListener('click', () => playCurrentTalk(0.6));
+  app.querySelector('#talk-show')!.addEventListener('click', () => {
+    if (!talks) return;
+    talks.show = !talks.show;
+    renderTalks();
+  });
+  app.querySelector('#talk-next')!.addEventListener('click', () => {
+    if (!talks) return;
+    talks.i = (talks.i + 1) % talks.list.length;
+    talks.show = false;
+    renderTalks();
+    playCurrentTalk();
+  });
+}
+
 // ---------- router ----------
 
 function route(resetScroll = true) {
   const hash = location.hash.slice(1) || 'home';
   const [name, arg] = hash.split('=');
   document.querySelectorAll<HTMLAnchorElement>('#tabs a').forEach((a) => a.classList.toggle('on', a.dataset.tab === name || (name === 'word' && a.dataset.tab === 'words') || ((name === 'gpractice' || name === 'greview') && a.dataset.tab === 'grammar')));
-  document.body.classList.toggle('in-quiz', name === 'quiz' || name === 'gpractice' || name === 'greview' || name === 'listen');
+  document.body.classList.toggle('in-quiz', name === 'quiz' || name === 'gpractice' || name === 'greview' || name === 'listen' || name === 'talks');
+  // Leaving a page stops a conversation that is still playing, and forgets its play buttons.
+  stopSpeaking();
+  talkRegistry.clear();
+  if (name !== 'talks') talks = null;
   if (name !== 'quiz') quiz = null;
   if (name !== 'gpractice' && name !== 'greview') gp = null;
   if (name !== 'listen') lt = null;
@@ -1651,6 +1755,7 @@ function route(resetScroll = true) {
     case 'settings': return renderSettings();
     case 'quiz': return startQuiz(arg === 'extra');
     case 'listen': return startListenTest();
+    case 'talks': return startTalks();
     default: return renderNotFound();
   }
 }
@@ -1664,6 +1769,13 @@ document.addEventListener('click', async (ev) => {
     const y = window.scrollY;
     route(false);
     window.scrollTo(0, y);
+    return;
+  }
+  const talk = (ev.target as HTMLElement).closest<HTMLElement>('[data-talk]');
+  if (talk) {
+    ev.preventDefault();
+    const d = talkRegistry.get(talk.dataset.talk!);
+    if (d) playTalk(d, talk.closest('.dialogue'));
     return;
   }
   const btn = (ev.target as HTMLElement).closest<HTMLElement>('[data-say]');

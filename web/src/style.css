@@ -429,3 +429,17 @@ button.row-item, label.row-item { cursor: pointer; }
 .g-review-list { list-style: none; margin: 4px 0 14px; padding: 0; display: grid; gap: 6px; text-align: left; }
 .g-review-list a { display: flex; justify-content: space-between; gap: 8px; padding: 9px 12px; border-radius: var(--r-sm); background: var(--raise); color: inherit; }
 .g-review-list span { color: var(--muted); font-size: 0.84rem; }
+
+/* Conversations: play the whole exchange */
+.talk-play { justify-self: start; display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: 0.82rem; font-weight: 700; color: var(--accent); background: var(--accent-soft); border: 0; border-radius: 999px; padding: 5px 11px; cursor: pointer; }
+.talk-play .icon, .talk-play svg { width: 15px; height: 15px; }
+.line.speaking { background: var(--accent-soft); border-radius: var(--r-sm); box-shadow: 0 0 0 5px var(--accent-soft); }
+.talk-hidden { color: var(--muted); letter-spacing: 0.2em; font-size: 1.1rem; }
+.talk-bar { display: flex; gap: 10px; }
+.listen-cta { flex-wrap: wrap; }
+.cta-btns { display: flex; gap: 8px; flex: none; }
+.talk-card .talk-play { display: none; }
+.listen-cta .cta-text { flex-basis: 100%; }
+.listen-cta .cta-btns { flex: 1; }
+.listen-cta .cta-btns .btn { flex: 1; }
+.path .path-top b { white-space: nowrap; }
