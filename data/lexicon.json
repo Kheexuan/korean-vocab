@@ -5270,7 +5270,64 @@
     "정지되다/VV": "to be suspended",
     "방범/NNG": "crime prevention (방범 카메라 = security camera)",
     "불평/NNG": "complaint",
-    "진출/NNG": "expansion, moving into"
+    "진출/NNG": "expansion, moving into",
+    "바닐라/NNP": "vanilla",
+    "보성/NNP": "Boseong (a county)",
+    "상견례/NNG": "meeting of the two families (before a wedding)",
+    "누룽지/NNG": "crispy rice (from the bottom of the pot)",
+    "일반/NNG": "regular, ordinary",
+    "동지/NNG": "winter solstice",
+    "새콤하다/VA": "to be tangy, a little sour",
+    "밥맛/NNG": "appetite",
+    "장어/NNG": "eel",
+    "흑/NNG": "black",
+    "찡하다/VV": "to sting, to tingle (nose); to be moved",
+    "오리엔탈/NNG": "oriental (soy-sesame dressing)",
+    "스파게티/NNG": "spaghetti",
+    "분리하다/VV": "to separate",
+    "금붕어/NNG": "goldfish",
+    "습/NNG": "moisture",
+    "기저귀/NNG": "nappy",
+    "모니터/NNG": "monitor",
+    "되다/VX": "(-게 되다) to become, to end up",
+    "수요/NNG": "demand",
+    "공급/NNG": "supply",
+    "모집하다/VV": "to recruit",
+    "봉사자/NNG": "volunteer",
+    "전기세/NNG": "electricity bill",
+    "붇다/VV": "to rise, to swell (water)",
+    "상가/NNG": "shopping arcade",
+    "뽑기/NNG": "claw machine (인형 뽑기)",
+    "길가/NNG": "roadside",
+    "동굴/NNG": "cave",
+    "이집트/NNP": "Egypt",
+    "피라미드/NNG": "pyramid",
+    "트램/NNG": "tram (트램펄린 = trampoline)",
+    "펄/NNG": "(trampoline)",
+    "린/NNG": "(trampoline)",
+    "점프하다/VV": "to jump",
+    "신나다/VV": "to be exciting, thrilled",
+    "하프/NNG": "half",
+    "모/NNG": "cap, hat",
+    "헬멧/NNG": "helmet",
+    "전모/NNG": "hard hat (안전모)",
+    "웅덩이/NNG": "puddle",
+    "진흙/NNG": "mud",
+    "하회/NNP": "Hahoe (a folk village)",
+    "탈/NNG": "traditional mask",
+    "던지다/VV": "to throw",
+    "신비롭다/VA": "to be mysterious",
+    "국기/NNG": "national flag",
+    "빨강/NNG": "red",
+    "검정/NNG": "black",
+    "하양/NNG": "white",
+    "왼손잡이/NNG": "left-handed person",
+    "쥐다/VV": "to grip, to clench",
+    "가위바위보/NNG": "rock, paper, scissors",
+    "간지럽히다/VV": "to tickle",
+    "주름/NNG": "wrinkle",
+    "케이스/NNG": "case",
+    "수당/NNG": "allowance, extra pay"
   },
   "words": {
     "계세요": [
@@ -5648,7 +5705,8 @@
     "제습제를": [
       {
         "f": "제습제",
-        "g": "moisture absorber, desiccant"
+        "g": "moisture absorber",
+        "id": "w4967"
       },
       {
         "f": "를",
@@ -12194,6 +12252,231 @@
       },
       {
         "f": "-에요",
+        "g": "polite ending"
+      }
+    ],
+    "제습제가": [
+      {
+        "f": "제습제",
+        "g": "moisture absorber",
+        "id": "w4967"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "말하기": [
+      {
+        "f": "말하기",
+        "g": "speaking",
+        "id": "w4977"
+      }
+    ],
+    "트램펄린에서": [
+      {
+        "f": "트램펄린",
+        "g": "trampoline"
+      },
+      {
+        "f": "에서",
+        "g": "on, at"
+      }
+    ],
+    "돌솥으로": [
+      {
+        "f": "돌솥",
+        "g": "stone pot",
+        "id": "w4943"
+      },
+      {
+        "f": "으로",
+        "g": "to, toward; by (means)"
+      }
+    ],
+    "삼각김밥": [
+      {
+        "f": "삼각김밥",
+        "g": "triangle gimbap (rice ball)",
+        "id": "w4944"
+      }
+    ],
+    "김치전을": [
+      {
+        "f": "김치전",
+        "g": "kimchi pancake",
+        "id": "w4946"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "김치전에는": [
+      {
+        "f": "김치전",
+        "g": "kimchi pancake",
+        "id": "w4946"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      },
+      {
+        "f": "는",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "김치전": [
+      {
+        "f": "김치전",
+        "g": "kimchi pancake",
+        "id": "w4946"
+      }
+    ],
+    "흑미를": [
+      {
+        "f": "흑미",
+        "g": "black rice",
+        "id": "w4952"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "머그컵으로": [
+      {
+        "f": "머그컵",
+        "g": "mug",
+        "id": "w4959"
+      },
+      {
+        "f": "으로",
+        "g": "to, toward; by (means)"
+      }
+    ],
+    "머그컵을": [
+      {
+        "f": "머그컵",
+        "g": "mug",
+        "id": "w4959"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "머그컵에": [
+      {
+        "f": "머그컵",
+        "g": "mug",
+        "id": "w4959"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      }
+    ],
+    "핸드크림을": [
+      {
+        "f": "핸드크림",
+        "g": "hand cream",
+        "id": "w4973"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "말하기요": [
+      {
+        "f": "말하기",
+        "g": "speaking (skill)",
+        "id": "w4977"
+      },
+      {
+        "f": "요",
+        "g": "makes it polite"
+      }
+    ],
+    "쓰기": [
+      {
+        "f": "쓰기",
+        "g": "writing (skill)",
+        "id": "w4978"
+      }
+    ],
+    "시험공부": [
+      {
+        "f": "시험공부",
+        "g": "exam revision, studying for an exam",
+        "id": "w4981"
+      }
+    ],
+    "시험공부를": [
+      {
+        "f": "시험공부",
+        "g": "exam revision, studying for an exam",
+        "id": "w4981"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "지하상가로": [
+      {
+        "f": "지하상가",
+        "g": "underground shopping arcade",
+        "id": "w5006"
+      },
+      {
+        "f": "로",
+        "g": "by, with (means); toward; (-기로 하다) decide to"
+      }
+    ],
+    "안전모를": [
+      {
+        "f": "안전모",
+        "g": "hard hat, safety helmet",
+        "id": "w5022"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "안전모가": [
+      {
+        "f": "안전모",
+        "g": "hard hat, safety helmet",
+        "id": "w5022"
+      },
+      {
+        "f": "가",
+        "g": "subject marker"
+      }
+    ],
+    "파랑": [
+      {
+        "f": "파랑",
+        "g": "blue",
+        "id": "w5031"
+      }
+    ],
+    "왼손잡이예요": [
+      {
+        "f": "왼손잡이",
+        "g": "left-handed person",
+        "id": "w5032"
+      },
+      {
+        "f": "이다",
+        "g": "to be"
+      },
+      {
+        "f": "-예요",
         "g": "polite ending"
       }
     ]
