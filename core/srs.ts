@@ -37,6 +37,8 @@ export interface Progress {
   listenTest?: { best: number; last: number; of: number; taken: number; at: string };
   /** Native-speaker review done on this phone: entry id → verdict (see core/review.ts). */
   reviews?: Record<string, { ok: boolean; flagged: string[]; note?: string; at: string }>;
+  /** Reader texts saved to come back to (see core/texts.ts). */
+  texts?: { id: string; title: string; text: string; at: string; knewAtSave: number }[];
 }
 
 export const emptyProgress = (): Progress => ({ version: 1, cards: {}, days: {}, learned: {}, settings: { quizSize: 20 } });

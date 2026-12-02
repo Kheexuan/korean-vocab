@@ -112,4 +112,4 @@ Words are added a unit at a time from a draft file. The format is described at t
 
 - **Real App Store app:** when you're ready to pay Apple's $99 a year, build an Expo app that reuses `data/` and `core/`, with a native widget.
 - **More grammar:** more patterns (-기, -더니, -기로 하다, -(으)ㄹ까 봐), and a grammar point for each unit.
-- **Reader improvements:** the Read tab is built (`core/reader.ts`). Next could be saved texts and a stronger analyser for rare verb endings.
+- **Reader improvements:** the Read tab is built (`core/reader.ts`). Next could be saved texts and a stronger analyser for rare verb endings. Save a text to come back to it: saved texts are listed under the Reader with how much of each you know now and how much that has grown since you saved it.

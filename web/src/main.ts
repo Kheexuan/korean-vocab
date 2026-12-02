@@ -9,6 +9,7 @@ import { icon } from './icons';
 import { koreanVoices, onVoicesChanged, quality, speakConversation, speakKorean, speakKoreanLines, stopSpeaking, voicesSupported } from './voice';
 import { buildListenTest, type ListenItem } from '../../core/listentest';
 import { exportReview, nextToReview, reviewSentences, type Reviews } from '../../core/review';
+import { isSaved, removeText, saveText } from '../../core/texts';
 import { loadProgress, normalise, requestPersistence, saveProgress } from './store';
 
 const app = document.getElementById('app')!;
@@ -799,6 +800,33 @@ function readerSheet(t: Token): string {
     </div>`;
 }
 
+/** Share (0–100) of a text's words that the learner has learned. */
+function knownShare(text: string): number {
+  const words = analyse(text, readerIndex!).filter((t) => t.kind === 'word');
+  return words.length ? Math.round((words.filter((t) => tokenStatus(t) === 'known').length / words.length) * 100) : 0;
+}
+
+const SHORT_DATE = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short' });
+
+function savedTextsHtml(): string {
+  const list = progress.texts ?? [];
+  if (!list.length) return '';
+  return `<p class="section-label">Saved texts · ${list.length}</p>
+    <section class="card saved-texts"><ul>${list
+      .map((t) => {
+        const now = knownShare(t.text);
+        const up = now - t.knewAtSave;
+        return `<li class="${t.text === readerView.text.trim() ? 'on' : ''}">
+          <button class="st-open" data-text-open="${t.id}">
+            <b lang="ko">${esc(t.title)}</b>
+            <span>${SHORT_DATE.format(new Date(t.at))} · you know ${now}%${up > 0 ? ` <em class="st-up">+${up} since saved</em>` : ''}</span>
+          </button>
+          <button class="icon-btn st-del" data-text-del="${t.id}" aria-label="Delete saved text">${icon.close()}</button>
+        </li>`;
+      })
+      .join('')}</ul></section>`;
+}
+
 function renderReader() {
   readerIndex ??= buildIndex(vocab.entries, breakdown);
   entryById ??= new Map(vocab.entries.map((e) => [e.id, e]));
@@ -837,6 +865,13 @@ function renderReader() {
         ${'clipboard' in navigator && typeof navigator.clipboard?.readText === 'function' ? `<button class="btn small" id="reader-paste">${icon.copy()} Paste</button>` : ''}
         <button class="btn small" id="reader-sample">Try an example</button>
         ${readerView.text ? `<button class="btn small" id="reader-clear">${icon.trash()} Clear</button>` : ''}
+        ${
+          readerView.text.trim()
+            ? isSaved(progress.texts ?? [], readerView.text)
+              ? `<span class="btn small saved-badge">${icon.check()} Saved</span>`
+              : `<button class="btn small" id="reader-save">${icon.download()} Save</button>`
+            : ''
+        }
       </div>
     </section>
     ${
@@ -865,6 +900,7 @@ function renderReader() {
           ? '<p class="empty">No Korean words found in this text.</p>'
           : ''
     }
+    ${savedTextsHtml()}
     ${sel?.kind === 'word' ? `<div class="reader-scrim" id="rs-scrim"></div>${readerSheet(sel)}` : ''}`;
 
   const area = app.querySelector<HTMLTextAreaElement>('#reader-text')!;
@@ -890,6 +926,26 @@ function renderReader() {
     renderReader();
   };
   app.querySelector('#reader-sample')?.addEventListener('click', () => setText(SAMPLE_TEXT));
+  app.querySelector('#reader-save')?.addEventListener('click', async () => {
+    await commit({ ...progress, texts: saveText(progress.texts ?? [], readerView.text, pct, new Date()) });
+    renderReader();
+  });
+  app.querySelectorAll<HTMLButtonElement>('[data-text-open]').forEach((b) =>
+    b.addEventListener('click', () => {
+      const t = progress.texts?.find((x) => x.id === b.dataset.textOpen);
+      if (t) setText(t.text);
+    }),
+  );
+  app.querySelectorAll<HTMLButtonElement>('[data-text-del]').forEach((b) =>
+    b.addEventListener('click', async () => {
+      const t = progress.texts?.find((x) => x.id === b.dataset.textDel);
+      if (!t || !confirm(`Delete the saved text "${t.title}"?`)) return;
+      await commit({ ...progress, texts: removeText(progress.texts ?? [], t.id) });
+      const y = window.scrollY;
+      renderReader();
+      window.scrollTo(0, y);
+    }),
+  );
   app.querySelector('#reader-clear')?.addEventListener('click', () => setText(''));
   app.querySelector('#reader-paste')?.addEventListener('click', async () => {
     try {

@@ -57,6 +57,7 @@ export function normalise(raw: unknown): Progress {
     grammar: r.grammar ?? {},
     ...(r.listenTest ? { listenTest: r.listenTest } : {}),
     ...(r.reviews ? { reviews: r.reviews } : {}),
+    ...(Array.isArray(r.texts) ? { texts: r.texts } : {}),
   };
 }
 

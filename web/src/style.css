@@ -454,3 +454,14 @@ button.row-item, label.row-item { cursor: pointer; }
 .rv-item.bad { border-color: var(--no); background: var(--no-soft); }
 .rv-note { display: grid; gap: 6px; font-size: 0.84rem; color: var(--muted); }
 .rv-note textarea { font: inherit; font-size: 1rem; color: var(--ink); background: var(--raise); border: 1px solid var(--line); border-radius: var(--r-md); padding: 9px 11px; resize: vertical; }
+
+/* Reader: saved texts */
+.saved-texts { padding: 6px; }
+.saved-texts ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.saved-texts li { display: flex; align-items: center; gap: 6px; border-radius: var(--r-sm); }
+.saved-texts li.on { background: var(--raise); }
+.st-open { flex: 1; min-width: 0; text-align: left; font: inherit; color: inherit; background: none; border: 0; padding: 9px 10px; display: grid; gap: 2px; cursor: pointer; }
+.st-open b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.st-open span { color: var(--muted); font-size: 0.82rem; }
+.st-up { font-style: normal; color: var(--ok); font-weight: 700; }
+.saved-badge { color: var(--ok); pointer-events: none; }
