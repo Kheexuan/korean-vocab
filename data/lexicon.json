@@ -7141,7 +7141,42 @@
     "냉정하다/VA": "to be cool-headed, calm",
     "문틈/NNG": "gap in a door",
     "민망하다/VA": "to be embarrassing",
-    "금물/NNG": "a no-no, something to avoid"
+    "금물/NNG": "a no-no, something to avoid",
+    "털어놓다/VV": "to confide, open up",
+    "들다/VX": "(마음에 들다) to like",
+    "ㄴ다더니/EC": "said that …, and yet",
+    "맞대다/VV": "to put together (머리를 맞대다 = put heads together)",
+    "가장/NNG": "head of the household, breadwinner",
+    "으로서/JKB": "as (in the role of)",
+    "눈코/NNG": "eyes and nose (눈코 뜰 새 없다 = rushed off your feet)",
+    "손발/NNG": "hands and feet (손발이 맞다 = to work well together)",
+    "밟히다/VV": "to be trodden on (눈에 밟히다 = cannot stop thinking of)",
+    "손사래/NNG": "waving your hand (손사래를 치다 = to wave away)",
+    "지지자/NNG": "supporter",
+    "바가지/NNG": "gourd bowl (바가지를 쓰다 = to be ripped off)",
+    "는군요/EF": "oh, I see (realising)",
+    "마련/NNB": "(-기 마련이다) is bound to",
+    "시치미/NNG": "(시치미를 떼다) to play innocent",
+    "김칫국/NNG": "kimchi soup (김칫국부터 마시다 = to count your chickens)",
+    "깜짝하다/VV": "to blink (눈 깜짝할 사이 = in the blink of an eye)",
+    "뜨끔하다/VA": "to feel a sharp twinge",
+    "손꼽다/VV": "to count on your fingers (손꼽아 기다리다 = to count the days)",
+    "중산/NNG": "middle (중산층 = middle class)",
+    "부유/NNG": "wealth (부유층 = the wealthy)",
+    "제출되다/VV": "to be submitted",
+    "부결되다/VV": "to be voted down, rejected",
+    "표본/NNG": "sample",
+    "오차/NNG": "margin of error",
+    "편곡하다/VV": "to arrange (music)",
+    "성악가/NNG": "classical singer",
+    "해피/NNG": "happy (해피 엔딩 = happy ending)",
+    "문진/NNG": "medical interview (문진표 = medical questionnaire)",
+    "주유/NNG": "filling up with petrol (주유비 = petrol costs)",
+    "해커/NNG": "hacker",
+    "서버/NNG": "server",
+    "공격하다/VV": "to attack",
+    "무장하다/VV": "to arm",
+    "해제하다/VV": "to lift, remove (무장을 해제하다 = to disarm)"
   },
   "words": {
     "계세요": [
@@ -8665,12 +8700,9 @@
     ],
     "사교육비가": [
       {
-        "f": "사교육",
-        "g": "private education, private tutoring"
-      },
-      {
-        "f": "비",
-        "g": "cost, fee"
+        "f": "사교육비",
+        "g": "private tutoring costs",
+        "id": "w7188"
       },
       {
         "f": "가",
@@ -21890,6 +21922,123 @@
       {
         "f": "은",
         "g": "topic marker (as for …)"
+      }
+    ],
+    "중산층이": [
+      {
+        "f": "중산층",
+        "g": "the middle class",
+        "id": "w7171"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "중산층": [
+      {
+        "f": "중산층",
+        "g": "the middle class",
+        "id": "w7171"
+      }
+    ],
+    "부유층을": [
+      {
+        "f": "부유층",
+        "g": "the wealthy, the rich",
+        "id": "w7172"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "부유층에게": [
+      {
+        "f": "부유층",
+        "g": "the wealthy, the rich",
+        "id": "w7172"
+      },
+      {
+        "f": "에게",
+        "g": "to (a person)"
+      }
+    ],
+    "부유층이": [
+      {
+        "f": "부유층",
+        "g": "the wealthy, the rich",
+        "id": "w7172"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "표본조사를": [
+      {
+        "f": "표본조사",
+        "g": "sample survey",
+        "id": "w7174"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "표본조사": [
+      {
+        "f": "표본조사",
+        "g": "sample survey",
+        "id": "w7174"
+      }
+    ],
+    "표본조사로": [
+      {
+        "f": "표본조사",
+        "g": "sample survey",
+        "id": "w7174"
+      },
+      {
+        "f": "로",
+        "g": "by, with (means); toward; (-기로 하다) decide to"
+      }
+    ],
+    "문진표를": [
+      {
+        "f": "문진표",
+        "g": "(medical) questionnaire",
+        "id": "w7182"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "문진표에": [
+      {
+        "f": "문진표",
+        "g": "(medical) questionnaire",
+        "id": "w7182"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      }
+    ],
+    "숲세권이라서": [
+      {
+        "f": "숲세권",
+        "g": "home near a forest or park (slang)",
+        "id": "w7189"
+      },
+      {
+        "f": "이다",
+        "g": "to be (is, am, are)"
+      },
+      {
+        "f": "-라서",
+        "g": "because it is"
       }
     ]
   },
