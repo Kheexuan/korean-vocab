@@ -5532,7 +5532,57 @@
     "소독약/NNG": "antiseptic",
     "방향제/NNG": "air freshener",
     "복사기/NNG": "photocopier",
-    "설치다/VV": "to sleep badly (잠을 설치다)"
+    "설치다/VV": "to sleep badly (잠을 설치다)",
+    "우아하다/VA": "to be graceful, elegant",
+    "예술/NNG": "art(s)",
+    "전당/NNG": "hall, palace (예술의전당 = Seoul Arts Center)",
+    "클럽/NNG": "club",
+    "선/NNP": "pre- (선예매 = pre-sale)",
+    "예매/NNG": "advance booking",
+    "멤버/NNG": "member",
+    "중계하다/VV": "to broadcast",
+    "골키퍼/NNG": "goalkeeper",
+    "제안받다/VV": "to be offered",
+    "농구하다/VV": "to play basketball",
+    "금메달/NNG": "gold medal",
+    "뜨끈하다/VA": "to be piping hot",
+    "옥수수/NNG": "corn",
+    "감자튀김/NNG": "chips, fries",
+    "오므라이스/NNP": "omurice (omelette rice)",
+    "탄산수/NNG": "sparkling water",
+    "해장하다/VV": "to cure a hangover",
+    "양념장/NNG": "seasoning sauce",
+    "무치다/VV": "to dress (with seasoning)",
+    "구슬치기/NNG": "marbles (game)",
+    "유리구슬/NNG": "glass bead",
+    "관/NNG": "crown (왕관)",
+    "보물찾기/NNG": "treasure hunt",
+    "광복절/NNG": "Liberation Day (15 August)",
+    "의학/NNG": "medicine (field)",
+    "배정되다/VV": "to be assigned",
+    "안마하다/VV": "to massage",
+    "연구원/NNG": "researcher",
+    "순찰/NNG": "patrol",
+    "반납하다/VV": "to return (something borrowed)",
+    "내복/NNG": "thermal underwear",
+    "임신/NNG": "pregnancy",
+    "오픈하다/VV": "to open",
+    "상쾌하다/VA": "to be refreshing",
+    "망원경/NNG": "telescope",
+    "거대하다/VA": "to be enormous",
+    "뒤집히다/VV": "to be turned inside out, to flip over",
+    "줄무늬/NNG": "stripes",
+    "연하다/VA": "to be light, pale (colour)",
+    "톡톡/MAG": "tap tap",
+    "회전하다/VV": "to rotate",
+    "까르르/MAG": "giggle, giggling",
+    "갈래/NNG": "branch, fork (두 갈래 = two ways)",
+    "고수/NNG": "coriander",
+    "두리안/NNG": "durian",
+    "올겨울/NNG": "this winter",
+    "뚝뚝/MAG": "drip drip",
+    "회전문/NNG": "revolving door",
+    "전집/NNG": "complete set (of books)"
   },
   "words": {
     "계세요": [
@@ -6186,22 +6236,16 @@
     ],
     "난방비": [
       {
-        "f": "난방",
-        "g": "heating"
-      },
-      {
-        "f": "비",
-        "g": "cost, fee"
+        "f": "난방비",
+        "g": "heating bill, heating costs",
+        "id": "w5491"
       }
     ],
     "난방비가": [
       {
-        "f": "난방",
-        "g": "heating"
-      },
-      {
-        "f": "비",
-        "g": "cost, fee"
+        "f": "난방비",
+        "g": "heating bill, heating costs",
+        "id": "w5491"
       },
       {
         "f": "가",
@@ -11857,7 +11901,7 @@
       {
         "f": "합창단",
         "g": "choir",
-        "id": "w4493"
+        "id": "w5439"
       },
       {
         "f": "에서",
@@ -13400,6 +13444,79 @@
       {
         "f": "가",
         "g": "subject marker"
+      }
+    ],
+    "묵은": [
+      {
+        "f": "묵",
+        "g": "muk (jelly)",
+        "id": "w5464"
+      },
+      {
+        "f": "은",
+        "g": "topic marker"
+      }
+    ],
+    "팬클럽에": [
+      {
+        "f": "팬클럽",
+        "g": "fan club",
+        "id": "w5443"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      }
+    ],
+    "축구부": [
+      {
+        "f": "축구부",
+        "g": "football team (school or club)",
+        "id": "w5452"
+      }
+    ],
+    "옥수수차를": [
+      {
+        "f": "옥수수차",
+        "g": "corn tea",
+        "id": "w5458"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "왕관을": [
+      {
+        "f": "왕관",
+        "g": "crown",
+        "id": "w5473"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "철분제를": [
+      {
+        "f": "철분제",
+        "g": "iron supplement, iron tablet",
+        "id": "w5493"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "유리구슬로": [
+      {
+        "f": "유리구슬",
+        "g": "glass beads",
+        "id": "w5470"
+      },
+      {
+        "f": "로",
+        "g": "with, from"
       }
     ]
   },
