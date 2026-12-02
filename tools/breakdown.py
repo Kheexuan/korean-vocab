@@ -107,6 +107,8 @@ ACCORDING_TO = "(-에 따라) according to, depending on"
 FOLLOW = "to follow"
 # 로 straight after -기 in 기로 하다/했다 is "decide to" (가기로 했어요).
 GIRO_HADA = "decide to (-기로 하다)"
+# -겠 straight after -어야/-아야 (가야겠어요, 해야겠다) is "I'd better, I'll have to", not a plain future or guess.
+HAD_BETTER = "(-아/어야겠다) I'd better, I'll have to"
 
 
 def key(m) -> str:
@@ -167,6 +169,8 @@ def main():
                                 gloss = FOLLOW
                         if k == "로/JKB" and not context.get(x["ko"], {}).get(k) and prev and prev["tag"] == "ETN" and prev["form"] == "기" and ("기로 하" in x["ko"] or "기로 했" in x["ko"] or "기로 해" in x["ko"]):
                             gloss = GIRO_HADA
+                        if k == "겠/EP" and not context.get(x["ko"], {}).get(k) and prev and prev["tag"] == "EC" and prev["form"] in ("어야", "아야", "여야", "야"):
+                            gloss = HAD_BETTER
                         if gloss is None:
                             todo.setdefault(k, x["ko"])
                             continue
