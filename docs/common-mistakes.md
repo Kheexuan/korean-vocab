@@ -1,6 +1,6 @@
 # Common mistakes in the word list
 
-Found in the review of 2026-12-03 (all 85 phrases read by hand; every word's romanisation checked by script). Read this before drafting new words or phrases. No native Korean speaker has reviewed the content yet, so this list covers what a careful non-native check can catch.
+Found in the reviews of 2026-12-03: all 85 phrases read by hand, every word's romanisation checked by script, then all 498 units read by hand (section 6). Read this before drafting new words or phrases. No native Korean speaker has reviewed the content yet, so this list covers what a careful non-native check can catch.
 
 ## Checks to run after any content change
 
@@ -63,3 +63,44 @@ The breakdown is built by `tools/breakdown.py` from the analyser's output and `d
 - After any edit to a Korean sentence, rebuild the breakdown (`py tools/breakdown.py`); `validate` reports stale ones.
 - Fix lists go through `tools/apply-fixes.cjs`. The file for this review is `tools/drafts/fixes-2026-12-03-phrases.cjs` and shows the format.
 - When a sentence changes, check its `form` field still appears in it.
+
+## 6. Full read-through (2026-12-03)
+
+All 498 units were read by hand after the phrase review: every word, gloss, example and dialogue. Fixes: 24 words in Beginner, 45 in Intermediate, 822 in Expert. The fix lists are in `tools/drafts/fixes-2026-12-03-beginner.cjs`, `-intermediate.cjs` and `-expert.cjs`.
+
+### Why Expert had so many
+
+Expert units 326–498 were drafted while also trying to give each new grammar point at least 50 tagged sentences (the test bar for a grammar point). The pattern was put into dialogue answers whether or not it fitted. Units 286–325 and the two lower levels, written without that goal, were nearly clean. **Do not write a sentence to hit a grammar count.** If a point needs more examples, write a few natural ones on purpose and check each one against the rules below.
+
+### Patterns that were misused
+
+| Pattern | Real meaning | How it was misused | Use instead |
+|---|---|---|---|
+| -(으)ㄹ 뿐이에요, N일 뿐이에요 | "it is only/merely" (plays something down) | On plain answers and definitions: 뭐예요? → 원기둥일 뿐이에요; instructions: 밀면 될 뿐이에요; yes-answers | 이에요/예요, -면 돼요, plain -아/어요. Keep 뿐 only where "just, merely" is meant (괜찮아요? → 좀 피곤할 뿐이에요). |
+| -는 대로 | "as soon as" (with a later action) or "just as, the way that" | For a condition or simple sequence: 넣는 대로 끓이면 돼요, 바꾸는 대로 나아질 거예요 | -(으)면, -고, -아/어서, -자마자 for a past event |
+| -다니, -(이)라니 | surprise at news just heard or seen | For the speaker's own reason: 초복이라니 다들…, 비싸게 팔린다니… | -(으)니까, -아/어서, -(이)라서; hearsay is -대요 or -다고 해서 |
+| -다니까요 | "I told you" (repeating yourself) | As a first answer to a question | plain ending, -거든요, -잖아요, or -대요 for hearsay |
+| -에 비해 | "compared with" (two like things) | For "unlike", "rather than", or with unlike things: 가격에 비해 싸다니, 여름에 비해 시원하게 | -보다, -와/과 달리; 나이에 비해, 가격에 비해 (for its price) are fine |
+| -(으)ㄴ 채로 | keeping a state while doing something else | For plain sequence or reason: 조리지 않은 채로 꺼내서 | -고, -지 말고, -아/어서 |
+| -는 김에 | "while you are at it" (a second, extra action) | Joining two steps of one job: 반지름을 곱하는 김에 원주율도 | -고; keep 김에 for a real side errand (가는 김에 우유도 사 와요) |
+| -(으)ㄹ 테니까 | the speaker's intention or strong guess as a reason | For a known fact: 자주 빨면 색이 빠질 테니까 | -(으)니까 |
+| -는 척하다, -던데요, 대신 | pretend; "I noticed that …" about others; "instead of" | Nothing pretended; about the speaker's own state; "not X but Y" | plain statement; -아니라 for "not X but Y" |
+
+### Other mistakes found
+
+- **The answer does not fit the question.** A asks "Did you find the ring?" and B says "I'm glad you found it." Read each dialogue as a pair. Check the tense too: a past question with a present answer, or the other way round.
+- **Wrong word pairs (collocations).** 모기에 쏘이다 (mosquitoes 물다; bees 쏘다), 신기록을 깨다 (a record is 세우다; you 깨다 the old 기록), 단추구멍을 밀리다 (needs 이/가). Check the verb that goes with the noun in a dictionary example.
+- **Wrong particle.** 아이가 더 혼내야 for 아이를 더 혼내야.
+- **A wrong or shaky fact.** Water's "critical point", the nature of 철쭉 and 진달래, which seat on a ride is least scary. If a sentence states a fact, check it or write something that does not depend on one.
+- **Gendered or "it" English.** 조카, 동생, 사람, 친구, a job title or a name do not show gender: use "they", "my sibling's child", "younger sibling". A baby or child is never "it": reword ("The baby is sucking their fingers", "Just hungry").
+- **A dropped "apparently".** When -대요 or -다고 해서 replaces a misused -다니, the English needs "apparently" or "I heard".
+- **Numbers read aloud.** 119 is read 일일구; write it out so the voice reads it correctly.
+- **"just" in English copied from 뿐.** When the Korean loses 뿐, take "just" out of the English.
+- **Leftover drafting notes** in a note or gloss. Search new batches for "TODO", "check" and "?" before publishing.
+
+### How to read a batch before publishing
+
+1. Read each dialogue aloud as two people. Would B really say that to A's line?
+2. For every ending in the table above, ask the "real meaning" question. If the answer is no, use the plain form.
+3. After removing or changing a pattern, check the `form` field still appears in the line (`node tools/validate.mjs` reports it) and rebuild the breakdown.
+4. Run the grammar tests: each grammar point still needs 50 tagged sentences, so removing forced lines can drop a point below the bar.
