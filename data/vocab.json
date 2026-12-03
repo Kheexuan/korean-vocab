@@ -2,7 +2,7 @@
   "meta": {
     "version": "0.1.0",
     "language": "ko",
-    "title": "Korean core vocabulary — 9310 words",
+    "title": "Korean core vocabulary — 9350 words",
     "description": "Ordered for conversation: survival phrases first, then the most frequent spoken words. Each entry is one word; words spelled the same but with different meanings are separate entries linked by 'related'.",
     "license": "Original glosses and example sentences written for this project. To be verified against NIKL's Basic Korean Dictionary (한국어기초사전, krdict.korean.go.kr) — used for checking only, no dictionary text copied — and approved by a native speaker.",
     "reviewStatus": "All entries are 'draft' until a native Korean speaker approves them.",
@@ -493871,6 +493871,2064 @@
                 }
               ],
               "form": "완결",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9311",
+      "order": 9311,
+      "unit": 467,
+      "tier": "expert",
+      "lemma": "카트",
+      "pos": "noun",
+      "rom": "kateu",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "(shopping) trolley, cart"
+          ],
+          "examples": [
+            {
+              "ko": "마트에서 카트에 물건을 담았어요.",
+              "en": "I put the shopping in a trolley at the supermarket.",
+              "form": "카트",
+              "level": "haeyo"
+            },
+            {
+              "ko": "카트를 쓰려면 동전이 필요해요.",
+              "en": "You need a coin to use a trolley.",
+              "form": "카트",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "바구니 들까요?",
+                  "en": "Shall I take a basket?"
+                },
+                {
+                  "s": "B",
+                  "ko": "살 게 많으니까 카트를 끌고 갈 뿐이에요.",
+                  "en": "There's lots to buy, so I'll just take a trolley."
+                }
+              ],
+              "form": "카트",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9312",
+      "order": 9312,
+      "unit": 467,
+      "tier": "expert",
+      "lemma": "셀프계산대",
+      "pos": "noun",
+      "rom": "selpeugyesandae",
+      "hanja": "----計算臺",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "self-service till, self-checkout"
+          ],
+          "examples": [
+            {
+              "ko": "줄이 길어서 셀프계산대를 이용했어요.",
+              "en": "The queue was long, so I used the self-checkout.",
+              "form": "셀프계산대",
+              "level": "haeyo"
+            },
+            {
+              "ko": "셀프계산대에서 바코드를 찍었어요.",
+              "en": "I scanned the barcodes at the self-checkout.",
+              "form": "셀프계산대",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "셀프계산대 처음 써 봐요.",
+                  "en": "It's my first time using a self-checkout."
+                },
+                {
+                  "s": "B",
+                  "ko": "바코드를 찍는 대로 화면에 나올 거예요.",
+                  "en": "Each item will come up on screen as soon as you scan it."
+                }
+              ],
+              "form": "셀프계산대",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9313",
+      "order": 9313,
+      "unit": 467,
+      "tier": "expert",
+      "lemma": "할인쿠폰",
+      "pos": "noun",
+      "rom": "harinkupon",
+      "pron": "하린쿠폰",
+      "hanja": "割引--",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "discount coupon, money-off voucher"
+          ],
+          "examples": [
+            {
+              "ko": "할인쿠폰을 써서 싸게 샀어요.",
+              "en": "I used a discount coupon and got it cheap.",
+              "form": "할인쿠폰",
+              "level": "haeyo"
+            },
+            {
+              "ko": "앱에서 할인쿠폰을 받았어요.",
+              "en": "I got a discount coupon in the app.",
+              "form": "할인쿠폰",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "계산 전에 할인쿠폰 있어요?",
+                  "en": "Have you got any coupons before I ring it up?"
+                },
+                {
+                  "s": "B",
+                  "ko": "앱에 있을 테니까 잠깐만요.",
+                  "en": "There'll be one in the app — hold on."
+                }
+              ],
+              "form": "할인쿠폰",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9314",
+      "order": 9314,
+      "unit": 467,
+      "tier": "expert",
+      "lemma": "적립카드",
+      "pos": "noun",
+      "rom": "jeongnipkadeu",
+      "pron": "정닙카드",
+      "hanja": "積立--",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "loyalty card, reward card"
+          ],
+          "examples": [
+            {
+              "ko": "계산할 때 적립카드를 보여 줬어요.",
+              "en": "I showed my loyalty card at the till.",
+              "form": "적립카드",
+              "level": "haeyo"
+            },
+            {
+              "ko": "적립카드에 도장이 열 개 모였어요.",
+              "en": "My loyalty card has ten stamps.",
+              "form": "적립카드",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "적립카드 있으세요?",
+                  "en": "Do you have a loyalty card?"
+                },
+                {
+                  "s": "B",
+                  "ko": "없는데 지금 만드는 김에 적립해 주세요.",
+                  "en": "No, but I'll sign up now — please add the points."
+                }
+              ],
+              "form": "적립카드",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9315",
+      "order": 9315,
+      "unit": 467,
+      "tier": "expert",
+      "lemma": "묶음상품",
+      "pos": "noun",
+      "rom": "mukkeumsangpum",
+      "hanja": "--商品",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "multipack, bundled product"
+          ],
+          "examples": [
+            {
+              "ko": "라면을 묶음상품으로 샀어요.",
+              "en": "I bought instant noodles in a multipack.",
+              "form": "묶음상품",
+              "level": "haeyo"
+            },
+            {
+              "ko": "묶음상품이 낱개에 비해 싸요.",
+              "en": "Multipacks are cheaper than single items.",
+              "form": "묶음상품",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 다섯 개나 샀어요?",
+                  "en": "Why did you buy five?"
+                },
+                {
+                  "s": "B",
+                  "ko": "묶음상품이라서 싸게 샀을 뿐이에요.",
+                  "en": "They were a multipack, so I just got them cheap."
+                }
+              ],
+              "form": "묶음상품",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9316",
+      "order": 9316,
+      "unit": 467,
+      "tier": "expert",
+      "lemma": "원플러스원",
+      "pos": "noun",
+      "rom": "wonpeulleoseuwon",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "buy one get one free"
+          ],
+          "examples": [
+            {
+              "ko": "우유가 원플러스원이라서 두 개 샀어요.",
+              "en": "Milk was buy-one-get-one-free, so I got two.",
+              "form": "원플러스원",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "원플러스원 행사 상품이 많아요.",
+              "en": "There are lots of buy-one-get-one-free offers.",
+              "form": "원플러스원",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "필요 없는데 왜 샀어요?",
+                  "en": "Why did you buy it if you didn't need it?"
+                },
+                {
+                  "s": "B",
+                  "ko": "원플러스원이라니 안 살 수가 없었어요.",
+                  "en": "It was buy one get one free — I couldn't resist."
+                }
+              ],
+              "form": "원플러스원",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9317",
+      "order": 9317,
+      "unit": 467,
+      "tier": "expert",
+      "lemma": "증정",
+      "pos": "noun",
+      "rom": "jeungjeong",
+      "hanja": "贈呈",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "giving (a free gift), presentation"
+          ],
+          "note": "증정품 = free gift",
+          "examples": [
+            {
+              "ko": "화장품을 사면 샘플을 증정해요.",
+              "en": "You get free samples when you buy make-up.",
+              "form": "증정",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "선착순 백 명에게 우산을 증정해요.",
+              "en": "Umbrellas go free to the first hundred people.",
+              "form": "증정",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 컵은 뭐예요?",
+                  "en": "What is this cup?"
+                },
+                {
+                  "s": "B",
+                  "ko": "커피를 사서 증정받은 것일 뿐이에요.",
+                  "en": "It's just a freebie I got with my coffee."
+                }
+              ],
+              "form": "증정",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9318",
+      "order": 9318,
+      "unit": 467,
+      "tier": "expert",
+      "lemma": "시식코너",
+      "pos": "noun",
+      "rom": "sisikkoneo",
+      "hanja": "試食--",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "tasting stand (in a supermarket)"
+          ],
+          "examples": [
+            {
+              "ko": "시식코너에서 만두를 먹어 봤어요.",
+              "en": "I tried a dumpling at the tasting stand.",
+              "form": "시식코너",
+              "level": "haeyo"
+            },
+            {
+              "ko": "아이들이 시식코너를 좋아해요.",
+              "en": "Children love the tasting stands.",
+              "form": "시식코너",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "점심 안 먹어요?",
+                  "en": "Aren't you having lunch?"
+                },
+                {
+                  "s": "B",
+                  "ko": "시식코너에서 많이 먹어서 배부를 뿐이에요.",
+                  "en": "I just ate a lot at the tasting stands, so I'm full."
+                }
+              ],
+              "form": "시식코너",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9319",
+      "order": 9319,
+      "unit": 467,
+      "tier": "expert",
+      "lemma": "생선가게",
+      "pos": "noun",
+      "rom": "saengseongage",
+      "pron": "생선까게",
+      "hanja": "生鮮--",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "fishmonger's"
+          ],
+          "examples": [
+            {
+              "ko": "시장 생선가게에서 고등어를 샀어요.",
+              "en": "I bought mackerel at the fishmonger's in the market.",
+              "form": "생선가게",
+              "level": "haeyo"
+            },
+            {
+              "ko": "생선가게 사장님이 생선을 손질해 줬어요.",
+              "en": "The fishmonger cleaned the fish for me.",
+              "form": "생선가게",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "생선가게 생선이 싱싱해요?",
+                  "en": "Is the fish at the fishmonger's fresh?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아침에 들어왔다니 싱싱할 거예요.",
+                  "en": "It came in this morning, so it should be fresh."
+                }
+              ],
+              "form": "생선가게",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9320",
+      "order": 9320,
+      "unit": 467,
+      "tier": "expert",
+      "lemma": "과일가게",
+      "pos": "noun",
+      "rom": "gwailgage",
+      "pron": "과일까게",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "fruit shop, greengrocer's"
+          ],
+          "examples": [
+            {
+              "ko": "과일가게에서 딸기를 샀어요.",
+              "en": "I bought strawberries at the fruit shop.",
+              "form": "과일가게",
+              "level": "haeyo"
+            },
+            {
+              "ko": "과일가게 앞에 사과가 쌓여 있어요.",
+              "en": "Apples are piled up outside the fruit shop.",
+              "form": "과일가게",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "수박 어디서 사요?",
+                  "en": "Where do I buy a watermelon?"
+                },
+                {
+                  "s": "B",
+                  "ko": "역 앞 과일가게가 마트에 비해 싸요.",
+                  "en": "The fruit shop by the station is cheaper than the supermarket."
+                }
+              ],
+              "form": "과일가게",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9321",
+      "order": 9321,
+      "unit": 467,
+      "tier": "expert",
+      "lemma": "채소가게",
+      "pos": "noun",
+      "rom": "chaesogage",
+      "pron": "채소까게",
+      "hanja": "菜蔬--",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "vegetable shop, greengrocer's"
+          ],
+          "examples": [
+            {
+              "ko": "채소가게에서 대파를 샀어요.",
+              "en": "I bought spring onions at the vegetable shop.",
+              "form": "채소가게",
+              "level": "haeyo"
+            },
+            {
+              "ko": "채소가게 할머니가 덤을 주셨어요.",
+              "en": "The lady at the vegetable shop gave me a little extra.",
+              "form": "채소가게",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 시장에서 채소를 사요?",
+                  "en": "Why buy vegetables at the market?"
+                },
+                {
+                  "s": "B",
+                  "ko": "채소가게가 싱싱하고 덤도 줄 뿐이에요.",
+                  "en": "The greengrocer's is just fresher and gives a little extra."
+                }
+              ],
+              "form": "채소가게",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9322",
+      "order": 9322,
+      "unit": 467,
+      "tier": "expert",
+      "lemma": "방앗간",
+      "pos": "noun",
+      "rom": "bangatgan",
+      "pron": "방앋깐",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "rice mill (grinds grain, presses oil, makes rice cakes)"
+          ],
+          "examples": [
+            {
+              "ko": "방앗간에서 고춧가루를 빻았어요.",
+              "en": "I had the chillies ground at the mill.",
+              "form": "방앗간",
+              "level": "haeyo"
+            },
+            {
+              "ko": "방앗간에서 참기름을 짰어요.",
+              "en": "I had sesame oil pressed at the mill.",
+              "form": "방앗간",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "떡을 어디서 맞춰요?",
+                  "en": "Where can I order rice cakes?"
+                },
+                {
+                  "s": "B",
+                  "ko": "동네 방앗간에 맡기는 대로 만들어 줄 거예요.",
+                  "en": "Take it to the local mill and they'll make them for you."
+                }
+              ],
+              "form": "방앗간",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9323",
+      "order": 9323,
+      "unit": 467,
+      "tier": "expert",
+      "lemma": "떡집",
+      "pos": "noun",
+      "rom": "tteokjip",
+      "pron": "떡찝",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "rice-cake shop"
+          ],
+          "examples": [
+            {
+              "ko": "떡집에서 송편을 샀어요.",
+              "en": "I bought songpyeon at the rice-cake shop.",
+              "form": "떡집",
+              "level": "haeyo"
+            },
+            {
+              "ko": "명절 전에는 떡집 앞에 줄이 길어요.",
+              "en": "Before the holidays there are long queues outside rice-cake shops.",
+              "form": "떡집",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이사 떡 어디서 사요?",
+                  "en": "Where do I buy rice cakes for the move?"
+                },
+                {
+                  "s": "B",
+                  "ko": "떡집에 미리 주문하면 될 뿐이에요.",
+                  "en": "Just order in advance at a rice-cake shop."
+                }
+              ],
+              "form": "떡집",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9324",
+      "order": 9324,
+      "unit": 467,
+      "tier": "expert",
+      "lemma": "말린과일",
+      "pos": "noun",
+      "rom": "mallingwail",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "dried fruit"
+          ],
+          "examples": [
+            {
+              "ko": "간식으로 말린과일을 챙겼어요.",
+              "en": "I packed dried fruit as a snack.",
+              "form": "말린과일",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "말린과일은 당분이 많아요.",
+              "en": "Dried fruit is high in sugar.",
+              "form": "말린과일",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "등산 간식 뭐 가져가요?",
+                  "en": "What snacks are you taking hiking?"
+                },
+                {
+                  "s": "B",
+                  "ko": "가볍고 달아서 말린과일을 가져갈 뿐이에요.",
+                  "en": "Just dried fruit — it's light and sweet."
+                }
+              ],
+              "form": "말린과일",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9325",
+      "order": 9325,
+      "unit": 467,
+      "tier": "expert",
+      "lemma": "캐슈넛",
+      "pos": "noun",
+      "rom": "kaesyuneot",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "cashew nut"
+          ],
+          "examples": [
+            {
+              "ko": "볶음 요리에 캐슈넛을 넣었어요.",
+              "en": "I put cashews in the stir-fry.",
+              "form": "캐슈넛",
+              "level": "haeyo"
+            },
+            {
+              "ko": "캐슈넛은 고소하고 부드러워요.",
+              "en": "Cashews are nutty and soft.",
+              "form": "캐슈넛",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "견과류 중에 뭘 제일 좋아해요?",
+                  "en": "Which nut do you like best?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아몬드에 비해 부드러운 캐슈넛이 좋아요.",
+                  "en": "I prefer cashews — they are softer than almonds."
+                }
+              ],
+              "form": "캐슈넛",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9326",
+      "order": 9326,
+      "unit": 467,
+      "tier": "expert",
+      "lemma": "마카다미아",
+      "pos": "noun",
+      "rom": "makadamia",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "macadamia nut"
+          ],
+          "examples": [
+            {
+              "ko": "마카다미아 쿠키를 구웠어요.",
+              "en": "I baked macadamia cookies.",
+              "form": "마카다미아",
+              "level": "haeyo"
+            },
+            {
+              "ko": "마카다미아는 견과류 중에 비싼 편이에요.",
+              "en": "Macadamias are among the pricier nuts.",
+              "form": "마카다미아",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 쿠키 맛있어요.",
+                  "en": "These cookies are good."
+                },
+                {
+                  "s": "B",
+                  "ko": "마카다미아를 넣었을 뿐이에요.",
+                  "en": "I just added macadamias."
+                }
+              ],
+              "form": "마카다미아",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9327",
+      "order": 9327,
+      "unit": 467,
+      "tier": "expert",
+      "lemma": "뮤즐리",
+      "pos": "noun",
+      "rom": "myujeulli",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "muesli"
+          ],
+          "examples": [
+            {
+              "ko": "아침에 뮤즐리에 우유를 부어 먹어요.",
+              "en": "I have muesli with milk for breakfast.",
+              "form": "뮤즐리",
+              "level": "haeyo"
+            },
+            {
+              "ko": "뮤즐리에 견과류와 말린과일이 들어 있어요.",
+              "en": "Muesli contains nuts and dried fruit.",
+              "form": "뮤즐리",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "그래놀라랑 뮤즐리는 달라요?",
+                  "en": "Are granola and muesli different?"
+                },
+                {
+                  "s": "B",
+                  "ko": "뮤즐리는 굽지 않을 뿐이에요.",
+                  "en": "Muesli just is not baked."
+                }
+              ],
+              "form": "뮤즐리",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9328",
+      "order": 9328,
+      "unit": 467,
+      "tier": "expert",
+      "lemma": "무농약",
+      "pos": "noun",
+      "rom": "munongyak",
+      "hanja": "無農藥",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "grown without pesticides, chemical-free"
+          ],
+          "examples": [
+            {
+              "ko": "무농약 채소를 샀어요.",
+              "en": "I bought chemical-free vegetables.",
+              "form": "무농약",
+              "level": "haeyo"
+            },
+            {
+              "ko": "무농약이라서 껍질째 먹어도 돼요.",
+              "en": "It's grown without pesticides, so you can eat the skin.",
+              "form": "무농약",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 사과 왜 비싸요?",
+                  "en": "Why are these apples expensive?"
+                },
+                {
+                  "s": "B",
+                  "ko": "무농약이라서 일반 사과에 비해 비쌀 뿐이에요.",
+                  "en": "They're just dearer than normal apples because they're pesticide-free."
+                }
+              ],
+              "form": "무농약",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9329",
+      "order": 9329,
+      "unit": 467,
+      "tier": "expert",
+      "lemma": "국산",
+      "pos": "noun",
+      "rom": "guksan",
+      "pron": "국싼",
+      "hanja": "國産",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "home-grown, domestically produced"
+          ],
+          "note": "수입산 = imported",
+          "examples": [
+            {
+              "ko": "국산 쌀로 밥을 지었어요.",
+              "en": "I cooked home-grown rice.",
+              "form": "국산",
+              "level": "haeyo"
+            },
+            {
+              "ko": "국산 콩으로 만든 두부예요.",
+              "en": "It's tofu made with home-grown soybeans.",
+              "form": "국산",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 고기 국산이에요?",
+                  "en": "Is this meat home-produced?"
+                },
+                {
+                  "s": "B",
+                  "ko": "원산지 표시를 보는 대로 알 수 있어요.",
+                  "en": "You'll know as soon as you check the country of origin."
+                }
+              ],
+              "form": "국산",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9330",
+      "order": 9330,
+      "unit": 467,
+      "tier": "expert",
+      "lemma": "직송",
+      "pos": "noun",
+      "rom": "jiksong",
+      "pron": "직쏭",
+      "hanja": "直送",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "direct delivery (from the producer)"
+          ],
+          "note": "산지 직송 = direct from the farm",
+          "examples": [
+            {
+              "ko": "산지 직송 귤을 주문했어요.",
+              "en": "I ordered mandarins direct from the farm.",
+              "form": "직송",
+              "level": "haeyo"
+            },
+            {
+              "ko": "제주도에서 직송한 해산물이에요.",
+              "en": "It's seafood delivered direct from Jeju.",
+              "form": "직송",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "과일이 정말 싱싱해요.",
+                  "en": "The fruit is really fresh."
+                },
+                {
+                  "s": "B",
+                  "ko": "농장에서 직송했다니 그럴 수밖에요.",
+                  "en": "It came direct from the farm, so of course."
+                }
+              ],
+              "form": "직송",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9331",
+      "order": 9331,
+      "unit": 468,
+      "tier": "expert",
+      "lemma": "연설문",
+      "pos": "noun",
+      "rom": "yeonseolmun",
+      "hanja": "演說文",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "(written) speech, speech text"
+          ],
+          "examples": [
+            {
+              "ko": "대통령의 연설문을 읽었어요.",
+              "en": "I read the president's speech.",
+              "form": "연설문",
+              "level": "haeyo"
+            },
+            {
+              "ko": "연설문을 밤새 고쳤어요.",
+              "en": "I revised the speech all night.",
+              "form": "연설문",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "발표 준비 다 했어요?",
+                  "en": "Are you ready for the talk?"
+                },
+                {
+                  "s": "B",
+                  "ko": "연설문을 외우는 대로 연습할 거예요.",
+                  "en": "I'll rehearse as soon as I've memorised the speech."
+                }
+              ],
+              "form": "연설문",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9332",
+      "order": 9332,
+      "unit": 468,
+      "tier": "expert",
+      "lemma": "토론자",
+      "pos": "noun",
+      "rom": "toronja",
+      "hanja": "討論者",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "debater, panellist"
+          ],
+          "examples": [
+            {
+              "ko": "토론자들이 서로 다른 의견을 냈어요.",
+              "en": "The panellists gave different opinions.",
+              "form": "토론자",
+              "level": "haeyo"
+            },
+            {
+              "ko": "토론자로 초대받았어요.",
+              "en": "I was invited as a panellist.",
+              "form": "토론자",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "토론회에 몇 명 나와요?",
+                  "en": "How many are on the panel?"
+                },
+                {
+                  "s": "B",
+                  "ko": "토론자는 네 명일 뿐이에요.",
+                  "en": "Just four panellists."
+                }
+              ],
+              "form": "토론자",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9333",
+      "order": 9333,
+      "unit": 468,
+      "tier": "expert",
+      "lemma": "질의",
+      "pos": "noun",
+      "rom": "jirui",
+      "pron": "지릐",
+      "hanja": "質疑",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "question (formal), questions from the floor"
+          ],
+          "note": "질의응답 = Q&A",
+          "examples": [
+            {
+              "ko": "발표가 끝나고 질의응답 시간이 있었어요.",
+              "en": "After the talk there was a Q&A.",
+              "form": "질의",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "국회의원이 장관에게 질의했어요.",
+              "en": "An MP questioned the minister.",
+              "form": "질의",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "질문은 언제 해요?",
+                  "en": "When do we ask questions?"
+                },
+                {
+                  "s": "B",
+                  "ko": "발표가 끝나는 대로 질의 시간이 있을 거예요.",
+                  "en": "There'll be time for questions as soon as the talk finishes."
+                }
+              ],
+              "form": "질의",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9334",
+      "order": 9334,
+      "unit": 468,
+      "tier": "expert",
+      "lemma": "무대공포증",
+      "pos": "noun",
+      "rom": "mudaegongpojeung",
+      "pron": "무대공포쯩",
+      "hanja": "舞臺恐怖症",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "stage fright"
+          ],
+          "examples": [
+            {
+              "ko": "무대공포증 때문에 발표가 무서워요.",
+              "en": "Presentations scare me because of stage fright.",
+              "form": "무대공포증",
+              "level": "haeyo"
+            },
+            {
+              "ko": "연습을 많이 해서 무대공포증을 이겼어요.",
+              "en": "I beat my stage fright with lots of practice.",
+              "form": "무대공포증",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "손이 떨려요.",
+                  "en": "My hands are shaking."
+                },
+                {
+                  "s": "B",
+                  "ko": "무대공포증일 뿐이에요. 숨을 크게 쉬어 봐요.",
+                  "en": "It's just stage fright. Take a deep breath."
+                }
+              ],
+              "form": "무대공포증",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9335",
+      "order": 9335,
+      "unit": 468,
+      "tier": "expert",
+      "lemma": "단상",
+      "pos": "noun",
+      "rom": "dansang",
+      "hanja": "壇上",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "platform, stage (for speaking)"
+          ],
+          "examples": [
+            {
+              "ko": "교장 선생님이 단상에 올라갔어요.",
+              "en": "The head teacher stepped up onto the platform.",
+              "form": "단상",
+              "level": "haeyo"
+            },
+            {
+              "ko": "단상 위에서 상을 받았어요.",
+              "en": "I received the prize on the platform.",
+              "form": "단상",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "어디 서서 말해요?",
+                  "en": "Where do I stand to speak?"
+                },
+                {
+                  "s": "B",
+                  "ko": "단상 위에 마이크가 있을 테니까 거기서 해요.",
+                  "en": "There'll be a microphone on the platform — speak from there."
+                }
+              ],
+              "form": "단상",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9336",
+      "order": 9336,
+      "unit": 468,
+      "tier": "expert",
+      "lemma": "연단",
+      "pos": "noun",
+      "rom": "yeondan",
+      "hanja": "演壇",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "podium, lectern, rostrum"
+          ],
+          "examples": [
+            {
+              "ko": "연사가 연단에 섰어요.",
+              "en": "The speaker stood at the podium.",
+              "form": "연단",
+              "level": "haeyo"
+            },
+            {
+              "ko": "연단에 물 한 잔을 놓아 두었어요.",
+              "en": "A glass of water was placed on the lectern.",
+              "form": "연단",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "원고를 어디 둬요?",
+                  "en": "Where do I put my notes?"
+                },
+                {
+                  "s": "B",
+                  "ko": "연단 위에 놓으면 될 뿐이에요.",
+                  "en": "Just put them on the lectern."
+                }
+              ],
+              "form": "연단",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9337",
+      "order": 9337,
+      "unit": 468,
+      "tier": "expert",
+      "lemma": "환영사",
+      "pos": "noun",
+      "rom": "hwanyeongsa",
+      "hanja": "歡迎辭",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "welcome speech, words of welcome"
+          ],
+          "examples": [
+            {
+              "ko": "총장님이 신입생 환영사를 했어요.",
+              "en": "The president of the university gave a welcome speech to new students.",
+              "form": "환영사",
+              "level": "haeyo"
+            },
+            {
+              "ko": "환영사가 짧아서 좋았어요.",
+              "en": "The welcome speech was nice and short.",
+              "form": "환영사",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "행사 언제 시작해요?",
+                  "en": "When does the event start?"
+                },
+                {
+                  "s": "B",
+                  "ko": "환영사가 끝나는 대로 공연이 시작돼요.",
+                  "en": "The performance starts as soon as the welcome speech ends."
+                }
+              ],
+              "form": "환영사",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9338",
+      "order": 9338,
+      "unit": 468,
+      "tier": "expert",
+      "lemma": "개회사",
+      "pos": "noun",
+      "rom": "gaehoesa",
+      "hanja": "開會辭",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "opening address"
+          ],
+          "examples": [
+            {
+              "ko": "회장님이 개회사를 했어요.",
+              "en": "The chair gave the opening address.",
+              "form": "개회사",
+              "level": "haeyo"
+            },
+            {
+              "ko": "개회사로 대회가 시작됐어요.",
+              "en": "The event began with an opening address.",
+              "form": "개회사",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "누가 처음에 말해요?",
+                  "en": "Who speaks first?"
+                },
+                {
+                  "s": "B",
+                  "ko": "위원장님이 개회사를 하실 뿐이에요.",
+                  "en": "The committee chair just gives the opening address."
+                }
+              ],
+              "form": "개회사",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9339",
+      "order": 9339,
+      "unit": 468,
+      "tier": "expert",
+      "lemma": "폐회사",
+      "pos": "noun",
+      "rom": "pyehoesa",
+      "hanja": "閉會辭",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "closing address"
+          ],
+          "examples": [
+            {
+              "ko": "폐회사를 끝으로 행사가 끝났어요.",
+              "en": "The event ended with a closing address.",
+              "form": "폐회사",
+              "level": "haeyo"
+            },
+            {
+              "ko": "폐회사에서 참가자들에게 감사했어요.",
+              "en": "The closing address thanked the participants.",
+              "form": "폐회사",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이제 끝나요?",
+                  "en": "Is it over now?"
+                },
+                {
+                  "s": "B",
+                  "ko": "폐회사만 남았을 뿐이에요.",
+                  "en": "There's just the closing address left."
+                }
+              ],
+              "form": "폐회사",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9340",
+      "order": 9340,
+      "unit": 468,
+      "tier": "expert",
+      "lemma": "건배사",
+      "pos": "noun",
+      "rom": "geonbaesa",
+      "hanja": "乾杯辭",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "toast (words said before drinking)"
+          ],
+          "examples": [
+            {
+              "ko": "회식에서 건배사를 했어요.",
+              "en": "I gave a toast at the work dinner.",
+              "form": "건배사",
+              "level": "haeyo"
+            },
+            {
+              "ko": "재미있는 건배사로 분위기가 좋아졌어요.",
+              "en": "A funny toast lifted the mood.",
+              "form": "건배사",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "건배사 좀 해 주세요.",
+                  "en": "Please give us a toast."
+                },
+                {
+                  "s": "B",
+                  "ko": "갑자기 하라니 떨리네요. 짧게 할게요.",
+                  "en": "That's sudden — I'm nervous. I'll keep it short."
+                }
+              ],
+              "form": "건배사",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9341",
+      "order": 9341,
+      "unit": 468,
+      "tier": "expert",
+      "lemma": "기념식",
+      "pos": "noun",
+      "rom": "ginyeomsik",
+      "hanja": "紀念式",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "commemoration ceremony, anniversary ceremony"
+          ],
+          "examples": [
+            {
+              "ko": "광복절 기념식이 열렸어요.",
+              "en": "The Liberation Day ceremony was held.",
+              "form": "기념식",
+              "level": "haeyo"
+            },
+            {
+              "ko": "창립 기념식에 참석했어요.",
+              "en": "I attended the company anniversary ceremony.",
+              "form": "기념식",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "오늘 회사 쉬어요?",
+                  "en": "Is the company closed today?"
+                },
+                {
+                  "s": "B",
+                  "ko": "기념식이 있어서 오전만 일할 뿐이에요.",
+                  "en": "There's a ceremony, so we only work the morning."
+                }
+              ],
+              "form": "기념식",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9342",
+      "order": 9342,
+      "unit": 468,
+      "tier": "expert",
+      "lemma": "수여식",
+      "pos": "noun",
+      "rom": "suyeosik",
+      "hanja": "授與式",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "awarding ceremony, presentation ceremony"
+          ],
+          "examples": [
+            {
+              "ko": "장학금 수여식에서 상장을 받았어요.",
+              "en": "I received a certificate at the scholarship ceremony.",
+              "form": "수여식",
+              "level": "haeyo"
+            },
+            {
+              "ko": "훈장 수여식이 정부 청사에서 열렸어요.",
+              "en": "The medal presentation was held at the government complex.",
+              "form": "수여식",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "왜 정장을 입었어요?",
+                  "en": "Why are you in a suit?"
+                },
+                {
+                  "s": "B",
+                  "ko": "상 수여식이 있다니까요.",
+                  "en": "There's an award ceremony, I told you."
+                }
+              ],
+              "form": "수여식",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9343",
+      "order": 9343,
+      "unit": 468,
+      "tier": "expert",
+      "lemma": "개막식",
+      "pos": "noun",
+      "rom": "gaemaksik",
+      "pron": "개막씩",
+      "hanja": "開幕式",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "opening ceremony"
+          ],
+          "examples": [
+            {
+              "ko": "올림픽 개막식을 텔레비전으로 봤어요.",
+              "en": "I watched the Olympic opening ceremony on television.",
+              "form": "개막식",
+              "level": "haeyo"
+            },
+            {
+              "ko": "영화제 개막식에 배우들이 왔어요.",
+              "en": "Actors came to the film festival opening ceremony.",
+              "form": "개막식",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "개막식 볼 거예요?",
+                  "en": "Are you going to watch the opening ceremony?"
+                },
+                {
+                  "s": "B",
+                  "ko": "불꽃놀이가 있다니 꼭 볼 거예요.",
+                  "en": "There'll be fireworks, so I'll definitely watch."
+                }
+              ],
+              "form": "개막식",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9344",
+      "order": 9344,
+      "unit": 468,
+      "tier": "expert",
+      "lemma": "폐막식",
+      "pos": "noun",
+      "rom": "pyemaksik",
+      "pron": "폐막씩",
+      "hanja": "閉幕式",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "closing ceremony"
+          ],
+          "examples": [
+            {
+              "ko": "폐막식에서 다음 개최지가 발표됐어요.",
+              "en": "The next host city was announced at the closing ceremony.",
+              "form": "폐막식",
+              "level": "haeyo"
+            },
+            {
+              "ko": "폐막식이 끝나고 선수들이 귀국했어요.",
+              "en": "After the closing ceremony the athletes went home.",
+              "form": "폐막식",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "대회가 언제 끝나요?",
+                  "en": "When does the tournament end?"
+                },
+                {
+                  "s": "B",
+                  "ko": "일요일 폐막식으로 끝날 뿐이에요.",
+                  "en": "It just ends with the closing ceremony on Sunday."
+                }
+              ],
+              "form": "폐막식",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9345",
+      "order": 9345,
+      "unit": 468,
+      "tier": "expert",
+      "lemma": "착공식",
+      "pos": "noun",
+      "rom": "chakgongsik",
+      "pron": "착꽁식",
+      "hanja": "着工式",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "ground-breaking ceremony"
+          ],
+          "examples": [
+            {
+              "ko": "새 병원 착공식이 열렸어요.",
+              "en": "The ground-breaking ceremony for the new hospital was held.",
+              "form": "착공식",
+              "level": "haeyo"
+            },
+            {
+              "ko": "착공식에서 삽으로 흙을 떴어요.",
+              "en": "They turned the soil with spades at the ground-breaking.",
+              "form": "착공식",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "공사가 시작됐어요?",
+                  "en": "Has construction started?"
+                },
+                {
+                  "s": "B",
+                  "ko": "착공식을 했을 뿐이고 공사는 다음 달부터래요.",
+                  "en": "They've just had the ground-breaking — work starts next month."
+                }
+              ],
+              "form": "착공식",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9346",
+      "order": 9346,
+      "unit": 468,
+      "tier": "expert",
+      "lemma": "준공식",
+      "pos": "noun",
+      "rom": "jungongsik",
+      "hanja": "竣工式",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "completion ceremony (for a building)"
+          ],
+          "examples": [
+            {
+              "ko": "다리 준공식에 시장이 참석했어요.",
+              "en": "The mayor attended the opening of the bridge.",
+              "form": "준공식",
+              "level": "haeyo"
+            },
+            {
+              "ko": "준공식 후에 건물을 공개했어요.",
+              "en": "The building was opened to the public after the completion ceremony.",
+              "form": "준공식",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "새 도서관 언제 열어요?",
+                  "en": "When does the new library open?"
+                },
+                {
+                  "s": "B",
+                  "ko": "준공식이 끝나는 대로 문을 연대요.",
+                  "en": "It opens as soon as the completion ceremony is over, apparently."
+                }
+              ],
+              "form": "준공식",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9347",
+      "order": 9347,
+      "unit": 468,
+      "tier": "expert",
+      "lemma": "개업식",
+      "pos": "noun",
+      "rom": "gaeeopsik",
+      "pron": "개업씩",
+      "hanja": "開業式",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "shop opening ceremony, launch"
+          ],
+          "examples": [
+            {
+              "ko": "친구 가게 개업식에 화분을 보냈어요.",
+              "en": "I sent a plant for my friend's shop opening.",
+              "form": "개업식",
+              "level": "haeyo"
+            },
+            {
+              "ko": "개업식 날 손님이 많이 왔어요.",
+              "en": "Lots of customers came on opening day.",
+              "form": "개업식",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "개업 선물로 뭐가 좋아요?",
+                  "en": "What makes a good shop-opening present?"
+                },
+                {
+                  "s": "B",
+                  "ko": "개업식에는 화분을 보내는 편이에요.",
+                  "en": "People tend to send plants for a shop opening."
+                }
+              ],
+              "form": "개업식",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9348",
+      "order": 9348,
+      "unit": 468,
+      "tier": "expert",
+      "lemma": "수료식",
+      "pos": "noun",
+      "rom": "suryosik",
+      "hanja": "修了式",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "course completion ceremony"
+          ],
+          "examples": [
+            {
+              "ko": "연수가 끝나고 수료식을 했어요.",
+              "en": "There was a completion ceremony at the end of the training.",
+              "form": "수료식",
+              "level": "haeyo"
+            },
+            {
+              "ko": "수료식에서 수료증을 받았어요.",
+              "en": "I got my certificate at the completion ceremony.",
+              "form": "수료식",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "과정이 다 끝났어요?",
+                  "en": "Has the course finished?"
+                },
+                {
+                  "s": "B",
+                  "ko": "다음 주 수료식만 남았을 뿐이에요.",
+                  "en": "There's just next week's completion ceremony left."
+                }
+              ],
+              "form": "수료식",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9349",
+      "order": 9349,
+      "unit": 468,
+      "tier": "expert",
+      "lemma": "임명식",
+      "pos": "noun",
+      "rom": "immyeongsik",
+      "hanja": "任命式",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "appointment ceremony"
+          ],
+          "examples": [
+            {
+              "ko": "장관 임명식이 열렸어요.",
+              "en": "The ministerial appointment ceremony was held.",
+              "form": "임명식",
+              "level": "haeyo"
+            },
+            {
+              "ko": "임명식에서 임명장을 받았어요.",
+              "en": "They received their letter of appointment at the ceremony.",
+              "form": "임명식",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "새 장관이 정해졌어요?",
+                  "en": "Has the new minister been chosen?"
+                },
+                {
+                  "s": "B",
+                  "ko": "임명식이 끝났다니 정해졌어요.",
+                  "en": "The appointment ceremony is over, so yes."
+                }
+              ],
+              "form": "임명식",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w9350",
+      "order": 9350,
+      "unit": 468,
+      "tier": "expert",
+      "lemma": "취임식",
+      "pos": "noun",
+      "rom": "chwiimsik",
+      "hanja": "就任式",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "inauguration ceremony"
+          ],
+          "examples": [
+            {
+              "ko": "대통령 취임식이 국회에서 열렸어요.",
+              "en": "The presidential inauguration was held at the National Assembly.",
+              "form": "취임식",
+              "level": "haeyo"
+            },
+            {
+              "ko": "새 총장의 취임식에 갔어요.",
+              "en": "I went to the new university president's inauguration.",
+              "form": "취임식",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "새 시장이 언제부터 일해요?",
+                  "en": "When does the new mayor start?"
+                },
+                {
+                  "s": "B",
+                  "ko": "취임식을 하는 대로 일을 시작해요.",
+                  "en": "They start work as soon as they are sworn in."
+                }
+              ],
+              "form": "취임식",
               "level": "haeyo"
             }
           ]
