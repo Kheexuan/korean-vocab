@@ -2,7 +2,7 @@
   "meta": {
     "version": "0.1.0",
     "language": "ko",
-    "title": "Korean core vocabulary — 8590 words",
+    "title": "Korean core vocabulary — 8630 words",
     "description": "Ordered for conversation: survival phrases first, then the most frequent spoken words. Each entry is one word; words spelled the same but with different meanings are separate entries linked by 'related'.",
     "license": "Original glosses and example sentences written for this project. To be verified against NIKL's Basic Korean Dictionary (한국어기초사전, krdict.korean.go.kr) — used for checking only, no dictionary text copied — and approved by a native speaker.",
     "reviewStatus": "All entries are 'draft' until a native Korean speaker approves them.",
@@ -456948,6 +456948,2071 @@
                 }
               ],
               "form": "짝수",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8591",
+      "order": 8591,
+      "unit": 431,
+      "tier": "expert",
+      "lemma": "홀수",
+      "pos": "noun",
+      "rom": "holsu",
+      "pron": "홀쑤",
+      "hanja": "-數",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "odd number"
+          ],
+          "note": "짝수 = even number",
+          "examples": [
+            {
+              "ko": "일이나 삼 같은 수가 홀수예요.",
+              "en": "Numbers like one and three are odd numbers.",
+              "form": "홀수",
+              "level": "haeyo"
+            },
+            {
+              "ko": "홀수 번호는 왼쪽 줄에 서세요.",
+              "en": "Odd numbers, please stand in the left-hand queue.",
+              "form": "홀수",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "팀을 어떻게 나눠요?",
+                  "en": "How shall we split into teams?"
+                },
+                {
+                  "s": "B",
+                  "ko": "일곱 명이라서 홀수니까 한 명은 심판을 할 뿐이에요.",
+                  "en": "There are seven of us — an odd number — so one person just referees."
+                }
+              ],
+              "form": "홀수",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8592",
+      "order": 8592,
+      "unit": 431,
+      "tier": "expert",
+      "lemma": "직각",
+      "pos": "noun",
+      "rom": "jikgak",
+      "pron": "직깍",
+      "hanja": "直角",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "right angle"
+          ],
+          "examples": [
+            {
+              "ko": "책상 모서리는 직각이에요.",
+              "en": "The corner of the desk is a right angle.",
+              "form": "직각",
+              "level": "haeyo"
+            },
+            {
+              "ko": "선을 직각으로 그었어요.",
+              "en": "I drew the line at a right angle.",
+              "form": "직각",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "선반이 기울어진 것 같아요.",
+                  "en": "I think the shelf is crooked."
+                },
+                {
+                  "s": "B",
+                  "ko": "직각자로 재 보는 대로 바로잡을게요.",
+                  "en": "I'll straighten it as soon as I've checked it with a set square."
+                }
+              ],
+              "form": "직각",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8593",
+      "order": 8593,
+      "unit": 431,
+      "tier": "expert",
+      "lemma": "정사각형",
+      "pos": "noun",
+      "rom": "jeongsagakhyeong",
+      "pron": "정사가켱",
+      "hanja": "正四角形",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "square (shape)"
+          ],
+          "examples": [
+            {
+              "ko": "정사각형은 네 변의 길이가 같아요.",
+              "en": "A square has four equal sides.",
+              "form": "정사각형",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "종이를 정사각형으로 잘랐어요.",
+              "en": "I cut the paper into a square.",
+              "form": "정사각형",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "종이접기 할 종이는 어떤 모양이에요?",
+                  "en": "What shape of paper do you use for origami?"
+                },
+                {
+                  "s": "B",
+                  "ko": "정사각형 종이를 쓸 뿐이에요.",
+                  "en": "You just use square paper."
+                }
+              ],
+              "form": "정사각형",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8594",
+      "order": 8594,
+      "unit": 431,
+      "tier": "expert",
+      "lemma": "직사각형",
+      "pos": "noun",
+      "rom": "jiksagakhyeong",
+      "pron": "직싸가켱",
+      "hanja": "直四角形",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "rectangle"
+          ],
+          "examples": [
+            {
+              "ko": "문은 직사각형이에요.",
+              "en": "The door is a rectangle.",
+              "form": "직사각형",
+              "level": "haeyo"
+            },
+            {
+              "ko": "직사각형의 넓이는 가로 곱하기 세로예요.",
+              "en": "The area of a rectangle is width times length.",
+              "form": "직사각형",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "식탁 모양은 어떤 게 좋아요?",
+                  "en": "What shape of table is best?"
+                },
+                {
+                  "s": "B",
+                  "ko": "방이 길쭉하니까 직사각형이 정사각형에 비해 잘 맞을 거예요.",
+                  "en": "The room is long, so a rectangle will fit better than a square."
+                }
+              ],
+              "form": "직사각형",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8595",
+      "order": 8595,
+      "unit": 431,
+      "tier": "expert",
+      "lemma": "미분",
+      "pos": "noun",
+      "rom": "mibun",
+      "hanja": "微分",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "differentiation (calculus)"
+          ],
+          "examples": [
+            {
+              "ko": "고등학교 때 미분을 배웠어요.",
+              "en": "I learnt differentiation at secondary school.",
+              "form": "미분",
+              "level": "haeyo"
+            },
+            {
+              "ko": "미분 문제가 너무 어려웠어요.",
+              "en": "The differentiation problem was really hard.",
+              "form": "미분",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "미분을 어디에 써요?",
+                  "en": "What is differentiation used for?"
+                },
+                {
+                  "s": "B",
+                  "ko": "변화의 속도를 구할 때 쓸 뿐이에요.",
+                  "en": "It's just used to find rates of change."
+                }
+              ],
+              "form": "미분",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8596",
+      "order": 8596,
+      "unit": 431,
+      "tier": "expert",
+      "lemma": "적분",
+      "pos": "noun",
+      "rom": "jeokbun",
+      "pron": "적뿐",
+      "hanja": "積分",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "integration (calculus)"
+          ],
+          "examples": [
+            {
+              "ko": "적분으로 넓이를 구했어요.",
+              "en": "I worked out the area by integration.",
+              "form": "적분",
+              "level": "haeyo"
+            },
+            {
+              "ko": "미분과 적분은 서로 반대예요.",
+              "en": "Differentiation and integration are opposites.",
+              "form": "적분",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "수학 시험 어땠어요?",
+                  "en": "How was the maths exam?"
+                },
+                {
+                  "s": "B",
+                  "ko": "적분 문제가 나왔다니까요. 다 틀렸어요.",
+                  "en": "There were integration questions, I told you. I got them all wrong."
+                }
+              ],
+              "form": "적분",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8597",
+      "order": 8597,
+      "unit": 431,
+      "tier": "expert",
+      "lemma": "집합",
+      "pos": "noun",
+      "rom": "jiphap",
+      "pron": "지팝",
+      "hanja": "集合",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "set (in maths); gathering, assembly"
+          ],
+          "note": "집합 장소 = meeting point",
+          "examples": [
+            {
+              "ko": "수학 첫 단원은 집합이에요.",
+              "en": "The first maths unit is sets.",
+              "form": "집합",
+              "level": "haeyo"
+            },
+            {
+              "ko": "아침 여덟 시에 정문에서 집합이에요.",
+              "en": "We assemble at the main gate at eight in the morning.",
+              "form": "집합",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "집합 시간이 몇 시예요?",
+                  "en": "What time do we meet?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아홉 시인데 늦으면 버스가 그냥 떠날 테니까 일찍 와요.",
+                  "en": "Nine — and the coach will leave without you if you're late, so come early."
+                }
+              ],
+              "form": "집합",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8598",
+      "order": 8598,
+      "unit": 431,
+      "tier": "expert",
+      "lemma": "중앙값",
+      "pos": "noun",
+      "rom": "junganggap",
+      "pron": "중앙깝",
+      "hanja": "中央-",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "median (value)"
+          ],
+          "note": "평균 = mean, average",
+          "examples": [
+            {
+              "ko": "소득은 평균보다 중앙값을 보는 게 정확해요.",
+              "en": "For incomes the median is more accurate than the average.",
+              "form": "중앙값",
+              "level": "haeyo"
+            },
+            {
+              "ko": "다섯 개 숫자의 중앙값을 구했어요.",
+              "en": "I found the median of the five numbers.",
+              "form": "중앙값",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "평균이랑 중앙값이 왜 달라요?",
+                  "en": "Why are the mean and the median different?"
+                },
+                {
+                  "s": "B",
+                  "ko": "아주 큰 숫자 하나에 평균이 끌려갈 뿐이에요.",
+                  "en": "One very large number just pulls the average up."
+                }
+              ],
+              "form": "중앙값",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8599",
+      "order": 8599,
+      "unit": 431,
+      "tier": "expert",
+      "lemma": "원기둥",
+      "pos": "noun",
+      "rom": "wongidung",
+      "hanja": "圓--",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "cylinder"
+          ],
+          "examples": [
+            {
+              "ko": "캔은 원기둥 모양이에요.",
+              "en": "A can is cylinder-shaped.",
+              "form": "원기둥",
+              "level": "haeyo"
+            },
+            {
+              "ko": "원기둥의 부피를 계산했어요.",
+              "en": "I calculated the volume of the cylinder.",
+              "form": "원기둥",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 기둥 모양을 뭐라고 해요?",
+                  "en": "What is this pillar shape called?"
+                },
+                {
+                  "s": "B",
+                  "ko": "원기둥이라고 할 뿐이에요.",
+                  "en": "It's just called a cylinder."
+                }
+              ],
+              "form": "원기둥",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8600",
+      "order": 8600,
+      "unit": 431,
+      "tier": "expert",
+      "lemma": "정육면체",
+      "pos": "noun",
+      "rom": "jeongyungmyeonche",
+      "pron": "정융면체",
+      "hanja": "正六面體",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "cube"
+          ],
+          "examples": [
+            {
+              "ko": "주사위는 정육면체예요.",
+              "en": "A dice is a cube.",
+              "form": "정육면체",
+              "level": "haeyo"
+            },
+            {
+              "ko": "정육면체는 면이 여섯 개예요.",
+              "en": "A cube has six faces.",
+              "form": "정육면체",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 상자는 크기가 다 같아요?",
+                  "en": "Are all the sides of this box the same?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 정육면체라서 가로세로높이가 같아요.",
+                  "en": "Yes, it's a cube, so width, length and height are all the same."
+                }
+              ],
+              "form": "정육면체",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8601",
+      "order": 8601,
+      "unit": 431,
+      "tier": "expert",
+      "lemma": "원뿔",
+      "pos": "noun",
+      "rom": "wonppul",
+      "hanja": "圓-",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "cone"
+          ],
+          "examples": [
+            {
+              "ko": "아이스크림 콘은 원뿔 모양이에요.",
+              "en": "An ice-cream cone is cone-shaped.",
+              "form": "원뿔",
+              "level": "haeyo"
+            },
+            {
+              "ko": "원뿔의 부피는 원기둥의 삼분의 일이에요.",
+              "en": "The volume of a cone is a third of a cylinder.",
+              "form": "원뿔",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "공사장에 있는 주황색 그거 뭐예요?",
+                  "en": "What's that orange thing at the building site?"
+                },
+                {
+                  "s": "B",
+                  "ko": "원뿔 모양의 안전 고깔일 뿐이에요.",
+                  "en": "It's just a traffic cone."
+                }
+              ],
+              "form": "원뿔",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8602",
+      "order": 8602,
+      "unit": 431,
+      "tier": "expert",
+      "lemma": "분모",
+      "pos": "noun",
+      "rom": "bunmo",
+      "hanja": "分母",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "denominator"
+          ],
+          "note": "분자 = numerator",
+          "examples": [
+            {
+              "ko": "분수에서 아래 숫자가 분모예요.",
+              "en": "In a fraction the bottom number is the denominator.",
+              "form": "분모",
+              "level": "haeyo"
+            },
+            {
+              "ko": "분모를 같게 만들고 더했어요.",
+              "en": "I made the denominators the same and added them.",
+              "form": "분모",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 분수 어떻게 더해요?",
+                  "en": "How do I add these fractions?"
+                },
+                {
+                  "s": "B",
+                  "ko": "분모를 맞추는 대로 쉽게 더할 수 있어요.",
+                  "en": "As soon as you make the denominators match, it is easy."
+                }
+              ],
+              "form": "분모",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8603",
+      "order": 8603,
+      "unit": 431,
+      "tier": "expert",
+      "lemma": "약수",
+      "pos": "noun",
+      "rom": "yaksu",
+      "pron": "약쑤",
+      "hanja": "約數",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "factor, divisor"
+          ],
+          "examples": [
+            {
+              "ko": "십이의 약수는 여섯 개예요.",
+              "en": "Twelve has six factors.",
+              "form": "약수",
+              "level": "haeyo"
+            },
+            {
+              "ko": "약수를 찾는 문제를 풀었어요.",
+              "en": "I solved a problem about finding factors.",
+              "form": "약수",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "약수가 뭐예요?",
+                  "en": "What is a factor?"
+                },
+                {
+                  "s": "B",
+                  "ko": "나누어떨어지게 하는 수일 뿐이에요.",
+                  "en": "It's just a number that divides into it exactly."
+                }
+              ],
+              "form": "약수",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8604",
+      "order": 8604,
+      "unit": 431,
+      "tier": "expert",
+      "lemma": "배수",
+      "pos": "noun",
+      "rom": "baesu",
+      "hanja": "倍數",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "multiple (in maths)"
+          ],
+          "examples": [
+            {
+              "ko": "삼의 배수는 삼, 육, 구예요.",
+              "en": "Multiples of three are three, six, nine.",
+              "form": "배수",
+              "level": "haeyo"
+            },
+            {
+              "ko": "십의 배수로 반올림했어요.",
+              "en": "I rounded to the nearest multiple of ten.",
+              "form": "배수",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 숫자들 공통점이 뭐예요?",
+                  "en": "What do these numbers have in common?"
+                },
+                {
+                  "s": "B",
+                  "ko": "다 사의 배수라니 신기하죠?",
+                  "en": "They're all multiples of four — interesting, isn't it?"
+                }
+              ],
+              "form": "배수",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8605",
+      "order": 8605,
+      "unit": 431,
+      "tier": "expert",
+      "lemma": "제곱",
+      "pos": "noun",
+      "rom": "jegop",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "square (of a number)"
+          ],
+          "note": "제곱미터 = square metre",
+          "examples": [
+            {
+              "ko": "삼의 제곱은 구예요.",
+              "en": "Three squared is nine.",
+              "form": "제곱",
+              "level": "haeyo"
+            },
+            {
+              "ko": "넓이는 제곱미터로 나타내요.",
+              "en": "Area is given in square metres.",
+              "form": "제곱",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "제곱이 뭐예요?",
+                  "en": "What is squaring?"
+                },
+                {
+                  "s": "B",
+                  "ko": "같은 수를 두 번 곱하는 것일 뿐이에요.",
+                  "en": "It's just multiplying a number by itself."
+                }
+              ],
+              "form": "제곱",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8606",
+      "order": 8606,
+      "unit": 431,
+      "tier": "expert",
+      "lemma": "제곱근",
+      "pos": "noun",
+      "rom": "jegopgeun",
+      "pron": "제곱끈",
+      "hanja": "--根",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "square root"
+          ],
+          "examples": [
+            {
+              "ko": "십육의 제곱근은 사예요.",
+              "en": "The square root of sixteen is four.",
+              "form": "제곱근",
+              "level": "haeyo"
+            },
+            {
+              "ko": "계산기로 제곱근을 구했어요.",
+              "en": "I found the square root with a calculator.",
+              "form": "제곱근",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 숫자의 제곱근을 알아요?",
+                  "en": "Do you know the square root of this number?"
+                },
+                {
+                  "s": "B",
+                  "ko": "계산기를 쓰는 대로 알려 줄게요.",
+                  "en": "I'll tell you as soon as I've used the calculator."
+                }
+              ],
+              "form": "제곱근",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8607",
+      "order": 8607,
+      "unit": 431,
+      "tier": "expert",
+      "lemma": "평행",
+      "pos": "noun",
+      "rom": "pyeonghaeng",
+      "hanja": "平行",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "parallel"
+          ],
+          "note": "평행선 = parallel lines",
+          "examples": [
+            {
+              "ko": "두 선이 평행해요.",
+              "en": "The two lines are parallel.",
+              "form": "평행",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "기찻길은 평행으로 달려요.",
+              "en": "Railway tracks run parallel.",
+              "form": "평행",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "우리 의견이 계속 평행선이에요.",
+                  "en": "Our opinions keep running in parallel."
+                },
+                {
+                  "s": "B",
+                  "ko": "그럼 잠깐 쉬었다가 다시 얘기해야겠어요.",
+                  "en": "Then we'd better take a break and talk again."
+                }
+              ],
+              "form": "평행",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8608",
+      "order": 8608,
+      "unit": 431,
+      "tier": "expert",
+      "lemma": "둘레",
+      "pos": "noun",
+      "rom": "dulle",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "perimeter, circumference, girth"
+          ],
+          "note": "둘레길 = trail around (a mountain)",
+          "examples": [
+            {
+              "ko": "운동장 둘레를 다섯 바퀴 뛰었어요.",
+              "en": "I ran five laps round the sports field.",
+              "form": "둘레",
+              "level": "haeyo"
+            },
+            {
+              "ko": "허리 둘레를 쟀어요.",
+              "en": "I measured my waist.",
+              "form": "둘레",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 호수는 얼마나 커요?",
+                  "en": "How big is this lake?"
+                },
+                {
+                  "s": "B",
+                  "ko": "둘레가 오 킬로미터라니 걸어서 한 시간쯤 걸려요.",
+                  "en": "The perimeter is five kilometres, so it takes about an hour to walk round."
+                }
+              ],
+              "form": "둘레",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8609",
+      "order": 8609,
+      "unit": 431,
+      "tier": "expert",
+      "lemma": "원주율",
+      "pos": "noun",
+      "rom": "wonjuyul",
+      "hanja": "圓周率",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "pi (π)"
+          ],
+          "examples": [
+            {
+              "ko": "원주율은 약 삼 점 일사예요.",
+              "en": "Pi is about three point one four.",
+              "form": "원주율",
+              "level": "haeyo"
+            },
+            {
+              "ko": "원주율을 소수점 열 자리까지 외웠어요.",
+              "en": "I memorised pi to ten decimal places.",
+              "form": "원주율",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "원의 둘레는 어떻게 구해요?",
+                  "en": "How do you find the circumference of a circle?"
+                },
+                {
+                  "s": "B",
+                  "ko": "지름에 원주율을 곱하면 될 뿐이에요.",
+                  "en": "You just multiply the diameter by pi."
+                }
+              ],
+              "form": "원주율",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8610",
+      "order": 8610,
+      "unit": 431,
+      "tier": "expert",
+      "lemma": "오각형",
+      "pos": "noun",
+      "rom": "ogakhyeong",
+      "pron": "오가켱",
+      "hanja": "五角形",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "pentagon"
+          ],
+          "note": "육각형 = hexagon",
+          "examples": [
+            {
+              "ko": "축구공에는 오각형과 육각형이 있어요.",
+              "en": "A football has pentagons and hexagons on it.",
+              "form": "오각형",
+              "level": "haeyo"
+            },
+            {
+              "ko": "별을 그리면 가운데에 오각형이 생겨요.",
+              "en": "When you draw a star, a pentagon forms in the middle.",
+              "form": "오각형",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 모양은 변이 몇 개예요?",
+                  "en": "How many sides does this shape have?"
+                },
+                {
+                  "s": "B",
+                  "ko": "다섯 개라서 오각형일 뿐이에요.",
+                  "en": "Five, so it is just a pentagon."
+                }
+              ],
+              "form": "오각형",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8611",
+      "order": 8611,
+      "unit": 432,
+      "tier": "expert",
+      "lemma": "박음질",
+      "pos": "noun",
+      "rom": "bageumjil",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "(machine or back) stitching, sewing"
+          ],
+          "examples": [
+            {
+              "ko": "재봉틀로 박음질을 했어요.",
+              "en": "I stitched it on the sewing machine.",
+              "form": "박음질",
+              "level": "haeyo"
+            },
+            {
+              "ko": "박음질이 꼼꼼해서 튼튼해요.",
+              "en": "The stitching is neat, so it is strong.",
+              "form": "박음질",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "바지 솔기가 터졌어요.",
+                  "en": "The seam of my trousers has split."
+                },
+                {
+                  "s": "B",
+                  "ko": "박음질을 다시 하는 김에 단추도 달아 줄게요.",
+                  "en": "I'll restitch it and sew the button on while I'm at it."
+                }
+              ],
+              "form": "박음질",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8612",
+      "order": 8612,
+      "unit": 432,
+      "tier": "expert",
+      "lemma": "구김",
+      "pos": "noun",
+      "rom": "gugim",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "crease, wrinkle (in fabric)"
+          ],
+          "note": "구김이 가다 = to get creased",
+          "examples": [
+            {
+              "ko": "이 셔츠는 구김이 잘 안 가요.",
+              "en": "This shirt doesn't crease easily.",
+              "form": "구김",
+              "level": "haeyo"
+            },
+            {
+              "ko": "구김을 펴려고 다림질을 했어요.",
+              "en": "I ironed it to get the creases out.",
+              "form": "구김",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "셔츠가 구겨졌어요.",
+                  "en": "My shirt is creased."
+                },
+                {
+                  "s": "B",
+                  "ko": "구김이 있는 채로 가면 안 되니까 다려 줄게요.",
+                  "en": "You can't go with it creased like that, so I'll iron it."
+                }
+              ],
+              "form": "구김",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8613",
+      "order": 8613,
+      "unit": 432,
+      "tier": "expert",
+      "lemma": "물빠짐",
+      "pos": "noun",
+      "rom": "mulppajim",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "colour running (dye coming out in the wash)"
+          ],
+          "examples": [
+            {
+              "ko": "새 청바지는 물빠짐이 있어요.",
+              "en": "New jeans can run in the wash.",
+              "form": "물빠짐",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "물빠짐 때문에 따로 빨았어요.",
+              "en": "I washed it separately because the colour runs.",
+              "form": "물빠짐",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "흰 옷이랑 같이 빨아도 돼요?",
+                  "en": "Can I wash it with the whites?"
+                },
+                {
+                  "s": "B",
+                  "ko": "물빠짐이 있다니 따로 빠는 게 좋겠어요.",
+                  "en": "If the colour runs, it's better to wash it separately."
+                }
+              ],
+              "form": "물빠짐",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8614",
+      "order": 8614,
+      "unit": 432,
+      "tier": "expert",
+      "lemma": "이염",
+      "pos": "noun",
+      "rom": "iyeom",
+      "hanja": "移染",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "dye transfer (colour staining other clothes)"
+          ],
+          "examples": [
+            {
+              "ko": "빨간 양말 때문에 흰 셔츠에 이염이 됐어요.",
+              "en": "A red sock turned the white shirt pink.",
+              "form": "이염",
+              "level": "haeyo"
+            },
+            {
+              "ko": "이염을 막으려면 색깔별로 빨아야 해요.",
+              "en": "To stop colours transferring, wash by colour.",
+              "form": "이염",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "셔츠가 분홍색이 됐어요!",
+                  "en": "The shirt has gone pink!"
+                },
+                {
+                  "s": "B",
+                  "ko": "이염이 된 걸 빼는 세제가 있을 뿐이에요. 사 올게요.",
+                  "en": "There's a detergent that takes out dye transfer. I'll go and get some."
+                }
+              ],
+              "form": "이염",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8615",
+      "order": 8615,
+      "unit": 432,
+      "tier": "expert",
+      "lemma": "손빨래",
+      "pos": "noun",
+      "rom": "sonppallae",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "hand washing (clothes)"
+          ],
+          "note": "손빨래하다 = to hand-wash",
+          "examples": [
+            {
+              "ko": "니트는 손빨래를 해야 해요.",
+              "en": "Knitwear needs to be hand-washed.",
+              "form": "손빨래",
+              "level": "haeyo"
+            },
+            {
+              "ko": "속옷은 손빨래하는 편이에요.",
+              "en": "I tend to hand-wash my underwear.",
+              "form": "손빨래",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "세탁기에 넣어도 돼요?",
+                  "en": "Can it go in the washing machine?"
+                },
+                {
+                  "s": "B",
+                  "ko": "라벨에 손빨래라고 쓰여 있으니까 안 돼요.",
+                  "en": "The label says hand-wash only, so no."
+                }
+              ],
+              "form": "손빨래",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8616",
+      "order": 8616,
+      "unit": 432,
+      "tier": "expert",
+      "lemma": "세탁망",
+      "pos": "noun",
+      "rom": "setangmang",
+      "pron": "세탕망",
+      "hanja": "洗濯網",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "laundry bag (mesh bag for the washing machine)"
+          ],
+          "examples": [
+            {
+              "ko": "속옷은 세탁망에 넣어서 빨아요.",
+              "en": "I wash underwear in a mesh laundry bag.",
+              "form": "세탁망",
+              "level": "haeyo"
+            },
+            {
+              "ko": "세탁망 덕분에 옷이 덜 늘어나요.",
+              "en": "Clothes stretch less thanks to the laundry bag.",
+              "form": "세탁망",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "브래지어를 세탁기에 넣어도 돼요?",
+                  "en": "Can I put a bra in the washing machine?"
+                },
+                {
+                  "s": "B",
+                  "ko": "세탁망에 넣는 대로 돌려도 괜찮아요.",
+                  "en": "It's fine as long as you put it in a mesh bag first."
+                }
+              ],
+              "form": "세탁망",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8617",
+      "order": 8617,
+      "unit": 432,
+      "tier": "expert",
+      "lemma": "탈수",
+      "pos": "noun",
+      "rom": "talsu",
+      "pron": "탈쑤",
+      "hanja": "脫水",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "spin (cycle); dehydration"
+          ],
+          "examples": [
+            {
+              "ko": "세탁기 탈수가 끝났어요.",
+              "en": "The washing machine has finished spinning.",
+              "form": "탈수",
+              "level": "haeyo"
+            },
+            {
+              "ko": "더운 날 탈수 증상이 왔어요.",
+              "en": "I got dehydrated on a hot day.",
+              "form": "탈수",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "빨래가 아직 축축해요.",
+                  "en": "The washing is still damp."
+                },
+                {
+                  "s": "B",
+                  "ko": "탈수를 한 번 더 돌리는 대로 널게요.",
+                  "en": "I'll hang it out as soon as I've spun it once more."
+                }
+              ],
+              "form": "탈수",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8618",
+      "order": 8618,
+      "unit": 432,
+      "tier": "expert",
+      "lemma": "헹굼",
+      "pos": "noun",
+      "rom": "henggum",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "rinse (cycle)"
+          ],
+          "examples": [
+            {
+              "ko": "헹굼을 두 번 하도록 설정했어요.",
+              "en": "I set it to rinse twice.",
+              "form": "헹굼",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "헹굼이 부족하면 세제가 남아요.",
+              "en": "If it is not rinsed enough, detergent stays in.",
+              "form": "헹굼",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "옷에서 세제 냄새가 나요.",
+                  "en": "The clothes smell of detergent."
+                },
+                {
+                  "s": "B",
+                  "ko": "헹굼을 한 번만 했을 뿐이라서 그래요.",
+                  "en": "It's just because it only rinsed once."
+                }
+              ],
+              "form": "헹굼",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8619",
+      "order": 8619,
+      "unit": 432,
+      "tier": "expert",
+      "lemma": "표백",
+      "pos": "noun",
+      "rom": "pyobaek",
+      "hanja": "漂白",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "bleaching"
+          ],
+          "note": "표백제 = bleach",
+          "examples": [
+            {
+              "ko": "누렇게 된 셔츠를 표백했어요.",
+              "en": "I bleached the yellowed shirt.",
+              "form": "표백",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "표백할 때는 장갑을 끼세요.",
+              "en": "Wear gloves when bleaching.",
+              "form": "표백",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "하얀 수건이 누렇게 됐어요.",
+                  "en": "The white towels have gone yellow."
+                },
+                {
+                  "s": "B",
+                  "ko": "표백하는 김에 행주도 같이 담가요.",
+                  "en": "Soak the dishcloths too while you're bleaching."
+                }
+              ],
+              "form": "표백",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8620",
+      "order": 8620,
+      "unit": 432,
+      "tier": "expert",
+      "lemma": "섬유",
+      "pos": "noun",
+      "rom": "seomyu",
+      "hanja": "纖維",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "fibre, textile"
+          ],
+          "note": "섬유유연제 = fabric softener",
+          "examples": [
+            {
+              "ko": "이 옷은 천연 섬유로 만들었어요.",
+              "en": "These clothes are made from natural fibres.",
+              "form": "섬유",
+              "level": "haeyo"
+            },
+            {
+              "ko": "채소에는 섬유질이 많아요.",
+              "en": "Vegetables are high in fibre.",
+              "form": "섬유",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 옷 소재가 뭐예요?",
+                  "en": "What is this made of?"
+                },
+                {
+                  "s": "B",
+                  "ko": "합성 섬유에 비해 땀이 잘 마르는 소재래요.",
+                  "en": "Apparently it dries faster than synthetic fibre."
+                }
+              ],
+              "form": "섬유",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8621",
+      "order": 8621,
+      "unit": 432,
+      "tier": "expert",
+      "lemma": "울",
+      "pos": "noun",
+      "rom": "ul",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "wool"
+          ],
+          "examples": [
+            {
+              "ko": "울 스웨터는 따뜻해요.",
+              "en": "Wool jumpers are warm.",
+              "form": "울",
+              "level": "haeyo"
+            },
+            {
+              "ko": "울은 뜨거운 물에 빨면 줄어들어요.",
+              "en": "Wool shrinks if washed in hot water.",
+              "form": "울",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "스웨터가 작아졌어요.",
+                  "en": "My jumper has shrunk."
+                },
+                {
+                  "s": "B",
+                  "ko": "울을 뜨거운 물에 빨았다니 줄어들 수밖에요.",
+                  "en": "You washed wool in hot water? Of course it shrank."
+                }
+              ],
+              "form": "울",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8622",
+      "order": 8622,
+      "unit": 432,
+      "tier": "expert",
+      "lemma": "린넨",
+      "pos": "noun",
+      "rom": "rinnen",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "linen"
+          ],
+          "note": "리넨 = standard spelling",
+          "examples": [
+            {
+              "ko": "여름에는 린넨 셔츠가 시원해요.",
+              "en": "Linen shirts are cool in summer.",
+              "form": "린넨",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "린넨은 구김이 잘 가요.",
+              "en": "Linen creases easily.",
+              "form": "린넨",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "셔츠가 너무 구겨졌어요.",
+                  "en": "My shirt is so creased."
+                },
+                {
+                  "s": "B",
+                  "ko": "린넨이라서 원래 그럴 뿐이에요.",
+                  "en": "It's linen — it just does that."
+                }
+              ],
+              "form": "린넨",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8623",
+      "order": 8623,
+      "unit": 432,
+      "tier": "expert",
+      "lemma": "데님",
+      "pos": "noun",
+      "rom": "denim",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "denim"
+          ],
+          "examples": [
+            {
+              "ko": "데님 재킷을 샀어요.",
+              "en": "I bought a denim jacket.",
+              "form": "데님",
+              "level": "haeyo"
+            },
+            {
+              "ko": "데님은 오래 입을수록 멋있어져요.",
+              "en": "Denim looks better the longer you wear it.",
+              "form": "데님",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "청바지 자주 빨아요?",
+                  "en": "Do you wash your jeans often?"
+                },
+                {
+                  "s": "B",
+                  "ko": "데님은 자주 빨면 색이 빠질 테니까 가끔 빨아요.",
+                  "en": "Denim fades if you wash it often, so I wash it now and then."
+                }
+              ],
+              "form": "데님",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8624",
+      "order": 8624,
+      "unit": 432,
+      "tier": "expert",
+      "lemma": "폴리에스테르",
+      "pos": "noun",
+      "rom": "pollieseuteureu",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "polyester"
+          ],
+          "examples": [
+            {
+              "ko": "이 옷은 폴리에스테르라서 금방 말라요.",
+              "en": "This is polyester, so it dries quickly.",
+              "form": "폴리에스테르",
+              "level": "haeyo"
+            },
+            {
+              "ko": "폴리에스테르는 여름에 더워요.",
+              "en": "Polyester is hot in summer.",
+              "form": "폴리에스테르",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "운동복 소재가 뭐예요?",
+                  "en": "What is the sportswear made of?"
+                },
+                {
+                  "s": "B",
+                  "ko": "폴리에스테르가 면에 비해 땀이 빨리 말라요.",
+                  "en": "Polyester dries sweat faster than cotton."
+                }
+              ],
+              "form": "폴리에스테르",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8625",
+      "order": 8625,
+      "unit": 432,
+      "tier": "expert",
+      "lemma": "캐시미어",
+      "pos": "noun",
+      "rom": "kaesimieo",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "cashmere"
+          ],
+          "examples": [
+            {
+              "ko": "캐시미어 목도리를 선물 받았어요.",
+              "en": "I was given a cashmere scarf.",
+              "form": "캐시미어",
+              "level": "haeyo"
+            },
+            {
+              "ko": "캐시미어는 부드럽지만 비싸요.",
+              "en": "Cashmere is soft but expensive.",
+              "form": "캐시미어",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 코트 왜 이렇게 비싸요?",
+                  "en": "Why is this coat so expensive?"
+                },
+                {
+                  "s": "B",
+                  "ko": "캐시미어가 섞였다니 비쌀 수밖에요.",
+                  "en": "It's got cashmere in it, so of course it's dear."
+                }
+              ],
+              "form": "캐시미어",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8626",
+      "order": 8626,
+      "unit": 432,
+      "tier": "expert",
+      "lemma": "벨벳",
+      "pos": "noun",
+      "rom": "bellet",
+      "pron": "벨벧",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "velvet"
+          ],
+          "examples": [
+            {
+              "ko": "벨벳 원피스를 입고 파티에 갔어요.",
+              "en": "I wore a velvet dress to the party.",
+              "form": "벨벳",
+              "level": "haeyo"
+            },
+            {
+              "ko": "벨벳 소파는 먼지가 잘 붙어요.",
+              "en": "Velvet sofas attract dust.",
+              "form": "벨벳",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 소파 촉감이 좋네요.",
+                  "en": "This sofa feels nice."
+                },
+                {
+                  "s": "B",
+                  "ko": "벨벳이라서 그래요. 고양이가 긁을까 봐 걱정일 뿐이에요.",
+                  "en": "It's velvet. I'm just worried the cat will scratch it."
+                }
+              ],
+              "form": "벨벳",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8627",
+      "order": 8627,
+      "unit": 432,
+      "tier": "expert",
+      "lemma": "나일론",
+      "pos": "noun",
+      "rom": "naillon",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "nylon"
+          ],
+          "examples": [
+            {
+              "ko": "나일론 가방은 가볍고 튼튼해요.",
+              "en": "Nylon bags are light and strong.",
+              "form": "나일론",
+              "level": "haeyo"
+            },
+            {
+              "ko": "나일론 스타킹이 올이 나갔어요.",
+              "en": "My nylon tights have laddered.",
+              "form": "나일론",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "우산이 무슨 소재예요?",
+                  "en": "What is the umbrella made of?"
+                },
+                {
+                  "s": "B",
+                  "ko": "물이 안 새는 나일론일 뿐이에요.",
+                  "en": "It's just waterproof nylon."
+                }
+              ],
+              "form": "나일론",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8628",
+      "order": 8628,
+      "unit": 432,
+      "tier": "expert",
+      "lemma": "솜",
+      "pos": "noun",
+      "rom": "som",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "cotton wool; wadding, stuffing"
+          ],
+          "note": "솜사탕 = candyfloss",
+          "examples": [
+            {
+              "ko": "이불 속에 솜을 새로 넣었어요.",
+              "en": "I put new wadding in the duvet.",
+              "form": "솜",
+              "level": "haeyo"
+            },
+            {
+              "ko": "상처를 솜으로 소독했어요.",
+              "en": "I cleaned the cut with cotton wool.",
+              "form": "솜",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "인형이 터졌어요.",
+                  "en": "The soft toy has split open."
+                },
+                {
+                  "s": "B",
+                  "ko": "솜을 채우는 김에 꿰매 줄게요.",
+                  "en": "I'll restuff it and sew it up while I'm at it."
+                }
+              ],
+              "form": "솜",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8629",
+      "order": 8629,
+      "unit": 432,
+      "tier": "expert",
+      "lemma": "스웨이드",
+      "pos": "noun",
+      "rom": "seuweideu",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "suede"
+          ],
+          "examples": [
+            {
+              "ko": "스웨이드 신발은 비에 약해요.",
+              "en": "Suede shoes don't cope well with rain.",
+              "form": "스웨이드",
+              "level": "haeyo"
+            },
+            {
+              "ko": "스웨이드 재킷을 솔로 털었어요.",
+              "en": "I brushed the suede jacket.",
+              "form": "스웨이드",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "비 오는데 그 신발 신어요?",
+                  "en": "Are you wearing those shoes in the rain?"
+                },
+                {
+                  "s": "B",
+                  "ko": "스웨이드라서 바꿔 신어야겠어요.",
+                  "en": "They're suede, so I'd better change them."
+                }
+              ],
+              "form": "스웨이드",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8630",
+      "order": 8630,
+      "unit": 432,
+      "tier": "expert",
+      "lemma": "광택",
+      "pos": "noun",
+      "rom": "gwangtaek",
+      "hanja": "光澤",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "shine, gloss, sheen"
+          ],
+          "note": "광택제 = polish",
+          "examples": [
+            {
+              "ko": "구두에 광택을 냈어요.",
+              "en": "I polished my shoes to a shine.",
+              "form": "광택",
+              "level": "haeyo"
+            },
+            {
+              "ko": "실크는 광택이 있어요.",
+              "en": "Silk has a sheen.",
+              "form": "광택",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "차가 새 차 같아요.",
+                  "en": "Your car looks brand new."
+                },
+                {
+                  "s": "B",
+                  "ko": "세차하는 김에 광택까지 냈을 뿐이에요.",
+                  "en": "I just polished it while I was washing it."
+                }
+              ],
+              "form": "광택",
               "level": "haeyo"
             }
           ]

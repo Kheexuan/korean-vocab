@@ -8312,7 +8312,39 @@
     "계산기/NNG": "calculator",
     "곱셈/NNG": "multiplication",
     "합계/NNG": "total",
-    "거스름돈/NNG": "change (money)"
+    "거스름돈/NNG": "change (money)",
+    "삼/NNG": "three",
+    "모서리/NNG": "corner, edge",
+    "기울어지다/VV": "to tilt, lean",
+    "길쭉하다/VA": "to be long and narrow",
+    "직사각/NNG": "(직사각형) rectangular",
+    "정사각형/NNG": "square (shape)",
+    "미분/NNG": "differentiation",
+    "끌려가다/VV": "to be dragged along",
+    "콘/NNP": "cone",
+    "원기둥/NNG": "cylinder",
+    "고깔/NNG": "cone (hat, traffic cone)",
+    "반올림하다/VV": "to round (up or off)",
+    "평행하다/VV": "to be parallel",
+    "기찻길/NNG": "railway track",
+    "평행선/NNG": "parallel lines",
+    "원주/NNG": "circumference",
+    "소수점/NNG": "decimal point",
+    "축구공/NNG": "football (ball)",
+    "오각/NNG": "(오각형) five-sided",
+    "육각형/NNG": "hexagon",
+    "재봉틀/NNG": "sewing machine",
+    "솔기/NNG": "seam",
+    "속옷/NNG": "underwear",
+    "브래지어/NNG": "bra",
+    "축축하다/VA": "to be damp",
+    "표백하다/VV": "to bleach",
+    "섬유질/NNG": "fibre (in food)",
+    "린/NNP": "(린넨) lin-",
+    "네/XSN": "(린넨) -en",
+    "구김/NNG": "crease",
+    "스타킹/NNG": "tights, stockings",
+    "실크/NNG": "silk"
   },
   "words": {
     "계세요": [
@@ -32606,6 +32638,286 @@
       {
         "f": "이",
         "g": "subject marker"
+      }
+    ],
+    "정사각형": [
+      {
+        "f": "정사각형",
+        "g": "square (shape)",
+        "id": "w8593"
+      }
+    ],
+    "정사각형에": [
+      {
+        "f": "정사각형",
+        "g": "square (shape)",
+        "id": "w8593"
+      },
+      {
+        "f": "에",
+        "g": "to, compared with"
+      }
+    ],
+    "정사각형으로": [
+      {
+        "f": "정사각형",
+        "g": "square (shape)",
+        "id": "w8593"
+      },
+      {
+        "f": "으로",
+        "g": "into, as"
+      }
+    ],
+    "정사각형은": [
+      {
+        "f": "정사각형",
+        "g": "square (shape)",
+        "id": "w8593"
+      },
+      {
+        "f": "은",
+        "g": "topic marker"
+      }
+    ],
+    "물빠짐": [
+      {
+        "f": "물빠짐",
+        "g": "colour running",
+        "id": "w8613"
+      }
+    ],
+    "물빠짐이": [
+      {
+        "f": "물빠짐",
+        "g": "colour running",
+        "id": "w8613"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "헹굼": [
+      {
+        "f": "헹굼",
+        "g": "rinse",
+        "id": "w8618"
+      }
+    ],
+    "헹굼을": [
+      {
+        "f": "헹굼",
+        "g": "rinse",
+        "id": "w8618"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "헹굼이": [
+      {
+        "f": "헹굼",
+        "g": "rinse",
+        "id": "w8618"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "린넨": [
+      {
+        "f": "린넨",
+        "g": "linen",
+        "id": "w8622"
+      }
+    ],
+    "린넨은": [
+      {
+        "f": "린넨",
+        "g": "linen",
+        "id": "w8622"
+      },
+      {
+        "f": "은",
+        "g": "topic marker"
+      }
+    ],
+    "린넨이라서": [
+      {
+        "f": "린넨",
+        "g": "linen",
+        "id": "w8622"
+      },
+      {
+        "f": "이라서",
+        "g": "because it is"
+      }
+    ],
+    "직사각형이": [
+      {
+        "f": "직사각형",
+        "g": "rectangle"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "미분을": [
+      {
+        "f": "미분",
+        "g": "differentiation (calculus)"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "원주율은": [
+      {
+        "f": "원주율",
+        "g": "pi (π)"
+      },
+      {
+        "f": "은",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "원주율을": [
+      {
+        "f": "원주율",
+        "g": "pi (π)"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "오각형과": [
+      {
+        "f": "오각형",
+        "g": "pentagon"
+      },
+      {
+        "f": "과",
+        "g": "and (joins two nouns)"
+      }
+    ],
+    "오각형이": [
+      {
+        "f": "오각형",
+        "g": "pentagon"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "오각형일": [
+      {
+        "f": "오각형",
+        "g": "pentagon"
+      },
+      {
+        "f": "이다",
+        "g": "to be (is, am, are)"
+      },
+      {
+        "f": "-ㄹ",
+        "g": "that will … (future, possibility)"
+      }
+    ],
+    "이염을": [
+      {
+        "f": "이염",
+        "g": "dye transfer (colour staining other clothes)"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "이염이": [
+      {
+        "f": "이염",
+        "g": "dye transfer (colour staining other clothes)"
+      },
+      {
+        "f": "이",
+        "g": "(with 되다/아니다) marks what something becomes or isn't"
+      }
+    ],
+    "손빨래를": [
+      {
+        "f": "손빨래",
+        "g": "hand washing (clothes)"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
+      }
+    ],
+    "손빨래라고": [
+      {
+        "f": "손빨래",
+        "g": "hand washing (clothes)"
+      },
+      {
+        "f": "이다",
+        "g": "to be (is, am, are)"
+      },
+      {
+        "f": "-라고",
+        "g": "(quoting) that …"
+      }
+    ],
+    "세탁망에": [
+      {
+        "f": "세탁망",
+        "g": "laundry bag (mesh bag for the washing machine)"
+      },
+      {
+        "f": "에",
+        "g": "at, in, to (place or time)"
+      }
+    ],
+    "세탁망": [
+      {
+        "f": "세탁망",
+        "g": "laundry bag (mesh bag for the washing machine)"
+      }
+    ],
+    "제곱미터로": [
+      {
+        "f": "제곱",
+        "g": "square (of a number)",
+        "id": "w8605"
+      },
+      {
+        "f": "미터",
+        "g": "metre (제곱미터 = square metre)"
+      },
+      {
+        "f": "로",
+        "g": "in, by"
+      }
+    ],
+    "평행선이에요": [
+      {
+        "f": "평행",
+        "g": "parallel",
+        "id": "w8607"
+      },
+      {
+        "f": "선",
+        "g": "line (평행선 = parallel lines)"
+      },
+      {
+        "f": "이에요",
+        "g": "is (polite)"
       }
     ]
   },
