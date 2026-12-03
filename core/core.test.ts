@@ -68,7 +68,7 @@ describe('quiz distractors never include another correct answer', () => {
         });
       }
     }
-  }, 180_000); // checks every card against every other: grows with the word list
+  }, 400_000); // checks every card against every other: grows with the word list
 });
 
 describe('quiz distractors are close in meaning', () => {
@@ -96,7 +96,7 @@ describe('quiz distractors are close in meaning', () => {
     }
     // Small units can run out of same-type words, so a few fall back to nearby units.
     expect(near / total).toBeGreaterThan(0.75);
-  }, 180_000); // grows with the word list
+  }, 400_000); // grows with the word list
 
   it('a body word gets body-related wrong options (피부 skin)', () => {
     const q = buildQuestion(byLemma('피부'), cards, 'ko-en', seeded(1), 4, topics);

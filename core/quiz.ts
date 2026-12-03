@@ -58,6 +58,25 @@ export function conflicts(card: CardRef, other: CardRef): boolean {
   return overlaps(cachedGlossWords(card.sense.gloss), cachedGlossWords(other.sense.gloss));
 }
 
+/**
+ * `items` in order of `score` (lowest first, ties kept in their given order), exactly like a stable
+ * sort, but produced lazily: a question needs only a few distractors, so instead of sorting the whole
+ * word list each time, pick the next-closest with a linear scan. After a handful it sorts the rest.
+ */
+function* closestFirst<T>(items: T[], score: (x: T) => number): Generator<T> {
+  const d = items.map(score);
+  const taken = new Uint8Array(items.length);
+  for (let n = 0; n < 16; n++) {
+    let best = -1;
+    for (let i = 0; i < items.length; i++) if (!taken[i] && (best < 0 || d[i] < d[best])) best = i;
+    if (best < 0) return;
+    taken[best] = 1;
+    yield items[best];
+  }
+  const rest = items.map((x, i) => i).filter((i) => !taken[i]).sort((a, b) => d[a] - d[b] || a - b);
+  for (const i of rest) yield items[i];
+}
+
 function shuffle<T>(items: T[], rng: Rng): T[] {
   const a = [...items];
   for (let i = a.length - 1; i > 0; i--) {
@@ -107,10 +126,7 @@ export function buildQuestion(card: CardRef, pool: CardRef[], direction: Directi
   const usable = pool.filter((o) => !blocked.has(label(o)));
   // Prefer distractors close in meaning (same part of speech, same topic): they are harder and
   // more useful. Shuffle first so equally close words come out in a random order.
-  const candidates = shuffle(usable, rng)
-    .map((c) => ({ c, d: distance(card, c, topics) }))
-    .sort((x, y) => x.d - y.d)
-    .map((x) => x.c);
+  const candidates = closestFirst(shuffle(usable, rng), (c) => distance(card, c, topics));
   const distractors: string[] = [];
   for (const c of candidates) {
     const text = label(c);
@@ -137,10 +153,7 @@ export function buildQuestion(card: CardRef, pool: CardRef[], direction: Directi
 export function buildSentenceQuestion(card: CardRef, pool: CardRef[], context: Example, rng: Rng = Math.random, optionCount = 4, topics?: Topics, fromDialogue = false): Question {
   const answer = context.en;
   // Sentences of words that could also be right (homographs, synonyms) would be confusing; skip them.
-  const candidates = shuffle(pool.filter((o) => !conflicts(card, o)), rng)
-    .map((c) => ({ c, d: distance(card, c, topics) }))
-    .sort((x, y) => x.d - y.d)
-    .map((x) => x.c);
+  const candidates = closestFirst(shuffle(pool.filter((o) => !conflicts(card, o)), rng), (c) => distance(card, c, topics));
   const distractors: string[] = [];
   const usedEntries = new Set<string>();
   for (const c of candidates) {
