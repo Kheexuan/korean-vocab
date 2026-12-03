@@ -2,7 +2,7 @@
   "meta": {
     "version": "0.1.0",
     "language": "ko",
-    "title": "Korean core vocabulary — 8750 words",
+    "title": "Korean core vocabulary — 8790 words",
     "description": "Ordered for conversation: survival phrases first, then the most frequent spoken words. Each entry is one word; words spelled the same but with different meanings are separate entries linked by 'related'.",
     "license": "Original glosses and example sentences written for this project. To be verified against NIKL's Basic Korean Dictionary (한국어기초사전, krdict.korean.go.kr) — used for checking only, no dictionary text copied — and approved by a native speaker.",
     "reviewStatus": "All entries are 'draft' until a native Korean speaker approves them.",
@@ -465185,6 +465185,2075 @@
                 }
               ],
               "form": "독박육아",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8751",
+      "order": 8751,
+      "unit": 439,
+      "tier": "expert",
+      "lemma": "등본",
+      "pos": "noun",
+      "rom": "deungbon",
+      "hanja": "謄本",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "certified copy (of resident registration, listing the household)"
+          ],
+          "note": "주민등록등본 = certificate of residence",
+          "examples": [
+            {
+              "ko": "은행에 주민등록등본을 냈어요.",
+              "en": "I handed in a certificate of residence at the bank.",
+              "form": "등본",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "등본은 주민센터에서 뗄 수 있어요.",
+              "en": "You can get a certificate of residence at the community centre.",
+              "form": "등본",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "등본이랑 초본은 뭐가 달라요?",
+                  "en": "What's the difference between 등본 and 초본?"
+                },
+                {
+                  "s": "B",
+                  "ko": "등본은 가족이 다 나오는데 초본은 본인 것만 나올 뿐이에요.",
+                  "en": "The 등본 lists the whole household, the 초본 just you."
+                }
+              ],
+              "form": "등본",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8752",
+      "order": 8752,
+      "unit": 439,
+      "tier": "expert",
+      "lemma": "초본",
+      "pos": "noun",
+      "rom": "chobon",
+      "hanja": "抄本",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "abridged copy (of resident registration, with your address history)"
+          ],
+          "examples": [
+            {
+              "ko": "주소 변동 내역이 필요해서 초본을 뗐어요.",
+              "en": "I needed my address history, so I got an abridged copy.",
+              "form": "초본",
+              "level": "haeyo"
+            },
+            {
+              "ko": "회사에서 초본을 제출하래요.",
+              "en": "My company wants me to submit an abridged copy.",
+              "form": "초본",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "초본은 어디서 떼요?",
+                  "en": "Where do I get an abridged copy?"
+                },
+                {
+                  "s": "B",
+                  "ko": "무인발급기에서 신분증만 있으면 뗄 수 있어요.",
+                  "en": "You can print one at a self-service machine with just your ID."
+                }
+              ],
+              "form": "초본",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8753",
+      "order": 8753,
+      "unit": 439,
+      "tier": "expert",
+      "lemma": "가족관계증명서",
+      "pos": "noun",
+      "rom": "gajokgwangyejeungmyeongseo",
+      "pron": "가족꽌계증명서",
+      "hanja": "家族關係證明書",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "family relation certificate"
+          ],
+          "examples": [
+            {
+              "ko": "장학금 신청에 가족관계증명서가 필요해요.",
+              "en": "You need a family relation certificate for the scholarship application.",
+              "form": "가족관계증명서",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "가족관계증명서를 인터넷으로 발급받았어요.",
+              "en": "I got the family relation certificate online.",
+              "form": "가족관계증명서",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "부모님 대신 서류를 떼도 돼요?",
+                  "en": "Can I get documents for my parents?"
+                },
+                {
+                  "s": "B",
+                  "ko": "가족관계증명서가 있으면 가능할 거예요.",
+                  "en": "It should be possible with a family relation certificate."
+                }
+              ],
+              "form": "가족관계증명서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8754",
+      "order": 8754,
+      "unit": 439,
+      "tier": "expert",
+      "lemma": "인감증명서",
+      "pos": "noun",
+      "rom": "ingamjeungmyeongseo",
+      "hanja": "印鑑證明書",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "certificate of a registered seal"
+          ],
+          "examples": [
+            {
+              "ko": "집을 팔 때 인감증명서가 필요해요.",
+              "en": "You need a seal certificate when selling a house.",
+              "form": "인감증명서",
+              "level": "haeyo"
+            },
+            {
+              "ko": "인감증명서는 본인이 직접 가야 떼요.",
+              "en": "You have to go in person to get a seal certificate.",
+              "form": "인감증명서",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "대신 떼 줄 수 있어요?",
+                  "en": "Can you get it for me?"
+                },
+                {
+                  "s": "B",
+                  "ko": "인감증명서는 위임장이 있어야 할 뿐 아니라 절차도 까다로워요.",
+                  "en": "For a seal certificate you need a letter of authority, and the procedure is fussy."
+                }
+              ],
+              "form": "인감증명서",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8755",
+      "order": 8755,
+      "unit": 439,
+      "tier": "expert",
+      "lemma": "체류",
+      "pos": "noun",
+      "rom": "cheryu",
+      "hanja": "滯留",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "stay, residence (in a country)"
+          ],
+          "note": "체류 기간 = period of stay",
+          "examples": [
+            {
+              "ko": "체류 기간이 다음 달에 끝나요.",
+              "en": "My permitted stay ends next month.",
+              "form": "체류",
+              "level": "haeyo"
+            },
+            {
+              "ko": "외국에서 일 년 동안 체류했어요.",
+              "en": "I stayed abroad for a year.",
+              "form": "체류",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "비자 연장했어요?",
+                  "en": "Have you extended your visa?"
+                },
+                {
+                  "s": "B",
+                  "ko": "체류 기간이 끝나는 대로 출국해야 할 것 같아요.",
+                  "en": "I think I'll have to leave as soon as my permitted stay ends."
+                }
+              ],
+              "form": "체류",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8756",
+      "order": 8756,
+      "unit": 439,
+      "tier": "expert",
+      "lemma": "외국인등록증",
+      "pos": "noun",
+      "rom": "oegugindeungnokjeung",
+      "pron": "외구긴등녹쯩",
+      "hanja": "外國人登錄證",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "alien registration card, residence card (for foreigners)"
+          ],
+          "examples": [
+            {
+              "ko": "입국하고 외국인등록증을 신청했어요.",
+              "en": "After arriving I applied for my residence card.",
+              "form": "외국인등록증",
+              "level": "haeyo"
+            },
+            {
+              "ko": "휴대폰을 개통할 때 외국인등록증이 필요해요.",
+              "en": "You need your residence card to get a phone contract.",
+              "form": "외국인등록증",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "은행 계좌를 만들고 싶어요.",
+                  "en": "I want to open a bank account."
+                },
+                {
+                  "s": "B",
+                  "ko": "외국인등록증이 나오는 대로 만들 수 있어요.",
+                  "en": "You can as soon as your residence card is issued."
+                }
+              ],
+              "form": "외국인등록증",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8757",
+      "order": 8757,
+      "unit": 439,
+      "tier": "expert",
+      "lemma": "운전면허증",
+      "pos": "noun",
+      "rom": "unjeonmyeonheojeung",
+      "pron": "운전면허쯩",
+      "hanja": "運轉免許證",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "driving licence"
+          ],
+          "examples": [
+            {
+              "ko": "운전면허증을 신분증으로 써요.",
+              "en": "I use my driving licence as ID.",
+              "form": "운전면허증",
+              "level": "haeyo"
+            },
+            {
+              "ko": "운전면허증 갱신 기간이 됐어요.",
+              "en": "It's time to renew my driving licence.",
+              "form": "운전면허증",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "신분증 있으세요?",
+                  "en": "Do you have ID?"
+                },
+                {
+                  "s": "B",
+                  "ko": "주민등록증은 없고 운전면허증만 있을 뿐이에요.",
+                  "en": "No ID card, just my driving licence."
+                }
+              ],
+              "form": "운전면허증",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8758",
+      "order": 8758,
+      "unit": 439,
+      "tier": "expert",
+      "lemma": "재발급",
+      "pos": "noun",
+      "rom": "jaebalgeup",
+      "hanja": "再發給",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "reissue (of a document or card)"
+          ],
+          "note": "재발급하다 = to reissue",
+          "examples": [
+            {
+              "ko": "카드를 잃어버려서 재발급을 신청했어요.",
+              "en": "I lost my card, so I applied for a replacement.",
+              "form": "재발급",
+              "level": "haeyo"
+            },
+            {
+              "ko": "여권 재발급에 일주일이 걸려요.",
+              "en": "Reissuing a passport takes a week.",
+              "form": "재발급",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "신분증이 깨졌어요.",
+                  "en": "My ID card has cracked."
+                },
+                {
+                  "s": "B",
+                  "ko": "주민센터에서 재발급하는 김에 사진도 바꿔요.",
+                  "en": "Get it reissued at the community centre and update the photo while you are at it."
+                }
+              ],
+              "form": "재발급",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8759",
+      "order": 8759,
+      "unit": 439,
+      "tier": "expert",
+      "lemma": "민원실",
+      "pos": "noun",
+      "rom": "minwonsil",
+      "hanja": "民願室",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "public service counter, civil affairs office"
+          ],
+          "examples": [
+            {
+              "ko": "구청 민원실에서 서류를 떼었어요.",
+              "en": "I got the documents at the district office service counter.",
+              "form": "민원실",
+              "level": "haeyo"
+            },
+            {
+              "ko": "민원실은 여섯 시에 문을 닫아요.",
+              "en": "The service counter closes at six.",
+              "form": "민원실",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "여권은 어디서 신청해요?",
+                  "en": "Where do I apply for a passport?"
+                },
+                {
+                  "s": "B",
+                  "ko": "구청 민원실에 가면 될 뿐이에요.",
+                  "en": "You just go to the service counter at the district office."
+                }
+              ],
+              "form": "민원실",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8760",
+      "order": 8760,
+      "unit": 439,
+      "tier": "expert",
+      "lemma": "무인발급기",
+      "pos": "noun",
+      "rom": "muinbalgeupgi",
+      "pron": "무인발급끼",
+      "hanja": "無人發給機",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "self-service document machine"
+          ],
+          "examples": [
+            {
+              "ko": "지하철역 무인발급기에서 등본을 뗐어요.",
+              "en": "I printed a certificate of residence at the machine in the station.",
+              "form": "무인발급기",
+              "level": "haeyo"
+            },
+            {
+              "ko": "무인발급기는 주말에도 쓸 수 있어요.",
+              "en": "The self-service machines work at weekends too.",
+              "form": "무인발급기",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "주말이라 주민센터가 닫았어요.",
+                  "en": "It's the weekend, so the community centre is shut."
+                },
+                {
+                  "s": "B",
+                  "ko": "무인발급기로 떼는 대로 보내 줄게요.",
+                  "en": "I'll send it as soon as I've printed it at a machine."
+                }
+              ],
+              "form": "무인발급기",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8761",
+      "order": 8761,
+      "unit": 439,
+      "tier": "expert",
+      "lemma": "주민등록증",
+      "pos": "noun",
+      "rom": "jumindeungnokjeung",
+      "pron": "주민등녹쯩",
+      "hanja": "住民登錄證",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "resident registration card (national ID card)"
+          ],
+          "examples": [
+            {
+              "ko": "열일곱 살이 되면 주민등록증을 만들어요.",
+              "en": "You get your ID card when you turn seventeen.",
+              "form": "주민등록증",
+              "level": "haeyo"
+            },
+            {
+              "ko": "주민등록증 사진이 너무 옛날 사진이에요.",
+              "en": "The photo on my ID card is really old.",
+              "form": "주민등록증",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "신분증 보여 주세요.",
+                  "en": "Please show me your ID."
+                },
+                {
+                  "s": "B",
+                  "ko": "주민등록증을 집에 두고 와서 운전면허증을 보여 드릴게요.",
+                  "en": "I left my ID card at home, so I'll show you my driving licence."
+                }
+              ],
+              "form": "주민등록증",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8762",
+      "order": 8762,
+      "unit": 439,
+      "tier": "expert",
+      "lemma": "주민등록번호",
+      "pos": "noun",
+      "rom": "jumindeungnokbeonho",
+      "pron": "주민등녹뻔호",
+      "hanja": "住民登錄番號",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "resident registration number (national ID number)"
+          ],
+          "examples": [
+            {
+              "ko": "주민등록번호 뒷자리는 알려 주지 마세요.",
+              "en": "Don't give out the second half of your ID number.",
+              "form": "주민등록번호",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "주민등록번호는 열세 자리예요.",
+              "en": "A resident registration number has thirteen digits.",
+              "form": "주민등록번호",
+              "level": "haeyo",
+              "compound": true
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이 사이트에 주민등록번호를 넣으래요.",
+                  "en": "This site wants my ID number."
+                },
+                {
+                  "s": "B",
+                  "ko": "믿을 수 있는 곳인지 확인하기 전에는 넣지 않는 게 좋아요.",
+                  "en": "Better not enter it until you've checked the site is trustworthy."
+                }
+              ],
+              "form": "주민등록번호",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8763",
+      "order": 8763,
+      "unit": 439,
+      "tier": "expert",
+      "lemma": "세대주",
+      "pos": "noun",
+      "rom": "sedaeju",
+      "hanja": "世帶主",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "head of household"
+          ],
+          "examples": [
+            {
+              "ko": "이사하면서 제가 세대주가 됐어요.",
+              "en": "I became head of household when I moved.",
+              "form": "세대주",
+              "level": "haeyo"
+            },
+            {
+              "ko": "세대주만 신청할 수 있는 지원금이에요.",
+              "en": "Only the head of household can apply for this grant.",
+              "form": "세대주",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "우리 집 세대주가 누구예요?",
+                  "en": "Who is the head of our household?"
+                },
+                {
+                  "s": "B",
+                  "ko": "등본을 떼 보는 대로 알 수 있어요.",
+                  "en": "You'll know as soon as you print a certificate of residence."
+                }
+              ],
+              "form": "세대주",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8764",
+      "order": 8764,
+      "unit": 439,
+      "tier": "expert",
+      "lemma": "세대원",
+      "pos": "noun",
+      "rom": "sedaewon",
+      "hanja": "世帶員",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "household member"
+          ],
+          "examples": [
+            {
+              "ko": "우리 집 세대원은 세 명이에요.",
+              "en": "There are three members in our household.",
+              "form": "세대원",
+              "level": "haeyo"
+            },
+            {
+              "ko": "세대원 모두의 동의가 필요해요.",
+              "en": "You need the consent of all household members.",
+              "form": "세대원",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "저도 이 서류에 서명해야 해요?",
+                  "en": "Do I need to sign this form too?"
+                },
+                {
+                  "s": "B",
+                  "ko": "세대원이라서 서명만 해 주면 될 뿐이에요.",
+                  "en": "You're a household member, so you just need to sign."
+                }
+              ],
+              "form": "세대원",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8765",
+      "order": 8765,
+      "unit": 439,
+      "tier": "expert",
+      "lemma": "출생신고",
+      "pos": "noun",
+      "rom": "chulsaengsingo",
+      "hanja": "出生申告",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "registering a birth"
+          ],
+          "examples": [
+            {
+              "ko": "아기가 태어나고 한 달 안에 출생신고를 했어요.",
+              "en": "We registered the birth within a month.",
+              "form": "출생신고",
+              "level": "haeyo"
+            },
+            {
+              "ko": "출생신고를 하면서 이름을 정했어요.",
+              "en": "We decided on the name when registering the birth.",
+              "form": "출생신고",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "아기 이름 정했어요?",
+                  "en": "Have you chosen the baby's name?"
+                },
+                {
+                  "s": "B",
+                  "ko": "출생신고 하기 전까지 고민할 뿐이에요.",
+                  "en": "We're just thinking it over until we register the birth."
+                }
+              ],
+              "form": "출생신고",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8766",
+      "order": 8766,
+      "unit": 439,
+      "tier": "expert",
+      "lemma": "사망신고",
+      "pos": "noun",
+      "rom": "samangsingo",
+      "hanja": "死亡申告",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "registering a death"
+          ],
+          "examples": [
+            {
+              "ko": "장례 후에 사망신고를 했어요.",
+              "en": "We registered the death after the funeral.",
+              "form": "사망신고",
+              "level": "haeyo"
+            },
+            {
+              "ko": "사망신고는 한 달 안에 해야 해요.",
+              "en": "A death must be registered within a month.",
+              "form": "사망신고",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "장례 끝나고 할 일이 많아요?",
+                  "en": "Is there a lot to do after the funeral?"
+                },
+                {
+                  "s": "B",
+                  "ko": "사망신고를 하는 김에 은행 일도 정리해야 해요.",
+                  "en": "While registering the death, you also have to sort out the bank matters."
+                }
+              ],
+              "form": "사망신고",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8767",
+      "order": 8767,
+      "unit": 439,
+      "tier": "expert",
+      "lemma": "혼인신고",
+      "pos": "noun",
+      "rom": "honinsingo",
+      "hanja": "婚姻申告",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "registering a marriage"
+          ],
+          "examples": [
+            {
+              "ko": "결혼식 전에 혼인신고를 했어요.",
+              "en": "We registered our marriage before the wedding.",
+              "form": "혼인신고",
+              "level": "haeyo"
+            },
+            {
+              "ko": "혼인신고를 해야 법적으로 부부가 돼요.",
+              "en": "You only become legally married once you register it.",
+              "form": "혼인신고",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "결혼식 했는데 아직 혼인신고 안 했어요?",
+                  "en": "You've had the wedding but haven't registered yet?"
+                },
+                {
+                  "s": "B",
+                  "ko": "집을 구하는 대로 할 생각이에요.",
+                  "en": "We're planning to as soon as we find a place."
+                }
+              ],
+              "form": "혼인신고",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8768",
+      "order": 8768,
+      "unit": 439,
+      "tier": "expert",
+      "lemma": "개명",
+      "pos": "noun",
+      "rom": "gaemyeong",
+      "hanja": "改名",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "change of name"
+          ],
+          "note": "개명하다 = to change your name",
+          "examples": [
+            {
+              "ko": "이름이 마음에 안 들어서 개명했어요.",
+              "en": "I didn't like my name, so I changed it.",
+              "form": "개명",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "개명 신청은 법원에 해요.",
+              "en": "You apply to the court to change your name.",
+              "form": "개명",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "이름이 바뀌었네요?",
+                  "en": "Your name has changed?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 작년에 개명했을 뿐이에요.",
+                  "en": "Yes, I just changed it last year."
+                }
+              ],
+              "form": "개명",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8769",
+      "order": 8769,
+      "unit": 439,
+      "tier": "expert",
+      "lemma": "귀화",
+      "pos": "noun",
+      "rom": "gwihwa",
+      "hanja": "歸化",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "naturalisation (becoming a citizen)"
+          ],
+          "note": "귀화하다 = to be naturalised",
+          "examples": [
+            {
+              "ko": "그 선수는 한국으로 귀화했어요.",
+              "en": "That athlete became a Korean citizen.",
+              "form": "귀화",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "귀화 시험을 준비하고 있어요.",
+              "en": "I'm preparing for the naturalisation test.",
+              "form": "귀화",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "귀화하면 국적이 바뀌어요?",
+                  "en": "Does naturalisation change your nationality?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 원래 국적은 포기해야 할 수도 있어요.",
+                  "en": "Yes, and you might have to give up your original one."
+                }
+              ],
+              "form": "귀화",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8770",
+      "order": 8770,
+      "unit": 439,
+      "tier": "expert",
+      "lemma": "영주권",
+      "pos": "noun",
+      "rom": "yeongjugwon",
+      "pron": "영주꿘",
+      "hanja": "永住權",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "permanent residency"
+          ],
+          "examples": [
+            {
+              "ko": "십 년 만에 영주권을 받았어요.",
+              "en": "I got permanent residency after ten years.",
+              "form": "영주권",
+              "level": "haeyo"
+            },
+            {
+              "ko": "영주권이 있으면 비자 걱정이 없어요.",
+              "en": "With permanent residency you do not have to worry about visas.",
+              "form": "영주권",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "계속 한국에 살 거예요?",
+                  "en": "Are you going to stay in Korea?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 영주권을 신청하는 김에 집도 알아보고 있어요.",
+                  "en": "Yes, I'm applying for permanent residency and looking for a house while I'm at it."
+                }
+              ],
+              "form": "영주권",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8771",
+      "order": 8771,
+      "unit": 440,
+      "tier": "expert",
+      "lemma": "이웃사촌",
+      "pos": "noun",
+      "rom": "iutsachon",
+      "pron": "이욷사촌",
+      "hanja": "--四寸",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "neighbours who are as close as family"
+          ],
+          "examples": [
+            {
+              "ko": "옆집과 이웃사촌처럼 지내요.",
+              "en": "We get on with next door like family.",
+              "form": "이웃사촌",
+              "level": "haeyo"
+            },
+            {
+              "ko": "멀리 있는 친척보다 이웃사촌이 나아요.",
+              "en": "A good neighbour is better than a distant relative.",
+              "form": "이웃사촌",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "옆집이랑 친해요?",
+                  "en": "Are you close to your neighbours?"
+                },
+                {
+                  "s": "B",
+                  "ko": "네, 반찬을 나눠 먹는 이웃사촌이에요.",
+                  "en": "Yes, we're like family — we share side dishes."
+                }
+              ],
+              "form": "이웃사촌",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8772",
+      "order": 8772,
+      "unit": 440,
+      "tier": "expert",
+      "lemma": "입주민",
+      "pos": "noun",
+      "rom": "ipjumin",
+      "pron": "입쭈민",
+      "hanja": "入住民",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "resident (of a building or complex)"
+          ],
+          "examples": [
+            {
+              "ko": "입주민만 헬스장을 쓸 수 있어요.",
+              "en": "Only residents can use the gym.",
+              "form": "입주민",
+              "level": "haeyo"
+            },
+            {
+              "ko": "입주민 투표로 관리비를 정했어요.",
+              "en": "Residents voted on the service charge.",
+              "form": "입주민",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "여기 주차해도 돼요?",
+                  "en": "Can I park here?"
+                },
+                {
+                  "s": "B",
+                  "ko": "입주민 전용이라서 방문객은 안 될 뿐이에요.",
+                  "en": "It's for residents only, so visitors can't."
+                }
+              ],
+              "form": "입주민",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8773",
+      "order": 8773,
+      "unit": 440,
+      "tier": "expert",
+      "lemma": "주민회의",
+      "pos": "noun",
+      "rom": "juminhoeui",
+      "pron": "주민회이",
+      "hanja": "住民會議",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "residents' meeting"
+          ],
+          "examples": [
+            {
+              "ko": "주민회의에서 주차 문제를 이야기했어요.",
+              "en": "We discussed parking at the residents' meeting.",
+              "form": "주민회의",
+              "level": "haeyo"
+            },
+            {
+              "ko": "주민회의에 참석하는 사람이 적어요.",
+              "en": "Few people come to the residents' meeting.",
+              "form": "주민회의",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "엘리베이터를 언제 고쳐요?",
+                  "en": "When will the lift be fixed?"
+                },
+                {
+                  "s": "B",
+                  "ko": "주민회의에서 정하는 대로 공사한대요.",
+                  "en": "They'll do the work as soon as the residents' meeting decides."
+                }
+              ],
+              "form": "주민회의",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8774",
+      "order": 8774,
+      "unit": 440,
+      "tier": "expert",
+      "lemma": "아파트단지",
+      "pos": "noun",
+      "rom": "apateudanji",
+      "hanja": "---團地",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "apartment complex (group of blocks)"
+          ],
+          "examples": [
+            {
+              "ko": "아파트단지 안에 놀이터가 있어요.",
+              "en": "There is a playground inside the apartment complex.",
+              "form": "아파트단지",
+              "level": "haeyo"
+            },
+            {
+              "ko": "새로 생긴 아파트단지가 아주 커요.",
+              "en": "The new apartment complex is huge.",
+              "form": "아파트단지",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "어디 살아요?",
+                  "en": "Where do you live?"
+                },
+                {
+                  "s": "B",
+                  "ko": "역 앞 아파트단지에 살 뿐이에요.",
+                  "en": "Just in the apartment complex in front of the station."
+                }
+              ],
+              "form": "아파트단지",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8775",
+      "order": 8775,
+      "unit": 440,
+      "tier": "expert",
+      "lemma": "공동현관",
+      "pos": "noun",
+      "rom": "gongdonghyeongwan",
+      "hanja": "共同玄關",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "shared front entrance (of a building)"
+          ],
+          "examples": [
+            {
+              "ko": "공동현관 비밀번호를 눌렀어요.",
+              "en": "I entered the code for the main entrance.",
+              "form": "공동현관",
+              "level": "haeyo"
+            },
+            {
+              "ko": "공동현관 앞에 택배가 쌓여 있어요.",
+              "en": "Parcels are piled up by the main entrance.",
+              "form": "공동현관",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "건물에 어떻게 들어가요?",
+                  "en": "How do I get into the building?"
+                },
+                {
+                  "s": "B",
+                  "ko": "공동현관 비밀번호를 문자로 보낼 테니까 확인해요.",
+                  "en": "I'll text you the entrance code, so check your messages."
+                }
+              ],
+              "form": "공동현관",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8776",
+      "order": 8776,
+      "unit": 440,
+      "tier": "expert",
+      "lemma": "종량제봉투",
+      "pos": "noun",
+      "rom": "jongnyangjebongtu",
+      "pron": "종냥제봉투",
+      "hanja": "從量制封套",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "pay-as-you-throw rubbish bag (official bin bag)"
+          ],
+          "examples": [
+            {
+              "ko": "쓰레기는 종량제봉투에 넣어 버려야 해요.",
+              "en": "Rubbish must be thrown out in official bin bags.",
+              "form": "종량제봉투",
+              "level": "haeyo"
+            },
+            {
+              "ko": "편의점에서 종량제봉투를 샀어요.",
+              "en": "I bought official rubbish bags at the convenience store.",
+              "form": "종량제봉투",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "아무 봉투에 버려도 돼요?",
+                  "en": "Can I use any bag?"
+                },
+                {
+                  "s": "B",
+                  "ko": "종량제봉투가 아니면 수거를 안 해 갈 거예요.",
+                  "en": "If it's not an official bag, they won't collect it."
+                }
+              ],
+              "form": "종량제봉투",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8777",
+      "order": 8777,
+      "unit": 440,
+      "tier": "expert",
+      "lemma": "대형폐기물",
+      "pos": "noun",
+      "rom": "daehyeongpyegimul",
+      "hanja": "大型廢棄物",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "bulky waste (large items for disposal)"
+          ],
+          "examples": [
+            {
+              "ko": "낡은 소파를 대형폐기물로 신고했어요.",
+              "en": "I booked the old sofa for bulky waste collection.",
+              "form": "대형폐기물",
+              "level": "haeyo",
+              "compound": true
+            },
+            {
+              "ko": "대형폐기물은 스티커를 붙여서 내놓아요.",
+              "en": "Bulky items go out with a sticker on.",
+              "form": "대형폐기물",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "침대를 어떻게 버려요?",
+                  "en": "How do I get rid of a bed?"
+                },
+                {
+                  "s": "B",
+                  "ko": "대형폐기물 신고를 하는 대로 가져갈 거예요.",
+                  "en": "They'll take it as soon as you report it for bulky waste collection."
+                }
+              ],
+              "form": "대형폐기물",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8778",
+      "order": 8778,
+      "unit": 440,
+      "tier": "expert",
+      "lemma": "이중주차",
+      "pos": "noun",
+      "rom": "ijungjucha",
+      "hanja": "二重駐車",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "double parking"
+          ],
+          "examples": [
+            {
+              "ko": "이중주차를 할 때는 기어를 중립에 둬요.",
+              "en": "When you double-park, leave it in neutral.",
+              "form": "이중주차",
+              "level": "haeyo"
+            },
+            {
+              "ko": "이중주차 때문에 차를 못 뺐어요.",
+              "en": "I couldn't get my car out because of double parking.",
+              "form": "이중주차",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "차가 막혀서 못 나가요.",
+                  "en": "I'm blocked in and can't get out."
+                },
+                {
+                  "s": "B",
+                  "ko": "이중주차한 차를 밀면 될 뿐이에요.",
+                  "en": "You just push the double-parked car."
+                }
+              ],
+              "form": "이중주차",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8779",
+      "order": 8779,
+      "unit": 440,
+      "tier": "expert",
+      "lemma": "주차위반",
+      "pos": "noun",
+      "rom": "juchawiban",
+      "hanja": "駐車違反",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "parking offence, illegal parking"
+          ],
+          "examples": [
+            {
+              "ko": "주차위반으로 과태료를 냈어요.",
+              "en": "I paid a fine for a parking offence.",
+              "form": "주차위반",
+              "level": "haeyo"
+            },
+            {
+              "ko": "주차위반 딱지가 붙어 있었어요.",
+              "en": "There was a parking ticket on the car.",
+              "form": "주차위반",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "여기 잠깐 세워도 돼요?",
+                  "en": "Can I stop here for a moment?"
+                },
+                {
+                  "s": "B",
+                  "ko": "잠깐이라도 주차위반으로 걸릴 수 있다니 조심해요.",
+                  "en": "Even a moment can get you a parking ticket, apparently, so be careful."
+                }
+              ],
+              "form": "주차위반",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8780",
+      "order": 8780,
+      "unit": 440,
+      "tier": "expert",
+      "lemma": "민폐",
+      "pos": "noun",
+      "rom": "minpye",
+      "hanja": "民弊",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "nuisance, inconvenience to others"
+          ],
+          "note": "민폐를 끼치다 = to be a nuisance",
+          "examples": [
+            {
+              "ko": "밤늦게 큰 소리로 통화하는 건 민폐예요.",
+              "en": "Making loud calls late at night is a nuisance.",
+              "form": "민폐",
+              "level": "haeyo"
+            },
+            {
+              "ko": "다른 사람에게 민폐를 끼치고 싶지 않아요.",
+              "en": "I don't want to inconvenience anyone.",
+              "form": "민폐",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "같이 가도 될까요?",
+                  "en": "Can I come along?"
+                },
+                {
+                  "s": "B",
+                  "ko": "민폐라니요. 오히려 좋아요.",
+                  "en": "A nuisance? Not at all — I'd love that."
+                }
+              ],
+              "form": "민폐",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8781",
+      "order": 8781,
+      "unit": 440,
+      "tier": "expert",
+      "lemma": "갑질",
+      "pos": "noun",
+      "rom": "gapjil",
+      "pron": "갑찔",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "abuse of power (by someone in a stronger position)"
+          ],
+          "note": "갑질하다 = to throw your weight around",
+          "examples": [
+            {
+              "ko": "손님의 갑질 때문에 직원이 울었어요.",
+              "en": "The employee cried because of a customer's bullying.",
+              "form": "갑질",
+              "level": "haeyo"
+            },
+            {
+              "ko": "회사의 갑질 문제가 뉴스에 나왔어요.",
+              "en": "The company's abuse of power made the news.",
+              "form": "갑질",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "상사가 개인 심부름을 시켜요.",
+                  "en": "My boss makes me run personal errands."
+                },
+                {
+                  "s": "B",
+                  "ko": "그건 갑질이라서 신고할 수 있을 거예요.",
+                  "en": "That's abuse of power — you could report it."
+                }
+              ],
+              "form": "갑질",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8782",
+      "order": 8782,
+      "unit": 440,
+      "tier": "expert",
+      "lemma": "텃세",
+      "pos": "noun",
+      "rom": "teotse",
+      "pron": "턷쎄",
+      "hanja": "-勢",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "cliquishness of established locals (towards newcomers)"
+          ],
+          "note": "텃세를 부리다 = to give newcomers a hard time",
+          "examples": [
+            {
+              "ko": "시골로 이사 갔는데 텃세가 심했어요.",
+              "en": "I moved to the countryside, but the locals were very cliquey.",
+              "form": "텃세",
+              "level": "haeyo"
+            },
+            {
+              "ko": "새 회사에서 텃세를 느꼈어요.",
+              "en": "I felt the old hands closing ranks at my new company.",
+              "form": "텃세",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "동네 사람들이 친절해요?",
+                  "en": "Are the locals friendly?"
+                },
+                {
+                  "s": "B",
+                  "ko": "처음엔 텃세가 있었을 뿐이지 지금은 다 친해요.",
+                  "en": "There was a bit of cliquiness at first, but now we're all friends."
+                }
+              ],
+              "form": "텃세",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8783",
+      "order": 8783,
+      "unit": 440,
+      "tier": "expert",
+      "lemma": "무단투기",
+      "pos": "noun",
+      "rom": "mudantugi",
+      "hanja": "無斷投棄",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "fly-tipping, illegal dumping"
+          ],
+          "examples": [
+            {
+              "ko": "쓰레기 무단투기를 하면 벌금을 내요.",
+              "en": "Fly-tipping gets you a fine.",
+              "form": "무단투기",
+              "level": "haeyo"
+            },
+            {
+              "ko": "골목에 무단투기 금지 표지판이 있어요.",
+              "en": "There's a 'no dumping' sign in the alley.",
+              "form": "무단투기",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "누가 여기에 쓰레기를 버렸어요.",
+                  "en": "Someone has dumped rubbish here."
+                },
+                {
+                  "s": "B",
+                  "ko": "씨씨티비를 확인하는 대로 무단투기한 사람을 찾을 거예요.",
+                  "en": "They'll find the person who dumped it as soon as they check the CCTV."
+                }
+              ],
+              "form": "무단투기",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8784",
+      "order": 8784,
+      "unit": 440,
+      "tier": "expert",
+      "lemma": "흡연구역",
+      "pos": "noun",
+      "rom": "heubyeonguyeok",
+      "pron": "흐변구역",
+      "hanja": "吸煙區域",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "smoking area"
+          ],
+          "examples": [
+            {
+              "ko": "담배는 흡연구역에서만 피우세요.",
+              "en": "Please smoke only in the smoking area.",
+              "form": "흡연구역",
+              "level": "haeyo"
+            },
+            {
+              "ko": "흡연구역이 건물 뒤에 있어요.",
+              "en": "The smoking area is behind the building.",
+              "form": "흡연구역",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "여기서 담배 피워도 돼요?",
+                  "en": "Can I smoke here?"
+                },
+                {
+                  "s": "B",
+                  "ko": "흡연구역이 아니라서 저쪽으로 가셔야 해요.",
+                  "en": "It's not a smoking area, so you'll need to go over there."
+                }
+              ],
+              "form": "흡연구역",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8785",
+      "order": 8785,
+      "unit": 440,
+      "tier": "expert",
+      "lemma": "금연구역",
+      "pos": "noun",
+      "rom": "geumyeonguyeok",
+      "pron": "그면구역",
+      "hanja": "禁煙區域",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "no-smoking area"
+          ],
+          "examples": [
+            {
+              "ko": "버스 정류장은 금연구역이에요.",
+              "en": "Bus stops are no-smoking areas.",
+              "form": "금연구역",
+              "level": "haeyo"
+            },
+            {
+              "ko": "금연구역에서 담배를 피우면 과태료를 내요.",
+              "en": "Smoking in a no-smoking area gets you a fine.",
+              "form": "금연구역",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "공원에서 담배 피워도 돼요?",
+                  "en": "Can you smoke in the park?"
+                },
+                {
+                  "s": "B",
+                  "ko": "요즘 공원은 대부분 금연구역일 뿐이에요.",
+                  "en": "Most parks are no-smoking areas these days."
+                }
+              ],
+              "form": "금연구역",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8786",
+      "order": 8786,
+      "unit": 440,
+      "tier": "expert",
+      "lemma": "에티켓",
+      "pos": "noun",
+      "rom": "etiket",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "etiquette, manners"
+          ],
+          "examples": [
+            {
+              "ko": "공연 중에는 휴대폰을 끄는 게 에티켓이에요.",
+              "en": "It's good manners to turn off your phone during a performance.",
+              "form": "에티켓",
+              "level": "haeyo"
+            },
+            {
+              "ko": "식사 에티켓은 나라마다 달라요.",
+              "en": "Table manners vary from country to country.",
+              "form": "에티켓",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "지하철에서 통화해도 돼요?",
+                  "en": "Is it OK to make calls on the underground?"
+                },
+                {
+                  "s": "B",
+                  "ko": "작게 하면 괜찮지만 길게 하는 건 에티켓에 어긋나요.",
+                  "en": "Quietly is fine, but long calls go against etiquette."
+                }
+              ],
+              "form": "에티켓",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8787",
+      "order": 8787,
+      "unit": 440,
+      "tier": "expert",
+      "lemma": "공중도덕",
+      "pos": "noun",
+      "rom": "gongjungdodeok",
+      "hanja": "公衆道德",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "public morals, public etiquette"
+          ],
+          "examples": [
+            {
+              "ko": "쓰레기를 아무 데나 버리는 건 공중도덕에 어긋나요.",
+              "en": "Dropping litter anywhere goes against public decency.",
+              "form": "공중도덕",
+              "level": "haeyo"
+            },
+            {
+              "ko": "어릴 때부터 공중도덕을 배워야 해요.",
+              "en": "Children should learn public manners from an early age.",
+              "form": "공중도덕",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "사람들이 줄을 안 서요.",
+                  "en": "People aren't queuing."
+                },
+                {
+                  "s": "B",
+                  "ko": "공중도덕을 안 지키다니 실망이에요.",
+                  "en": "Not observing basic public manners — how disappointing."
+                }
+              ],
+              "form": "공중도덕",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8788",
+      "order": 8788,
+      "unit": 440,
+      "tier": "expert",
+      "lemma": "배려석",
+      "pos": "noun",
+      "rom": "baeryeoseok",
+      "hanja": "配慮席",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "priority seat (for those who need it, e.g. pregnant passengers)"
+          ],
+          "examples": [
+            {
+              "ko": "지하철 배려석은 비워 두세요.",
+              "en": "Please leave the priority seats on the underground free.",
+              "form": "배려석",
+              "level": "haeyo"
+            },
+            {
+              "ko": "배려석에 앉은 사람에게 자리를 부탁했어요.",
+              "en": "I asked the person in the priority seat for it.",
+              "form": "배려석",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "저기 자리가 비었어요.",
+                  "en": "There's a free seat over there."
+                },
+                {
+                  "s": "B",
+                  "ko": "배려석이라서 필요한 사람을 위해 비워 두는 것뿐이에요.",
+                  "en": "It's a priority seat, so it's just kept free for those who need it."
+                }
+              ],
+              "form": "배려석",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8789",
+      "order": 8789,
+      "unit": 440,
+      "tier": "expert",
+      "lemma": "꼰대",
+      "pos": "noun",
+      "rom": "kkondae",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "(slang) condescending know-it-all (often an older person or boss)"
+          ],
+          "examples": [
+            {
+              "ko": "\"내가 젊었을 때는\" 하는 말은 꼰대 같아요.",
+              "en": "Saying 'when I was young' sounds like a know-it-all.",
+              "form": "꼰대",
+              "level": "haeyo"
+            },
+            {
+              "ko": "꼰대가 되지 않으려고 노력해요.",
+              "en": "I try not to be patronising.",
+              "form": "꼰대",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "부장님이 또 옛날 얘기를 하셨어요.",
+                  "en": "The department head was going on about the old days again."
+                },
+                {
+                  "s": "B",
+                  "ko": "꼰대 소리 들을까 봐 저는 말을 줄여야겠어요.",
+                  "en": "I'd better talk less myself, in case people call me a know-it-all."
+                }
+              ],
+              "form": "꼰대",
+              "level": "haeyo"
+            }
+          ]
+        }
+      ],
+      "review": "draft"
+    },
+    {
+      "id": "w8790",
+      "order": 8790,
+      "unit": 440,
+      "tier": "expert",
+      "lemma": "관리사무소",
+      "pos": "noun",
+      "rom": "gwallisamuso",
+      "pron": "괄리사무소",
+      "hanja": "管理事務所",
+      "senses": [
+        {
+          "id": "s1",
+          "gloss": [
+            "management office (of an apartment complex)"
+          ],
+          "examples": [
+            {
+              "ko": "관리사무소에서 안내 방송을 했어요.",
+              "en": "The management office made an announcement.",
+              "form": "관리사무소",
+              "level": "haeyo"
+            },
+            {
+              "ko": "관리사무소에 누수를 신고했어요.",
+              "en": "I reported the leak to the management office.",
+              "form": "관리사무소",
+              "level": "haeyo"
+            }
+          ],
+          "dialogues": [
+            {
+              "lines": [
+                {
+                  "s": "A",
+                  "ko": "엘리베이터가 멈췄어요.",
+                  "en": "The lift has stopped."
+                },
+                {
+                  "s": "B",
+                  "ko": "관리사무소에 전화할 테니까 기다려요.",
+                  "en": "I'll call the management office, so wait here."
+                }
+              ],
+              "form": "관리사무소",
               "level": "haeyo"
             }
           ]
