@@ -145,7 +145,7 @@ describe('Scriptable widget', () => {
       globalThis.Date = RealDate;
       Date.now = realNow;
     }
-  });
+  }, 30_000); // the search for a 4-meaning hour starts from now, so its length varies
 
   it('▶ in Scriptable shows every meaning, example and conversation line', async () => {
     const env = makeEnv('large', { online: true, dataUrl: URL_OK, inApp: true });
