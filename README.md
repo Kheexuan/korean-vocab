@@ -75,6 +75,7 @@ Then open http://localhost:5173. To try it on your iPhone over the same Wi-Fi, o
 | `py tools/check_morph.py` | Uses the Kiwi Korean analyser to confirm each example sentence really contains its word, even when conjugated (갔어요 → 가다). Install it first with `py -m pip install kiwipiepy` |
 | `py tools/breakdown.py` | Rebuilds the **word-by-word breakdown** of every example (`data/breakdown.json`). Kiwi splits each sentence into parts, and the English meaning of each part comes from the hand-written `data/lexicon.json`. Run `py tools/breakdown.py --todo` to list parts that still need a meaning. Run it after editing any sentence; `npm run validate` fails if a breakdown is out of date |
 | `node tools/lint-content.mjs` | Flags things worth a human look: endings that don't match the speech level (polite, formal, casual), punctuation and spacing, and English sentences that use he/she (add `--all` to list those) |
+| `node tools/check-rom.cjs` | Checks every romanisation against the spelling (Revised Romanization). Checked exceptions live in `tools/rom-accepted.json`. Common content mistakes are listed in `docs/common-mistakes.md` |
 | `node tools/apply-fixes.cjs fixes.cjs` | Applies review corrections to `data/vocab.json` by entry id (exact text replacements or field changes). It stops without writing if any fix doesn't match |
 | `npm test` | Tests for quiz logic, spaced repetition and the widget (run against a fake Scriptable) |
 | `npm run build` | Validates the data, then builds the site into `dist/` |

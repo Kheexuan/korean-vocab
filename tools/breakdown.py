@@ -93,7 +93,11 @@ STATE_ISSDA = "(-어 있다) be in a state (앉아 있다 = be sitting)"
 # 보다 as a helper verb means "try" after -어/-아 (먹어 보다) but "it seems" after -나 / -(으)ㄴ가
 # (비가 오나 봐요, 바쁜가 봐요). Both are 보다/VX.
 SEEM_BODA = "(-나 보다) it seems, must be"
-SEEM_ENDINGS = ("나", "ㄴ가", "은가", "는가", "가")
+SEEM_ENDINGS = ("나", "ㄴ가", "은가", "는가", "가", "려나", "으려나")
+# 보다/VX is not "try" after -(으)ㄹ까 (놓칠까 봐 = for fear of missing) or after -고 / -다
+# (알고 보니, 하다 보니 = having done / while doing, I found). With no ending before it, it is plain "to see".
+FEAR_BODA = "(-ㄹ까 봐) for fear that, in case"
+FOUND_BODA = "(-고 보니, -다 보니) after doing, I found"
 # 같다 means "the same" on its own but "it seems, I think" after 것/거 (비가 올 것 같아요).
 SEEM_GATDA = "(-ㄴ 것 같다) it seems, I think"
 # 나다 right after -고 (먹고 나서, 하고 나니까) means "after finishing", not "to come out".
@@ -154,6 +158,13 @@ def main():
                             gloss = STATE_ISSDA
                         if k == "보다/VX" and not context.get(x["ko"], {}).get(k) and prev and prev["tag"].startswith("E") and prev["form"] in SEEM_ENDINGS:
                             gloss = SEEM_BODA
+                        if k == "보다/VX" and not own and not context.get(x["ko"], {}).get(k) and prev:
+                            if prev["form"] in ("ㄹ까", "을까"):
+                                gloss = FEAR_BODA
+                            elif prev["tag"] == "EC" and prev["form"] in ("고", "다", "다가"):
+                                gloss = FOUND_BODA
+                            elif not prev["tag"].startswith("E"):
+                                gloss = lexicon.get("보다/VV") or gloss
                         if k == "같다/VA" and not context.get(x["ko"], {}).get(k) and prev and prev["lemma"] in ("것", "거"):
                             gloss = SEEM_GATDA
                         if k in ("나다/VX", "나다/VV") and not context.get(x["ko"], {}).get(k) and prev and prev["tag"] == "EC" and prev["form"] == "고":
