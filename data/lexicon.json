@@ -8243,7 +8243,51 @@
     "단톡/NNG": "group chat",
     "멘션하다/VV": "to tag, mention (online)",
     "인증/NNG": "proof, verification",
-    "사교/NNG": "socialising"
+    "사교/NNG": "socialising",
+    "이닝/NNG": "innings",
+    "역전/NNG": "turnaround, comeback",
+    "타자/NNG": "batter",
+    "루/NNG": "base (in baseball)",
+    "타석/NNG": "at-bat, batting box",
+    "도루/NNG": "stolen base",
+    "투수/NNG": "pitcher",
+    "헛/XPN": "empty, missed (헛스윙 = swing and miss)",
+    "스윙/NNG": "swing",
+    "만루/NNG": "bases loaded",
+    "선발/NNG": "starting (line-up), selection",
+    "사인/NNG": "signal, sign",
+    "다이빙/NNG": "diving",
+    "캐치/NNG": "catch",
+    "땅볼/NNG": "ground ball",
+    "도루하다/VV": "to steal a base",
+    "안타/NNG": "hit (in baseball)",
+    "넷/NR": "four",
+    "홈런/NNG": "home run",
+    "덩크/NNG": "dunk",
+    "슛/NNG": "shot",
+    "환호하다/VV": "to cheer",
+    "네트/NNG": "net",
+    "서브하다/VV": "to serve",
+    "스매싱하다/VV": "to smash (a ball)",
+    "홀/NNG": "hole (in golf)",
+    "타/NNG": "stroke (in golf)",
+    "빗나가다/VV": "to miss, go wide",
+    "영법/NNP": "swimming stroke",
+    "뛰어내리다/VV": "to jump down",
+    "얕다/VA": "to be shallow",
+    "다이빙하다/VV": "to dive",
+    "스쿠버/NNG": "scuba",
+    "바통/NNG": "baton",
+    "주자/NNG": "runner",
+    "부전/NNG": "without fighting",
+    "승/NNG": "win",
+    "전승/NNG": "(부전승) win",
+    "짜릿하다/VA": "to be thrilling",
+    "역전승하다/VV": "to win from behind",
+    "실격되다/VV": "to be disqualified",
+    "판독/NNG": "reading, review",
+    "전설/NNG": "legend",
+    "페어/NNG": "fair"
   },
   "words": {
     "계세요": [
@@ -32104,6 +32148,215 @@
       {
         "f": "이",
         "g": "subject marker"
+      }
+    ],
+    "볼넷": [
+      {
+        "f": "볼넷",
+        "g": "walk (base on balls)",
+        "id": "w8520"
+      }
+    ],
+    "볼넷으로": [
+      {
+        "f": "볼넷",
+        "g": "walk (base on balls)",
+        "id": "w8520"
+      },
+      {
+        "f": "으로",
+        "g": "as, by, through"
+      }
+    ],
+    "볼넷을": [
+      {
+        "f": "볼넷",
+        "g": "walk (base on balls)",
+        "id": "w8520"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "부전승": [
+      {
+        "f": "부전승",
+        "g": "walkover",
+        "id": "w8545"
+      }
+    ],
+    "부전승으로": [
+      {
+        "f": "부전승",
+        "g": "walkover",
+        "id": "w8545"
+      },
+      {
+        "f": "으로",
+        "g": "as, by, through"
+      }
+    ],
+    "부전승은": [
+      {
+        "f": "부전승",
+        "g": "walkover",
+        "id": "w8545"
+      },
+      {
+        "f": "은",
+        "g": "topic marker"
+      }
+    ],
+    "부전승이": [
+      {
+        "f": "부전승",
+        "g": "walkover",
+        "id": "w8545"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "삼점슛": [
+      {
+        "f": "삼점슛",
+        "g": "three-pointer",
+        "id": "w8526"
+      }
+    ],
+    "삼점슛이": [
+      {
+        "f": "삼점슛",
+        "g": "three-pointer",
+        "id": "w8526"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "세계신기록": [
+      {
+        "f": "세계신기록",
+        "g": "world record",
+        "id": "w8543"
+      }
+    ],
+    "세계신기록에": [
+      {
+        "f": "세계신기록",
+        "g": "world record",
+        "id": "w8543"
+      },
+      {
+        "f": "에",
+        "g": "to, against"
+      }
+    ],
+    "세계신기록을": [
+      {
+        "f": "세계신기록",
+        "g": "world record",
+        "id": "w8543"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "세계신기록이": [
+      {
+        "f": "세계신기록",
+        "g": "world record",
+        "id": "w8543"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "덩크슛을": [
+      {
+        "f": "덩크슛",
+        "g": "slam dunk"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "덩크슛": [
+      {
+        "f": "덩크슛",
+        "g": "slam dunk"
+      }
+    ],
+    "자유형으로": [
+      {
+        "f": "자유형",
+        "g": "freestyle (front crawl)"
+      },
+      {
+        "f": "으로",
+        "g": "to, toward; by (means)"
+      }
+    ],
+    "자유형이": [
+      {
+        "f": "자유형",
+        "g": "freestyle (front crawl)"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "자유형은": [
+      {
+        "f": "자유형",
+        "g": "freestyle (front crawl)"
+      },
+      {
+        "f": "은",
+        "g": "topic marker (as for …)"
+      }
+    ],
+    "비디오판독": [
+      {
+        "f": "비디오판독",
+        "g": "video review, VAR"
+      }
+    ],
+    "비디오판독을": [
+      {
+        "f": "비디오판독",
+        "g": "video review, VAR"
+      },
+      {
+        "f": "을",
+        "g": "object marker"
+      }
+    ],
+    "은퇴식이": [
+      {
+        "f": "은퇴식",
+        "g": "retirement ceremony"
+      },
+      {
+        "f": "이",
+        "g": "subject marker"
+      }
+    ],
+    "페어플레이를": [
+      {
+        "f": "페어플레이",
+        "g": "fair play"
+      },
+      {
+        "f": "를",
+        "g": "object marker"
       }
     ]
   },
