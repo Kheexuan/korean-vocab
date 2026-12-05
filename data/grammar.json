@@ -18801,6 +18801,1907 @@
      "why": "잠그다 → 잠근 채로."
     }
    ]
+  },
+  {
+   "id": "a-jida",
+   "title": "-아/어지다",
+   "pattern": "Adjective stem + 아/어지다",
+   "meaning": "To become, get (colder, better …)",
+   "explain": [
+    "Added to an adjective, it describes a change: 춥다 → 추워지다 (to get cold), 좋다 → 좋아지다 (to get better).",
+    "The result is a verb, so it takes verb endings: 날씨가 추워지고 있어요, 요즘 바빠졌어요.",
+    "The vowel rule is the same as -아요/-어요: ㅏ or ㅗ → -아지다, other vowels → -어지다, 하다 → 해지다. Irregular stems change as usual: 덥다 → 더워지다, 예쁘다 → 예뻐지다, 빨갛다 → 빨개지다.",
+    "To say something has got better or worse over time, -아/어졌어요 is the usual form: 많이 좋아졌어요."
+   ],
+   "forms": [
+    {
+     "when": "ㅏ or ㅗ stem",
+     "add": "-아지다",
+     "eg": "좋아지다 · 많아지다"
+    },
+    {
+     "when": "Other stems",
+     "add": "-어지다",
+     "eg": "길어지다 · 넓어지다"
+    },
+    {
+     "when": "하다 adjectives",
+     "add": "해지다",
+     "eg": "따뜻해지다 · 건강해지다"
+    },
+    {
+     "when": "ㅂ irregular",
+     "add": "-워지다",
+     "eg": "추워지다 · 쉬워지다"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "날씨가 점점 추워지고 있어요.",
+     "en": "The weather is getting colder and colder."
+    },
+    {
+     "ko": "한국어 실력이 많이 좋아졌어요.",
+     "en": "Your Korean has got a lot better."
+    },
+    {
+     "ko": "봄이 되니까 낮이 길어졌어요.",
+     "en": "Now that it is spring, the days have got longer."
+    },
+    {
+     "ko": "운동을 시작한 후로 건강해졌어요.",
+     "en": "I have got healthier since I started exercising."
+    }
+   ],
+   "tags": [
+    {
+     "f": "지다",
+     "g": "(-아/어지다)",
+     "id": "w1125"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "요즘 물가가 너무 비싸졌어요.",
+     "q": "What does the speaker say about prices?",
+     "options": [
+      "They have gone up",
+      "They have always been high",
+      "They have come down"
+     ],
+     "answer": 0,
+     "why": "비싸지다 = to get expensive."
+    },
+    {
+     "ko": "가게에 손님이 많아졌어요.",
+     "q": "What has changed at the shop?",
+     "options": [
+      "There are more customers now",
+      "There have always been lots of customers",
+      "There are fewer customers now"
+     ],
+     "answer": 0,
+     "why": "많아지다 = to become many, increase."
+    },
+    {
+     "ko": "청소를 하니까 방이 깨끗해졌어요.",
+     "q": "What changed?",
+     "options": [
+      "The room is clean now",
+      "The room was always clean",
+      "The room still needs cleaning"
+     ],
+     "answer": 0,
+     "why": "깨끗해지다 = to become clean."
+    },
+    {
+     "ko": "시험이 가까워지니까 긴장돼요.",
+     "q": "Why is the speaker nervous?",
+     "options": [
+      "The exam is getting closer",
+      "The exam was hard",
+      "The exam is a long way off"
+     ],
+     "answer": 0,
+     "why": "가깝다 → 가까워지다 = to get closer."
+    },
+    {
+     "ko": "발표할 때 얼굴이 빨개졌어요.",
+     "q": "What happened during the presentation?",
+     "options": [
+      "The speaker’s face went red",
+      "The speaker wore red",
+      "The speaker forgot the words"
+     ],
+     "answer": 0,
+     "why": "빨갛다 → 빨개지다 = to turn red."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "날씨가 많이 따뜻___.",
+     "en": "The weather has got much warmer.",
+     "options": [
+      "해졌어요",
+      "했어요",
+      "하겠어요",
+      "해 봤어요"
+     ],
+     "answer": 0,
+     "why": "따뜻하다 → 따뜻해지다 → 따뜻해졌어요."
+    },
+    {
+     "kind": "choose",
+     "ko": "요즘 일이 많___ 바빠요.",
+     "en": "I have had more work lately, so I am busy.",
+     "options": [
+      "아져서",
+      "아서",
+      "으면",
+      "지만"
+     ],
+     "answer": 0,
+     "why": "많다 → 많아지다 → 많아져서."
+    },
+    {
+     "kind": "choose",
+     "ko": "길이 전보다 넓___.",
+     "en": "The road has got wider than before.",
+     "options": [
+      "어졌어요",
+      "었어요",
+      "게 했어요",
+      "을 거예요"
+     ],
+     "answer": 0,
+     "why": "넓다 → 넓어지다 = to get wider."
+    },
+    {
+     "kind": "build",
+     "en": "My Korean has got a lot better.",
+     "answer": [
+      "한국어가",
+      "많이",
+      "좋아졌어요."
+     ],
+     "extra": [
+      "좋았어요."
+     ],
+     "why": "좋다 → 좋아지다 → 좋아졌어요."
+    },
+    {
+     "kind": "build",
+     "en": "The room got clean once I tidied up.",
+     "answer": [
+      "청소를",
+      "하니까",
+      "방이",
+      "깨끗해졌어요."
+     ],
+     "extra": [
+      "깨끗했어요."
+     ],
+     "why": "깨끗하다 → 깨끗해지다."
+    }
+   ]
+  },
+  {
+   "id": "a-itda",
+   "title": "-아/어 있다",
+   "pattern": "Verb stem + 아/어 있다",
+   "meaning": "Is (sitting, open, left …): a state that lasts after an action",
+   "explain": [
+    "It describes the state left after something happened: 앉다 (to sit down) → 앉아 있다 (to be sitting); 문이 열리다 (to open) → 문이 열려 있다 (the door is open).",
+    "It goes with verbs of moving and posture (앉다, 서다, 눕다, 가다, 오다, 남다) and with passive verbs (열리다, 닫히다, 켜지다, 놓이다, 붙다).",
+    "Compare -고 있다, an action going on: 밥을 먹고 있어요 (I am eating). 의자에 앉아 있어요 is a state: I sat down and I am still sitting.",
+    "Honorific: -아/어 계시다: 할머니가 앉아 계세요."
+   ],
+   "forms": [
+    {
+     "when": "ㅏ or ㅗ stem",
+     "add": "-아 있다",
+     "eg": "앉아 있다 · 남아 있다"
+    },
+    {
+     "when": "Other stems",
+     "add": "-어 있다",
+     "eg": "열려 있다 · 붙어 있다"
+    },
+    {
+     "when": "Vowels that merge",
+     "add": "-아/어 있다",
+     "eg": "서 있다 · 와 있다 · 켜져 있다"
+    },
+    {
+     "when": "Honorific",
+     "add": "-아/어 계시다",
+     "eg": "앉아 계시다 · 서 계시다"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "문이 열려 있어요.",
+     "en": "The door is open."
+    },
+    {
+     "ko": "동생은 소파에 누워 있어요.",
+     "en": "My younger sibling is lying on the sofa."
+    },
+    {
+     "ko": "벽에 지도가 붙어 있어요.",
+     "en": "There is a map on the wall."
+    },
+    {
+     "ko": "친구가 벌써 와 있었어요.",
+     "en": "My friend was already there."
+    }
+   ],
+   "tags": [
+    {
+     "f": "있다",
+     "g": "(-어 있다)",
+     "id": "w038"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "불이 켜져 있어요.",
+     "q": "What is the state of the light?",
+     "options": [
+      "It is on",
+      "Someone is turning it on now",
+      "It is off"
+     ],
+     "answer": 0,
+     "why": "켜져 있다 = is on (has been switched on)."
+    },
+    {
+     "ko": "선생님이 교실 앞에 서 계세요.",
+     "q": "Where is the teacher?",
+     "options": [
+      "Standing at the front of the classroom",
+      "Walking to the classroom",
+      "Sitting at the back"
+     ],
+     "answer": 0,
+     "why": "서 계시다 = (honorific) is standing."
+    },
+    {
+     "ko": "가게 문이 닫혀 있어서 그냥 왔어요.",
+     "q": "Why did the speaker come back?",
+     "options": [
+      "The shop was closed",
+      "The shop was crowded",
+      "They forgot their wallet"
+     ],
+     "answer": 0,
+     "why": "닫혀 있다 = is closed."
+    },
+    {
+     "ko": "책상 위에 메모가 놓여 있어요.",
+     "q": "Where is the note?",
+     "options": [
+      "On the desk",
+      "In the bag",
+      "On the wall"
+     ],
+     "answer": 0,
+     "why": "놓여 있다 = has been put, is lying."
+    },
+    {
+     "ko": "지갑에 돈이 조금 남아 있어요.",
+     "q": "What does the speaker say?",
+     "options": [
+      "There is a little money left in the wallet",
+      "The wallet is empty",
+      "They have lost their wallet"
+     ],
+     "answer": 0,
+     "why": "남아 있다 = is left."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "의자에 앉___ 있어요.",
+     "en": "They are sitting on the chair.",
+     "options": [
+      "아",
+      "고",
+      "게",
+      "어"
+     ],
+     "answer": 0,
+     "why": "A posture after sitting down: 앉아 있다."
+    },
+    {
+     "kind": "choose",
+     "ko": "창문이 열___ 있어서 추워요.",
+     "en": "It is cold because the window is open.",
+     "options": [
+      "려",
+      "리고",
+      "릴",
+      "고"
+     ],
+     "answer": 0,
+     "why": "열리다 → 열려 있다 = is open."
+    },
+    {
+     "kind": "choose",
+     "ko": "벽에 사진이 걸___ 있어요.",
+     "en": "There is a photo hanging on the wall.",
+     "options": [
+      "려",
+      "어",
+      "고",
+      "릴"
+     ],
+     "answer": 0,
+     "why": "걸리다 → 걸려 있다 = is hanging."
+    },
+    {
+     "kind": "build",
+     "en": "My friend is lying in bed.",
+     "answer": [
+      "친구가",
+      "침대에",
+      "누워",
+      "있어요."
+     ],
+     "alt": [
+      [
+       "침대에",
+       "친구가",
+       "누워",
+       "있어요."
+      ]
+     ],
+     "extra": [
+      "눕고"
+     ],
+     "why": "눕다 → 누워 있다."
+    },
+    {
+     "kind": "build",
+     "en": "The door is locked.",
+     "answer": [
+      "문이",
+      "잠겨",
+      "있어요."
+     ],
+     "extra": [
+      "잠그고"
+     ],
+     "why": "잠기다 → 잠겨 있다 = is locked."
+    }
+   ]
+  },
+  {
+   "id": "doeda-anida",
+   "title": "N이/가 되다 · 아니다",
+   "pattern": "Noun + 이/가 되다 / 아니다",
+   "meaning": "To become N · to not be N",
+   "explain": [
+    "되다 (to become) and 아니다 (to not be) take 이/가 on the noun, not 을/를: 의사가 되고 싶어요; 저는 학생이 아니에요.",
+    "Use 이 after a consonant and 가 after a vowel: 선생님이 되다, 가수가 되다.",
+    "아니다 is the negative of 이다: 학생이에요 → 학생이 아니에요. N이/가 아니라 means \"not … but\": 오늘이 아니라 내일이에요.",
+    "되다 is also used when a time or season comes, or when something turns into something: 봄이 됐어요 (Spring has come), 도움이 될 거예요 (It will help)."
+   ],
+   "forms": [
+    {
+     "when": "Consonant noun",
+     "add": "이 되다 / 아니다",
+     "eg": "선생님이 되다 · 학생이 아니다"
+    },
+    {
+     "when": "Vowel noun",
+     "add": "가 되다 / 아니다",
+     "eg": "가수가 되다 · 제 거가 아니다"
+    },
+    {
+     "when": "Not … but",
+     "add": "N이/가 아니라",
+     "eg": "오늘이 아니라 내일"
+    },
+    {
+     "when": "A time comes",
+     "add": "N이/가 되면",
+     "eg": "여름이 되면"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "커서 선생님이 되고 싶어요.",
+     "en": "I want to be a teacher when I grow up."
+    },
+    {
+     "ko": "이건 제 가방이 아니에요.",
+     "en": "This is not my bag."
+    },
+    {
+     "ko": "벌써 열두 시가 됐어요.",
+     "en": "It is already twelve o’clock."
+    },
+    {
+     "ko": "이번 일은 좋은 경험이 됐어요.",
+     "en": "This was a good experience for me."
+    }
+   ],
+   "tags": [
+    {
+     "f": "이",
+     "g": "(with 되다/아니다)"
+    },
+    {
+     "f": "가",
+     "g": "(with 되다/아니다)"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "저는 한국 사람이 아니에요.",
+     "q": "What does the speaker say?",
+     "options": [
+      "They are not Korean",
+      "They are Korean",
+      "They want to become Korean"
+     ],
+     "answer": 0,
+     "why": "이 아니다 = is not."
+    },
+    {
+     "ko": "사촌이 작년에 경찰이 됐어요.",
+     "q": "What happened last year?",
+     "options": [
+      "The cousin became a police officer",
+      "The cousin met a police officer",
+      "The cousin left the police"
+     ],
+     "answer": 0,
+     "why": "이 되다 = to become."
+    },
+    {
+     "ko": "이건 무료가 아니라 할인이에요.",
+     "q": "What is said about this?",
+     "options": [
+      "It is discounted, not free",
+      "It is free",
+      "It is full price"
+     ],
+     "answer": 0,
+     "why": "가 아니라 = not … but."
+    },
+    {
+     "ko": "겨울이 되면 스키를 타러 가요.",
+     "q": "When does the speaker go skiing?",
+     "options": [
+      "When winter comes",
+      "Before winter",
+      "All year round"
+     ],
+     "answer": 0,
+     "why": "이 되면 = when (it) comes, when (it) becomes."
+    },
+    {
+     "ko": "그 사람은 범인이 아니었어요.",
+     "q": "What turned out to be true?",
+     "options": [
+      "That person was not the culprit",
+      "That person was the culprit",
+      "That person caught the culprit"
+     ],
+     "answer": 0,
+     "why": "이 아니었다 = was not."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "저는 가수___ 되고 싶어요.",
+     "en": "I want to become a singer.",
+     "options": [
+      "가",
+      "를",
+      "에",
+      "이"
+     ],
+     "answer": 0,
+     "why": "되다 takes 이/가; 가수 ends in a vowel → 가."
+    },
+    {
+     "kind": "choose",
+     "ko": "이건 제 책___ 아니에요.",
+     "en": "This is not my book.",
+     "options": [
+      "이",
+      "을",
+      "가",
+      "에"
+     ],
+     "answer": 0,
+     "why": "아니다 takes 이/가; 책 ends in a consonant → 이."
+    },
+    {
+     "kind": "choose",
+     "ko": "벌써 여름___ 됐어요.",
+     "en": "It is already summer.",
+     "options": [
+      "이",
+      "을",
+      "가",
+      "에서"
+     ],
+     "answer": 0,
+     "why": "A season comes: 여름이 되다."
+    },
+    {
+     "kind": "build",
+     "en": "I am not a student.",
+     "answer": [
+      "저는",
+      "학생이",
+      "아니에요."
+     ],
+     "extra": [
+      "학생을"
+     ],
+     "why": "아니다 takes 이/가: 학생이 아니에요."
+    },
+    {
+     "kind": "build",
+     "en": "I want to become a doctor.",
+     "answer": [
+      "저는",
+      "의사가",
+      "되고",
+      "싶어요."
+     ],
+     "extra": [
+      "의사를"
+     ],
+     "why": "되다 takes 이/가: 의사가 되다."
+    }
+   ]
+  },
+  {
+   "id": "jung",
+   "title": "중 · -는 중이다",
+   "pattern": "Noun + 중 · Verb stem + 는 중이다",
+   "meaning": "In the middle of, during; be (doing) right now",
+   "explain": [
+    "After a noun, 중 means \"in the middle of\": 회의 중이에요 (I am in a meeting), 수업 중에 (during class), 공사 중 (under construction).",
+    "After a verb, -는 중이다 is something happening right now: 지금 가는 중이에요 (I am on my way).",
+    "-는 중이다 is close to -고 있다 but stresses that you are busy with it at this moment: 밥 먹는 중이에요 (I am eating just now).",
+    "중에(서) after a group means \"among, out of\": 이 중에서 하나 고르세요 (Pick one of these)."
+   ],
+   "forms": [
+    {
+     "when": "Noun",
+     "add": "N 중",
+     "eg": "회의 중 · 통화 중"
+    },
+    {
+     "when": "Verb",
+     "add": "-는 중이다",
+     "eg": "가는 중 · 찾는 중"
+    },
+    {
+     "when": "During",
+     "add": "N 중에",
+     "eg": "수업 중에 · 식사 중에"
+    },
+    {
+     "when": "Among",
+     "add": "N 중에서",
+     "eg": "이 중에서"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "지금 회의 중이라서 나중에 전화할게요.",
+     "en": "I am in a meeting now, so I will call you later."
+    },
+    {
+     "ko": "집에 가는 중이에요.",
+     "en": "I am on my way home."
+    },
+    {
+     "ko": "수업 중에는 휴대폰을 꺼 주세요.",
+     "en": "Please turn off your phones during class."
+    },
+    {
+     "ko": "이 길은 공사 중이에요.",
+     "en": "This road is under construction."
+    }
+   ],
+   "tags": [
+    {
+     "f": "중",
+     "g": "in the middle of",
+     "id": "w1223"
+    },
+    {
+     "f": "중",
+     "g": "in the middle of"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "지금 통화 중이에요.",
+     "q": "What is the person doing?",
+     "options": [
+      "Talking on the phone",
+      "Waiting for a call",
+      "Buying a phone"
+     ],
+     "answer": 0,
+     "why": "통화 중 = on the phone."
+    },
+    {
+     "ko": "엄마가 저녁을 만드는 중이에요.",
+     "q": "What is Mum doing?",
+     "options": [
+      "Making dinner right now",
+      "Going to make dinner later",
+      "Has finished making dinner"
+     ],
+     "answer": 0,
+     "why": "-는 중이다 = in the middle of doing."
+    },
+    {
+     "ko": "운전 중에는 문자를 보내면 안 돼요.",
+     "q": "When shouldn’t you send texts?",
+     "options": [
+      "While driving",
+      "Before driving",
+      "After driving"
+     ],
+     "answer": 0,
+     "why": "운전 중에 = while driving."
+    },
+    {
+     "ko": "이 엘리베이터는 점검 중입니다.",
+     "q": "Why can’t you use the lift?",
+     "options": [
+      "It is being checked",
+      "It is full",
+      "It has closed for good"
+     ],
+     "answer": 0,
+     "why": "점검 중 = being inspected."
+    },
+    {
+     "ko": "새 집을 알아보는 중이에요.",
+     "q": "What is the speaker doing?",
+     "options": [
+      "Looking for a new home",
+      "Moving into a new home",
+      "Selling their home"
+     ],
+     "answer": 0,
+     "why": "알아보는 중 = in the middle of looking into."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "지금 밥을 먹는 ___이에요.",
+     "en": "I am eating right now.",
+     "options": [
+      "중",
+      "동안",
+      "때",
+      "후"
+     ],
+     "answer": 0,
+     "why": "-는 중이다 = in the middle of doing."
+    },
+    {
+     "kind": "choose",
+     "ko": "지금 가___ 중이에요.",
+     "en": "I am on my way.",
+     "options": [
+      "는",
+      "ㄴ",
+      "ㄹ",
+      "고"
+     ],
+     "answer": 0,
+     "why": "가다 → 가는 중."
+    },
+    {
+     "kind": "choose",
+     "ko": "수업 ___이라서 전화를 못 받아요.",
+     "en": "I am in class, so I can’t answer the phone.",
+     "options": [
+      "중",
+      "동안",
+      "때",
+      "전"
+     ],
+     "answer": 0,
+     "why": "수업 중 = in class, during class."
+    },
+    {
+     "kind": "build",
+     "en": "I am in a meeting right now.",
+     "answer": [
+      "지금",
+      "회의",
+      "중이에요."
+     ],
+     "extra": [
+      "동안"
+     ],
+     "why": "회의 중이에요 = I am in a meeting."
+    },
+    {
+     "kind": "build",
+     "en": "I am looking for my keys.",
+     "answer": [
+      "열쇠를",
+      "찾는",
+      "중이에요."
+     ],
+     "extra": [
+      "찾은"
+     ],
+     "why": "찾다 → 찾는 중이다."
+    }
+   ]
+  },
+  {
+   "id": "ina",
+   "title": "(이)나",
+   "pattern": "Noun + (이)나",
+   "meaning": "Or; as many as (a lot); any (누구나)",
+   "explain": [
+    "Between two nouns it means \"or\": 커피나 차 마실래요? After a consonant use 이나: 빵이나 밥.",
+    "After a number it shows surprise that the amount is large: 두 시간이나 기다렸어요 (I waited a whole two hours).",
+    "With question words it means \"any\": 누구나 (anyone), 언제나 (always), 어디나 (anywhere), 아무거나 (anything).",
+    "It can also mean \"just …, for want of anything better\": 영화나 볼까요? (Shall we just watch a film?)."
+   ],
+   "forms": [
+    {
+     "when": "Vowel noun",
+     "add": "나",
+     "eg": "커피나 · 세 개나"
+    },
+    {
+     "when": "Consonant noun",
+     "add": "이나",
+     "eg": "빵이나 · 한 시간이나"
+    },
+    {
+     "when": "Question words",
+     "add": "-나",
+     "eg": "누구나 · 언제나 · 아무거나"
+    },
+    {
+     "when": "A or B",
+     "add": "N(이)나 N",
+     "eg": "버스나 지하철"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "주말에는 보통 영화나 드라마를 봐요.",
+     "en": "At the weekend I usually watch a film or a drama."
+    },
+    {
+     "ko": "버스가 안 와서 삼십 분이나 기다렸어요.",
+     "en": "The bus did not come, so I waited a whole thirty minutes."
+    },
+    {
+     "ko": "이 공원은 누구나 무료로 들어갈 수 있어요.",
+     "en": "Anyone can go into this park for free."
+    },
+    {
+     "ko": "심심한데 산책이나 할까요?",
+     "en": "I am bored. Shall we just go for a walk?"
+    }
+   ],
+   "tags": [
+    {
+     "f": "이나"
+    },
+    {
+     "f": "나",
+     "g": "or"
+    },
+    {
+     "f": "나",
+     "g": "as much as"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "커피를 다섯 잔이나 마셨어요.",
+     "q": "What does the speaker think?",
+     "options": [
+      "Five cups is a lot",
+      "Five cups is not enough",
+      "They only had a little"
+     ],
+     "answer": 0,
+     "why": "이나 after a number = as many as."
+    },
+    {
+     "ko": "펜이나 연필로 쓰세요.",
+     "q": "What can you write with?",
+     "options": [
+      "A pen or a pencil",
+      "Only a pen",
+      "Neither"
+     ],
+     "answer": 0,
+     "why": "이나 between nouns = or."
+    },
+    {
+     "ko": "그 문제는 누구나 풀 수 있어요.",
+     "q": "Who can solve the problem?",
+     "options": [
+      "Anyone",
+      "No one",
+      "Only experts"
+     ],
+     "answer": 0,
+     "why": "누구나 = anyone."
+    },
+    {
+     "ko": "같은 영화를 세 번이나 봤어요.",
+     "q": "What does the speaker say?",
+     "options": [
+      "They watched the same film three times, which is a lot",
+      "They watched it only once",
+      "They want to watch it three times"
+     ],
+     "answer": 0,
+     "why": "번이나 = as many as … times."
+    },
+    {
+     "ko": "배고프면 라면이나 먹자.",
+     "q": "What is suggested?",
+     "options": [
+      "Just having some ramyeon",
+      "Going to a restaurant",
+      "Not eating"
+     ],
+     "answer": 0,
+     "why": "이나 = just … (nothing special)."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "버스___ 지하철을 타세요.",
+     "en": "Take the bus or the underground.",
+     "options": [
+      "나",
+      "이나",
+      "랑",
+      "도"
+     ],
+     "answer": 0,
+     "why": "버스 ends in a vowel → 나."
+    },
+    {
+     "kind": "choose",
+     "ko": "한 시간___ 기다렸어요.",
+     "en": "I waited a whole hour.",
+     "options": [
+      "이나",
+      "나",
+      "만",
+      "도"
+     ],
+     "answer": 0,
+     "why": "시간 ends in a consonant → 이나 (as many as)."
+    },
+    {
+     "kind": "choose",
+     "ko": "이 노래는 누구___ 알아요.",
+     "en": "Everyone knows this song.",
+     "options": [
+      "나",
+      "도",
+      "가",
+      "를"
+     ],
+     "answer": 0,
+     "why": "누구나 = anyone, everyone."
+    },
+    {
+     "kind": "build",
+     "en": "Shall we drink tea or coffee?",
+     "answer": [
+      "차나",
+      "커피",
+      "마실까요?"
+     ],
+     "extra": [
+      "차를"
+     ],
+     "why": "N나 N = N or N."
+    },
+    {
+     "kind": "build",
+     "en": "I drank as many as three cups.",
+     "answer": [
+      "세",
+      "잔이나",
+      "마셨어요."
+     ],
+     "extra": [
+      "잔만"
+     ],
+     "why": "잔이나 = as many as … cups."
+    }
+   ]
+  },
+  {
+   "id": "myeo",
+   "title": "-(으)며",
+   "pattern": "Verb or adjective stem + (으)며",
+   "meaning": "And; while (formal and written style)",
+   "explain": [
+    "-(으)며 is a formal version of two endings: -고 (and): 서울은 수도이며 가장 큰 도시입니다; and -(으)면서 (while): 음악을 들으며 걸었어요.",
+    "It is common in writing, the news and speeches. In conversation -고 and -(으)면서 are more usual, though 웃으며 and 하며 turn up in everyday stories too.",
+    "After a vowel or ㄹ stem add -며 (하며, 울며); after a consonant add -으며 (웃으며, 먹으며). 듣다 → 들으며, 걷다 → 걸으며. After a noun, 이다 gives (이)며.",
+    "In the \"and\" sense it can take the past: 회의는 두 시간 동안 진행되었으며 …."
+   ],
+   "forms": [
+    {
+     "when": "Vowel or ㄹ stem",
+     "add": "-며",
+     "eg": "하며 · 울며"
+    },
+    {
+     "when": "Consonant stem",
+     "add": "-으며",
+     "eg": "웃으며 · 들으며"
+    },
+    {
+     "when": "Noun",
+     "add": "(이)며",
+     "eg": "수도이며 · 가수이며"
+    },
+    {
+     "when": "Past (and)",
+     "add": "-았/었으며",
+     "eg": "왔으며 · 진행되었으며"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "아이가 웃으며 손을 흔들었어요.",
+     "en": "The child waved, smiling."
+    },
+    {
+     "ko": "비를 맞으며 집까지 걸어왔어요.",
+     "en": "I walked home in the rain."
+    },
+    {
+     "ko": "서울은 한국의 수도이며 가장 큰 도시입니다.",
+     "en": "Seoul is the capital of Korea and its largest city."
+    },
+    {
+     "ko": "우리는 커피를 마시며 이야기를 나눴어요.",
+     "en": "We chatted over coffee."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-며"
+    },
+    {
+     "f": "-으며"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "그 사람은 노래를 부르며 춤을 췄어요.",
+     "q": "What did the person do?",
+     "options": [
+      "Sang and danced at the same time",
+      "Sang, then went home",
+      "Only danced"
+     ],
+     "answer": 0,
+     "why": "-며 = while."
+    },
+    {
+     "ko": "이 식당은 음식이 맛있으며 가격도 저렴합니다.",
+     "q": "What is said about the restaurant?",
+     "options": [
+      "The food is good and it is cheap",
+      "The food is good but it is expensive",
+      "It is cheap but the food is not good"
+     ],
+     "answer": 0,
+     "why": "-으며 = and."
+    },
+    {
+     "ko": "할머니는 옛날 사진을 보며 웃으셨어요.",
+     "q": "What did Grandma do?",
+     "options": [
+      "Smiled while looking at old photos",
+      "Took some new photos",
+      "Cried over old photos"
+     ],
+     "answer": 0,
+     "why": "보며 = while looking."
+    },
+    {
+     "ko": "회의는 두 시간 동안 진행되었으며 많은 의견이 나왔습니다.",
+     "q": "What happened at the meeting?",
+     "options": [
+      "It lasted two hours and many views were put forward",
+      "It was cancelled",
+      "It lasted twenty minutes"
+     ],
+     "answer": 0,
+     "why": "-었으며 = and (past)."
+    },
+    {
+     "ko": "학생들은 음악을 들으며 공부해요.",
+     "q": "What do the students do?",
+     "options": [
+      "Study while listening to music",
+      "Listen to music after studying",
+      "Study in silence"
+     ],
+     "answer": 0,
+     "why": "듣다 → 들으며 = while listening."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "아이가 울___ 엄마를 찾았어요.",
+     "en": "The child looked for their mum, crying.",
+     "options": [
+      "며",
+      "으며",
+      "고서",
+      "자"
+     ],
+     "answer": 0,
+     "why": "ㄹ stem: 울다 → 울며."
+    },
+    {
+     "kind": "choose",
+     "ko": "친구는 웃___ 대답했어요.",
+     "en": "My friend answered with a smile.",
+     "options": [
+      "으며",
+      "며",
+      "어서",
+      "더니"
+     ],
+     "answer": 0,
+     "why": "Consonant stem: 웃다 → 웃으며."
+    },
+    {
+     "kind": "choose",
+     "ko": "이 책은 재미있___ 유익합니다.",
+     "en": "This book is fun and useful.",
+     "options": [
+      "으며",
+      "며",
+      "으면",
+      "어서"
+     ],
+     "answer": 0,
+     "why": "재미있다 → 재미있으며 = and."
+    },
+    {
+     "kind": "build",
+     "en": "We talked as we walked.",
+     "answer": [
+      "우리는",
+      "걸으며",
+      "이야기했어요."
+     ],
+     "extra": [
+      "걷으며"
+     ],
+     "why": "걷다 → 걸으며 (ㄷ becomes ㄹ)."
+    },
+    {
+     "kind": "build",
+     "en": "The child waved, smiling.",
+     "answer": [
+      "아이가",
+      "웃으며",
+      "손을",
+      "흔들었어요."
+     ],
+     "extra": [
+      "웃며"
+     ],
+     "why": "Consonant stem: 웃으며."
+    }
+   ]
+  },
+  {
+   "id": "euni",
+   "title": "-(으)니",
+   "pattern": "Verb stem + (으)니",
+   "meaning": "When (I did …, I found); since, as",
+   "explain": [
+    "Discovery: what you did, then what you found. 문을 열어 보니 아무도 없었어요 (When I opened the door, there was nobody there). It is very common with 보니: 그러고 보니, 듣고 보니, 와 보니.",
+    "Reason: a short, slightly more formal -(으)니까: 이왕 시작했으니 끝까지 해요 (Since we have started, let’s finish).",
+    "After a vowel or ㄹ stem add -니 (보니, 하니; 살다 → 사니); after a consonant add -으니 (입으니, 먹으니).",
+    "In the discovery use the first part is something you already did, and the end is what you found or realise (often -았/었어요 or -네요)."
+   ],
+   "forms": [
+    {
+     "when": "Vowel stem",
+     "add": "-니",
+     "eg": "보니 · 하니"
+    },
+    {
+     "when": "Consonant stem",
+     "add": "-으니",
+     "eg": "입으니 · 먹으니"
+    },
+    {
+     "when": "Past reason",
+     "add": "-았/었으니",
+     "eg": "시작했으니 · 늦었으니"
+    },
+    {
+     "when": "Found out",
+     "add": "-고 보니 · -아/어 보니",
+     "eg": "듣고 보니 · 가 보니"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "집에 와 보니 택배가 와 있었어요.",
+     "en": "When I got home, I found a parcel had arrived."
+    },
+    {
+     "ko": "그러고 보니 오늘이 금요일이네요.",
+     "en": "Come to think of it, today is Friday."
+    },
+    {
+     "ko": "비가 오니 밖에 나가지 맙시다.",
+     "en": "Since it is raining, let’s not go out."
+    },
+    {
+     "ko": "이 옷을 입으니 훨씬 젊어 보여요.",
+     "en": "You look much younger in these clothes."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-니",
+     "g": "when, since"
+    },
+    {
+     "f": "-으니"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "창문을 열어 보니 눈이 오고 있었어요.",
+     "q": "What did the speaker find?",
+     "options": [
+      "It was snowing",
+      "The window was broken",
+      "It had stopped snowing"
+     ],
+     "answer": 0,
+     "why": "열어 보니 = when I opened (and looked)."
+    },
+    {
+     "ko": "이야기를 듣고 보니 이해가 돼요.",
+     "q": "How does the speaker feel now?",
+     "options": [
+      "Now they have heard it, they understand",
+      "They do not want to listen",
+      "They still do not understand"
+     ],
+     "answer": 0,
+     "why": "듣고 보니 = now that I have heard it."
+    },
+    {
+     "ko": "벌써 열 시가 넘었으니 내일 이야기해요.",
+     "q": "Why talk tomorrow?",
+     "options": [
+      "It is already past ten",
+      "They are busy tomorrow",
+      "They are angry"
+     ],
+     "answer": 0,
+     "why": "-었으니 = since (reason)."
+    },
+    {
+     "ko": "약을 먹으니 좀 나아졌어요.",
+     "q": "What happened after the medicine?",
+     "options": [
+      "They felt a bit better",
+      "They felt worse",
+      "They forgot to take it"
+     ],
+     "answer": 0,
+     "why": "먹으니 = when I took it."
+    },
+    {
+     "ko": "가게에 가 보니 문이 닫혀 있었어요.",
+     "q": "What did the speaker find at the shop?",
+     "options": [
+      "It was closed",
+      "It was crowded",
+      "It had a sale"
+     ],
+     "answer": 0,
+     "why": "가 보니 = when I went (and saw)."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "먹어 보___ 생각보다 맛있었어요.",
+     "en": "When I tried it, it was tastier than I expected.",
+     "options": [
+      "니",
+      "으니",
+      "면",
+      "려고"
+     ],
+     "answer": 0,
+     "why": "보다 ends in a vowel → 보니."
+    },
+    {
+     "kind": "choose",
+     "ko": "옷을 입___ 딱 맞았어요.",
+     "en": "When I put the clothes on, they fitted perfectly.",
+     "options": [
+      "으니",
+      "니",
+      "어서",
+      "으면"
+     ],
+     "answer": 0,
+     "why": "Consonant stem: 입다 → 입으니."
+    },
+    {
+     "kind": "choose",
+     "ko": "이미 늦었___ 택시를 탑시다.",
+     "en": "We are already late, so let’s take a taxi.",
+     "options": [
+      "으니",
+      "니",
+      "면서",
+      "지만"
+     ],
+     "answer": 0,
+     "why": "Past + reason: 늦었으니."
+    },
+    {
+     "kind": "build",
+     "en": "Come to think of it, it is your birthday today.",
+     "answer": [
+      "그러고",
+      "보니",
+      "오늘이",
+      "생일이네요."
+     ],
+     "extra": [
+      "보면"
+     ],
+     "why": "그러고 보니 = come to think of it."
+    },
+    {
+     "kind": "build",
+     "en": "When I opened the door, nobody was there.",
+     "answer": [
+      "문을",
+      "열어",
+      "보니",
+      "아무도",
+      "없었어요."
+     ],
+     "extra": [
+      "보면"
+     ],
+     "why": "열어 보니 = when I opened (and found)."
+    }
+   ]
+  },
+  {
+   "id": "handa",
+   "title": "-다 · -ㄴ다/-는다 (plain style)",
+   "pattern": "Adjective + 다 · Verb + ㄴ다/는다",
+   "meaning": "Plain statements and exclamations (와, 맛있다!)",
+   "explain": [
+    "This is the plain style (한다체). In speech it is used for exclamations and talking to yourself: 와, 맛있다! 버스 온다! 시간 진짜 빨리 간다.",
+    "It is also the style of diaries, newspapers, books and essays: 나는 매일 일기를 쓴다.",
+    "Adjectives and 이다 keep -다: 좋다, 학생이다. Verbs add -ㄴ다 after a vowel or ㄹ (간다, 온다; 살다 → 산다) and -는다 after a consonant (먹는다, 읽는다). Past and future just add -다: 갔다, 먹었다, 하겠다.",
+    "Said to another person it is casual, like 반말, so keep it for close friends and exclamations. 맛있다 and 재미있다 are adjectives: never 맛있는다."
+   ],
+   "forms": [
+    {
+     "when": "Adjective, 이다",
+     "add": "-다",
+     "eg": "좋다 · 춥다 · 학생이다"
+    },
+    {
+     "when": "Verb, vowel or ㄹ stem",
+     "add": "-ㄴ다",
+     "eg": "간다 · 온다 · 산다"
+    },
+    {
+     "when": "Verb, consonant stem",
+     "add": "-는다",
+     "eg": "먹는다 · 읽는다"
+    },
+    {
+     "when": "Past",
+     "add": "-았/었다",
+     "eg": "갔다 · 먹었다"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "와, 이 국수 진짜 맛있다!",
+     "en": "Wow, these noodles are really good!"
+    },
+    {
+     "ko": "밖에 눈 온다! 올해 첫눈이야.",
+     "en": "It is snowing outside! It is the first snow this year."
+    },
+    {
+     "ko": "나는 매일 아침 신문을 읽는다.",
+     "en": "I read the newspaper every morning."
+    },
+    {
+     "ko": "시간이 정말 빨리 간다.",
+     "en": "Time really flies."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-다",
+     "g": "plain ending"
+    },
+    {
+     "f": "-다",
+     "g": "(plain statement)"
+    },
+    {
+     "f": "-ㄴ다",
+     "g": "plain ending"
+    },
+    {
+     "f": "-는다",
+     "g": "casual statement"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "와, 바다가 정말 넓다!",
+     "q": "What is the speaker doing?",
+     "options": [
+      "Exclaiming at how wide the sea is",
+      "Asking about the sea",
+      "Saying they do not like the sea"
+     ],
+     "answer": 0,
+     "why": "Adjective + 다 = an exclamation."
+    },
+    {
+     "ko": "버스 온다! 빨리 뛰어!",
+     "q": "What is happening?",
+     "options": [
+      "The bus is coming",
+      "The bus has gone",
+      "The bus is late"
+     ],
+     "answer": 0,
+     "why": "온다 = (it) is coming."
+    },
+    {
+     "ko": "오늘 날씨 진짜 덥다.",
+     "q": "What does the speaker think?",
+     "options": [
+      "It is really hot today",
+      "It is cold today",
+      "It will be hot tomorrow"
+     ],
+     "answer": 0,
+     "why": "덥다 = it is hot (plain style)."
+    },
+    {
+     "ko": "동생은 매일 밤 늦게 잔다.",
+     "q": "What does the younger sibling do?",
+     "options": [
+      "Goes to bed late every night",
+      "Got up late today",
+      "Never sleeps"
+     ],
+     "answer": 0,
+     "why": "잔다 = sleeps (plain style)."
+    },
+    {
+     "ko": "이 사진 정말 잘 나왔다.",
+     "q": "What does the speaker say?",
+     "options": [
+      "This photo has come out really well",
+      "This photo is blurry",
+      "They want to take another photo"
+     ],
+     "answer": 0,
+     "why": "나왔다 = came out (plain past)."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "아이가 책을 ___.",
+     "en": "The child is reading a book.",
+     "options": [
+      "읽는다",
+      "읽은다",
+      "읽다가",
+      "읽니다"
+     ],
+     "answer": 0,
+     "why": "Consonant-stem verb → -는다: 읽는다."
+    },
+    {
+     "kind": "choose",
+     "ko": "이 케이크 정말 ___!",
+     "en": "This cake is really nice!",
+     "options": [
+      "맛있다",
+      "맛있는다",
+      "맛있은다",
+      "맛있어다"
+     ],
+     "answer": 0,
+     "why": "맛있다 is an adjective, so it keeps -다."
+    },
+    {
+     "kind": "choose",
+     "ko": "우리 동생은 서울에 ___.",
+     "en": "My younger sibling lives in Seoul.",
+     "options": [
+      "산다",
+      "살는다",
+      "살은다",
+      "사는다"
+     ],
+     "answer": 0,
+     "why": "ㄹ stem: 살다 → 산다."
+    },
+    {
+     "kind": "build",
+     "en": "Wow, the sea is beautiful!",
+     "answer": [
+      "와,",
+      "바다가",
+      "예쁘다!"
+     ],
+     "extra": [
+      "예쁜다!"
+     ],
+     "why": "예쁘다 is an adjective: 예쁘다!"
+    },
+    {
+     "kind": "build",
+     "en": "I write in my diary every day.",
+     "answer": [
+      "나는",
+      "매일",
+      "일기를",
+      "쓴다."
+     ],
+     "alt": [
+      [
+       "매일",
+       "나는",
+       "일기를",
+       "쓴다."
+      ]
+     ],
+     "extra": [
+      "쓰는다."
+     ],
+     "why": "Vowel-stem verb → -ㄴ다: 쓴다."
+    }
+   ]
+  },
+  {
+   "id": "n-ji",
+   "title": "-(으)ㄴ 지 (time since)",
+   "pattern": "Verb stem + (으)ㄴ 지 + time + 되다",
+   "meaning": "It has been (time) since …",
+   "explain": [
+    "It says how much time has passed since something happened: 한국에 온 지 일 년 됐어요 (It has been a year since I came to Korea).",
+    "The time is followed by 되다, 넘다 or 지나다: 삼 년이 넘었어요, 한참 지났어요. 오래되다 also works: 만난 지 오래됐어요.",
+    "Always use the past modifier -(으)ㄴ: 시작한 지, 먹은 지. Write 지 with a space before it.",
+    "Do not mix it up with -는지 (whether), written without a space: 어디 가는지 몰라요 (I don’t know where they are going)."
+   ],
+   "forms": [
+    {
+     "when": "Vowel stem",
+     "add": "-ㄴ 지",
+     "eg": "온 지 · 시작한 지"
+    },
+    {
+     "when": "Consonant stem",
+     "add": "-은 지",
+     "eg": "먹은 지 · 받은 지"
+    },
+    {
+     "when": "ㄹ stem",
+     "add": "-ㄴ 지 (ㄹ drops)",
+     "eg": "산 지 (살다)"
+    },
+    {
+     "when": "Asking",
+     "add": "-(으)ㄴ 지 얼마나 됐어요?",
+     "eg": "온 지 얼마나 됐어요?"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "한국어를 배운 지 이 년 됐어요.",
+     "en": "It has been two years since I started learning Korean."
+    },
+    {
+     "ko": "서울에 산 지 오래됐어요.",
+     "en": "I have lived in Seoul for a long time."
+    },
+    {
+     "ko": "밥 먹은 지 한 시간도 안 됐어요.",
+     "en": "It has not even been an hour since I ate."
+    },
+    {
+     "ko": "친구를 못 만난 지 벌써 일 년이 넘었어요.",
+     "en": "I have not seen my friend for over a year now."
+    }
+   ],
+   "tags": [
+    {
+     "f": "지",
+     "g": "(-ㄴ 지)"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "이 회사에 들어온 지 삼 년 됐어요.",
+     "q": "How long has the speaker been at the company?",
+     "options": [
+      "Three years",
+      "Three months",
+      "They will join in three years"
+     ],
+     "answer": 0,
+     "why": "들어온 지 삼 년 = three years since joining."
+    },
+    {
+     "ko": "택시를 기다린 지 삼십 분이 넘었어요.",
+     "q": "What is the problem?",
+     "options": [
+      "They have been waiting for a taxi for over 30 minutes",
+      "The taxi ride took 30 minutes",
+      "The taxi is coming in 30 minutes"
+     ],
+     "answer": 0,
+     "why": "기다린 지 … 넘었다 = it has been over … since starting to wait."
+    },
+    {
+     "ko": "결혼한 지 얼마나 됐어요?",
+     "q": "What is being asked?",
+     "options": [
+      "How long they have been married",
+      "When they will get married",
+      "Whether they are married"
+     ],
+     "answer": 0,
+     "why": "-ㄴ 지 얼마나 됐어요? = how long since …?"
+    },
+    {
+     "ko": "머리를 자른 지 일주일밖에 안 됐어요.",
+     "q": "When did they have their hair cut?",
+     "options": [
+      "Only a week ago",
+      "A long time ago",
+      "Next week"
+     ],
+     "answer": 0,
+     "why": "자른 지 일주일 = a week since cutting."
+    },
+    {
+     "ko": "그 영화를 본 지 너무 오래돼서 기억이 잘 안 나요.",
+     "q": "Why can’t the speaker remember the film?",
+     "options": [
+      "They saw it a long time ago",
+      "They have never seen it",
+      "It was boring"
+     ],
+     "answer": 0,
+     "why": "본 지 오래되다 = a long time since seeing."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "한국에 온 ___ 일 년 됐어요.",
+     "en": "It has been a year since I came to Korea.",
+     "options": [
+      "지",
+      "적",
+      "줄",
+      "수"
+     ],
+     "answer": 0,
+     "why": "Time since: -ㄴ 지."
+    },
+    {
+     "kind": "choose",
+     "ko": "점심을 먹___ 지 두 시간 됐어요.",
+     "en": "It has been two hours since I had lunch.",
+     "options": [
+      "은",
+      "는",
+      "을",
+      "던"
+     ],
+     "answer": 0,
+     "why": "Past modifier: 먹은 지."
+    },
+    {
+     "kind": "choose",
+     "ko": "이 집에 ___ 지 오 년이 넘었어요.",
+     "en": "I have lived in this house for over five years.",
+     "options": [
+      "산",
+      "살은",
+      "사는",
+      "살"
+     ],
+     "answer": 0,
+     "why": "살다 → 산 지 (ㄹ drops)."
+    },
+    {
+     "kind": "build",
+     "en": "It has been a long time since I met my friend.",
+     "answer": [
+      "친구를",
+      "만난",
+      "지",
+      "오래됐어요."
+     ],
+     "extra": [
+      "만나는"
+     ],
+     "why": "만나다 → 만난 지."
+    },
+    {
+     "kind": "build",
+     "en": "How long has it been since you started work?",
+     "answer": [
+      "일을",
+      "시작한",
+      "지",
+      "얼마나",
+      "됐어요?"
+     ],
+     "extra": [
+      "시작할"
+     ],
+     "why": "시작하다 → 시작한 지."
+    }
+   ]
+  },
+  {
+   "id": "aseoyo",
+   "title": "-아/어서요 · -(으)니까요",
+   "pattern": "Verb stem + 아/어서요 · (으)니까요; Noun + (이)라서요",
+   "meaning": "Because … (giving the reason as the answer)",
+   "explain": [
+    "When someone asks 왜요? (Why?), you can answer with the reason alone and add 요 to the reason ending: 피곤해서요 (Because I am tired).",
+    "-아/어서요 is a plain reason. -(으)니까요 sounds more like \"because, you see\" and is used to explain or justify: 내일 시험이 있으니까요.",
+    "After a noun use -(이)라서요: 세일이라서요 (Because there is a sale). With friends drop 요: 피곤해서, 바쁘니까.",
+    "The reason can also come after the main sentence, like an afterthought: 오늘은 일찍 갈게요. 좀 피곤해서요. -아/어서 never takes the past (-았어서 is wrong); -(으)니까요 can: 약속했으니까요."
+   ],
+   "forms": [
+    {
+     "when": "Plain reason",
+     "add": "-아/어서요",
+     "eg": "바빠서요 · 몰라서요"
+    },
+    {
+     "when": "Explaining",
+     "add": "-(으)니까요",
+     "eg": "가니까요 · 있으니까요"
+    },
+    {
+     "when": "Noun",
+     "add": "-(이)라서요",
+     "eg": "주말이라서요 · 처음이라서요"
+    },
+    {
+     "when": "Past",
+     "add": "-았/었으니까요",
+     "eg": "약속했으니까요"
+    }
+   ],
+   "examples": [
+    {
+     "ko": "왜 안 먹어요? — 배가 불러서요.",
+     "en": "Why aren’t you eating? — Because I am full."
+    },
+    {
+     "ko": "오늘은 일찍 갈게요. 내일 아침에 출장이 있어서요.",
+     "en": "I will leave early today. I have a business trip tomorrow morning."
+    },
+    {
+     "ko": "마스크 쓰세요. 다른 사람한테 옮기면 안 되니까요.",
+     "en": "Please wear a mask. You mustn’t pass it on to others."
+    },
+    {
+     "ko": "왜 그렇게 많이 샀어요? — 세일이라서요.",
+     "en": "Why did you buy so much? — Because there was a sale."
+    }
+   ],
+   "tags": [
+    {
+     "f": "-어서요"
+    },
+    {
+     "f": "-아서요"
+    },
+    {
+     "f": "-니까요"
+    },
+    {
+     "f": "-으니까요"
+    },
+    {
+     "f": "-라서요"
+    },
+    {
+     "f": "-이라서요"
+    }
+   ],
+   "exclude": [
+    {
+     "f": "그러다"
+    }
+   ],
+   "understand": [
+    {
+     "ko": "왜 늦었어요? — 길이 많이 막혀서요.",
+     "q": "Why was the second speaker late?",
+     "options": [
+      "The roads were very busy",
+      "They overslept",
+      "They got lost"
+     ],
+     "answer": 0,
+     "why": "막혀서요 = because (the roads) were jammed."
+    },
+    {
+     "ko": "왜 택시를 탔어요? — 너무 급해서요.",
+     "q": "Why did they take a taxi?",
+     "options": [
+      "They were in a hurry",
+      "It was raining",
+      "It was cheap"
+     ],
+     "answer": 0,
+     "why": "급해서요 = because I was in a hurry."
+    },
+    {
+     "ko": "오늘은 커피를 안 마실래요. 잠을 못 잘 것 같아서요.",
+     "q": "Why no coffee?",
+     "options": [
+      "They think they won’t be able to sleep",
+      "They do not like coffee",
+      "They have already had one"
+     ],
+     "answer": 0,
+     "why": "같아서요 = because it seems …."
+    },
+    {
+     "ko": "조용히 해 주세요. 아기가 자고 있으니까요.",
+     "q": "Why should people be quiet?",
+     "options": [
+      "The baby is sleeping",
+      "There is an exam",
+      "It is late"
+     ],
+     "answer": 0,
+     "why": "있으니까요 = because, you see …."
+    },
+    {
+     "ko": "왜 이렇게 기분이 좋아요? — 오늘이 월급날이라서요.",
+     "q": "Why is the person happy?",
+     "options": [
+      "It is payday",
+      "It is their birthday",
+      "It is the weekend"
+     ],
+     "answer": 0,
+     "why": "월급날이라서요 = because it is payday."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "왜 안 왔어요? — 좀 아파___.",
+     "en": "Why didn’t you come? — Because I was a bit ill.",
+     "options": [
+      "서요",
+      "세요",
+      "지요",
+      "면요"
+     ],
+     "answer": 0,
+     "why": "Answering why: 아프다 → 아파서요."
+    },
+    {
+     "kind": "choose",
+     "ko": "왜 그렇게 일찍 자요? — 내일 일찍 일어나야 하___.",
+     "en": "Why are you going to bed so early? — Because I have to get up early tomorrow.",
+     "options": [
+      "니까요",
+      "면요",
+      "세요",
+      "려고요"
+     ],
+     "answer": 0,
+     "why": "Explaining why: 하니까요."
+    },
+    {
+     "kind": "choose",
+     "ko": "왜 이렇게 사람이 많아요? — 주말___.",
+     "en": "Why are there so many people? — Because it is the weekend.",
+     "options": [
+      "이라서요",
+      "라서요",
+      "에서요",
+      "을까요"
+     ],
+     "answer": 0,
+     "why": "주말 ends in a consonant → 이라서요."
+    },
+    {
+     "kind": "build",
+     "en": "Because I have an exam tomorrow.",
+     "answer": [
+      "내일",
+      "시험이",
+      "있어서요."
+     ],
+     "extra": [
+      "있고요."
+     ],
+     "why": "있다 → 있어서요."
+    },
+    {
+     "kind": "build",
+     "en": "Because the baby is sleeping.",
+     "answer": [
+      "아기가",
+      "자고",
+      "있으니까요."
+     ],
+     "extra": [
+      "있어요."
+     ],
+     "why": "있다 → 있으니까요."
+    }
+   ]
   }
  ]
 }

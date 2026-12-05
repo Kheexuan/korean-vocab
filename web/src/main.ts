@@ -1039,6 +1039,7 @@ const GRAMMAR_SETS: [string, number, number][] = [
   ['Set 8 · Linking, timing and reasons', 70, 80],
   ['Set 9 · Tendencies, decisions and causes', 80, 90],
   ['Set 10 · Plans, guesses and reactions', 90, 100],
+  ['Set 11 · States, changes and styles', 100, 110],
   ['More patterns', 100, Infinity],
 ];
 

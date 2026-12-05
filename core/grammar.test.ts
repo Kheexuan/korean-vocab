@@ -13,9 +13,9 @@ function seeded(seed: number) {
 }
 
 describe('grammar data', () => {
-  it('has 100 points with unique ids and full content', () => {
-    expect(points).toHaveLength(100);
-    expect(new Set(points.map((p) => p.id)).size).toBe(100);
+  it('has 110 points with unique ids and full content', () => {
+    expect(points).toHaveLength(110);
+    expect(new Set(points.map((p) => p.id)).size).toBe(110);
     for (const p of points) {
       expect(p.explain.length, p.id).toBeGreaterThan(0);
       expect(p.examples.length, p.id).toBeGreaterThanOrEqual(3);
@@ -44,7 +44,18 @@ describe('grammar data', () => {
   it('every point matches parts in the sentence breakdowns', () => {
     // Rare spellings (-아요, -아서) are kept as tags in case the analyser uses them, so count per point.
     const parts = Object.values(breakdown as Record<string, { p: { f: string; g: string; id?: string }[] }[]>).flatMap((ws) => ws.flatMap((w) => w.p));
-    for (const p of points) expect(parts.filter((x) => p.tags.some((t) => tagMatches(t, x))).length, p.id).toBeGreaterThanOrEqual(50);
+    // Group parts by spelling once, so each tag only scans parts with its own f (the full scan per point timed out at 110 points).
+    const byForm = new Map<string, typeof parts>();
+    for (const x of parts) {
+      const list = byForm.get(x.f);
+      if (list) list.push(x);
+      else byForm.set(x.f, [x]);
+    }
+    for (const p of points) {
+      const forms = new Set(p.tags.map((t) => t.f));
+      const hits = [...forms].flatMap((f) => byForm.get(f) ?? []).filter((x) => p.tags.some((t) => tagMatches(t, x)));
+      expect(hits.length, p.id).toBeGreaterThanOrEqual(50);
+    }
   });
 });
 
@@ -56,7 +67,7 @@ describe('pointForPart', () => {
     expect(pointForPart({ f: '안', g: 'inside', id: 'w276' }, points)).toBeUndefined();
     expect(pointForPart({ f: '이', g: 'this', id: 'w022' }, points)).toBeUndefined();
     expect(pointForPart({ f: '면', g: 'cotton' }, points)).toBeUndefined();
-    expect(pointForPart({ f: '이', g: '(with 되다/아니다) marks what something becomes' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '이', g: '(with 되다/아니다) marks what something becomes' }, points)?.id).toBe('doeda-anida');
   });
 
   it('tells the three uses of 보다 apart, and 말다 (do not) from 말고 (instead of)', () => {
@@ -145,6 +156,29 @@ describe('pointForPart', () => {
     expect(pointForPart({ f: '김', g: '(-는 김에) while you are at it', id: 'w3642' }, points)?.id).toBe('neun-gime');
     expect(pointForPart({ f: '김', g: 'laver (dried seaweed)', id: 'w3642' }, points)).toBeUndefined();
     expect(pointForPart({ f: '채', g: 'as it is (-ㄴ 채로 = while still)' }, points)?.id).toBe('n-chaero');
+  });
+
+  it('links the set 11 patterns and not their look-alikes', () => {
+    expect(pointForPart({ f: '지다', g: '(-아/어지다) to become', id: 'w1125' }, points)?.id).toBe('a-jida');
+    expect(pointForPart({ f: '지다', g: '(해가 지다) to set (the sun)', id: 'w1125' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '있다', g: '(-어 있다) be in a state (앉아 있다 = be sitting)', id: 'w038' }, points)?.id).toBe('a-itda');
+    expect(pointForPart({ f: '있다', g: '(-고 있다) be …ing', id: 'w038' }, points)?.id).toBe('go-itda');
+    expect(pointForPart({ f: '가', g: "(with 되다/아니다) marks what something becomes or isn't" }, points)?.id).toBe('doeda-anida');
+    expect(pointForPart({ f: '가', g: 'subject marker' }, points)?.id).toBe('topic-subject');
+    expect(pointForPart({ f: '중', g: 'in the middle of (회의 중 = in a meeting)', id: 'w1223' }, points)?.id).toBe('jung');
+    expect(pointForPart({ f: '이나', g: 'as many as, a whole … (more than expected)' }, points)?.id).toBe('ina');
+    expect(pointForPart({ f: '나', g: 'or' }, points)?.id).toBe('ina');
+    expect(pointForPart({ f: '나', g: 'I, me (casual)', id: 'w017' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '-으며', g: 'while, and (written style)' }, points)?.id).toBe('myeo');
+    expect(pointForPart({ f: '-니', g: 'when, since, as (보니 = when I looked)' }, points)?.id).toBe('euni');
+    expect(pointForPart({ f: '-니', g: '…? (casual question)' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '-니까', g: 'because, since' }, points)?.id).toBe('nikka');
+    expect(pointForPart({ f: '-다', g: 'plain ending (casual statement or exclamation)' }, points)?.id).toBe('handa');
+    expect(pointForPart({ f: '-다', g: 'dictionary form (the word as quoted)' }, points)).toBeUndefined();
+    expect(pointForPart({ f: '지', g: '(-ㄴ 지) since (doing)' }, points)?.id).toBe('n-ji');
+    expect(pointForPart({ f: '-는지', g: "whether, if (I don't know if …)" }, points)?.id).toBe('neunji');
+    expect(pointForPart({ f: '-어서요', g: 'because … (polite)' }, points)?.id).toBe('aseoyo');
+    expect(pointForPart({ f: '-어서', g: 'because; and then' }, points)?.id).toBe('aseo');
   });
 });
 
