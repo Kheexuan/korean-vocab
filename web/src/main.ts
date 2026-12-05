@@ -7,7 +7,7 @@ import { allCards, dialogueExample, type CardRef, type Dialogue, type Entry, typ
 import { afterPractice, afterReview, checkOrder, dueLabel, duePoints, findExamples, pointForPart, shuffle, shuffledOptions, type BuildQ, type Grammar, type GrammarPoint } from '../../core/grammar';
 import { icon } from './icons';
 import { koreanVoices, onVoicesChanged, quality, speakConversation, speakKorean, speakKoreanLines, stopSpeaking, voicesSupported } from './voice';
-import { buildListenTest, checkDictation, DICTATION_PLAN, TEST_PLAN, type ListenItem } from '../../core/listentest';
+import { buildListenTest, checkDictation, checkPhrase, DICTATION_PLAN, TEST_PLAN, type ListenItem, type PhraseResult } from '../../core/listentest';
 import { exportReview, nextToReview, reviewSentences, type Reviews } from '../../core/review';
 import { isSaved, removeText, saveText } from '../../core/texts';
 import { dailyGoal, dayCount, DAILY_GOALS, lastWeek, logPractice } from '../../core/daily';
@@ -1621,7 +1621,9 @@ interface ListenTest {
   /** Option picked; for dictation, the answer index when right and -2 when not. */
   chosen?: number;
   typed?: string;
-  verdict?: 'right' | 'sound' | 'wrong';
+  verdict?: 'right' | 'sound' | 'close' | 'wrong';
+  /** For a typed sentence: which syllables were heard right. */
+  phrase?: PhraseResult;
   score: number;
   done: boolean;
 }
@@ -1633,6 +1635,7 @@ const LISTEN_PROMPT: Record<ListenItem['kind'], string> = {
   sentence: 'What does the sentence mean?',
   dialogue: 'Two people talk. What did the second one mean?',
   dictation: 'Type the word you hear.',
+  phrase: 'Type the sentence you hear.',
 };
 
 /** The current unit: the first one with words not yet learned. */
@@ -1689,7 +1692,7 @@ function renderListenSetup() {
     <p class="section-label">Question types</p>
     <div class="group">
       <div class="row-stack">
-        <div class="row-text"><b>Typed questions</b><span>Two of the word questions ask you to type what you hear (dictation). Needs a Korean keyboard.</span></div>
+        <div class="row-text"><b>Typed questions</b><span>Two word questions and one short sentence ask you to type what you hear (dictation). Needs a Korean keyboard.</span></div>
         <div class="segmented" role="radiogroup" aria-label="Typed questions">${[true, false]
           .map((on) => `<button role="radio" aria-checked="${typed === on}" data-dict="${on}">${on ? 'On' : 'Off'}</button>`)
           .join('')}</div>
@@ -1743,7 +1746,10 @@ async function answerDictation(text: string) {
   if (!lt || lt.chosen !== undefined) return;
   const item = lt.items[lt.i];
   lt.typed = text;
-  lt.verdict = checkDictation(text, item.card.entry.lemma, item.card.entry.pron);
+  if (item.kind === 'phrase') {
+    lt.phrase = checkPhrase(text, item.target ?? '');
+    lt.verdict = lt.phrase.verdict;
+  } else lt.verdict = checkDictation(text, item.card.entry.lemma, item.card.entry.pron);
   lt.chosen = lt.verdict === 'right' ? item.answerIndex : -2;
   if (lt.verdict === 'right') lt.score++;
   renderListenTest();
@@ -1756,6 +1762,7 @@ async function nextListen() {
   lt.chosen = undefined;
   lt.typed = undefined;
   lt.verdict = undefined;
+  lt.phrase = undefined;
   if (lt.i >= lt.items.length) {
     lt.done = true;
     const prev = progress.listenTest;
@@ -1798,7 +1805,8 @@ function renderListenTest() {
 
   const item = lt.items[lt.i];
   const ko = item.kind === 'word';
-  const typedQ = item.kind === 'dictation';
+  const typedQ = item.kind === 'dictation' || item.kind === 'phrase';
+  const ph = item.kind === 'phrase' ? lt.phrase : undefined;
   const right = fb && lt.chosen === item.answerIndex;
   const verdict = !typedQ
     ? right
@@ -1807,8 +1815,20 @@ function renderListenTest() {
     : lt.verdict === 'right'
       ? `${icon.check()} Correct`
       : lt.verdict === 'sound'
-        ? `${icon.close()} Sounds right, but it's spelled <span lang="ko">${esc(item.card.entry.lemma)}</span>`
-        : `${icon.close()} Not quite`;
+        ? ph
+          ? `${icon.close()} Sounds right, but some spellings differ`
+          : `${icon.close()} Sounds right, but it's spelled <span lang="ko">${esc(item.card.entry.lemma)}</span>`
+        : lt.verdict === 'close'
+          ? `${icon.close()} Nearly: ${ph?.right ?? 0} of ${ph?.of ?? 0} syllables right`
+          : ph && lt.typed
+            ? `${icon.close()} Not quite: ${ph.right} of ${ph.of} syllables right`
+            : `${icon.close()} Not quite`;
+  // For a typed sentence, the sentence with the missed syllables marked.
+  const marked =
+    ph && lt.verdict !== 'right'
+      ? `<p class="ko lt-marked" lang="ko">${ph.marks.map((m) => (m.ok ? esc(m.ch) : `<mark>${esc(m.ch)}</mark>`)).join('')}</p>
+         <p class="lt-yours">You typed: <span lang="ko">${lt.typed ? esc(lt.typed) : '(nothing)'}</span></p>`
+      : '';
   const answerArea = typedQ
     ? `<form class="write-form" id="lt-form" autocomplete="off">
         <input class="write-input${fb ? (right ? ' ok' : ' no') : ''}" id="lt-input" lang="ko" placeholder="한국어로 쓰세요" value="${esc(lt.typed ?? '')}" ${fb ? 'disabled' : ''} autocapitalize="off" autocorrect="off" spellcheck="false" />
@@ -1832,6 +1852,7 @@ function renderListenTest() {
         fb
           ? `<div class="feedback ${right ? 'ok' : 'no'}">
               <p class="verdict">${verdict}</p>
+              ${marked}
               <ul class="lt-reveal">${item.reveal
                 .map((l) => `<li><div class="ko-line"><p class="ko" lang="ko">${item.kind === 'dialogue' ? `<b>${l.s}</b> ` : ''}${esc(l.ko)}</p>${speakButton(l.ko)}</div><p class="en">${esc(l.en)}</p></li>`)
                 .join('')}</ul>

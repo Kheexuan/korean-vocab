@@ -3,17 +3,20 @@
 //   word      – hear a word, pick how it is written (wrong options look and sound close);
 //   sentence  – hear an example sentence, pick its meaning;
 //   dialogue  – hear a two-line exchange, pick what the reply meant;
-//   dictation – hear a word, type it (optional: needs a Korean keyboard).
+//   dictation – hear a word, type it (optional: needs a Korean keyboard);
+//   phrase    – hear a short sentence, type it all (optional, with dictation).
 import { buildSentenceQuestion, normaliseKo, type Rng, type Topics } from './quiz';
 import type { CardRef, DialogueLine } from './types';
 
-export type ListenKind = 'word' | 'sentence' | 'dialogue' | 'dictation';
+export type ListenKind = 'word' | 'sentence' | 'dialogue' | 'dictation' | 'phrase';
 
 export interface ListenItem {
   kind: ListenKind;
   card: CardRef;
   /** Korean text to play, in order (one item, or the two lines of a conversation). */
   audio: string[];
+  /** What to type, for dictation (the word) and phrase (the sentence). */
+  target?: string;
   /** Choices to pick from (empty for dictation, where the answer is typed). */
   options: string[];
   /** Index of the right option (-1 for dictation). */
@@ -134,6 +137,7 @@ export function buildDictationItem(card: CardRef): ListenItem {
   return {
     kind: 'dictation',
     card,
+    target: word,
     audio: [word],
     options: [],
     answerIndex: -1,
@@ -153,10 +157,86 @@ export function checkDictation(typed: string, word: string, pron?: string): 'rig
   return key && (key === soundKey(word) || (pron && key === soundKey(pron))) ? 'sound' : 'wrong';
 }
 
+/** Sentences short enough to type from one hearing: 4–14 syllables, Hangul only (no digits or Latin letters). */
+export const PHRASE_MIN = 4;
+export const PHRASE_MAX = 14;
+
+export function typeable(ko: string): boolean {
+  if (/[0-9A-Za-z]/.test(ko)) return false;
+  const n = syllables(ko).length;
+  return n >= PHRASE_MIN && n <= PHRASE_MAX;
+}
+
+/** Hear a short sentence and type it: the shortest typeable example or conversation line of the card. */
+export function buildPhraseItem(card: CardRef, rng: Rng): ListenItem | null {
+  const lines: DialogueLine[] = [
+    ...card.sense.examples.map((e) => ({ s: 'A' as const, ko: e.ko, en: e.en })),
+    ...(card.sense.dialogues ?? []).flatMap((d) => d.lines),
+  ].filter((l) => typeable(l.ko));
+  if (!lines.length) return null;
+  // Prefer short lines, but not always the same one: pick among the shortest two.
+  const short = [...lines].sort((a, b) => syllables(a.ko).length - syllables(b.ko).length).slice(0, 2);
+  const line = short[Math.floor(rng() * short.length)];
+  return { kind: 'phrase', card, target: line.ko, audio: [line.ko], options: [], answerIndex: -1, reveal: [{ s: 'A', ko: line.ko, en: line.en }] };
+}
+
+export interface PhraseMark {
+  /** One character of the sentence as written (spaces and punctuation included). */
+  ch: string;
+  /** False for a syllable the typed answer missed or got wrong. Spaces and punctuation are always true. */
+  ok: boolean;
+}
+
+export interface PhraseResult {
+  verdict: 'right' | 'sound' | 'close' | 'wrong';
+  /** Syllables right, out of the sentence's syllables. */
+  right: number;
+  of: number;
+  marks: PhraseMark[];
+}
+
+/**
+ * Marks a typed sentence. Spaces and punctuation are ignored. 'sound' = spelled differently but
+ * every syllable sounds the same; 'close' = at most one syllable in five off (counted as wrong,
+ * but the learner sees they nearly had it). `marks` shows which syllables of the sentence were missed.
+ */
+export function checkPhrase(typed: string, target: string): PhraseResult {
+  const t = [...normaliseKo(typed)];
+  const chars = [...target.normalize('NFC')];
+  const isSyl = (c: string) => /[가-힣]/.test(c);
+  const goal = chars.filter(isSyl);
+  // Longest common subsequence of syllables: the target syllables it keeps were heard right.
+  const L: number[][] = Array.from({ length: goal.length + 1 }, () => new Array(t.length + 1).fill(0));
+  for (let i = goal.length - 1; i >= 0; i--)
+    for (let j = t.length - 1; j >= 0; j--) L[i][j] = goal[i] === t[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  const hit = new Array(goal.length).fill(false);
+  for (let i = 0, j = 0; i < goal.length && j < t.length; ) {
+    if (goal[i] === t[j]) {
+      hit[i] = true;
+      i++;
+      j++;
+    } else if (L[i + 1][j] >= L[i][j + 1]) i++;
+    else j++;
+  }
+  let k = 0;
+  const marks = chars.map((ch) => (isSyl(ch) ? { ch, ok: hit[k++] } : { ch, ok: true }));
+  const right = hit.filter(Boolean).length;
+  const exact = t.join('') === goal.join('');
+  const errors = Math.max(goal.length, t.length) - right;
+  const verdict = exact
+    ? 'right'
+    : t.length && soundKey(t.join('')) === soundKey(goal.join(''))
+      ? 'sound'
+      : t.length && errors * 5 <= goal.length
+        ? 'close'
+        : 'wrong';
+  return { verdict, right, of: goal.length, marks };
+}
+
 /** Order of question kinds in a 10-question test: easier (words) first, conversations last. */
 export const TEST_PLAN: ListenKind[] = ['word', 'word', 'word', 'word', 'sentence', 'sentence', 'sentence', 'dialogue', 'dialogue', 'dialogue'];
-/** The same test with two of the word questions typed instead of picked. */
-export const DICTATION_PLAN: ListenKind[] = ['word', 'word', 'dictation', 'dictation', 'sentence', 'sentence', 'sentence', 'dialogue', 'dialogue', 'dialogue'];
+/** The same test with two word questions and one sentence typed instead of picked. */
+export const DICTATION_PLAN: ListenKind[] = ['word', 'word', 'dictation', 'dictation', 'sentence', 'sentence', 'phrase', 'dialogue', 'dialogue', 'dialogue'];
 
 /**
  * Builds a test from `source` (the words being tested: learned words, or the current unit) with
@@ -176,10 +256,12 @@ export function buildListenTest(source: CardRef[], pool: CardRef[], rng: Rng = M
           ? buildWordItem(card, bank, rng)
           : kind === 'dictation'
             ? buildDictationItem(card)
-            : kind === 'sentence'
-              ? buildSentenceItem(card, pool, rng, topics)
-              : buildDialogueItem(card, pool, rng, topics);
-      if (!item || (kind !== 'dictation' && item.options.length < 4)) continue;
+            : kind === 'phrase'
+              ? buildPhraseItem(card, rng)
+              : kind === 'sentence'
+                ? buildSentenceItem(card, pool, rng, topics)
+                : buildDialogueItem(card, pool, rng, topics);
+      if (!item || (item.answerIndex >= 0 && item.options.length < 4)) continue;
       used.add(card.entry.id);
       items.push(item);
       break;

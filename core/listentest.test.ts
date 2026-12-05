@@ -83,3 +83,60 @@ describe('dictation', () => {
     }
   });
 });
+
+describe('sentence dictation', () => {
+  it('accepts the sentence with any spacing or punctuation', async () => {
+    const { checkPhrase } = await import('./listentest');
+    const r = checkPhrase('저는학생이에요', '저는 학생이에요.');
+    expect(r.verdict).toBe('right');
+    expect(r.right).toBe(7);
+    expect(r.of).toBe(7);
+    expect(r.marks.every((m) => m.ok)).toBe(true);
+  });
+
+  it('marks the syllables that were missed and keeps spaces and punctuation', async () => {
+    const { checkPhrase } = await import('./listentest');
+    const r = checkPhrase('저는 학생이예요', '저는 학생이에요.');
+    expect(r.marks.map((m) => m.ch).join('')).toBe('저는 학생이에요.');
+    expect(r.marks.filter((m) => !m.ok).map((m) => m.ch)).toEqual(['에']);
+    expect(r.right).toBe(6);
+    // One syllable off in seven: nearly, but not counted as right.
+    expect(r.verdict).toBe('close');
+    expect(checkPhrase('저는 학생', '저는 학생이에요.').verdict).toBe('wrong');
+    expect(checkPhrase('', '저는 학생이에요.').verdict).toBe('wrong');
+  });
+
+  it('says when a sentence sounds right but is spelled differently', async () => {
+    const { checkPhrase } = await import('./listentest');
+    expect(checkPhrase('낫이 길어요', '낮이 길어요').verdict).not.toBe('right');
+    expect(checkPhrase('낟 길어요', '낮 길어요').verdict).toBe('sound');
+  });
+
+  it('only asks for short Hangul sentences', async () => {
+    const { buildPhraseItem, typeable, PHRASE_MAX, PHRASE_MIN, syllables } = await import('./listentest');
+    expect(typeable('1년 됐어요')).toBe(false);
+    expect(typeable('네.')).toBe(false);
+    let built = 0;
+    for (const card of cards.slice(0, 400)) {
+      const item = buildPhraseItem(card, seeded(2));
+      if (!item) continue;
+      built++;
+      const n = syllables(item.target!).length;
+      expect(n).toBeGreaterThanOrEqual(PHRASE_MIN);
+      expect(n).toBeLessThanOrEqual(PHRASE_MAX);
+      expect(item.audio).toEqual([item.target]);
+      expect(item.reveal[0].ko).toBe(item.target);
+    }
+    expect(built).toBeGreaterThan(300);
+  });
+
+  it('puts one typed sentence in the dictation test', async () => {
+    const { DICTATION_PLAN } = await import('./listentest');
+    for (const unit of [3, 120, 400]) {
+      const source = cards.filter((c) => c.entry.unit >= unit && c.entry.unit <= unit + 2);
+      const items = buildListenTest(source, cards, seeded(unit), topics, DICTATION_PLAN);
+      expect(items.map((i) => i.kind), `unit ${unit}`).toEqual(DICTATION_PLAN);
+      expect(items.filter((i) => i.kind === 'phrase')).toHaveLength(1);
+    }
+  });
+});
