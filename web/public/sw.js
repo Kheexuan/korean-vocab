@@ -3,7 +3,7 @@
 // Word lists (.json): the saved copy at once, refreshed in the background, so the app opens
 // without waiting for ~3 MB of data; the refreshed copy is used from the next launch.
 // Scripts, styles and icons: saved copy first (their names change with each build).
-const CACHE = 'korean-vocab-v3';
+const CACHE = 'korean-vocab-v4';
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (event) =>
