@@ -341,7 +341,7 @@ function renderWord(id: string) {
   const status = isMastered(e, progress) ? 'Mastered in quizzes' : checked ? 'Learned · in your quiz' : 'Not learned yet';
   app.innerHTML = `
     <header class="sub-top">
-      <a class="back-link" href="#words=${e.unit}">${icon.back()} Words</a>
+      ${testHash ? `<a class="back-link" href="${testHash}">${icon.back()} Back to test</a>` : `<a class="back-link" href="#words=${e.unit}">${icon.back()} Words</a>`}
       ${unit ? `<span class="crumb">Unit ${unit.id} · ${esc(unit.title)}</span>` : ''}
     </header>
 
@@ -1094,7 +1094,7 @@ function renderGrammarPoint(id: string) {
   };
   app.innerHTML = `
     <header class="sub-top">
-      <a class="back-link" href="#grammar">${icon.back()} Grammar</a>
+      ${testHash ? `<a class="back-link" href="${testHash}">${icon.back()} Back to test</a>` : `<a class="back-link" href="#grammar">${icon.back()} Grammar</a>`}
       <span class="crumb">${i + 1} of ${grammar.points.length}</span>
     </header>
 
@@ -2058,6 +2058,11 @@ function renderReviewEntry() {
 
 // ---------- router ----------
 
+/** The test page a word or grammar note was opened from (kept so Back resumes it), and where it was scrolled. */
+let testHash: string | null = null;
+let testScroll = 0;
+let lastHash = '';
+
 function route(resetScroll = true) {
   const hash = location.hash.slice(1) || 'home';
   const [name, arg] = hash.split('=');
@@ -2066,10 +2071,32 @@ function route(resetScroll = true) {
   // Leaving a page stops a conversation that is still playing, and forgets its play buttons.
   stopSpeaking();
   talkRegistry.clear();
-  if (name !== 'talks') talks = null;
-  if (name !== 'quiz') quiz = null;
-  if (name !== 'gpractice' && name !== 'greview') gp = null;
-  if (name !== 'listen') lt = null;
+  // Looking up a word or grammar note from a test keeps the test, so Back returns to the same question.
+  const peek = name === 'word' || name === 'grammar';
+  if (peek && testHash && testHash === lastHash) testScroll = window.scrollY;
+  if (!peek) {
+    if (name !== 'talks') talks = null;
+    if (name !== 'quiz') quiz = null;
+    if (name !== 'gpractice' && name !== 'greview') gp = null;
+    if (name !== 'listen') lt = null;
+  }
+  const isTest = name === 'quiz' || name === 'gpractice' || name === 'greview' || name === 'talks' || (name === 'listen' && arg === 'go');
+  testHash = isTest ? location.hash : peek ? testHash : null;
+  lastHash = location.hash;
+  const resume =
+    (name === 'quiz' && quiz && quiz.stage !== 'done') ||
+    (name === 'gpractice' && gp && !gp.review && gp.point.id === arg && gp.stage !== 'done') ||
+    (name === 'greview' && gp && gp.review && gp.stage !== 'done') ||
+    (name === 'listen' && arg === 'go' && lt && !lt.done) ||
+    (name === 'talks' && talks);
+  if (resume) {
+    if (name === 'quiz') renderQuiz();
+    else if (name === 'listen') renderListenTest();
+    else if (name === 'talks') renderTalks();
+    else renderGrammarPractice();
+    window.scrollTo(0, testScroll);
+    return;
+  }
   if (resetScroll) window.scrollTo(0, 0);
   switch (name) {
     case 'home': return renderHome();
