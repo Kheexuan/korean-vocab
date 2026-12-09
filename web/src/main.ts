@@ -154,11 +154,10 @@ function checkButton(e: Entry): string {
   return `<button class="check ${on ? 'on' : ''}" data-check="${e.id}" aria-pressed="${on}">${on ? icon.check() + ' Learned' : icon.circle() + ' Mark as learned'}</button>`;
 }
 
-/** One card per meaning: gloss, examples, and (once the word is learned) its conversations. */
+/** One card per meaning: gloss, examples, and its conversations. */
 function senseCard(e: Entry, si: number): string {
   const s = e.senses[si];
   const many = e.senses.length > 1;
-  const unlocked = isChecked(e, progress);
   return `
     <section class="card">
       <div class="sense-head">
@@ -171,7 +170,7 @@ function senseCard(e: Entry, si: number): string {
       <p class="block-label">Examples</p>
       <ul class="examples">${s.examples.map(exampleHtml).join('')}</ul>
       ${
-        unlocked && s.dialogues?.length
+        s.dialogues?.length
           ? `<p class="block-label conv">${icon.bubbles()} In conversation</p><ul class="dialogues">${s.dialogues.map(dialogueHtml).join('')}</ul>`
           : ''
       }
@@ -339,7 +338,6 @@ function renderWord(id: string) {
   if (!e) return renderNotFound();
   const unit = levels.units.find((u) => u.id === e.unit);
   const checked = isChecked(e, progress);
-  const convCount = e.senses.reduce((n, s) => n + (s.dialogues?.length ?? 0), 0);
   const status = isMastered(e, progress) ? 'Mastered in quizzes' : checked ? 'Learned · in your quiz' : 'Not learned yet';
   app.innerHTML = `
     <header class="sub-top">
@@ -353,7 +351,6 @@ function renderWord(id: string) {
       ${e.note ? `<p class="callout">${esc(e.note)}</p>` : ''}
       <div class="hero-actions">
         ${checkButton(e)}
-        ${!checked && convCount ? `<span class="lock-hint">${icon.lock()} ${convCount} conversation${convCount === 1 ? '' : 's'} locked</span>` : ''}
       </div>
     </section>
 
@@ -1907,7 +1904,7 @@ function renderTalks() {
   if (!talks) return;
   const t = talks.list[talks.i];
   if (!t) {
-    app.innerHTML = `<section class="card done"><h1>No conversations yet</h1><p>Mark some words as learned to unlock their conversations.</p><a class="btn primary block" href="#words">Choose words</a></section>`;
+    app.innerHTML = `<section class="card done"><h1>No conversations yet</h1><p>Mark some words as learned to hear their conversations here.</p><a class="btn primary block" href="#words">Choose words</a></section>`;
     return;
   }
   talkRegistry.clear();
@@ -1921,7 +1918,7 @@ function renderTalks() {
       <span class="count">${talks.i + 1}/${talks.list.length}</span>
     </header>
     <section class="card q-card talk-card">
-      <p class="eyebrow">${talks.learned ? 'Listen · a conversation from your words' : 'Listen · sample conversation (learn words to unlock yours)'}</p>
+      <p class="eyebrow">${talks.learned ? 'Listen · a conversation from your words' : 'Listen · sample conversation (learn words to hear yours)'}</p>
       <div class="listen-box">
         <button class="btn primary listen-play" id="talk-play">${icon.speaker()} Play</button>
         <button class="btn listen-slow" id="talk-slow">Slower</button>

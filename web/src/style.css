@@ -163,8 +163,6 @@ a.chip small { color: var(--muted); font-weight: 500; }
 .word-hero .chips { margin-top: 10px; }
 .callout { margin-top: 12px; padding: 10px 12px; border-radius: var(--r-md); background: var(--raise); color: var(--ink-2); font-size: 0.9rem; border-left: 3px solid var(--blue); }
 .hero-actions { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 14px; }
-.lock-hint { display: flex; align-items: center; gap: 6px; font-size: 0.82rem; color: var(--muted); }
-.lock-hint .icon { width: 15px; height: 15px; }
 
 .sense-head { display: flex; align-items: flex-start; gap: 10px; }
 .sense-num { flex: none; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; background: var(--ink); color: var(--card); font-size: 0.78rem; font-weight: 800; margin-top: 2px; }

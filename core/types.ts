@@ -33,7 +33,7 @@ export interface Sense {
   note?: string;
   /** Basic one-sentence examples. */
   examples: Example[];
-  /** Conversation examples, unlocked once the word is checked off. */
+  /** Conversation examples, shown under the basic examples. */
   dialogues?: Dialogue[];
 }
 

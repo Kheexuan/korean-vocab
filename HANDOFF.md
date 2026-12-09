@@ -15,7 +15,7 @@ Read this first when starting new work on Korean Daily Words. The README has set
 
 - PWA (Vite + TypeScript, vanilla DOM), offline via a service worker.
 - Home, Words (fold-out units, search, filter), word page, quiz and Settings tabs.
-- Mark-as-learned. The quiz only uses learned words and runs on FSRS spaced repetition (ts-fsrs). Conversation examples unlock once a word is learned.
+- Mark-as-learned. The quiz only uses learned words and runs on FSRS spaced repetition (ts-fsrs). Conversation examples always show on a word's page (the learned-word lock was removed 2026-12-09).
 - Words with the same spelling but different meanings are kept apart (numbered and linked), and quiz distractors never include another correct answer.
 - Pronunciation uses the Web Speech API. Voice and speed are set in Settings; iPhone Enhanced/Premium voices are recommended.
 - Scriptable widget: home screen sizes and the Lock Screen. It picks a new word every 3 minutes; tapping it opens the word in the app.
