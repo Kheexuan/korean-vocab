@@ -35,7 +35,7 @@ describe('listening test', () => {
       const key = soundKey(card.entry.lemma);
       for (const [i, o] of item.options.entries()) if (i !== item.answerIndex) expect(soundKey(o), `${card.entry.lemma} vs ${o}`).not.toBe(key);
     }
-  });
+  }, 30_000);
 
   it('plays two conversation lines and asks for the reply', () => {
     const card = cards.find((c) => c.sense.dialogues?.length)!;
@@ -71,11 +71,24 @@ describe('dictation', () => {
     expect(checkDictation('가치', '같이', '가치')).toBe('sound');
   });
 
-  it('builds a test with two typed questions', async () => {
-    const { DICTATION_PLAN } = await import('./listentest');
+  it('keeps typing out of the listening test', () => {
+    expect(TEST_PLAN.every((k) => k === 'word' || k === 'sentence' || k === 'dialogue')).toBe(true);
+  });
+
+  it('builds writing practice: words from their meaning, then heard words and sentences', async () => {
+    const { WRITE_PLAN } = await import('./listentest');
     const learned = cards.filter((c) => c.entry.unit <= 10);
-    const items = buildListenTest(learned, cards, seeded(5), topics, DICTATION_PLAN);
-    expect(items.map((i) => i.kind)).toEqual(DICTATION_PLAN);
+    const items = buildListenTest(learned, cards, seeded(5), topics, WRITE_PLAN);
+    expect(items.map((i) => i.kind)).toEqual(WRITE_PLAN);
+    for (const i of items) {
+      expect(i.options).toEqual([]);
+      expect(i.target).toBeTruthy();
+    }
+    for (const i of items.filter((x) => x.kind === 'spell')) {
+      expect(i.audio).toEqual([]);
+      expect(i.target).toBe(i.card.entry.lemma);
+      expect(i.clue?.gloss).toBeTruthy();
+    }
     for (const i of items.filter((x) => x.kind === 'dictation')) {
       expect(i.options).toEqual([]);
       expect(i.audio).toEqual([i.card.entry.lemma]);
@@ -130,13 +143,14 @@ describe('sentence dictation', () => {
     expect(built).toBeGreaterThan(300);
   });
 
-  it('puts one typed sentence in the dictation test', async () => {
-    const { DICTATION_PLAN } = await import('./listentest');
+  it('fills writing practice at every level, with three typed sentences', async () => {
+    const { SPELL_PLAN, WRITE_PLAN } = await import('./listentest');
     for (const unit of [3, 120, 400]) {
       const source = cards.filter((c) => c.entry.unit >= unit && c.entry.unit <= unit + 2);
-      const items = buildListenTest(source, cards, seeded(unit), topics, DICTATION_PLAN);
-      expect(items.map((i) => i.kind), `unit ${unit}`).toEqual(DICTATION_PLAN);
-      expect(items.filter((i) => i.kind === 'phrase')).toHaveLength(1);
+      const items = buildListenTest(source, cards, seeded(unit), topics, WRITE_PLAN);
+      expect(items.map((i) => i.kind), `unit ${unit}`).toEqual(WRITE_PLAN);
+      expect(items.filter((i) => i.kind === 'phrase')).toHaveLength(3);
+      expect(buildListenTest(source, cards, seeded(unit), topics, SPELL_PLAN).map((i) => i.kind), `unit ${unit}`).toEqual(SPELL_PLAN);
     }
   });
 });

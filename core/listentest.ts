@@ -1,22 +1,26 @@
-// Listening test: a short scored test you take by ear, separate from the spaced-repetition quiz.
-// Three kinds of question, all heard before anything is shown:
+// Listening test and writing practice: short scored tests, separate from the spaced-repetition quiz.
+// The listening test only asks you to pick, all by ear:
 //   word      – hear a word, pick how it is written (wrong options look and sound close);
 //   sentence  – hear an example sentence, pick its meaning;
-//   dialogue  – hear a two-line exchange, pick what the reply meant;
-//   dictation – hear a word, type it (optional: needs a Korean keyboard);
-//   phrase    – hear a short sentence, type it all (optional, with dictation).
+//   dialogue  – hear a two-line exchange, pick what the reply meant.
+// Writing practice asks you to type Korean (needs a Korean keyboard):
+//   spell     – read the English meaning and example, type the Korean word;
+//   dictation – hear a word, type it;
+//   phrase    – hear a short sentence, type it all.
 import { buildSentenceQuestion, normaliseKo, type Rng, type Topics } from './quiz';
 import type { CardRef, DialogueLine } from './types';
 
-export type ListenKind = 'word' | 'sentence' | 'dialogue' | 'dictation' | 'phrase';
+export type ListenKind = 'word' | 'sentence' | 'dialogue' | 'spell' | 'dictation' | 'phrase';
 
 export interface ListenItem {
   kind: ListenKind;
   card: CardRef;
   /** Korean text to play, in order (one item, or the two lines of a conversation). */
   audio: string[];
-  /** What to type, for dictation (the word) and phrase (the sentence). */
+  /** What to type, for spell and dictation (the word) and phrase (the sentence). */
   target?: string;
+  /** For spell: the English meaning and an English example to work from (nothing is played). */
+  clue?: { gloss: string; en?: string };
   /** Choices to pick from (empty for dictation, where the answer is typed). */
   options: string[];
   /** Index of the right option (-1 for dictation). */
@@ -130,6 +134,22 @@ export function buildDialogueItem(card: CardRef, pool: CardRef[], rng: Rng, topi
   return { kind: 'dialogue', card, audio: [a.ko, b.ko], options: q.options, answerIndex: q.answerIndex, reveal: [a, b] };
 }
 
+/** Read the English meaning (and an example in English) and type the Korean word. Nothing is played first. */
+export function buildSpellItem(card: CardRef): ListenItem {
+  const word = card.entry.lemma;
+  const ex = card.sense.examples[0];
+  return {
+    kind: 'spell',
+    card,
+    target: word,
+    clue: { gloss: card.sense.gloss.join(', '), en: ex?.en },
+    audio: [],
+    options: [],
+    answerIndex: -1,
+    reveal: [{ s: 'A', ko: word, en: card.sense.gloss.join(', ') }, ...(ex ? [{ s: 'A' as const, ko: ex.ko, en: ex.en }] : [])],
+  };
+}
+
 /** Hear a word and type it. */
 export function buildDictationItem(card: CardRef): ListenItem {
   const word = card.entry.lemma;
@@ -235,8 +255,10 @@ export function checkPhrase(typed: string, target: string): PhraseResult {
 
 /** Order of question kinds in a 10-question test: easier (words) first, conversations last. */
 export const TEST_PLAN: ListenKind[] = ['word', 'word', 'word', 'word', 'sentence', 'sentence', 'sentence', 'dialogue', 'dialogue', 'dialogue'];
-/** The same test with two word questions and one sentence typed instead of picked. */
-export const DICTATION_PLAN: ListenKind[] = ['word', 'word', 'dictation', 'dictation', 'sentence', 'sentence', 'phrase', 'dialogue', 'dialogue', 'dialogue'];
+/** Writing practice: type words from their meaning, then words and short sentences you hear. */
+export const WRITE_PLAN: ListenKind[] = ['spell', 'spell', 'spell', 'spell', 'dictation', 'dictation', 'dictation', 'phrase', 'phrase', 'phrase'];
+/** Writing practice on a device with no Korean voice: words from their meaning only. */
+export const SPELL_PLAN: ListenKind[] = Array(10).fill('spell');
 
 /**
  * Builds a test from `source` (the words being tested: learned words, or the current unit) with
@@ -250,10 +272,12 @@ export function buildListenTest(source: CardRef[], pool: CardRef[], rng: Rng = M
   for (const kind of plan) {
     for (const card of order) {
       if (used.has(card.entry.id)) continue;
-      if ((kind === 'word' || kind === 'dictation') && card.entry.lemma.includes(' ')) continue;
+      if ((kind === 'word' || kind === 'dictation' || kind === 'spell') && card.entry.lemma.includes(' ')) continue;
       const item =
         kind === 'word'
           ? buildWordItem(card, bank, rng)
+          : kind === 'spell'
+            ? buildSpellItem(card)
           : kind === 'dictation'
             ? buildDictationItem(card)
             : kind === 'phrase'
