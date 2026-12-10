@@ -106,4 +106,24 @@ describe('Chinese data (stage 1: offered to learners, so it must be complete)', 
     const zhGrammar = load<Record<string, unknown>>('../data/zh/grammar.json');
     expect(g.points.filter((p) => !zhGrammar[p.id]).map((p) => p.id)).toEqual([]);
   });
+
+  it('has a translation for every example and conversation line (stage 2)', () => {
+    const es = fresh();
+    applyVocabOverlay(es, load<VocabZh>('../data/zh/vocab.json'));
+    const missing: string[] = [];
+    for (const e of es)
+      for (const s of e.senses) {
+        s.examples.forEach((x, i) => !x.en && missing.push(`${e.id}:${s.id}:x${i}`));
+        (s.dialogues ?? []).forEach((d, di) => d.lines.forEach((l, li) => !l.en && missing.push(`${e.id}:${s.id}:d${di}:${li}`)));
+      }
+    expect(missing.slice(0, 5)).toEqual([]);
+  });
+
+  it('has Chinese for every word-by-word gloss', () => {
+    const b = load<Record<string, { p: { g: string }[] }[]>>('../data/breakdown.json');
+    const zhGloss = load<Record<string, string>>('../data/zh/glosses.json');
+    const missing = new Set<string>();
+    for (const words of Object.values(b)) for (const w of words) for (const p of w.p) if (p.g && !zhGloss[p.g]) missing.add(p.g);
+    expect([...missing].slice(0, 5)).toEqual([]);
+  });
 });
