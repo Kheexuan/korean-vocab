@@ -1,0 +1,201 @@
+{
+  "tier": "hsk2",
+  "units": [{ "id": 32, "title": "Already and just", "goal": "Say that something has already, just or nearly happened, or happens again." }],
+  "entries": [
+    { "unit": 32, "lemma": "已经", "pos": "adverb", "rom": "yǐjīng", "note": "Usually goes with 了 at the end: 已经……了.",
+      "senses": [{ "gloss": ["already"],
+        "examples": [
+          { "ko": "我已经到学校了。", "rom": "Wǒ yǐjīng dào xuéxiào le.", "en": "I'm already at school.", "form": "已经" },
+          { "ko": "他已经在北京住了十年了。", "rom": "Tā yǐjīng zài Běijīng zhù le shí nián le.", "en": "He's been living in Beijing for ten years now.", "form": "已经" }],
+        "dialogues": [{ "form": "已经", "lines": [
+          { "s": "A", "ko": "电影几点开始？", "rom": "Diànyǐng jǐ diǎn kāishǐ?", "en": "What time does the film start?" },
+          { "s": "B", "ko": "已经开始了，快进去吧！", "rom": "Yǐjīng kāishǐ le, kuài jìnqu ba!", "en": "It's already started. Hurry in!" }] }] }] },
+
+    { "unit": 32, "lemma": "才", "pos": "adverb", "rom": "cái", "note": "才 means later or more than expected (十点才起床); 就 means sooner or earlier than expected (六点就起床了).", "related": ["就"],
+      "senses": [
+        { "gloss": ["not until", "only then"],
+          "examples": [
+            { "ko": "他十一点才起床。", "rom": "Tā shíyī diǎn cái qǐchuáng.", "en": "He didn't get up until eleven.", "form": "才" },
+            { "ko": "我昨天晚上十二点才睡。", "rom": "Wǒ zuótiān wǎnshang shí'èr diǎn cái shuì.", "en": "I didn't go to bed until midnight last night.", "form": "才" }],
+          "dialogues": [{ "form": "才", "lines": [
+            { "s": "A", "ko": "你怎么现在才来？", "rom": "Nǐ zěnme xiànzài cái lái?", "en": "Why are you only getting here now?" },
+            { "s": "B", "ko": "对不起，路上车太多了，走不动。", "rom": "Duìbuqǐ, lùshang chē tài duō le, zǒu bù dòng.", "en": "Sorry, the traffic was so bad we couldn't move." }] }] },
+        { "gloss": ["only", "just (a small amount)"],
+          "examples": [
+            { "ko": "这件衣服才五十块。", "rom": "Zhè jiàn yīfu cái wǔshí kuài.", "en": "This top is only fifty kuai.", "form": "才" },
+            { "ko": "他的孩子才三岁。", "rom": "Tā de háizi cái sān suì.", "en": "His child is only three.", "form": "才" }],
+          "dialogues": [{ "form": "才", "lines": [
+            { "s": "A", "ko": "你汉语说得真好！", "rom": "Nǐ Hànyǔ shuō de zhēn hǎo!", "en": "Your Chinese is really good!" },
+            { "s": "B", "ko": "哪里，我才学了两个月。", "rom": "Nǎlǐ, wǒ cái xué le liǎng ge yuè.", "en": "Not at all, I've only been learning for two months." }] }] }] },
+
+    { "unit": 32, "lemma": "刚", "pos": "adverb", "rom": "gāng", "note": "刚 goes right before the verb (我刚到). 刚才 is a time word, 'a moment ago', and can start the sentence.", "related": ["刚才", "刚刚"],
+      "senses": [{ "gloss": ["just (a moment ago)", "only just"],
+        "examples": [
+          { "ko": "我刚到家。", "rom": "Wǒ gāng dào jiā.", "en": "I've just got home.", "form": "刚" },
+          { "ko": "她刚来公司，还不认识大家。", "rom": "Tā gāng lái gōngsī, hái bù rènshi dàjiā.", "en": "She's only just joined the company and doesn't know everyone yet.", "form": "刚" }],
+        "dialogues": [{ "form": "刚", "lines": [
+          { "s": "A", "ko": "小王在吗？", "rom": "Xiǎo Wáng zài ma?", "en": "Is Xiao Wang in?" },
+          { "s": "B", "ko": "他刚出去，你等一会儿吧。", "rom": "Tā gāng chūqu, nǐ děng yīhuìr ba.", "en": "He's just gone out. Wait a little while." }] }] }] },
+
+    { "unit": 32, "lemma": "刚才", "pos": "noun", "rom": "gāngcái", "related": ["刚"],
+      "senses": [{ "gloss": ["just now", "a moment ago"],
+        "examples": [
+          { "ko": "刚才谁给我打电话了？", "rom": "Gāngcái shéi gěi wǒ dǎ diànhuà le?", "en": "Who called me just now?", "form": "刚才" },
+          { "ko": "你的脸色比刚才好多了。", "rom": "Nǐ de liǎnsè bǐ gāngcái hǎo duō le.", "en": "You look much better than a moment ago.", "form": "刚才" }],
+        "dialogues": [{ "form": "刚才", "lines": [
+          { "s": "A", "ko": "你刚才说什么？我没听清楚。", "rom": "Nǐ gāngcái shuō shénme? Wǒ méi tīng qīngchu.", "en": "What did you just say? I didn't catch it." },
+          { "s": "B", "ko": "我说明天下午开会。", "rom": "Wǒ shuō míngtiān xiàwǔ kāihuì.", "en": "I said there's a meeting tomorrow afternoon." }] }] }] },
+
+    { "unit": 32, "lemma": "刚刚", "pos": "adverb", "rom": "gānggang", "related": ["刚"],
+      "senses": [{ "gloss": ["just (a moment ago)", "only just"],
+        "examples": [
+          { "ko": "飞机刚刚到。", "rom": "Fēijī gānggang dào.", "en": "The plane has just landed.", "form": "刚刚" },
+          { "ko": "我刚刚下班，有点儿累。", "rom": "Wǒ gānggang xiàbān, yǒudiǎnr lèi.", "en": "I've just finished work and I'm a bit tired.", "form": "刚刚" }],
+        "dialogues": [{ "form": "刚刚", "lines": [
+          { "s": "A", "ko": "妈，饭做好了吗？", "rom": "Mā, fàn zuò hǎo le ma?", "en": "Mum, is dinner ready?" },
+          { "s": "B", "ko": "刚刚做好，快来吃吧。", "rom": "Gānggang zuò hǎo, kuài lái chī ba.", "en": "Just ready. Come and eat." }] }] }] },
+
+    { "unit": 32, "lemma": "早就", "pos": "adverb", "rom": "zǎojiù",
+      "senses": [{ "gloss": ["long ago", "for a long time already"],
+        "examples": [
+          { "ko": "这件事我早就知道了。", "rom": "Zhè jiàn shì wǒ zǎojiù zhīdào le.", "en": "I've known about that for ages.", "form": "早就" },
+          { "ko": "他们早就到了，在等你呢。", "rom": "Tāmen zǎojiù dào le, zài děng nǐ ne.", "en": "They got here ages ago and are waiting for you.", "form": "早就" }],
+        "dialogues": [{ "form": "早就", "lines": [
+          { "s": "A", "ko": "你的作业做完了吗？", "rom": "Nǐ de zuòyè zuò wán le ma?", "en": "Have you finished your homework?" },
+          { "s": "B", "ko": "早就做完了！", "rom": "Zǎojiù zuò wán le!", "en": "I finished it ages ago!" }] }] }] },
+
+    { "unit": 32, "lemma": "就要", "pos": "adverb", "rom": "jiùyào", "note": "就要……了 and 快要……了 both mean 'about to'. Only 就要 can follow a time word: 明天就要考试了.", "related": ["快要"],
+      "senses": [{ "gloss": ["about to", "going to (soon)"],
+        "examples": [
+          { "ko": "火车就要开了，快上车！", "rom": "Huǒchē jiùyào kāi le, kuài shàng chē!", "en": "The train's about to leave. Get on!", "form": "就要" },
+          { "ko": "我们下个月就要结婚了。", "rom": "Wǒmen xià ge yuè jiùyào jiéhūn le.", "en": "We're getting married next month.", "form": "就要" }],
+        "dialogues": [{ "form": "就要", "lines": [
+          { "s": "A", "ko": "还有多长时间到上海？", "rom": "Hái yǒu duō cháng shíjiān dào Shànghǎi?", "en": "How much longer until we get to Shanghai?" },
+          { "s": "B", "ko": "就要到了，还有十分钟。", "rom": "Jiùyào dào le, hái yǒu shí fēnzhōng.", "en": "We're nearly there. Ten more minutes." }] }] }] },
+
+    { "unit": 32, "lemma": "快要", "pos": "adverb", "rom": "kuàiyào", "related": ["就要"],
+      "senses": [{ "gloss": ["about to", "almost"],
+        "examples": [
+          { "ko": "快要下雨了，别忘了带伞。", "rom": "Kuàiyào xià yǔ le, bié wàng le dài sǎn.", "en": "It's about to rain. Don't forget your umbrella.", "form": "快要" },
+          { "ko": "天快要黑了，我们回家吧。", "rom": "Tiān kuàiyào hēi le, wǒmen huí jiā ba.", "en": "It's almost dark. Let's go home.", "form": "快要" }],
+        "dialogues": [{ "form": "快要", "lines": [
+          { "s": "A", "ko": "那本书你看完了吗？", "rom": "Nà běn shū nǐ kàn wán le ma?", "en": "Have you finished that book?" },
+          { "s": "B", "ko": "快要看完了，还有二十页。", "rom": "Kuàiyào kàn wán le, hái yǒu èrshí yè.", "en": "Almost. Twenty pages to go." }] }] }] },
+
+    { "unit": 32, "lemma": "又", "pos": "adverb", "rom": "yòu", "note": "又 is 'again' for something that has already happened; for something that will happen again, use 再. 又……又…… means 'both … and …'.", "related": ["再"],
+      "senses": [{ "gloss": ["again", "also"],
+        "examples": [
+          { "ko": "他今天又迟到了。", "rom": "Tā jīntiān yòu chídào le.", "en": "He was late again today.", "form": "又" },
+          { "ko": "外面又下雪了。", "rom": "Wàimiàn yòu xià xuě le.", "en": "It's snowing again outside.", "form": "又" }],
+        "dialogues": [{ "form": "又", "lines": [
+          { "s": "A", "ko": "你怎么又买了一双鞋？", "rom": "Nǐ zěnme yòu mǎi le yī shuāng xié?", "en": "Why have you bought another pair of shoes?" },
+          { "s": "B", "ko": "这双很便宜，才一百块。", "rom": "Zhè shuāng hěn piányi, cái yībǎi kuài.", "en": "These were cheap, only a hundred kuai." }] }] }] },
+
+    { "unit": 32, "lemma": "更", "pos": "adverb", "rom": "gèng", "note": "In comparisons with 比, use 更 (比昨天更冷), never 很.",
+      "senses": [{ "gloss": ["even more", "more"],
+        "examples": [
+          { "ko": "今天比昨天更冷。", "rom": "Jīntiān bǐ zuótiān gèng lěng.", "en": "Today is even colder than yesterday.", "form": "更" },
+          { "ko": "比起咖啡，我更喜欢喝茶。", "rom": "Bǐqǐ kāfēi, wǒ gèng xǐhuan hē chá.", "en": "I prefer tea to coffee.", "form": "更" }],
+        "dialogues": [{ "form": "更", "lines": [
+          { "s": "A", "ko": "坐地铁去还是坐出租车去？", "rom": "Zuò dìtiě qù háishi zuò chūzūchē qù?", "en": "Shall we take the metro or a taxi?" },
+          { "s": "B", "ko": "坐地铁吧，地铁更快。", "rom": "Zuò dìtiě ba, dìtiě gèng kuài.", "en": "The metro. It's faster." }] }] }] },
+
+    { "unit": 32, "lemma": "越", "pos": "adverb", "rom": "yuè", "note": "Used in pairs: 越A越B, 'the more A, the more B'.", "related": ["越来越"],
+      "senses": [{ "gloss": ["the more … the more …"],
+        "examples": [
+          { "ko": "雨越下越大。", "rom": "Yǔ yuè xià yuè dà.", "en": "The rain is getting heavier and heavier.", "form": "越" },
+          { "ko": "汉语我越学越喜欢。", "rom": "Hànyǔ wǒ yuè xué yuè xǐhuan.", "en": "The more I learn Chinese, the more I like it.", "form": "越" }],
+        "dialogues": [{ "form": "越", "lines": [
+          { "s": "A", "ko": "你妹妹越长越高了！", "rom": "Nǐ mèimei yuè zhǎng yuè gāo le!", "en": "Your younger sister keeps getting taller!" },
+          { "s": "B", "ko": "是啊，已经比我高了。", "rom": "Shì a, yǐjīng bǐ wǒ gāo le.", "en": "Yes, already taller than me." }] }] }] },
+
+    { "unit": 32, "lemma": "越来越", "pos": "adverb", "rom": "yuèláiyuè", "related": ["越"],
+      "senses": [{ "gloss": ["more and more"],
+        "examples": [
+          { "ko": "天气越来越热了。", "rom": "Tiānqì yuèláiyuè rè le.", "en": "It's getting hotter and hotter.", "form": "越来越" },
+          { "ko": "学汉语的人越来越多。", "rom": "Xué Hànyǔ de rén yuèláiyuè duō.", "en": "More and more people are learning Chinese.", "form": "越来越" }],
+        "dialogues": [{ "form": "越来越", "lines": [
+          { "s": "A", "ko": "你的汉语说得越来越好了。", "rom": "Nǐ de Hànyǔ shuō de yuèláiyuè hǎo le.", "en": "Your Chinese is getting better and better." },
+          { "s": "B", "ko": "谢谢，我每天都练习。", "rom": "Xièxie, wǒ měi tiān dōu liànxí.", "en": "Thanks, I practise every day." }] }] }] },
+
+    { "unit": 32, "lemma": "一直", "pos": "adverb", "rom": "yīzhí",
+      "senses": [
+        { "gloss": ["all along", "all the time", "continuously"],
+          "examples": [
+            { "ko": "我一直在等你。", "rom": "Wǒ yīzhí zài děng nǐ.", "en": "I've been waiting for you all this time.", "form": "一直" },
+            { "ko": "下午一直在下雨。", "rom": "Xiàwǔ yīzhí zài xià yǔ.", "en": "It rained all afternoon.", "form": "一直" }],
+          "dialogues": [{ "form": "一直", "lines": [
+            { "s": "A", "ko": "你一直住在上海吗？", "rom": "Nǐ yīzhí zhù zài Shànghǎi ma?", "en": "Have you always lived in Shanghai?" },
+            { "s": "B", "ko": "对，我从小就住在这儿。", "rom": "Duì, wǒ cóngxiǎo jiù zhù zài zhèr.", "en": "Yes, I've lived here since I was little." }] }] },
+        { "gloss": ["straight (ahead)"],
+          "examples": [
+            { "ko": "一直往前走就到了。", "rom": "Yīzhí wǎng qián zǒu jiù dào le.", "en": "Go straight ahead and you're there.", "form": "一直" },
+            { "ko": "出门以后一直往东走。", "rom": "Chū mén yǐhòu yīzhí wǎng dōng zǒu.", "en": "When you come out, keep going east.", "form": "一直" }],
+          "dialogues": [{ "form": "一直", "lines": [
+            { "s": "A", "ko": "请问，去人民医院怎么走？", "rom": "Qǐngwèn, qù Rénmín Yīyuàn zěnme zǒu?", "en": "Excuse me, how do I get to the People's Hospital?" },
+            { "s": "B", "ko": "一直走，看到银行往右。", "rom": "Yīzhí zǒu, kàndào yínháng wǎng yòu.", "en": "Go straight on and turn right when you see the bank." }] }] }] },
+
+    { "unit": 32, "lemma": "只", "pos": "adverb", "rom": "zhǐ", "note": "只 zhǐ 'only' goes before the verb (我只有十块). Not the same word as the measure word 只 zhī for animals.",
+      "senses": [{ "gloss": ["only", "just"],
+        "examples": [
+          { "ko": "我只有十块钱。", "rom": "Wǒ zhǐ yǒu shí kuài qián.", "en": "I've only got ten kuai.", "form": "只" },
+          { "ko": "他只喝水，不喝饮料。", "rom": "Tā zhǐ hē shuǐ, bù hē yǐnliào.", "en": "He only drinks water, not soft drinks.", "form": "只" }],
+        "dialogues": [{ "form": "只", "lines": [
+          { "s": "A", "ko": "你会说几种外语？", "rom": "Nǐ huì shuō jǐ zhǒng wàiyǔ?", "en": "How many foreign languages can you speak?" },
+          { "s": "B", "ko": "我只会说英语。", "rom": "Wǒ zhǐ huì shuō Yīngyǔ.", "en": "Only English." }] }] }] },
+
+    { "unit": 32, "lemma": "忽然", "pos": "adverb", "rom": "hūrán",
+      "senses": [{ "gloss": ["suddenly", "all of a sudden"],
+        "examples": [
+          { "ko": "外面忽然下起了大雨。", "rom": "Wàimiàn hūrán xià qǐ le dà yǔ.", "en": "Suddenly it started pouring outside.", "form": "忽然" },
+          { "ko": "我忽然想起来，今天是她的生日。", "rom": "Wǒ hūrán xiǎng qǐlai, jīntiān shì tā de shēngrì.", "en": "I suddenly remembered that today is her birthday.", "form": "忽然" }],
+        "dialogues": [{ "form": "忽然", "lines": [
+          { "s": "A", "ko": "你怎么不说话了？", "rom": "Nǐ zěnme bù shuōhuà le?", "en": "Why have you gone quiet?" },
+          { "s": "B", "ko": "我忽然觉得有点儿不舒服。", "rom": "Wǒ hūrán juéde yǒudiǎnr bù shūfu.", "en": "I suddenly feel a bit unwell." }] }] }] },
+
+    { "unit": 32, "lemma": "原来", "pos": "adverb", "rom": "yuánlái",
+      "senses": [
+        { "gloss": ["originally", "formerly", "used to"],
+          "examples": [
+            { "ko": "我原来住在南京。", "rom": "Wǒ yuánlái zhù zài Nánjīng.", "en": "I used to live in Nanjing.", "form": "原来" },
+            { "ko": "这里原来是一个小学。", "rom": "Zhèlǐ yuánlái shì yī ge xiǎoxué.", "en": "This used to be a primary school.", "form": "原来" }],
+          "dialogues": [{ "form": "原来", "lines": [
+            { "s": "A", "ko": "你的头发原来是长的吧？", "rom": "Nǐ de tóufa yuánlái shì cháng de ba?", "en": "Your hair used to be long, didn't it?" },
+            { "s": "B", "ko": "对，你觉得现在更好看吗？", "rom": "Duì, nǐ juéde xiànzài gèng hǎokàn ma?", "en": "Yes. Do you think it looks better now?" }] }] },
+        { "gloss": ["so (it turns out)", "oh, I see"],
+          "examples": [
+            { "ko": "原来你也在这儿！", "rom": "Yuánlái nǐ yě zài zhèr!", "en": "Oh, so you're here too!", "form": "原来" },
+            { "ko": "原来他是你哥哥啊。", "rom": "Yuánlái tā shì nǐ gēge a.", "en": "Oh, so he's your older brother.", "form": "原来" }],
+          "dialogues": [{ "form": "原来", "lines": [
+            { "s": "A", "ko": "小李今天怎么没来上班？", "rom": "Xiǎo Lǐ jīntiān zěnme méi lái shàngbān?", "en": "Why didn't Xiao Li come to work today?" },
+            { "s": "B", "ko": "他感冒了，今天在家休息。", "rom": "Tā gǎnmào le, jīntiān zài jiā xiūxi.", "en": "He's got a cold and is resting at home today." },
+            { "s": "A", "ko": "原来是这样。", "rom": "Yuánlái shì zhèyàng.", "en": "Oh, I see." }] }] }] },
+
+    { "unit": 32, "lemma": "接着", "pos": "adverb", "rom": "jiēzhe",
+      "senses": [{ "gloss": ["then", "next", "to carry on"],
+        "examples": [
+          { "ko": "我们先吃饭，接着去看电影。", "rom": "Wǒmen xiān chī fàn, jiēzhe qù kàn diànyǐng.", "en": "We'll eat first, then go to a film.", "form": "接着" },
+          { "ko": "休息一下，我们接着学习。", "rom": "Xiūxi yīxià, wǒmen jiēzhe xuéxí.", "en": "Let's take a short break, then carry on studying.", "form": "接着" }],
+        "dialogues": [{ "form": "接着", "lines": [
+          { "s": "A", "ko": "我刚才说到哪儿了？", "rom": "Wǒ gāngcái shuō dào nǎr le?", "en": "Where was I?" },
+          { "s": "B", "ko": "你说到去上海了，接着说吧。", "rom": "Nǐ shuō dào qù Shànghǎi le, jiēzhe shuō ba.", "en": "You'd got to going to Shanghai. Go on." }] }] }] },
+
+    { "unit": 32, "lemma": "接下来", "pos": "expression", "rom": "jiēxiàlái",
+      "senses": [{ "gloss": ["next", "after this", "the following"],
+        "examples": [
+          { "ko": "接下来请王老师说几句。", "rom": "Jiēxiàlái qǐng Wáng lǎoshī shuō jǐ jù.", "en": "Next, let's ask Teacher Wang to say a few words.", "form": "接下来" },
+          { "ko": "接下来几天都是晴天。", "rom": "Jiēxiàlái jǐ tiān dōu shì qíngtiān.", "en": "The next few days will all be sunny.", "form": "接下来" }],
+        "dialogues": [{ "form": "接下来", "lines": [
+          { "s": "A", "ko": "吃完饭，接下来做什么？", "rom": "Chī wán fàn, jiēxiàlái zuò shénme?", "en": "What shall we do after we've eaten?" },
+          { "s": "B", "ko": "去河边走走吧。", "rom": "Qù hé biān zǒuzou ba.", "en": "Let's go for a walk by the river." }] }] }] },
+
+    { "unit": 32, "lemma": "直接", "pos": "adjective", "rom": "zhíjiē",
+      "senses": [{ "gloss": ["direct", "directly", "straight"],
+        "examples": [
+          { "ko": "下了飞机我直接回家。", "rom": "Xià le fēijī wǒ zhíjiē huí jiā.", "en": "When I land, I'll go straight home.", "form": "直接" },
+          { "ko": "有问题可以直接问我。", "rom": "Yǒu wèntí kěyǐ zhíjiē wèn wǒ.", "en": "If you have any questions, just ask me.", "form": "直接" }],
+        "dialogues": [{ "form": "直接", "lines": [
+          { "s": "A", "ko": "去西安要换车吗？", "rom": "Qù Xī'ān yào huàn chē ma?", "en": "Do I have to change trains to get to Xi'an?" },
+          { "s": "B", "ko": "不用，坐这趟车可以直接到。", "rom": "Bùyòng, zuò zhè tàng chē kěyǐ zhíjiē dào.", "en": "No, this train goes straight there." }] }] }] }
+  ]
+}

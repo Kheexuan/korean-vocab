@@ -1,0 +1,175 @@
+{
+  "tier": "hsk2",
+  "units": [{ "id": 59, "title": "Messages and news", "goal": "Send messages, read the news and go online." }],
+  "entries": [
+    { "unit": 59, "lemma": "新闻", "pos": "noun", "rom": "xīnwén",
+      "senses": [{ "gloss": ["news"],
+        "examples": [
+          { "ko": "我每天早上看新闻。", "rom": "Wǒ měi tiān zǎoshang kàn xīnwén.", "en": "I watch the news every morning.", "form": "新闻" },
+          { "ko": "今天有什么新闻？", "rom": "Jīntiān yǒu shénme xīnwén?", "en": "What's in the news today?", "form": "新闻" }],
+        "dialogues": [{ "form": "新闻", "lines": [
+          { "s": "A", "ko": "你在手机上看什么？", "rom": "Nǐ zài shǒujī shang kàn shénme?", "en": "What are you looking at on your phone?" },
+          { "s": "B", "ko": "在看新闻，北京明天要下雪了。", "rom": "Zài kàn xīnwén, Běijīng míngtiān yào xià xuě le.", "en": "The news. It's going to snow in Beijing tomorrow." }] }] }] },
+
+    { "unit": 59, "lemma": "报纸", "pos": "noun", "rom": "bàozhǐ",
+      "senses": [{ "gloss": ["newspaper"],
+        "examples": [
+          { "ko": "我爷爷每天都看报纸。", "rom": "Wǒ yéye měi tiān dōu kàn bàozhǐ.", "en": "My grandpa reads the paper every day.", "form": "报纸" },
+          { "ko": "现在看报纸的人越来越少了。", "rom": "Xiànzài kàn bàozhǐ de rén yuè lái yuè shǎo le.", "en": "Fewer and fewer people read newspapers now.", "form": "报纸" }],
+        "dialogues": [{ "form": "报纸", "lines": [
+          { "s": "A", "ko": "今天的报纸来了吗？", "rom": "Jīntiān de bàozhǐ lái le ma?", "en": "Has today's paper come?" },
+          { "s": "B", "ko": "来了，我放在你的桌子上了。", "rom": "Lái le, wǒ fàng zài nǐ de zhuōzi shang le.", "en": "Yes, I put it on your desk." }] }] }] },
+
+    { "unit": 59, "lemma": "日报", "pos": "noun", "rom": "rìbào",
+      "senses": [{ "gloss": ["daily newspaper", "daily"],
+        "examples": [
+          { "ko": "他在北京日报工作。", "rom": "Tā zài Běijīng Rìbào gōngzuò.", "en": "He works at the Beijing Daily.", "form": "日报" },
+          { "ko": "我爸爸每天都看人民日报。", "rom": "Wǒ bàba měi tiān dōu kàn Rénmín Rìbào.", "en": "My dad reads the People's Daily every day.", "form": "日报" }],
+        "dialogues": [{ "form": "日报", "lines": [
+          { "s": "A", "ko": "这是哪天的日报？", "rom": "Zhè shì nǎ tiān de rìbào?", "en": "Which day's paper is this?" },
+          { "s": "B", "ko": "昨天的，今天的还没来。", "rom": "Zuótiān de, jīntiān de hái méi lái.", "en": "Yesterday's. Today's hasn't come yet." }] }] }] },
+
+    { "unit": 59, "lemma": "晚报", "pos": "noun", "rom": "wǎnbào",
+      "senses": [{ "gloss": ["evening newspaper"],
+        "examples": [
+          { "ko": "晚报下午四点就能买到。", "rom": "Wǎnbào xiàwǔ sì diǎn jiù néng mǎi dào.", "en": "You can buy the evening paper from 4 pm.", "form": "晚报" },
+          { "ko": "我在晚报上看到了这个新闻。", "rom": "Wǒ zài wǎnbào shang kàn dào le zhège xīnwén.", "en": "I saw this story in the evening paper.", "form": "晚报" }],
+        "dialogues": [{ "form": "晚报", "lines": [
+          { "s": "A", "ko": "你看过新民晚报吗？", "rom": "Nǐ kàn guo Xīnmín Wǎnbào ma?", "en": "Have you ever read the Xinmin Evening News?" },
+          { "s": "B", "ko": "看过，那是上海的报纸。", "rom": "Kàn guo, nà shì Shànghǎi de bàozhǐ.", "en": "Yes, it's a Shanghai paper." }] }] }] },
+
+    { "unit": 59, "lemma": "网", "pos": "noun", "rom": "wǎng", "note": "上网 means 'to go online'; 网上 means 'online'.",
+      "senses": [{ "gloss": ["internet", "net", "network"],
+        "examples": [
+          { "ko": "我在网上买了一本书。", "rom": "Wǒ zài wǎng shang mǎi le yī běn shū.", "en": "I bought a book online.", "form": "网" },
+          { "ko": "这儿的网太慢了。", "rom": "Zhèr de wǎng tài màn le.", "en": "The internet here is too slow.", "form": "网" }],
+        "dialogues": [{ "form": "网", "lines": [
+          { "s": "A", "ko": "你家能上网吗？", "rom": "Nǐ jiā néng shàngwǎng ma?", "en": "Can you get online at your place?" },
+          { "s": "B", "ko": "能，网很快。", "rom": "Néng, wǎng hěn kuài.", "en": "Yes, and the internet's fast." }] }] }] },
+
+    { "unit": 59, "lemma": "网站", "pos": "noun", "rom": "wǎngzhàn",
+      "senses": [{ "gloss": ["website"],
+        "examples": [
+          { "ko": "这个网站上有很多学汉语的东西。", "rom": "Zhège wǎngzhàn shang yǒu hěn duō xué Hànyǔ de dōngxi.", "en": "This website has lots of things for learning Chinese.", "form": "网站" },
+          { "ko": "学校的网站打不开了。", "rom": "Xuéxiào de wǎngzhàn dǎ bu kāi le.", "en": "The school website won't open.", "form": "网站" }],
+        "dialogues": [{ "form": "网站", "lines": [
+          { "s": "A", "ko": "在哪儿能买到火车票？", "rom": "Zài nǎr néng mǎi dào huǒchē piào?", "en": "Where can I buy train tickets?" },
+          { "s": "B", "ko": "上这个网站就能买。", "rom": "Shàng zhège wǎngzhàn jiù néng mǎi.", "en": "You can buy them on this website." }] }] }] },
+
+    { "unit": 59, "lemma": "信息", "pos": "noun", "rom": "xìnxī", "note": "信息 is also an everyday word for a text or chat message.",
+      "senses": [{ "gloss": ["information", "message"],
+        "examples": [
+          { "ko": "网上的信息不一定都对。", "rom": "Wǎng shang de xìnxī bù yīdìng dōu duì.", "en": "Not everything online is right.", "form": "信息" },
+          { "ko": "请写一下你的个人信息。", "rom": "Qǐng xiě yīxià nǐ de gèrén xìnxī.", "en": "Please write down your personal details.", "form": "信息" }],
+        "dialogues": [{ "form": "信息", "lines": [
+          { "s": "A", "ko": "你看到我的信息了吗？", "rom": "Nǐ kàn dào wǒ de xìnxī le ma?", "en": "Did you see my message?" },
+          { "s": "B", "ko": "看到了，我一会儿回你。", "rom": "Kàn dào le, wǒ yīhuìr huí nǐ.", "en": "Yes, I'll reply in a bit." }] }] }] },
+
+    { "unit": 59, "lemma": "信号", "pos": "noun", "rom": "xìnhào",
+      "senses": [{ "gloss": ["signal"],
+        "examples": [
+          { "ko": "这儿手机没有信号。", "rom": "Zhèr shǒujī méiyǒu xìnhào.", "en": "There's no phone signal here.", "form": "信号" },
+          { "ko": "地铁里的信号不太好。", "rom": "Dìtiě li de xìnhào bù tài hǎo.", "en": "The signal on the subway isn't great.", "form": "信号" }],
+        "dialogues": [{ "form": "信号", "lines": [
+          { "s": "A", "ko": "喂？你能听到吗？", "rom": "Wéi? Nǐ néng tīng dào ma?", "en": "Hello? Can you hear me?" },
+          { "s": "B", "ko": "听不清楚，我这儿信号不好。", "rom": "Tīng bu qīngchu, wǒ zhèr xìnhào bù hǎo.", "en": "Not clearly. The signal's bad where I am." }] }] }] },
+
+    { "unit": 59, "lemma": "短信", "pos": "noun", "rom": "duǎnxìn",
+      "senses": [{ "gloss": ["text message", "SMS"],
+        "examples": [
+          { "ko": "我给他发了一条短信。", "rom": "Wǒ gěi tā fā le yī tiáo duǎnxìn.", "en": "I sent him a text.", "form": "短信" },
+          { "ko": "现在很少有人发短信了。", "rom": "Xiànzài hěn shǎo yǒu rén fā duǎnxìn le.", "en": "Hardly anyone sends texts now.", "form": "短信" }],
+        "dialogues": [{ "form": "短信", "lines": [
+          { "s": "A", "ko": "你到了吗？", "rom": "Nǐ dào le ma?", "en": "Are you there yet?" },
+          { "s": "B", "ko": "到了，我刚给你发了短信。", "rom": "Dào le, wǒ gāng gěi nǐ fā le duǎnxìn.", "en": "Yes, I just texted you." }] }] }] },
+
+    { "unit": 59, "lemma": "信", "pos": "noun", "rom": "xìn",
+      "senses": [{ "gloss": ["letter"],
+        "examples": [
+          { "ko": "我给奶奶写了一封信。", "rom": "Wǒ gěi nǎinai xiě le yī fēng xìn.", "en": "I wrote a letter to my grandma.", "form": "信" },
+          { "ko": "现在写信的人不多了。", "rom": "Xiànzài xiě xìn de rén bù duō le.", "en": "Not many people write letters now.", "form": "信" }],
+        "dialogues": [{ "form": "信", "lines": [
+          { "s": "A", "ko": "有我的信吗？", "rom": "Yǒu wǒ de xìn ma?", "en": "Is there any post for me?" },
+          { "s": "B", "ko": "有一封，是从上海来的。", "rom": "Yǒu yī fēng, shì cóng Shànghǎi lái de.", "en": "One, from Shanghai." }] }] }] },
+
+    { "unit": 59, "lemma": "封", "pos": "measure word", "rom": "fēng",
+      "senses": [{ "gloss": ["(measure word for letters and emails)"],
+        "examples": [
+          { "ko": "我今天收到了三封邮件。", "rom": "Wǒ jīntiān shōudào le sān fēng yóujiàn.", "en": "I got three emails today.", "form": "封" },
+          { "ko": "这封信是谁写的？", "rom": "Zhè fēng xìn shì shéi xiě de?", "en": "Who wrote this letter?", "form": "封" }],
+        "dialogues": [{ "form": "封", "lines": [
+          { "s": "A", "ko": "你在给谁写东西？", "rom": "Nǐ zài gěi shéi xiě dōngxi?", "en": "Who are you writing to?" },
+          { "s": "B", "ko": "一封信，给我的老同学。", "rom": "Yī fēng xìn, gěi wǒ de lǎo tóngxué.", "en": "A letter to an old classmate." }] }] }] },
+
+    { "unit": 59, "lemma": "开机", "pos": "verb", "rom": "kāijī",
+      "senses": [{ "gloss": ["to turn on (a phone or computer)"],
+        "examples": [
+          { "ko": "下飞机以后再开机吧。", "rom": "Xià fēijī yǐhòu zài kāijī ba.", "en": "Turn your phone on after you get off the plane.", "form": "开机" },
+          { "ko": "我的电脑开机很慢。", "rom": "Wǒ de diànnǎo kāijī hěn màn.", "en": "My computer is slow to start up.", "form": "开机" }],
+        "dialogues": [{ "form": "开机", "lines": [
+          { "s": "A", "ko": "我的手机怎么打不开了？", "rom": "Wǒ de shǒujī zěnme dǎ bu kāi le?", "en": "Why won't my phone turn on?" },
+          { "s": "B", "ko": "没电了吧？等一会儿再开机试试。", "rom": "Méi diàn le ba? Děng yīhuìr zài kāijī shìshi.", "en": "Maybe the battery's dead? Wait a bit and try again." }] }] }] },
+
+    { "unit": 59, "lemma": "关机", "pos": "verb", "rom": "guānjī",
+      "senses": [{ "gloss": ["to turn off (a phone or computer)"],
+        "examples": [
+          { "ko": "上课的时候请关机。", "rom": "Shàngkè de shíhou qǐng guānjī.", "en": "Please turn off your phones in class.", "form": "关机" },
+          { "ko": "他的手机关机了，打不通。", "rom": "Tā de shǒujī guānjī le, dǎ bu tōng.", "en": "His phone is off, I can't get through.", "form": "关机" }],
+        "dialogues": [{ "form": "关机", "lines": [
+          { "s": "A", "ko": "昨天晚上怎么找不到你？", "rom": "Zuótiān wǎnshang zěnme zhǎo bu dào nǐ?", "en": "Why couldn't I reach you last night?" },
+          { "s": "B", "ko": "对不起，我手机没电关机了。", "rom": "Duìbuqǐ, wǒ shǒujī méi diàn guānjī le.", "en": "Sorry, my phone ran out of battery and died." }] }] }] },
+
+    { "unit": 59, "lemma": "纸", "pos": "noun", "rom": "zhǐ",
+      "senses": [{ "gloss": ["paper"],
+        "examples": [
+          { "ko": "能给我一张纸吗？", "rom": "Néng gěi wǒ yī zhāng zhǐ ma?", "en": "Could I have a sheet of paper?", "form": "纸" },
+          { "ko": "请把名字写在这张纸上。", "rom": "Qǐng bǎ míngzi xiě zài zhè zhāng zhǐ shang.", "en": "Please write your name on this piece of paper.", "form": "纸" }],
+        "dialogues": [{ "form": "纸", "lines": [
+          { "s": "A", "ko": "有纸吗？我想记一下。", "rom": "Yǒu zhǐ ma? Wǒ xiǎng jì yīxià.", "en": "Have you got any paper? I want to note this down." },
+          { "s": "B", "ko": "没有纸，你写在手机上吧。", "rom": "Méiyǒu zhǐ, nǐ xiě zài shǒujī shang ba.", "en": "No paper. Put it in your phone." }] }] }] },
+
+    { "unit": 59, "lemma": "发", "pos": "verb", "rom": "fā",
+      "senses": [{ "gloss": ["to send", "to hand out"],
+        "examples": [
+          { "ko": "我把照片发给你。", "rom": "Wǒ bǎ zhàopiàn fā gěi nǐ.", "en": "I'll send you the photos.", "form": "发" },
+          { "ko": "老师给每个人发了一本书。", "rom": "Lǎoshī gěi měi ge rén fā le yī běn shū.", "en": "The teacher gave everyone a book.", "form": "发" }],
+        "dialogues": [{ "form": "发", "lines": [
+          { "s": "A", "ko": "地址你发给我了吗？", "rom": "Dìzhǐ nǐ fā gěi wǒ le ma?", "en": "Did you send me the address?" },
+          { "s": "B", "ko": "还没有，我现在就发。", "rom": "Hái méiyǒu, wǒ xiànzài jiù fā.", "en": "Not yet, I'll send it now." }] }] }] },
+
+    { "unit": 59, "lemma": "通", "pos": "verb", "rom": "tōng", "note": "Often after a verb: 打通 'get through (on the phone)', 打不通 'can't get through'.",
+      "senses": [{ "gloss": ["to get through", "to be open (of roads)", "to connect"],
+        "examples": [
+          { "ko": "电话终于打通了。", "rom": "Diànhuà zhōngyú dǎ tōng le.", "en": "The call finally got through.", "form": "通" },
+          { "ko": "这条路明年才能通车。", "rom": "Zhè tiáo lù míngnián cái néng tōngchē.", "en": "This road won't open to traffic until next year.", "form": "通" }],
+        "dialogues": [{ "form": "通", "lines": [
+          { "s": "A", "ko": "你给小王打电话了吗？", "rom": "Nǐ gěi Xiǎo Wáng dǎ diànhuà le ma?", "en": "Did you call Xiao Wang?" },
+          { "s": "B", "ko": "打了，可是一直打不通。", "rom": "Dǎ le, kěshì yīzhí dǎ bu tōng.", "en": "I did, but I couldn't get through." }] }] }] },
+
+    { "unit": 59, "lemma": "表", "pos": "noun", "rom": "biǎo",
+      "senses": [
+        { "gloss": ["watch"],
+        "examples": [
+          { "ko": "我的表慢了五分钟。", "rom": "Wǒ de biǎo màn le wǔ fēnzhōng.", "en": "My watch is five minutes slow.", "form": "表" },
+          { "ko": "这块表是我爸爸送给我的。", "rom": "Zhè kuài biǎo shì wǒ bàba sònggěi wǒ de.", "en": "My dad gave me this watch.", "form": "表" }],
+        "dialogues": [{ "form": "表", "lines": [
+          { "s": "A", "ko": "现在几点了？", "rom": "Xiànzài jǐ diǎn le?", "en": "What time is it now?" },
+          { "s": "B", "ko": "我看看表，快十点了。", "rom": "Wǒ kànkan biǎo, kuài shí diǎn le.", "en": "Let me check my watch. Nearly ten." }] }] },
+        { "gloss": ["form", "table", "chart"],
+        "examples": [
+          { "ko": "请先写好这张表。", "rom": "Qǐng xiān xiě hǎo zhè zhāng biǎo.", "en": "Please fill in this form first.", "form": "表" },
+          { "ko": "这是我们下个星期的时间表。", "rom": "Zhè shì wǒmen xià ge xīngqī de shíjiānbiǎo.", "en": "This is our timetable for next week.", "form": "表" }],
+        "dialogues": [{ "form": "表", "lines": [
+          { "s": "A", "ko": "这张表要交给谁？", "rom": "Zhè zhāng biǎo yào jiāogěi shéi?", "en": "Who do I give this form to?" },
+          { "s": "B", "ko": "交给前面的王老师。", "rom": "Jiāogěi qiánmiàn de Wáng lǎoshī.", "en": "To Teacher Wang at the front." }] }] }] },
+
+    { "unit": 59, "lemma": "听说", "pos": "verb", "rom": "tīngshuō",
+      "senses": [{ "gloss": ["to hear (that)", "people say"],
+        "examples": [
+          { "ko": "听说明天会下雨。", "rom": "Tīngshuō míngtiān huì xià yǔ.", "en": "I hear it's going to rain tomorrow.", "form": "听说" },
+          { "ko": "我听说你要去北京工作了。", "rom": "Wǒ tīngshuō nǐ yào qù Běijīng gōngzuò le.", "en": "I heard you're going to work in Beijing.", "form": "听说" }],
+        "dialogues": [{ "form": "听说", "lines": [
+          { "s": "A", "ko": "听说那家新饭馆很好吃。", "rom": "Tīngshuō nà jiā xīn fànguǎn hěn hǎochī.", "en": "I hear that new restaurant is really good." },
+          { "s": "B", "ko": "是吗？周末我们去试试吧。", "rom": "Shì ma? Zhōumò wǒmen qù shìshi ba.", "en": "Really? Let's try it at the weekend." }] }] }] }
+  ]
+}

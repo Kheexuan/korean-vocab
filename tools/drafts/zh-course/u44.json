@@ -1,0 +1,202 @@
+{
+  "tier": "hsk2",
+  "units": [{ "id": 44, "title": "Studying", "goal": "Do homework, practise, review, look up words and talk about levels." }],
+  "entries": [
+    { "unit": 44, "lemma": "作业", "pos": "noun", "rom": "zuòyè",
+      "senses": [{ "gloss": ["homework", "assignment"],
+        "examples": [
+          { "ko": "今天的作业特别多。", "rom": "Jīntiān de zuòyè tèbié duō.", "en": "There's a lot of homework today.", "form": "作业" },
+          { "ko": "我做完作业才去玩。", "rom": "Wǒ zuòwán zuòyè cái qù wán.", "en": "I only went out to play after finishing my homework.", "form": "作业" }],
+        "dialogues": [{ "form": "作业", "lines": [
+          { "s": "A", "ko": "老师今天留了什么作业？", "rom": "Lǎoshī jīntiān liúle shénme zuòyè?", "en": "What homework did the teacher give today?" },
+          { "s": "B", "ko": "写一篇作文，明天交。", "rom": "Xiě yī piān zuòwén, míngtiān jiāo.", "en": "Write an essay, due tomorrow." }] }] }] },
+
+    { "unit": 44, "lemma": "作文", "pos": "noun", "rom": "zuòwén",
+      "senses": [{ "gloss": ["essay", "composition"],
+        "examples": [
+          { "ko": "这篇作文写的是我的妈妈。", "rom": "Zhè piān zuòwén xiě de shì wǒ de māma.", "en": "This essay is about my mum.", "form": "作文" },
+          { "ko": "王小红的作文写得很好。", "rom": "Wáng Xiǎohóng de zuòwén xiě de hěn hǎo.", "en": "Wang Xiaohong's essay is very well written.", "form": "作文" }],
+        "dialogues": [{ "form": "作文", "lines": [
+          { "s": "A", "ko": "这次的作文要写多少字？", "rom": "Zhè cì de zuòwén yào xiě duōshao zì?", "en": "How many characters does this essay need to be?" },
+          { "s": "B", "ko": "五百字左右。", "rom": "Wǔbǎi zì zuǒyòu.", "en": "About five hundred." }] }] }] },
+
+    { "unit": 44, "lemma": "练习", "pos": "verb", "rom": "liànxí", "note": "Also a noun: 做练习 \"do exercises\".", "related": ["练", "复习"],
+      "senses": [{ "gloss": ["to practise", "exercise"],
+        "examples": [
+          { "ko": "我每天都练习说汉语。", "rom": "Wǒ měi tiān dōu liànxí shuō Hànyǔ.", "en": "I practise speaking Chinese every day.", "form": "练习" },
+          { "ko": "请做一下第三页的练习。", "rom": "Qǐng zuò yīxià dì sān yè de liànxí.", "en": "Please do the exercises on page three.", "form": "练习" }],
+        "dialogues": [{ "form": "练习", "lines": [
+          { "s": "A", "ko": "你的汉语说得真好！", "rom": "Nǐ de Hànyǔ shuō de zhēn hǎo!", "en": "Your Chinese is really good!" },
+          { "s": "B", "ko": "谢谢，我常常和中国朋友练习。", "rom": "Xièxie, wǒ chángcháng hé Zhōngguó péngyou liànxí.", "en": "Thanks. I often practise with Chinese friends." }] }] }] },
+
+    { "unit": 44, "lemma": "练", "pos": "verb", "rom": "liàn", "related": ["练习"],
+      "senses": [{ "gloss": ["to practise", "to train"],
+        "examples": [
+          { "ko": "他每天下午都去练跑步。", "rom": "Tā měi tiān xiàwǔ dōu qù liàn pǎobù.", "en": "He goes running training every afternoon.", "form": "练" },
+          { "ko": "汉字要多写多练。", "rom": "Hànzì yào duō xiě duō liàn.", "en": "With characters, you need to write and practise a lot.", "form": "练" }],
+        "dialogues": [{ "form": "练", "lines": [
+          { "s": "A", "ko": "你的字真好看，练了多长时间？", "rom": "Nǐ de zì zhēn hǎokàn, liànle duō cháng shíjiān?", "en": "Your handwriting is lovely. How long have you practised?" },
+          { "s": "B", "ko": "差不多三年了。", "rom": "Chàbuduō sān nián le.", "en": "About three years." }] }] }] },
+
+    { "unit": 44, "lemma": "复习", "pos": "verb", "rom": "fùxí", "related": ["练习", "预习"],
+      "senses": [{ "gloss": ["to review", "to revise"],
+        "examples": [
+          { "ko": "考试以前要好好复习。", "rom": "Kǎoshì yǐqián yào hǎohǎo fùxí.", "en": "You need to revise properly before the exam.", "form": "复习" },
+          { "ko": "我们先复习一下昨天的生词。", "rom": "Wǒmen xiān fùxí yīxià zuótiān de shēngcí.", "en": "Let's first review yesterday's new words.", "form": "复习" }],
+        "dialogues": [{ "form": "复习", "lines": [
+          { "s": "A", "ko": "晚上一起去看电影吧？", "rom": "Wǎnshang yīqǐ qù kàn diànyǐng ba?", "en": "Shall we go and see a film tonight?" },
+          { "s": "B", "ko": "不行，后天考试，我得复习。", "rom": "Bùxíng, hòutiān kǎoshì, wǒ děi fùxí.", "en": "I can't. I've got an exam the day after tomorrow, so I have to revise." }] }] }] },
+
+    { "unit": 44, "lemma": "笔记", "pos": "noun", "rom": "bǐjì", "note": "\"To take notes\" is 做笔记 or 记笔记.", "related": ["笔记本"],
+      "senses": [{ "gloss": ["notes"],
+        "examples": [
+          { "ko": "上课的时候我常做笔记。", "rom": "Shàngkè de shíhou wǒ cháng zuò bǐjì.", "en": "I often take notes in class.", "form": "笔记" },
+          { "ko": "能借我看看你的笔记吗？", "rom": "Néng jiè wǒ kànkan nǐ de bǐjì ma?", "en": "Could I borrow your notes for a look?", "form": "笔记" }],
+        "dialogues": [{ "form": "笔记", "lines": [
+          { "s": "A", "ko": "昨天我生病了，没来上课。", "rom": "Zuótiān wǒ shēngbìng le, méi lái shàngkè.", "en": "I was ill yesterday and missed class." },
+          { "s": "B", "ko": "没关系，你可以看我的笔记。", "rom": "Méi guānxi, nǐ kěyǐ kàn wǒ de bǐjì.", "en": "No problem, you can look at my notes." }] }] }] },
+
+    { "unit": 44, "lemma": "笔记本", "pos": "noun", "rom": "bǐjìběn", "note": "笔记本电脑 or just 笔记本 is a laptop.", "related": ["笔记"],
+      "senses": [{ "gloss": ["notebook", "laptop"],
+        "examples": [
+          { "ko": "我买了一个新笔记本，用来记生词。", "rom": "Wǒ mǎile yī ge xīn bǐjìběn, yònglái jì shēngcí.", "en": "I bought a new notebook for writing down new words.", "form": "笔记本" },
+          { "ko": "我的笔记本电脑太慢了。", "rom": "Wǒ de bǐjìběn diànnǎo tài màn le.", "en": "My laptop is too slow.", "form": "笔记本" }],
+        "dialogues": [{ "form": "笔记本", "lines": [
+          { "s": "A", "ko": "桌子上这个笔记本是你的吗？", "rom": "Zhuōzi shang zhège bǐjìběn shì nǐ de ma?", "en": "Is this notebook on the desk yours?" },
+          { "s": "B", "ko": "不是，是小王的，上面有名字。", "rom": "Bù shì, shì Xiǎo Wáng de, shàngmiàn yǒu míngzi.", "en": "No, it's Xiao Wang's. The name's on it." }] }] }] },
+
+    { "unit": 44, "lemma": "笔", "pos": "noun", "rom": "bǐ", "note": "Measure word: 一支笔.",
+      "senses": [{ "gloss": ["pen", "pencil"],
+        "examples": [
+          { "ko": "你有笔吗？借我用一下。", "rom": "Nǐ yǒu bǐ ma? Jiè wǒ yòng yīxià.", "en": "Do you have a pen? Can I borrow it for a moment?", "form": "笔" },
+          { "ko": "请用黑色的笔写名字。", "rom": "Qǐng yòng hēisè de bǐ xiě míngzi.", "en": "Please write your name in black pen.", "form": "笔" }],
+        "dialogues": [{ "form": "笔", "lines": [
+          { "s": "A", "ko": "我的笔没水了。", "rom": "Wǒ de bǐ méi shuǐ le.", "en": "My pen has run out of ink." },
+          { "s": "B", "ko": "用我的吧，我有两支。", "rom": "Yòng wǒ de ba, wǒ yǒu liǎng zhī.", "en": "Use mine. I've got two." }] }] }] },
+
+    { "unit": 44, "lemma": "题", "pos": "noun", "rom": "tí", "note": "Measure word: 一道题 or 一个题.", "related": ["问题", "难题"],
+      "senses": [{ "gloss": ["question (in an exam or exercise)", "problem"],
+        "examples": [
+          { "ko": "这道题太难了，我不会做。", "rom": "Zhè dào tí tài nán le, wǒ bù huì zuò.", "en": "This question is too hard; I can't do it.", "form": "题" },
+          { "ko": "考试一共有三十个题。", "rom": "Kǎoshì yīgòng yǒu sānshí ge tí.", "en": "There are thirty questions in the exam altogether.", "form": "题" }],
+        "dialogues": [{ "form": "题", "lines": [
+          { "s": "A", "ko": "第五题你会做吗？", "rom": "Dì wǔ tí nǐ huì zuò ma?", "en": "Can you do question five?" },
+          { "s": "B", "ko": "会，我给你讲讲。", "rom": "Huì, wǒ gěi nǐ jiǎngjiang.", "en": "Yes, I'll explain it to you." }] }] }] },
+
+    { "unit": 44, "lemma": "难题", "pos": "noun", "rom": "nántí", "related": ["题", "问题"],
+      "senses": [{ "gloss": ["difficult problem", "tough question"],
+        "examples": [
+          { "ko": "这个难题我想了一个晚上。", "rom": "Zhège nántí wǒ xiǎngle yī ge wǎnshang.", "en": "I spent a whole evening on this tough problem.", "form": "难题" },
+          { "ko": "工作中遇到难题，可以来问我。", "rom": "Gōngzuò zhōng yùdào nántí, kěyǐ lái wèn wǒ.", "en": "If you run into a difficult problem at work, come and ask me.", "form": "难题" }],
+        "dialogues": [{ "form": "难题", "lines": [
+          { "s": "A", "ko": "你最近遇到什么难题了？", "rom": "Nǐ zuìjìn yùdào shénme nántí le?", "en": "What problem have you run into lately?" },
+          { "s": "B", "ko": "我在上海找不到合适的房子。", "rom": "Wǒ zài Shànghǎi zhǎo bu dào héshì de fángzi.", "en": "I can't find a suitable flat in Shanghai." }] }] }] },
+
+    { "unit": 44, "lemma": "问题", "pos": "noun", "rom": "wèntí", "note": "没问题 means \"no problem\".", "related": ["题", "难题"],
+      "senses": [
+        { "gloss": ["question"],
+          "examples": [
+            { "ko": "下课以后，我可以问您一个问题吗？", "rom": "Xiàkè yǐhòu, wǒ kěyǐ wèn nín yī ge wèntí ma?", "en": "Could I ask you a question after class?", "form": "问题" },
+            { "ko": "这个问题我回答不了。", "rom": "Zhège wèntí wǒ huídá bu liǎo.", "en": "I can't answer this question.", "form": "问题" }],
+          "dialogues": [{ "form": "问题", "lines": [
+            { "s": "A", "ko": "老师，我还有一个问题。", "rom": "Lǎoshī, wǒ hái yǒu yī ge wèntí.", "en": "Teacher, I have one more question." },
+            { "s": "B", "ko": "好，你说吧。", "rom": "Hǎo, nǐ shuō ba.", "en": "OK, go ahead." }] }] },
+        { "gloss": ["problem", "trouble"],
+          "examples": [
+            { "ko": "我的电脑出问题了。", "rom": "Wǒ de diànnǎo chū wèntí le.", "en": "Something's wrong with my computer.", "form": "问题" },
+            { "ko": "没问题，我明天给你送过去。", "rom": "Méi wèntí, wǒ míngtiān gěi nǐ sòng guòqu.", "en": "No problem. I'll bring it over to you tomorrow.", "form": "问题" }],
+          "dialogues": [{ "form": "问题", "lines": [
+            { "s": "A", "ko": "你能帮我搬一下桌子吗？", "rom": "Nǐ néng bāng wǒ bān yīxià zhuōzi ma?", "en": "Could you help me move the table?" },
+            { "s": "B", "ko": "没问题，我现在就来。", "rom": "Méi wèntí, wǒ xiànzài jiù lái.", "en": "No problem, I'm coming now." }] }] }] },
+
+    { "unit": 44, "lemma": "重点", "pos": "noun", "rom": "zhòngdiǎn",
+      "senses": [{ "gloss": ["key point", "focus", "the main thing"],
+        "examples": [
+          { "ko": "这几个句子是考试的重点。", "rom": "Zhè jǐ ge jùzi shì kǎoshì de zhòngdiǎn.", "en": "These sentences are the key points for the exam.", "form": "重点" },
+          { "ko": "老师说的重点我都记下来了。", "rom": "Lǎoshī shuō de zhòngdiǎn wǒ dōu jì xiàlai le.", "en": "I wrote down all the key points the teacher mentioned.", "form": "重点" }],
+        "dialogues": [{ "form": "重点", "lines": [
+          { "s": "A", "ko": "这一课的重点是什么？", "rom": "Zhè yī kè de zhòngdiǎn shì shénme?", "en": "What's the main point of this lesson?" },
+          { "s": "B", "ko": "是这几个生词，一定要记住。", "rom": "Shì zhè jǐ ge shēngcí, yīdìng yào jìzhù.", "en": "These new words. Make sure you remember them." }] }] }] },
+
+    { "unit": 44, "lemma": "生词", "pos": "noun", "rom": "shēngcí", "related": ["词"],
+      "senses": [{ "gloss": ["new word", "unfamiliar word"],
+        "examples": [
+          { "ko": "这一课有二十个生词。", "rom": "Zhè yī kè yǒu èrshí ge shēngcí.", "en": "There are twenty new words in this lesson.", "form": "生词" },
+          { "ko": "我每天记十个生词。", "rom": "Wǒ měi tiān jì shí ge shēngcí.", "en": "I learn ten new words a day.", "form": "生词" }],
+        "dialogues": [{ "form": "生词", "lines": [
+          { "s": "A", "ko": "这本书生词多吗？", "rom": "Zhè běn shū shēngcí duō ma?", "en": "Are there many words I won't know in this book?" },
+          { "s": "B", "ko": "不太多，你能看懂。", "rom": "Bù tài duō, nǐ néng kàndǒng.", "en": "Not too many. You'll understand it." }] }] }] },
+
+    { "unit": 44, "lemma": "词", "pos": "noun", "rom": "cí", "related": ["词语", "字"],
+      "senses": [{ "gloss": ["word"],
+        "examples": [
+          { "ko": "这个词我还没学过。", "rom": "Zhège cí wǒ hái méi xuéguo.", "en": "I haven't learned this word yet.", "form": "词" },
+          { "ko": "请用这个词说一句话。", "rom": "Qǐng yòng zhège cí shuō yī jù huà.", "en": "Please make a sentence with this word.", "form": "词" }],
+        "dialogues": [{ "form": "词", "lines": [
+          { "s": "A", "ko": "这个词怎么读？", "rom": "Zhège cí zěnme dú?", "en": "How do you read this word?" },
+          { "s": "B", "ko": "我也不太清楚，查一下词典吧。", "rom": "Wǒ yě bù tài qīngchu, chá yīxià cídiǎn ba.", "en": "I'm not sure either. Let's look it up in the dictionary." }] }] }] },
+
+    { "unit": 44, "lemma": "词语", "pos": "noun", "rom": "cíyǔ", "related": ["词"],
+      "senses": [{ "gloss": ["words and expressions", "word"],
+        "examples": [
+          { "ko": "请用下面的词语写一段话。", "rom": "Qǐng yòng xiàmiàn de cíyǔ xiě yī duàn huà.", "en": "Please write a paragraph using the words below.", "form": "词语" },
+          { "ko": "这些词语在生活中很有用。", "rom": "Zhèxiē cíyǔ zài shēnghuó zhōng hěn yǒuyòng.", "en": "These words are very useful in daily life.", "form": "词语" }],
+        "dialogues": [{ "form": "词语", "lines": [
+          { "s": "A", "ko": "这些词语你都会用吗？", "rom": "Zhèxiē cíyǔ nǐ dōu huì yòng ma?", "en": "Can you use all of these words?" },
+          { "s": "B", "ko": "大部分会，有几个还不太会。", "rom": "Dà bùfen huì, yǒu jǐ ge hái bù tài huì.", "en": "Most of them. A few I can't quite use yet." }] }] }] },
+
+    { "unit": 44, "lemma": "词典", "pos": "noun", "rom": "cídiǎn", "related": ["字典"],
+      "senses": [{ "gloss": ["dictionary"],
+        "examples": [
+          { "ko": "我手机里有一个汉语词典。", "rom": "Wǒ shǒujī li yǒu yī ge Hànyǔ cídiǎn.", "en": "I have a Chinese dictionary on my phone.", "form": "词典" },
+          { "ko": "不认识的词可以查词典。", "rom": "Bù rènshi de cí kěyǐ chá cídiǎn.", "en": "You can look up words you don't know in the dictionary.", "form": "词典" }],
+        "dialogues": [{ "form": "词典", "lines": [
+          { "s": "A", "ko": "你的词典可以借我用一下吗？", "rom": "Nǐ de cídiǎn kěyǐ jiè wǒ yòng yīxià ma?", "en": "Could I borrow your dictionary for a bit?" },
+          { "s": "B", "ko": "可以，用完还给我就行。", "rom": "Kěyǐ, yòngwán huán gěi wǒ jiù xíng.", "en": "Sure, just give it back when you're done." }] }] }] },
+
+    { "unit": 44, "lemma": "字典", "pos": "noun", "rom": "zìdiǎn", "note": "A 字典 explains single characters; a 词典 explains words.", "related": ["词典", "字"],
+      "senses": [{ "gloss": ["(character) dictionary"],
+        "examples": [
+          { "ko": "这本字典是我上小学时买的。", "rom": "Zhè běn zìdiǎn shì wǒ shàng xiǎoxué shí mǎi de.", "en": "I bought this dictionary when I was at primary school.", "form": "字典" },
+          { "ko": "小学生常用字典查汉字。", "rom": "Xiǎoxuéshēng cháng yòng zìdiǎn chá Hànzì.", "en": "Primary school pupils often use a dictionary to look up characters.", "form": "字典" }],
+        "dialogues": [{ "form": "字典", "lines": [
+          { "s": "A", "ko": "这个字我不认识，怎么办？", "rom": "Zhège zì wǒ bù rènshi, zěnme bàn?", "en": "I don't know this character. What should I do?" },
+          { "s": "B", "ko": "查查字典吧，就在桌子上。", "rom": "Cháchá zìdiǎn ba, jiù zài zhuōzi shang.", "en": "Look it up in the dictionary. It's on the desk." }] }] }] },
+
+    { "unit": 44, "lemma": "句子", "pos": "noun", "rom": "jùzi", "related": ["句"],
+      "senses": [{ "gloss": ["sentence"],
+        "examples": [
+          { "ko": "这个句子太长了，我看不懂。", "rom": "Zhège jùzi tài cháng le, wǒ kàn bu dǒng.", "en": "This sentence is too long; I can't understand it.", "form": "句子" },
+          { "ko": "请大家把这个句子读一遍。", "rom": "Qǐng dàjiā bǎ zhège jùzi dú yī biàn.", "en": "Everyone, please read this sentence once.", "form": "句子" }],
+        "dialogues": [{ "form": "句子", "lines": [
+          { "s": "A", "ko": "老师，我的句子写得对吗？", "rom": "Lǎoshī, wǒ de jùzi xiě de duì ma?", "en": "Teacher, is my sentence right?" },
+          { "s": "B", "ko": "差不多对，就是少了一个字。", "rom": "Chàbuduō duì, jiùshì shǎole yī ge zì.", "en": "Almost. It's just missing one character." }] }] }] },
+
+    { "unit": 44, "lemma": "级", "pos": "noun", "rom": "jí", "related": ["年级", "中级", "高级"],
+      "senses": [{ "gloss": ["level", "grade"],
+        "examples": [
+          { "ko": "我的汉语水平是二级。", "rom": "Wǒ de Hànyǔ shuǐpíng shì èr jí.", "en": "My Chinese is at level two.", "form": "级" },
+          { "ko": "她去年考了四级，今年想考五级。", "rom": "Tā qùnián kǎole sì jí, jīnnián xiǎng kǎo wǔ jí.", "en": "She passed level four last year and wants to take level five this year.", "form": "级" }],
+        "dialogues": [{ "form": "级", "lines": [
+          { "s": "A", "ko": "你现在汉语考到几级了？", "rom": "Nǐ xiànzài Hànyǔ kǎodào jǐ jí le?", "en": "What level have you reached in your Chinese exams?" },
+          { "s": "B", "ko": "三级，下个月考四级。", "rom": "Sān jí, xià ge yuè kǎo sì jí.", "en": "Level three. I'm taking level four next month." }] }] }] },
+
+    { "unit": 44, "lemma": "中级", "pos": "adjective", "rom": "zhōngjí", "related": ["高级", "级"],
+      "senses": [{ "gloss": ["intermediate"],
+        "examples": [
+          { "ko": "我现在上中级汉语课。", "rom": "Wǒ xiànzài shàng zhōngjí Hànyǔ kè.", "en": "I'm taking an intermediate Chinese class now.", "form": "中级" },
+          { "ko": "这本书是中级的，对你有点儿难。", "rom": "Zhè běn shū shì zhōngjí de, duì nǐ yǒudiǎnr nán.", "en": "This book is intermediate level, a bit hard for you.", "form": "中级" }],
+        "dialogues": [{ "form": "中级", "lines": [
+          { "s": "A", "ko": "你在初级班还是中级班？", "rom": "Nǐ zài chūjí bān háishi zhōngjí bān?", "en": "Are you in the beginner class or the intermediate class?" },
+          { "s": "B", "ko": "中级班，我已经学了两年了。", "rom": "Zhōngjí bān, wǒ yǐjīng xuéle liǎng nián le.", "en": "Intermediate. I've been learning for two years." }] }] }] },
+
+    { "unit": 44, "lemma": "高级", "pos": "adjective", "rom": "gāojí", "related": ["中级", "级"],
+      "senses": [{ "gloss": ["advanced", "high-level", "high-end"],
+        "examples": [
+          { "ko": "他的汉语已经是高级水平了。", "rom": "Tā de Hànyǔ yǐjīng shì gāojí shuǐpíng le.", "en": "His Chinese is already at an advanced level.", "form": "高级" },
+          { "ko": "这是一家很高级的饭店。", "rom": "Zhè shì yī jiā hěn gāojí de fàndiàn.", "en": "This is a very upmarket restaurant.", "form": "高级" }],
+        "dialogues": [{ "form": "高级", "lines": [
+          { "s": "A", "ko": "下学期你上什么班？", "rom": "Xià xuéqī nǐ shàng shénme bān?", "en": "Which class are you in next term?" },
+          { "s": "B", "ko": "高级班，听说很难。", "rom": "Gāojí bān, tīngshuō hěn nán.", "en": "The advanced class. I hear it's really hard." }] }] }] }
+  ]
+}

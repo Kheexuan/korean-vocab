@@ -11,9 +11,12 @@ describe.skipIf(!has)('Chinese course data', () => {
   const vocab = has ? load<Vocab>('vocab.json') : { meta: { version: '' }, entries: [] };
   const levels = has ? load<Levels>('levels.json') : { tiers: [], units: [] };
   const breakdown = has && existsSync(new URL('breakdown.json', dir)) ? load<Record<string, unknown[]>>('breakdown.json') : {};
-  const plan: { id: number; words: string }[] = JSON.parse(readFileSync(new URL('../tools/hsk/hsk1-units.json', import.meta.url), 'utf8'));
+  const plan: { id: number; words: string }[] = ['hsk1-units.json', 'hsk2-units.json']
+    .map((f) => new URL(`../tools/hsk/${f}`, import.meta.url))
+    .filter((u) => existsSync(u))
+    .flatMap((u) => JSON.parse(readFileSync(u, 'utf8')));
 
-  it('has every HSK 1 word of each unit that is in the course', () => {
+  it('has every HSK word of each unit that is in the course', () => {
     const shapes = new Map<string, number[]>();
     for (const e of vocab.entries) for (const w of [e.lemma, ...(e.forms ?? [])]) shapes.set(w, [...(shapes.get(w) ?? []), e.unit]);
     const missing = plan

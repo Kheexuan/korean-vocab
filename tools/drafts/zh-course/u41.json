@@ -1,0 +1,192 @@
+{
+  "tier": "hsk2",
+  "units": [{ "id": 41, "title": "Must, can and maybe", "goal": "Say what you must, should, can or might do, and whether it is right or about right." }],
+  "entries": [
+    { "unit": 41, "lemma": "应该", "pos": "verb", "rom": "yīnggāi", "related": ["该", "必须"],
+      "senses": [{ "gloss": ["should", "ought to"],
+        "examples": [
+          { "ko": "你应该多喝水，多休息。", "rom": "Nǐ yīnggāi duō hē shuǐ, duō xiūxi.", "en": "You should drink more water and rest more.", "form": "应该" },
+          { "ko": "天黑了，孩子们应该回家了。", "rom": "Tiān hēi le, háizimen yīnggāi huí jiā le.", "en": "It's dark; the kids should be heading home.", "form": "应该" }],
+        "dialogues": [{ "form": "应该", "lines": [
+          { "s": "A", "ko": "我感冒了，明天还去上班吗？", "rom": "Wǒ gǎnmào le, míngtiān hái qù shàngbān ma?", "en": "I've got a cold. Should I still go to work tomorrow?" },
+          { "s": "B", "ko": "你应该在家休息一天。", "rom": "Nǐ yīnggāi zài jiā xiūxi yī tiān.", "en": "You should stay home and rest for a day." }] }] }] },
+
+    { "unit": 41, "lemma": "该", "pos": "verb", "rom": "gāi", "note": "该…了 means it is time to do something (该吃饭了). 该你了 means \"it's your turn\".", "related": ["应该"],
+      "senses": [{ "gloss": ["should", "to be time to", "to be someone's turn"],
+        "examples": [
+          { "ko": "十二点了，该吃午饭了。", "rom": "Shí'èr diǎn le, gāi chī wǔfàn le.", "en": "It's twelve o'clock; time for lunch.", "form": "该" },
+          { "ko": "我该走了，明天见。", "rom": "Wǒ gāi zǒu le, míngtiān jiàn.", "en": "I should get going. See you tomorrow.", "form": "该" }],
+        "dialogues": [{ "form": "该", "lines": [
+          { "s": "A", "ko": "都十一点了，你怎么还不睡？", "rom": "Dōu shíyī diǎn le, nǐ zěnme hái bù shuì?", "en": "It's already eleven. Why aren't you in bed yet?" },
+          { "s": "B", "ko": "你说得对，我该睡觉了。", "rom": "Nǐ shuō de duì, wǒ gāi shuìjiào le.", "en": "You're right, I should go to bed." }] }] }] },
+
+    { "unit": 41, "lemma": "必须", "pos": "adverb", "rom": "bìxū", "note": "Stronger than 应该. To say \"you don't have to\", use 不用, not 不必须.", "related": ["得", "应该"],
+      "senses": [{ "gloss": ["must", "to have to"],
+        "examples": [
+          { "ko": "明天的考试你必须来。", "rom": "Míngtiān de kǎoshì nǐ bìxū lái.", "en": "You have to come to tomorrow's exam.", "form": "必须" },
+          { "ko": "开车的时候必须小心。", "rom": "Kāichē de shíhou bìxū xiǎoxīn.", "en": "You must be careful when you drive.", "form": "必须" }],
+        "dialogues": [{ "form": "必须", "lines": [
+          { "s": "A", "ko": "医生，这个药怎么吃？", "rom": "Yīshēng, zhège yào zěnme chī?", "en": "Doctor, how do I take this medicine?" },
+          { "s": "B", "ko": "一天三次，必须饭后吃。", "rom": "Yī tiān sān cì, bìxū fàn hòu chī.", "en": "Three times a day, and you must take it after meals." }] }] }] },
+
+    { "unit": 41, "lemma": "能够", "pos": "verb", "rom": "nénggòu", "note": "Means the same as 能, but sounds a little more formal.", "related": ["能", "可以"],
+      "senses": [{ "gloss": ["can", "to be able to"],
+        "examples": [
+          { "ko": "我希望能够去北京上大学。", "rom": "Wǒ xīwàng nénggòu qù Běijīng shàng dàxué.", "en": "I hope I can go to university in Beijing.", "form": "能够" },
+          { "ko": "他一分钟能够跑四百米。", "rom": "Tā yī fēnzhōng nénggòu pǎo sìbǎi mǐ.", "en": "He can run four hundred metres in a minute.", "form": "能够" }],
+        "dialogues": [{ "form": "能够", "lines": [
+          { "s": "A", "ko": "你明天能够来帮忙吗？", "rom": "Nǐ míngtiān nénggòu lái bāngmáng ma?", "en": "Can you come and help tomorrow?" },
+          { "s": "B", "ko": "能，我上午有时间。", "rom": "Néng, wǒ shàngwǔ yǒu shíjiān.", "en": "Yes, I'm free in the morning." }] }] }] },
+
+    { "unit": 41, "lemma": "可以", "pos": "verb", "rom": "kěyǐ", "note": "可以 is for permission (may I…?); for a learned skill use 会. 还可以 means \"not bad\".", "related": ["能", "会"],
+      "senses": [
+        { "gloss": ["can", "may", "to be allowed to"],
+          "examples": [
+            { "ko": "请问，这里可以照相吗？", "rom": "Qǐngwèn, zhèlǐ kěyǐ zhàoxiàng ma?", "en": "Excuse me, can I take photos here?", "form": "可以" },
+            { "ko": "你可以坐我的车回家。", "rom": "Nǐ kěyǐ zuò wǒ de chē huí jiā.", "en": "You can ride home in my car.", "form": "可以" }],
+          "dialogues": [{ "form": "可以", "lines": [
+            { "s": "A", "ko": "老师，我可以进来吗？", "rom": "Lǎoshī, wǒ kěyǐ jìnlai ma?", "en": "May I come in, teacher?" },
+            { "s": "B", "ko": "可以，请进。", "rom": "Kěyǐ, qǐng jìn.", "en": "Yes, come in." }] }] },
+        { "gloss": ["OK", "not bad"],
+          "examples": [
+            { "ko": "这家饭馆的菜还可以。", "rom": "Zhè jiā fànguǎn de cài hái kěyǐ.", "en": "The food at this restaurant is not bad.", "form": "可以" },
+            { "ko": "这件衣服的颜色还可以。", "rom": "Zhè jiàn yīfu de yánsè hái kěyǐ.", "en": "The colour of these clothes is OK.", "form": "可以" }],
+          "dialogues": [{ "form": "可以", "lines": [
+            { "s": "A", "ko": "你的新工作怎么样？", "rom": "Nǐ de xīn gōngzuò zěnmeyàng?", "en": "How's your new job?" },
+            { "s": "B", "ko": "还可以，就是有点儿累。", "rom": "Hái kěyǐ, jiùshì yǒudiǎnr lèi.", "en": "Not bad, just a bit tiring." }] }] }] },
+
+    { "unit": 41, "lemma": "只能", "pos": "verb", "rom": "zhǐnéng", "related": ["能"],
+      "senses": [{ "gloss": ["can only", "to have no choice but to"],
+        "examples": [
+          { "ko": "雨太大了，我们只能在家里。", "rom": "Yǔ tài dà le, wǒmen zhǐnéng zài jiā li.", "en": "It's raining too hard; we'll have to stay home.", "form": "只能" },
+          { "ko": "没有车了，我只能走回去。", "rom": "Méiyǒu chē le, wǒ zhǐnéng zǒu huíqu.", "en": "There are no more buses, so I'll have to walk back.", "form": "只能" }],
+        "dialogues": [{ "form": "只能", "lines": [
+          { "s": "A", "ko": "这个周末你去爬山吗？", "rom": "Zhège zhōumò nǐ qù páshān ma?", "en": "Are you going hiking this weekend?" },
+          { "s": "B", "ko": "不去，我得工作，只能下次了。", "rom": "Bù qù, wǒ děi gōngzuò, zhǐnéng xià cì le.", "en": "No, I have to work. It'll have to be next time." }] }] }] },
+
+    { "unit": 41, "lemma": "不行", "pos": "expression", "rom": "bùxíng", "related": ["可以"],
+      "senses": [{ "gloss": ["no", "not allowed", "no good"],
+        "examples": [
+          { "ko": "不行，你今天必须写完作业。", "rom": "Bùxíng, nǐ jīntiān bìxū xiěwán zuòyè.", "en": "No, you must finish your homework today.", "form": "不行" },
+          { "ko": "我的英语不行，你帮我看看吧。", "rom": "Wǒ de Yīngyǔ bùxíng, nǐ bāng wǒ kànkan ba.", "en": "My English isn't good. Could you look at it for me?", "form": "不行" }],
+        "dialogues": [{ "form": "不行", "lines": [
+          { "s": "A", "ko": "妈妈，我可以玩一会儿手机吗？", "rom": "Māma, wǒ kěyǐ wán yīhuìr shǒujī ma?", "en": "Mum, can I play on my phone for a bit?" },
+          { "s": "B", "ko": "不行，先去吃饭。", "rom": "Bùxíng, xiān qù chīfàn.", "en": "No. Go and eat first." }] }] }] },
+
+    { "unit": 41, "lemma": "不要", "pos": "adverb", "rom": "bùyào", "note": "Before a verb, 不要 tells someone not to do something, like 别. Before a noun, it means \"don't want\".", "related": ["要", "别"],
+      "senses": [
+        { "gloss": ["don't (do something)"],
+          "examples": [
+            { "ko": "上课的时候不要说话。", "rom": "Shàngkè de shíhou bùyào shuōhuà.", "en": "Don't talk during class.", "form": "不要" },
+            { "ko": "出门不要忘了带雨伞。", "rom": "Chūmén bùyào wàngle dài yǔsǎn.", "en": "Don't forget your umbrella when you go out.", "form": "不要" }],
+          "dialogues": [{ "form": "不要", "lines": [
+            { "s": "A", "ko": "外面下雪了，我出去玩一下。", "rom": "Wàimiàn xià xuě le, wǒ chūqu wán yīxià.", "en": "It's snowing outside. I'm going out to play for a bit." },
+            { "s": "B", "ko": "好，不要玩太长时间。", "rom": "Hǎo, bùyào wán tài cháng shíjiān.", "en": "OK, but don't stay out too long." }] }] },
+        { "gloss": ["to not want"],
+          "examples": [
+            { "ko": "我不要这个，我要那个红的。", "rom": "Wǒ bùyào zhège, wǒ yào nàge hóng de.", "en": "I don't want this one; I want that red one.", "form": "不要" },
+            { "ko": "谢谢，我的咖啡不要糖。", "rom": "Xièxie, wǒ de kāfēi bùyào táng.", "en": "Thanks, no sugar in my coffee.", "form": "不要" }],
+          "dialogues": [{ "form": "不要", "lines": [
+            { "s": "A", "ko": "您还要米饭吗？", "rom": "Nín hái yào mǐfàn ma?", "en": "Would you like some more rice?" },
+            { "s": "B", "ko": "不要了，我吃饱了。", "rom": "Bùyào le, wǒ chībǎo le.", "en": "No thanks, I'm full." }] }] }] },
+
+    { "unit": 41, "lemma": "得", "pos": "verb", "rom": "děi", "note": "Spoken, like 必须. The opposite is 不用 (\"don't have to\"), not 不得.", "related": ["必须"],
+      "senses": [{ "gloss": ["must", "to have to"],
+        "examples": [
+          { "ko": "太晚了，我得回家了。", "rom": "Tài wǎn le, wǒ děi huí jiā le.", "en": "It's too late; I have to go home.", "form": "得" },
+          { "ko": "后天考试，今天得好好复习。", "rom": "Hòutiān kǎoshì, jīntiān děi hǎohǎo fùxí.", "en": "The exam is the day after tomorrow, so I need to revise properly today.", "form": "得" }],
+        "dialogues": [{ "form": "得", "lines": [
+          { "s": "A", "ko": "晚上一起吃饭吧？", "rom": "Wǎnshang yīqǐ chīfàn ba?", "en": "Shall we have dinner together tonight?" },
+          { "s": "B", "ko": "今天不行，我得去医院看我奶奶。", "rom": "Jīntiān bùxíng, wǒ děi qù yīyuàn kàn wǒ nǎinai.", "en": "Not today. I have to go to the hospital to see my grandma." }] }] }] },
+
+    { "unit": 41, "lemma": "得", "pos": "particle", "rom": "de", "note": "Verb + 得 + a describing word says how something is done: 说得很好 \"speaks very well\".", "related": ["的", "地"],
+      "senses": [{ "gloss": ["(links a verb to how it is done)"],
+        "examples": [
+          { "ko": "小红的汉字写得真好看。", "rom": "Xiǎohóng de Hànzì xiě de zhēn hǎokàn.", "en": "Xiaohong writes Chinese characters really beautifully.", "form": "得" },
+          { "ko": "你今天来得太早了。", "rom": "Nǐ jīntiān lái de tài zǎo le.", "en": "You came too early today.", "form": "得" }],
+        "dialogues": [{ "form": "得", "lines": [
+          { "s": "A", "ko": "你昨天晚上睡得怎么样？", "rom": "Nǐ zuótiān wǎnshang shuì de zěnmeyàng?", "en": "How did you sleep last night?" },
+          { "s": "B", "ko": "睡得不太好，现在有点儿累。", "rom": "Shuì de bù tài hǎo, xiànzài yǒudiǎnr lèi.", "en": "Not very well. I'm a bit tired now." }] }] }] },
+
+    { "unit": 41, "lemma": "也许", "pos": "adverb", "rom": "yěxǔ", "related": ["可能"],
+      "senses": [{ "gloss": ["maybe", "perhaps"],
+        "examples": [
+          { "ko": "也许他还在路上。", "rom": "Yěxǔ tā hái zài lùshang.", "en": "Maybe he's still on the way.", "form": "也许" },
+          { "ko": "明天也许会下雨，带上伞吧。", "rom": "Míngtiān yěxǔ huì xià yǔ, dàishang sǎn ba.", "en": "It might rain tomorrow; take an umbrella.", "form": "也许" }],
+        "dialogues": [{ "form": "也许", "lines": [
+          { "s": "A", "ko": "小李怎么还没来？", "rom": "Xiǎo Lǐ zěnme hái méi lái?", "en": "Why isn't Xiao Li here yet?" },
+          { "s": "B", "ko": "也许忘了，你给小李打个电话吧。", "rom": "Yěxǔ wàng le, nǐ gěi Xiǎo Lǐ dǎ ge diànhuà ba.", "en": "Maybe Xiao Li forgot. Give them a call." }] }] }] },
+
+    { "unit": 41, "lemma": "可能", "pos": "adverb", "rom": "kěnéng", "note": "Also an adjective: 不可能 \"impossible\".", "related": ["也许"],
+      "senses": [{ "gloss": ["maybe", "possibly", "possible"],
+        "examples": [
+          { "ko": "他今天没来，可能生病了。", "rom": "Tā jīntiān méi lái, kěnéng shēngbìng le.", "en": "He didn't come today; he may be ill.", "form": "可能" },
+          { "ko": "这件事不可能是真的。", "rom": "Zhè jiàn shì bù kěnéng shì zhēn de.", "en": "This can't possibly be true.", "form": "可能" }],
+        "dialogues": [{ "form": "可能", "lines": [
+          { "s": "A", "ko": "你今天晚上回来吃饭吗？", "rom": "Nǐ jīntiān wǎnshang huílai chīfàn ma?", "en": "Are you coming home for dinner tonight?" },
+          { "s": "B", "ko": "可能不回来，公司里事情很多。", "rom": "Kěnéng bù huílai, gōngsī li shìqing hěn duō.", "en": "Probably not. There's a lot going on at the office." }] }] }] },
+
+    { "unit": 41, "lemma": "一定", "pos": "adverb", "rom": "yīdìng", "related": ["不一定"],
+      "senses": [{ "gloss": ["definitely", "surely", "must"],
+        "examples": [
+          { "ko": "明天我一定早点儿来。", "rom": "Míngtiān wǒ yīdìng zǎo diǎnr lái.", "en": "I'll definitely come a bit earlier tomorrow.", "form": "一定" },
+          { "ko": "到了上海，一定给我打电话。", "rom": "Dàole Shànghǎi, yīdìng gěi wǒ dǎ diànhuà.", "en": "Be sure to call me when you get to Shanghai.", "form": "一定" }],
+        "dialogues": [{ "form": "一定", "lines": [
+          { "s": "A", "ko": "下个星期六我过生日，你能来吗？", "rom": "Xià ge xīngqīliù wǒ guò shēngrì, nǐ néng lái ma?", "en": "It's my birthday next Saturday. Can you come?" },
+          { "s": "B", "ko": "一定来！", "rom": "Yīdìng lái!", "en": "I'll definitely be there!" }] }] }] },
+
+    { "unit": 41, "lemma": "不一定", "pos": "expression", "rom": "bùyīdìng", "related": ["一定"],
+      "senses": [{ "gloss": ["not necessarily", "not sure"],
+        "examples": [
+          { "ko": "贵的东西不一定好。", "rom": "Guì de dōngxi bùyīdìng hǎo.", "en": "Expensive things aren't necessarily good.", "form": "不一定" },
+          { "ko": "他明天不一定有时间。", "rom": "Tā míngtiān bùyīdìng yǒu shíjiān.", "en": "He might not have time tomorrow.", "form": "不一定" }],
+        "dialogues": [{ "form": "不一定", "lines": [
+          { "s": "A", "ko": "你周末去公园吗？", "rom": "Nǐ zhōumò qù gōngyuán ma?", "en": "Are you going to the park at the weekend?" },
+          { "s": "B", "ko": "不一定，要看天气怎么样。", "rom": "Bùyīdìng, yào kàn tiānqì zěnmeyàng.", "en": "Not sure. It depends on the weather." }] }] }] },
+
+    { "unit": 41, "lemma": "好像", "pos": "adverb", "rom": "hǎoxiàng",
+      "senses": [{ "gloss": ["to seem", "to look like", "as if"],
+        "examples": [
+          { "ko": "外面好像下雨了。", "rom": "Wàimiàn hǎoxiàng xià yǔ le.", "en": "It looks like it's raining outside.", "form": "好像" },
+          { "ko": "她今天好像不太高兴。", "rom": "Tā jīntiān hǎoxiàng bù tài gāoxìng.", "en": "She doesn't seem very happy today.", "form": "好像" }],
+        "dialogues": [{ "form": "好像", "lines": [
+          { "s": "A", "ko": "你认识那个人吗？", "rom": "Nǐ rènshi nàge rén ma?", "en": "Do you know that person?" },
+          { "s": "B", "ko": "好像在哪儿见过，但是想不起来了。", "rom": "Hǎoxiàng zài nǎr jiànguo, dànshì xiǎng bu qǐlái le.", "en": "I think I've seen them somewhere, but I can't remember." }] }] }] },
+
+    { "unit": 41, "lemma": "正确", "pos": "adjective", "rom": "zhèngquè", "related": ["对", "准确"],
+      "senses": [{ "gloss": ["correct", "right"],
+        "examples": [
+          { "ko": "请选出正确的回答。", "rom": "Qǐng xuǎnchū zhèngquè de huídá.", "en": "Please choose the correct answer.", "form": "正确" },
+          { "ko": "我觉得你的想法是正确的。", "rom": "Wǒ juéde nǐ de xiǎngfǎ shì zhèngquè de.", "en": "I think your idea is right.", "form": "正确" }],
+        "dialogues": [{ "form": "正确", "lines": [
+          { "s": "A", "ko": "老师，我这样写正确吗？", "rom": "Lǎoshī, wǒ zhèyàng xiě zhèngquè ma?", "en": "Teacher, is it right to write it like this?" },
+          { "s": "B", "ko": "正确，写得很好。", "rom": "Zhèngquè, xiě de hěn hǎo.", "en": "Yes, that's correct. Well written." }] }] }] },
+
+    { "unit": 41, "lemma": "准确", "pos": "adjective", "rom": "zhǔnquè", "related": ["正确"],
+      "senses": [{ "gloss": ["accurate", "exact"],
+        "examples": [
+          { "ko": "这块手表的时间很准确。", "rom": "Zhè kuài shǒubiǎo de shíjiān hěn zhǔnquè.", "en": "This watch keeps very accurate time.", "form": "准确" },
+          { "ko": "请告诉我准确的时间。", "rom": "Qǐng gàosu wǒ zhǔnquè de shíjiān.", "en": "Please tell me the exact time.", "form": "准确" }],
+        "dialogues": [{ "form": "准确", "lines": [
+          { "s": "A", "ko": "从这儿到机场要多长时间？", "rom": "Cóng zhèr dào jīchǎng yào duō cháng shíjiān?", "en": "How long does it take from here to the airport?" },
+          { "s": "B", "ko": "我说不准确，大概一个小时吧。", "rom": "Wǒ shuō bu zhǔnquè, dàgài yī ge xiǎoshí ba.", "en": "I can't say exactly. About an hour, I guess." }] }] }] },
+
+    { "unit": 41, "lemma": "方便", "pos": "adjective", "rom": "fāngbiàn", "note": "你方便吗？ asks politely whether it is a good time for someone.",
+      "senses": [{ "gloss": ["convenient"],
+        "examples": [
+          { "ko": "住在地铁站旁边很方便。", "rom": "Zhù zài dìtiězhàn pángbiān hěn fāngbiàn.", "en": "Living next to a subway station is very convenient.", "form": "方便" },
+          { "ko": "现在用手机买东西很方便。", "rom": "Xiànzài yòng shǒujī mǎi dōngxi hěn fāngbiàn.", "en": "Shopping with your phone is very convenient now.", "form": "方便" }],
+        "dialogues": [{ "form": "方便", "lines": [
+          { "s": "A", "ko": "你明天下午方便吗？", "rom": "Nǐ míngtiān xiàwǔ fāngbiàn ma?", "en": "Is tomorrow afternoon a good time for you?" },
+          { "s": "B", "ko": "方便，你几点过来？", "rom": "Fāngbiàn, nǐ jǐ diǎn guòlai?", "en": "Yes, it is. What time are you coming over?" }] }] }] },
+
+    { "unit": 41, "lemma": "差不多", "pos": "adjective", "rom": "chàbuduō",
+      "senses": [{ "gloss": ["about the same", "almost", "nearly"],
+        "examples": [
+          { "ko": "我和我哥哥差不多高。", "rom": "Wǒ hé wǒ gēge chàbuduō gāo.", "en": "My brother and I are about the same height.", "form": "差不多" },
+          { "ko": "饭差不多做好了，快来吃吧。", "rom": "Fàn chàbuduō zuòhǎo le, kuài lái chī ba.", "en": "The food's nearly ready. Come and eat.", "form": "差不多" }],
+        "dialogues": [{ "form": "差不多", "lines": [
+          { "s": "A", "ko": "你的作业写完了吗？", "rom": "Nǐ de zuòyè xiěwán le ma?", "en": "Have you finished your homework?" },
+          { "s": "B", "ko": "差不多了，还有两个题。", "rom": "Chàbuduō le, hái yǒu liǎng ge tí.", "en": "Nearly. There are two questions left." }] }] }] }
+  ]
+}

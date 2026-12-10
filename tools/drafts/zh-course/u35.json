@@ -1,0 +1,176 @@
+{
+  "tier": "hsk2",
+  "units": [{ "id": 35, "title": "In town", "goal": "Name places in a town or city and talk about where people live." }],
+  "entries": [
+    { "unit": 35, "lemma": "店", "pos": "noun", "rom": "diàn", "note": "Counted with 家 (一家店). Also the end of many shop names: 花店, 书店.", "related": ["商店"],
+      "senses": [{ "gloss": ["shop", "store"],
+        "examples": [
+          { "ko": "这家店晚上十点关门。", "rom": "Zhè jiā diàn wǎnshang shí diǎn guānmén.", "en": "This shop closes at ten at night.", "form": "店" },
+          { "ko": "我姐姐开了一家花店。", "rom": "Wǒ jiějie kāi le yī jiā huādiàn.", "en": "My older sister has opened a flower shop.", "form": "店" }],
+        "dialogues": [{ "form": "店", "lines": [
+          { "s": "A", "ko": "这条街上的店怎么都关门了？", "rom": "Zhè tiáo jiē shang de diàn zěnme dōu guānmén le?", "en": "Why are all the shops on this street closed?" },
+          { "s": "B", "ko": "今天是春节，大家都回家了。", "rom": "Jīntiān shì Chūnjié, dàjiā dōu huí jiā le.", "en": "It's Spring Festival. Everyone's gone home." }] }] }] },
+
+    { "unit": 35, "lemma": "广场", "pos": "noun", "rom": "guǎngchǎng",
+      "senses": [{ "gloss": ["square", "plaza"],
+        "examples": [
+          { "ko": "晚上很多老人在广场上跳舞。", "rom": "Wǎnshang hěn duō lǎorén zài guǎngchǎng shang tiàowǔ.", "en": "In the evening lots of older people dance in the square.", "form": "广场" },
+          { "ko": "天安门广场在北京。", "rom": "Tiān'ānmén Guǎngchǎng zài Běijīng.", "en": "Tiananmen Square is in Beijing.", "form": "广场" }],
+        "dialogues": [{ "form": "广场", "lines": [
+          { "s": "A", "ko": "明天我们在哪儿见面？", "rom": "Míngtiān wǒmen zài nǎr jiànmiàn?", "en": "Where shall we meet tomorrow?" },
+          { "s": "B", "ko": "人民广场地铁站，二号口。", "rom": "Rénmín Guǎngchǎng dìtiězhàn, èr hào kǒu.", "en": "People's Square metro station, exit 2." }] }] }] },
+
+    { "unit": 35, "lemma": "公园", "pos": "noun", "rom": "gōngyuán",
+      "senses": [{ "gloss": ["park"],
+        "examples": [
+          { "ko": "我家旁边有个小公园。", "rom": "Wǒ jiā pángbiān yǒu ge xiǎo gōngyuán.", "en": "There's a little park next to my home.", "form": "公园" },
+          { "ko": "吃完晚饭，我们常去公园散步。", "rom": "Chī wán wǎnfàn, wǒmen cháng qù gōngyuán sànbù.", "en": "After dinner we often go for a walk in the park.", "form": "公园" }],
+        "dialogues": [{ "form": "公园", "lines": [
+          { "s": "A", "ko": "星期天天气好，去公园玩儿吧？", "rom": "Xīngqītiān tiānqì hǎo, qù gōngyuán wánr ba?", "en": "The weather's nice on Sunday. Shall we go to the park?" },
+          { "s": "B", "ko": "好啊，带孩子一起去。", "rom": "Hǎo a, dài háizi yīqǐ qù.", "en": "Sure, let's take the kids." }] }] }] },
+
+    { "unit": 35, "lemma": "市", "pos": "noun", "rom": "shì", "note": "Comes after a city name (杭州市) and in 市中心 'city centre'.",
+      "senses": [{ "gloss": ["city", "municipality"],
+        "examples": [
+          { "ko": "我住在杭州市。", "rom": "Wǒ zhù zài Hángzhōu Shì.", "en": "I live in Hangzhou.", "form": "市" },
+          { "ko": "他在市里工作，周末才回家。", "rom": "Tā zài shì li gōngzuò, zhōumò cái huí jiā.", "en": "He works in the city and only comes home at weekends.", "form": "市" }],
+        "dialogues": [{ "form": "市", "lines": [
+          { "s": "A", "ko": "你们家离市中心远吗？", "rom": "Nǐmen jiā lí shì zhōngxīn yuǎn ma?", "en": "Is your home far from the city centre?" },
+          { "s": "B", "ko": "不远，坐公交车半个小时。", "rom": "Bù yuǎn, zuò gōngjiāochē bàn ge xiǎoshí.", "en": "Not far. Half an hour by bus." }] }] }] },
+
+    { "unit": 35, "lemma": "市长", "pos": "noun", "rom": "shìzhǎng", "note": "长 is read zhǎng here ('head, chief'), not cháng.",
+      "senses": [{ "gloss": ["mayor"],
+        "examples": [
+          { "ko": "市长今天来我们学校了。", "rom": "Shìzhǎng jīntiān lái wǒmen xuéxiào le.", "en": "The mayor came to our school today.", "form": "市长" },
+          { "ko": "他当了五年市长。", "rom": "Tā dāng le wǔ nián shìzhǎng.", "en": "He was mayor for five years.", "form": "市长" }],
+        "dialogues": [{ "form": "市长", "lines": [
+          { "s": "A", "ko": "电视上说话的人是谁？", "rom": "Diànshì shang shuōhuà de rén shì shéi?", "en": "Who's that speaking on TV?" },
+          { "s": "B", "ko": "是我们的市长。", "rom": "Shì wǒmen de shìzhǎng.", "en": "That's our mayor." }] }] }] },
+
+    { "unit": 35, "lemma": "入口", "pos": "noun", "rom": "rùkǒu", "related": ["出口"],
+      "senses": [{ "gloss": ["entrance", "way in"],
+        "examples": [
+          { "ko": "公园的入口在南边。", "rom": "Gōngyuán de rùkǒu zài nánbian.", "en": "The park entrance is on the south side.", "form": "入口" },
+          { "ko": "请从这个入口进去。", "rom": "Qǐng cóng zhège rùkǒu jìnqu.", "en": "Please go in through this entrance.", "form": "入口" }],
+        "dialogues": [{ "form": "入口", "lines": [
+          { "s": "A", "ko": "地铁入口在哪儿？", "rom": "Dìtiě rùkǒu zài nǎr?", "en": "Where's the metro entrance?" },
+          { "s": "B", "ko": "过了马路就是。", "rom": "Guò le mǎlù jiù shì.", "en": "Just across the road." }] }] }] },
+
+    { "unit": 35, "lemma": "出口", "pos": "noun", "rom": "chūkǒu", "related": ["入口"],
+      "senses": [{ "gloss": ["exit", "way out"],
+        "examples": [
+          { "ko": "出口在那边，跟我来。", "rom": "Chūkǒu zài nàbiān, gēn wǒ lái.", "en": "The exit's over there. Follow me.", "form": "出口" },
+          { "ko": "电影院有两个出口。", "rom": "Diànyǐngyuàn yǒu liǎng ge chūkǒu.", "en": "The cinema has two exits.", "form": "出口" }],
+        "dialogues": [{ "form": "出口", "lines": [
+          { "s": "A", "ko": "我们从哪个出口出去？", "rom": "Wǒmen cóng nǎge chūkǒu chūqu?", "en": "Which exit shall we take?" },
+          { "s": "B", "ko": "三号出口，离饭馆最近。", "rom": "Sān hào chūkǒu, lí fànguǎn zuì jìn.", "en": "Exit 3. It's closest to the restaurant." }] }] }] },
+
+    { "unit": 35, "lemma": "大门", "pos": "noun", "rom": "dàmén",
+      "senses": [{ "gloss": ["main gate", "front door"],
+        "examples": [
+          { "ko": "学校大门晚上十一点关。", "rom": "Xuéxiào dàmén wǎnshang shíyī diǎn guān.", "en": "The school gate shuts at eleven at night.", "form": "大门" },
+          { "ko": "我在公园大门等你。", "rom": "Wǒ zài gōngyuán dàmén děng nǐ.", "en": "I'll wait for you at the park's main gate.", "form": "大门" }],
+        "dialogues": [{ "form": "大门", "lines": [
+          { "s": "A", "ko": "请问，医院的大门在哪边？", "rom": "Qǐngwèn, yīyuàn de dàmén zài nǎ biān?", "en": "Excuse me, which side is the hospital's main entrance?" },
+          { "s": "B", "ko": "在东边，这是后门。", "rom": "Zài dōngbian, zhè shì hòumén.", "en": "On the east side. This is the back gate." }] }] }] },
+
+    { "unit": 35, "lemma": "院子", "pos": "noun", "rom": "yuànzi",
+      "senses": [{ "gloss": ["yard", "courtyard"],
+        "examples": [
+          { "ko": "奶奶家有个大院子。", "rom": "Nǎinai jiā yǒu ge dà yuànzi.", "en": "Grandma's house has a big courtyard.", "form": "院子" },
+          { "ko": "孩子们在院子里玩儿。", "rom": "Háizimen zài yuànzi li wánr.", "en": "The children are playing in the yard.", "form": "院子" }],
+        "dialogues": [{ "form": "院子", "lines": [
+          { "s": "A", "ko": "你们院子里种了什么？", "rom": "Nǐmen yuànzi li zhòng le shénme?", "en": "What have you planted in your yard?" },
+          { "s": "B", "ko": "种了一些花和两棵树。", "rom": "Zhòng le yīxiē huā hé liǎng kē shù.", "en": "Some flowers and two trees." }] }] }] },
+
+    { "unit": 35, "lemma": "墙", "pos": "noun", "rom": "qiáng",
+      "senses": [{ "gloss": ["wall"],
+        "examples": [
+          { "ko": "墙上有一张中国地图。", "rom": "Qiáng shang yǒu yī zhāng Zhōngguó dìtú.", "en": "There's a map of China on the wall.", "form": "墙" },
+          { "ko": "这面墙是我们自己刷的。", "rom": "Zhè miàn qiáng shì wǒmen zìjǐ shuā de.", "en": "We painted this wall ourselves.", "form": "墙" }],
+        "dialogues": [{ "form": "墙", "lines": [
+          { "s": "A", "ko": "这张照片挂在哪儿？", "rom": "Zhè zhāng zhàopiàn guà zài nǎr?", "en": "Where shall I hang this photo?" },
+          { "s": "B", "ko": "挂在沙发上面的墙上吧。", "rom": "Guà zài shāfā shàngmiàn de qiáng shang ba.", "en": "On the wall above the sofa." }] }] }] },
+
+    { "unit": 35, "lemma": "灯", "pos": "noun", "rom": "dēng", "note": "开灯 'turn on the light', 关灯 'turn off the light'.",
+      "senses": [{ "gloss": ["light", "lamp"],
+        "examples": [
+          { "ko": "出门的时候别忘了关灯。", "rom": "Chū mén de shíhou bié wàng le guān dēng.", "en": "Don't forget to turn off the lights when you go out.", "form": "灯" },
+          { "ko": "晚上街上的灯都亮了。", "rom": "Wǎnshang jiē shang de dēng dōu liàng le.", "en": "In the evening all the street lights come on.", "form": "灯" }],
+        "dialogues": [{ "form": "灯", "lines": [
+          { "s": "A", "ko": "房间里太黑了，看不清楚。", "rom": "Fángjiān li tài hēi le, kàn bù qīngchu.", "en": "It's too dark in here. I can't see properly." },
+          { "s": "B", "ko": "等一下，我去开灯。", "rom": "Děng yīxià, wǒ qù kāi dēng.", "en": "Hang on, I'll turn on the light." }] }] }] },
+
+    { "unit": 35, "lemma": "中心", "pos": "noun", "rom": "zhōngxīn",
+      "senses": [{ "gloss": ["centre", "middle"],
+        "examples": [
+          { "ko": "我们公司在市中心。", "rom": "Wǒmen gōngsī zài shì zhōngxīn.", "en": "Our company is in the city centre.", "form": "中心" },
+          { "ko": "公园的中心有一个湖。", "rom": "Gōngyuán de zhōngxīn yǒu yī ge hú.", "en": "There's a lake in the middle of the park.", "form": "中心" }],
+        "dialogues": [{ "form": "中心", "lines": [
+          { "s": "A", "ko": "住在城市中心贵吗？", "rom": "Zhù zài chéngshì zhōngxīn guì ma?", "en": "Is it expensive to live in the city centre?" },
+          { "s": "B", "ko": "很贵，所以我住在外边。", "rom": "Hěn guì, suǒyǐ wǒ zhù zài wàibian.", "en": "Very, so I live further out." }] }] }] },
+
+    { "unit": 35, "lemma": "全国", "pos": "noun", "rom": "quánguó",
+      "senses": [{ "gloss": ["the whole country", "nationwide"],
+        "examples": [
+          { "ko": "春节的时候，全国都放假。", "rom": "Chūnjié de shíhou, quánguó dōu fàngjià.", "en": "At Spring Festival the whole country has a holiday.", "form": "全国" },
+          { "ko": "这家饭馆在全国有一百多家店。", "rom": "Zhè jiā fànguǎn zài quánguó yǒu yībǎi duō jiā diàn.", "en": "This restaurant has more than a hundred branches across the country.", "form": "全国" }],
+        "dialogues": [{ "form": "全国", "lines": [
+          { "s": "A", "ko": "你去过很多城市吧？", "rom": "Nǐ qù guo hěn duō chéngshì ba?", "en": "You've been to lots of cities, haven't you?" },
+          { "s": "B", "ko": "是啊，全国的大城市我都去过。", "rom": "Shì a, quánguó de dà chéngshì wǒ dōu qù guo.", "en": "Yes, I've been to every big city in the country." }] }] }] },
+
+    { "unit": 35, "lemma": "国际", "pos": "adjective", "rom": "guójì",
+      "senses": [{ "gloss": ["international"],
+        "examples": [
+          { "ko": "他在一家国际公司工作。", "rom": "Tā zài yī jiā guójì gōngsī gōngzuò.", "en": "He works for an international company.", "form": "国际" },
+          { "ko": "这是一个国际机场。", "rom": "Zhè shì yī ge guójì jīchǎng.", "en": "This is an international airport.", "form": "国际" }],
+        "dialogues": [{ "form": "国际", "lines": [
+          { "s": "A", "ko": "这个学校的学生都是中国人吗？", "rom": "Zhège xuéxiào de xuésheng dōu shì Zhōngguórén ma?", "en": "Are all the students at this school Chinese?" },
+          { "s": "B", "ko": "不是，这是一所国际学校。", "rom": "Bù shì, zhè shì yī suǒ guójì xuéxiào.", "en": "No, it's an international school." }] }] }] },
+
+    { "unit": 35, "lemma": "人口", "pos": "noun", "rom": "rénkǒu",
+      "senses": [{ "gloss": ["population"],
+        "examples": [
+          { "ko": "中国的人口很多。", "rom": "Zhōngguó de rénkǒu hěn duō.", "en": "China has a large population.", "form": "人口" },
+          { "ko": "这个小城的人口不到十万。", "rom": "Zhège xiǎo chéng de rénkǒu bù dào shí wàn.", "en": "This small town has fewer than a hundred thousand people.", "form": "人口" }],
+        "dialogues": [{ "form": "人口", "lines": [
+          { "s": "A", "ko": "上海有多少人口？", "rom": "Shànghǎi yǒu duōshao rénkǒu?", "en": "What's the population of Shanghai?" },
+          { "s": "B", "ko": "两千多万吧。", "rom": "Liǎngqiān duō wàn ba.", "en": "Over twenty million, I think." }] }] }] },
+
+    { "unit": 35, "lemma": "住房", "pos": "noun", "rom": "zhùfáng",
+      "senses": [{ "gloss": ["housing", "accommodation"],
+        "examples": [
+          { "ko": "大城市的住房很贵。", "rom": "Dà chéngshì de zhùfáng hěn guì.", "en": "Housing in big cities is expensive.", "form": "住房" },
+          { "ko": "年轻人的住房问题很大。", "rom": "Niánqīngrén de zhùfáng wèntí hěn dà.", "en": "Housing is a big problem for young people.", "form": "住房" }],
+        "dialogues": [{ "form": "住房", "lines": [
+          { "s": "A", "ko": "北京什么都好，就是住房太贵。", "rom": "Běijīng shénme dōu hǎo, jiùshì zhùfáng tài guì.", "en": "Beijing is great, except housing is too expensive." },
+          { "s": "B", "ko": "是啊，所以我跟朋友一起租房子。", "rom": "Shì a, suǒyǐ wǒ gēn péngyou yīqǐ zū fángzi.", "en": "True, that's why I share a rented flat with a friend." }] }] }] },
+
+    { "unit": 35, "lemma": "租", "pos": "verb", "rom": "zū", "note": "租 is to rent from someone; to rent something out is 出租.", "related": ["出租"],
+      "senses": [{ "gloss": ["to rent", "to hire"],
+        "examples": [
+          { "ko": "我在学校旁边租了一个房间。", "rom": "Wǒ zài xuéxiào pángbiān zū le yī ge fángjiān.", "en": "I've rented a room next to the school.", "form": "租" },
+          { "ko": "这里可以租自行车吗？", "rom": "Zhèlǐ kěyǐ zū zìxíngchē ma?", "en": "Can you hire bikes here?", "form": "租" }],
+        "dialogues": [{ "form": "租", "lines": [
+          { "s": "A", "ko": "你的房子是买的还是租的？", "rom": "Nǐ de fángzi shì mǎi de háishi zū de?", "en": "Did you buy your flat or are you renting?" },
+          { "s": "B", "ko": "租的，一个月三千块。", "rom": "Zū de, yī ge yuè sānqiān kuài.", "en": "Renting. It's three thousand a month." }] }] }] },
+
+    { "unit": 35, "lemma": "道路", "pos": "noun", "rom": "dàolù", "note": "A more formal word than 路, used on signs and in the news.",
+      "senses": [{ "gloss": ["road", "roads"],
+        "examples": [
+          { "ko": "下雨天道路不好走，开车要慢。", "rom": "Xià yǔ tiān dàolù bù hǎo zǒu, kāichē yào màn.", "en": "Roads are bad on rainy days, so drive slowly.", "form": "道路" },
+          { "ko": "这个城市的道路又宽又干净。", "rom": "Zhège chéngshì de dàolù yòu kuān yòu gānjìng.", "en": "The roads in this city are wide and clean.", "form": "道路" }],
+        "dialogues": [{ "form": "道路", "lines": [
+          { "s": "A", "ko": "前面的道路怎么了？", "rom": "Qiánmiàn de dàolù zěnme le?", "en": "What's happening on the road ahead?" },
+          { "s": "B", "ko": "在修路，我们换条路走吧。", "rom": "Zài xiū lù, wǒmen huàn tiáo lù zǒu ba.", "en": "Roadworks. Let's take another way." }] }] }] },
+
+    { "unit": 35, "lemma": "公路", "pos": "noun", "rom": "gōnglù", "note": "高速公路 is a motorway or highway.",
+      "senses": [{ "gloss": ["road", "highway"],
+        "examples": [
+          { "ko": "这条新公路明年就要修好了。", "rom": "Zhè tiáo xīn gōnglù míngnián jiùyào xiū hǎo le.", "en": "This new road will be finished next year.", "form": "公路" },
+          { "ko": "高速公路上不能停车。", "rom": "Gāosù gōnglù shang bù néng tíngchē.", "en": "You can't stop on the motorway.", "form": "公路" }],
+        "dialogues": [{ "form": "公路", "lines": [
+          { "s": "A", "ko": "我们坐火车去还是开车去？", "rom": "Wǒmen zuò huǒchē qù háishi kāichē qù?", "en": "Shall we go by train or drive?" },
+          { "s": "B", "ko": "开车吧，公路两边的风景很美。", "rom": "Kāichē ba, gōnglù liǎng biān de fēngjǐng hěn měi.", "en": "Let's drive. The scenery along the road is beautiful." }] }] }] }
+  ]
+}

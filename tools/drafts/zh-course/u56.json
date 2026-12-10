@@ -1,0 +1,187 @@
+{
+  "tier": "hsk2",
+  "units": [{ "id": 56, "title": "Numbers and measures", "goal": "Use big numbers, weights, distances and simple sums." }],
+  "entries": [
+    { "unit": 56, "lemma": "千", "pos": "numeral", "rom": "qiān",
+      "senses": [{ "gloss": ["thousand"],
+        "examples": [
+          { "ko": "我们学校有三千多个学生。", "rom": "Wǒmen xuéxiào yǒu sānqiān duō ge xuésheng.", "en": "Our school has over 3,000 students.", "form": "千" },
+          { "ko": "这件衣服要两千块。", "rom": "Zhè jiàn yīfu yào liǎngqiān kuài.", "en": "This piece of clothing costs 2,000 yuan.", "form": "千" }],
+        "dialogues": [{ "form": "千", "lines": [
+          { "s": "A", "ko": "你的新手机多少钱？", "rom": "Nǐ de xīn shǒujī duōshao qián?", "en": "How much was your new phone?" },
+          { "s": "B", "ko": "三千五百块。", "rom": "Sānqiān wǔbǎi kuài.", "en": "3,500 yuan." },
+          { "s": "A", "ko": "比我的贵一千块。", "rom": "Bǐ wǒ de guì yīqiān kuài.", "en": "That's 1,000 more than mine." }] }] }] },
+
+    { "unit": 56, "lemma": "万", "pos": "numeral", "rom": "wàn", "note": "Chinese counts large numbers in units of ten thousand: 一万 is 10,000, 十万 is 100,000, 一百万 is one million.",
+      "senses": [{ "gloss": ["ten thousand"],
+        "examples": [
+          { "ko": "这个城市有五百万人。", "rom": "Zhège chéngshì yǒu wǔbǎi wàn rén.", "en": "This city has five million people.", "form": "万" },
+          { "ko": "一万块钱太多了。", "rom": "Yīwàn kuài qián tài duō le.", "en": "Ten thousand yuan is too much.", "form": "万" }],
+        "dialogues": [{ "form": "万", "lines": [
+          { "s": "A", "ko": "你们公司一共有多少人？", "rom": "Nǐmen gōngsī yīgòng yǒu duōshao rén?", "en": "How many people work at your company altogether?" },
+          { "s": "B", "ko": "一万多人，很大。", "rom": "Yīwàn duō rén, hěn dà.", "en": "Over ten thousand. It's big." }] }] }] },
+
+    { "unit": 56, "lemma": "亿", "pos": "numeral", "rom": "yì", "note": "一亿 is 100,000,000 (ten thousand 万); 十亿 is one billion.",
+      "senses": [{ "gloss": ["hundred million"],
+        "examples": [
+          { "ko": "中国有十四亿人。", "rom": "Zhōngguó yǒu shísì yì rén.", "en": "China has 1.4 billion people.", "form": "亿" },
+          { "ko": "一亿就是一万个一万。", "rom": "Yī yì jiù shì yīwàn ge yīwàn.", "en": "A hundred million is ten thousand ten-thousands.", "form": "亿" }],
+        "dialogues": [{ "form": "亿", "lines": [
+          { "s": "A", "ko": "世界上有多少人？", "rom": "Shìjiè shang yǒu duōshao rén?", "en": "How many people are there in the world?" },
+          { "s": "B", "ko": "八十多亿吧。", "rom": "Bāshí duō yì ba.", "en": "Over eight billion, I think." }] }] }] },
+
+    { "unit": 56, "lemma": "公斤", "pos": "measure word", "rom": "gōngjīn",
+      "senses": [{ "gloss": ["kilogram", "kilo"],
+        "examples": [
+          { "ko": "我现在六十公斤。", "rom": "Wǒ xiànzài liùshí gōngjīn.", "en": "I weigh 60 kilos now.", "form": "公斤" },
+          { "ko": "这个箱子有二十公斤重。", "rom": "Zhège xiāngzi yǒu èrshí gōngjīn zhòng.", "en": "This suitcase weighs 20 kilos.", "form": "公斤" }],
+        "dialogues": [{ "form": "公斤", "lines": [
+          { "s": "A", "ko": "你最近瘦了吧？", "rom": "Nǐ zuìjìn shòu le ba?", "en": "You've lost weight lately, haven't you?" },
+          { "s": "B", "ko": "对，瘦了三公斤。", "rom": "Duì, shòu le sān gōngjīn.", "en": "Yes, three kilos." }] }] }] },
+
+    { "unit": 56, "lemma": "公里", "pos": "measure word", "rom": "gōnglǐ",
+      "senses": [{ "gloss": ["kilometre"],
+        "examples": [
+          { "ko": "我家离公司五公里。", "rom": "Wǒ jiā lí gōngsī wǔ gōnglǐ.", "en": "My home is five kilometres from the office.", "form": "公里" },
+          { "ko": "他每天跑十公里。", "rom": "Tā měi tiān pǎo shí gōnglǐ.", "en": "He runs ten kilometres every day.", "form": "公里" }],
+        "dialogues": [{ "form": "公里", "lines": [
+          { "s": "A", "ko": "机场离这儿远吗？", "rom": "Jīchǎng lí zhèr yuǎn ma?", "en": "Is the airport far from here?" },
+          { "s": "B", "ko": "挺远的，三十多公里。", "rom": "Tǐng yuǎn de, sānshí duō gōnglǐ.", "en": "Pretty far, over 30 kilometres." }] }] }] },
+
+    { "unit": 56, "lemma": "斤", "pos": "measure word", "rom": "jīn", "note": "一斤 is half a kilo (500 g). Markets and shops in China usually price fruit, vegetables and meat by the 斤.",
+      "senses": [{ "gloss": ["jin (half a kilo)"],
+        "examples": [
+          { "ko": "苹果十块钱一斤。", "rom": "Píngguǒ shí kuài qián yī jīn.", "en": "Apples are 10 yuan a jin.", "form": "斤" },
+          { "ko": "我买了两斤鸡蛋。", "rom": "Wǒ mǎi le liǎng jīn jīdàn.", "en": "I bought a kilo of eggs.", "form": "斤" }],
+        "dialogues": [{ "form": "斤", "lines": [
+          { "s": "A", "ko": "西瓜怎么卖？", "rom": "Xīguā zěnme mài?", "en": "How much is the watermelon?" },
+          { "s": "B", "ko": "三块一斤。", "rom": "Sān kuài yī jīn.", "en": "Three yuan a jin." },
+          { "s": "A", "ko": "那给我来五斤吧。", "rom": "Nà gěi wǒ lái wǔ jīn ba.", "en": "Then I'll take five jin." }] }] }] },
+
+    { "unit": 56, "lemma": "千克", "pos": "measure word", "rom": "qiānkè", "note": "千克 is the word on labels and in writing; in speech people usually say 公斤.",
+      "senses": [{ "gloss": ["kilogram"],
+        "examples": [
+          { "ko": "这包米是十千克。", "rom": "Zhè bāo mǐ shì shí qiānkè.", "en": "This bag of rice is ten kilograms.", "form": "千克" },
+          { "ko": "箱子不能超过二十千克。", "rom": "Xiāngzi bù néng chāoguò èrshí qiānkè.", "en": "Suitcases can't be over 20 kilograms.", "form": "千克" }],
+        "dialogues": [{ "form": "千克", "lines": [
+          { "s": "A", "ko": "一千克是多少斤？", "rom": "Yī qiānkè shì duōshao jīn?", "en": "How many jin is a kilogram?" },
+          { "s": "B", "ko": "两斤，一斤是五百克。", "rom": "Liǎng jīn, yī jīn shì wǔbǎi kè.", "en": "Two jin. One jin is 500 grams." }] }] }] },
+
+    { "unit": 56, "lemma": "克", "pos": "measure word", "rom": "kè",
+      "senses": [{ "gloss": ["gram"],
+        "examples": [
+          { "ko": "这个面包两百克。", "rom": "Zhège miànbāo liǎngbǎi kè.", "en": "This bread is 200 grams.", "form": "克" },
+          { "ko": "每天吃五十克就够了。", "rom": "Měi tiān chī wǔshí kè jiù gòu le.", "en": "Fifty grams a day is enough.", "form": "克" }],
+        "dialogues": [{ "form": "克", "lines": [
+          { "s": "A", "ko": "这个手机重吗？", "rom": "Zhège shǒujī zhòng ma?", "en": "Is this phone heavy?" },
+          { "s": "B", "ko": "不重，才一百八十克。", "rom": "Bù zhòng, cái yībǎi bāshí kè.", "en": "No, it's only 180 grams." }] }] }] },
+
+    { "unit": 56, "lemma": "角", "pos": "measure word", "rom": "jiǎo", "note": "Ten 角 make one 块 (yuan). In speech people usually say 毛 instead of 角.",
+      "senses": [{ "gloss": ["jiao (one tenth of a yuan)"],
+        "examples": [
+          { "ko": "一块是十角。", "rom": "Yī kuài shì shí jiǎo.", "en": "One yuan is ten jiao.", "form": "角" },
+          { "ko": "这个本子三块五角。", "rom": "Zhège běnzi sān kuài wǔ jiǎo.", "en": "This notebook is 3.50 yuan.", "form": "角" }],
+        "dialogues": [{ "form": "角", "lines": [
+          { "s": "A", "ko": "一个鸡蛋多少钱？", "rom": "Yī ge jīdàn duōshao qián?", "en": "How much is one egg?" },
+          { "s": "B", "ko": "八角，就是八毛。", "rom": "Bā jiǎo, jiù shì bā máo.", "en": "Eight jiao, that's 80 cents." }] }] }] },
+
+    { "unit": 56, "lemma": "刻", "pos": "measure word", "rom": "kè", "note": "一刻 is a quarter of an hour: 两点一刻 is 2:15, 两点三刻 is 2:45.",
+      "senses": [{ "gloss": ["quarter (of an hour)"],
+        "examples": [
+          { "ko": "现在七点一刻。", "rom": "Xiànzài qī diǎn yī kè.", "en": "It's a quarter past seven.", "form": "刻" },
+          { "ko": "我们三点三刻见。", "rom": "Wǒmen sān diǎn sān kè jiàn.", "en": "Let's meet at a quarter to four.", "form": "刻" }],
+        "dialogues": [{ "form": "刻", "lines": [
+          { "s": "A", "ko": "晚上的电影几点开始？", "rom": "Wǎnshang de diànyǐng jǐ diǎn kāishǐ?", "en": "What time is the film this evening?" },
+          { "s": "B", "ko": "八点一刻，还有半个小时。", "rom": "Bā diǎn yī kè, hái yǒu bàn ge xiǎoshí.", "en": "At 8:15, in half an hour." }] }] }] },
+
+    { "unit": 56, "lemma": "加", "pos": "verb", "rom": "jiā",
+      "senses": [{ "gloss": ["to add", "plus"],
+        "examples": [
+          { "ko": "三加五等于八。", "rom": "Sān jiā wǔ děngyú bā.", "en": "Three plus five is eight.", "form": "加" },
+          { "ko": "咖啡里要加糖吗？", "rom": "Kāfēi li yào jiā táng ma?", "en": "Do you want sugar in your coffee?", "form": "加" }],
+        "dialogues": [{ "form": "加", "lines": [
+          { "s": "A", "ko": "我们一共几个人？", "rom": "Wǒmen yīgòng jǐ ge rén?", "en": "How many of us are there in total?" },
+          { "s": "B", "ko": "我们五个，加上小王，六个。", "rom": "Wǒmen wǔ ge, jiāshang Xiǎo Wáng, liù ge.", "en": "Five of us, plus Xiao Wang, so six." }] }] }] },
+
+    { "unit": 56, "lemma": "等于", "pos": "verb", "rom": "děngyú",
+      "senses": [{ "gloss": ["to equal", "to be the same as"],
+        "examples": [
+          { "ko": "十加二十等于三十。", "rom": "Shí jiā èrshí děngyú sānshí.", "en": "Ten plus twenty equals thirty.", "form": "等于" },
+          { "ko": "一公里等于一千米。", "rom": "Yī gōnglǐ děngyú yīqiān mǐ.", "en": "One kilometre equals a thousand metres.", "form": "等于" }],
+        "dialogues": [{ "form": "等于", "lines": [
+          { "s": "A", "ko": "二十五加二十五等于多少？", "rom": "Èrshíwǔ jiā èrshíwǔ děngyú duōshao?", "en": "What's twenty-five plus twenty-five?" },
+          { "s": "B", "ko": "等于五十，太简单了！", "rom": "Děngyú wǔshí, tài jiǎndān le!", "en": "Fifty. That's too easy!" }] }] }] },
+
+    { "unit": 56, "lemma": "数", "pos": "verb", "rom": "shǔ", "note": "As a verb 数 is read shǔ (to count); in words like 数字 and 人数 it is read shù (number).",
+      "senses": [{ "gloss": ["to count"],
+        "examples": [
+          { "ko": "你数一下有多少人。", "rom": "Nǐ shǔ yīxià yǒu duōshao rén.", "en": "Count how many people there are.", "form": "数" },
+          { "ko": "孩子已经会数到一百了。", "rom": "Háizi yǐjīng huì shǔ dào yībǎi le.", "en": "The child can already count to a hundred.", "form": "数" }],
+        "dialogues": [{ "form": "数", "lines": [
+          { "s": "A", "ko": "钱对吗？", "rom": "Qián duì ma?", "en": "Is the money right?" },
+          { "s": "B", "ko": "等一下，我再数一遍。", "rom": "Děng yīxià, wǒ zài shǔ yī biàn.", "en": "Hang on, I'll count it again." }] }] }] },
+
+    { "unit": 56, "lemma": "数字", "pos": "noun", "rom": "shùzì",
+      "senses": [{ "gloss": ["number", "figure", "digit"],
+        "examples": [
+          { "ko": "这个数字是几？", "rom": "Zhège shùzì shì jǐ?", "en": "What number is this?", "form": "数字" },
+          { "ko": "这些数字我看不清楚。", "rom": "Zhèxiē shùzì wǒ kàn bu qīngchu.", "en": "I can't see these numbers clearly.", "form": "数字" }],
+        "dialogues": [{ "form": "数字", "lines": [
+          { "s": "A", "ko": "中国人为什么喜欢八？", "rom": "Zhōngguórén wèishénme xǐhuan bā?", "en": "Why do Chinese people like eight?" },
+          { "s": "B", "ko": "因为八是个好数字。", "rom": "Yīnwèi bā shì ge hǎo shùzì.", "en": "Because eight is a lucky number." }] }] }] },
+
+    { "unit": 56, "lemma": "以上", "pos": "noun", "rom": "yǐshàng",
+      "senses": [{ "gloss": ["above", "over", "or more"],
+        "examples": [
+          { "ko": "十八岁以上才能开车。", "rom": "Shíbā suì yǐshàng cái néng kāichē.", "en": "You have to be 18 or over to drive.", "form": "以上" },
+          { "ko": "今天三十度以上。", "rom": "Jīntiān sānshí dù yǐshàng.", "en": "It's over 30 degrees today.", "form": "以上" }],
+        "dialogues": [{ "form": "以上", "lines": [
+          { "s": "A", "ko": "坐飞机要早到多长时间？", "rom": "Zuò fēijī yào zǎo dào duō cháng shíjiān?", "en": "How early do you need to get there for a flight?" },
+          { "s": "B", "ko": "一般两个小时以上。", "rom": "Yībān liǎng ge xiǎoshí yǐshàng.", "en": "Usually two hours or more." }] }] }] },
+
+    { "unit": 56, "lemma": "以下", "pos": "noun", "rom": "yǐxià",
+      "senses": [{ "gloss": ["below", "under"],
+        "examples": [
+          { "ko": "六岁以下的孩子不要票。", "rom": "Liù suì yǐxià de háizi bù yào piào.", "en": "Children under six don't need a ticket.", "form": "以下" },
+          { "ko": "晚上会到零度以下。", "rom": "Wǎnshang huì dào líng dù yǐxià.", "en": "Tonight it will go below zero.", "form": "以下" }],
+        "dialogues": [{ "form": "以下", "lines": [
+          { "s": "A", "ko": "你想买多少钱的手机？", "rom": "Nǐ xiǎng mǎi duōshao qián de shǒujī?", "en": "How much do you want to spend on a phone?" },
+          { "s": "B", "ko": "两千块以下的就行。", "rom": "Liǎngqiān kuài yǐxià de jiù xíng.", "en": "Anything under 2,000 yuan is fine." }] }] }] },
+
+    { "unit": 56, "lemma": "超过", "pos": "verb", "rom": "chāoguò",
+      "senses": [{ "gloss": ["to be more than", "to exceed", "to overtake"],
+        "examples": [
+          { "ko": "他已经超过一米八了。", "rom": "Tā yǐjīng chāoguò yī mǐ bā le.", "en": "He's already over 1.8 metres tall.", "form": "超过" },
+          { "ko": "每天玩手机不要超过两个小时。", "rom": "Měi tiān wán shǒujī bù yào chāoguò liǎng ge xiǎoshí.", "en": "Don't spend more than two hours a day on your phone.", "form": "超过" }],
+        "dialogues": [{ "form": "超过", "lines": [
+          { "s": "A", "ko": "你们班有多少人？", "rom": "Nǐmen bān yǒu duōshao rén?", "en": "How many people are in your class?" },
+          { "s": "B", "ko": "超过五十个了，人太多了。", "rom": "Chāoguò wǔshí ge le, rén tài duō le.", "en": "More than fifty. Too many." }] }] }] },
+
+    { "unit": 56, "lemma": "低", "pos": "adjective", "rom": "dī",
+      "senses": [{ "gloss": ["low"],
+        "examples": [
+          { "ko": "这张桌子有点儿低。", "rom": "Zhè zhāng zhuōzi yǒudiǎnr dī.", "en": "This table is a bit low.", "form": "低" },
+          { "ko": "他说话的声音很低。", "rom": "Tā shuōhuà de shēngyīn hěn dī.", "en": "He speaks in a low voice.", "form": "低" }],
+        "dialogues": [{ "form": "低", "lines": [
+          { "s": "A", "ko": "今天外面多少度？", "rom": "Jīntiān wàimiàn duōshao dù?", "en": "What's the temperature outside today?" },
+          { "s": "B", "ko": "零下五度，比昨天还低。", "rom": "Língxià wǔ dù, bǐ zuótiān hái dī.", "en": "Minus five, even lower than yesterday." }] }] }] },
+
+    { "unit": 56, "lemma": "轻", "pos": "adjective", "rom": "qīng",
+      "senses": [{ "gloss": ["light (in weight)"],
+        "examples": [
+          { "ko": "这个包很轻。", "rom": "Zhège bāo hěn qīng.", "en": "This bag is light.", "form": "轻" },
+          { "ko": "我比我哥哥轻十公斤。", "rom": "Wǒ bǐ wǒ gēge qīng shí gōngjīn.", "en": "I'm ten kilos lighter than my older brother.", "form": "轻" }],
+        "dialogues": [{ "form": "轻", "lines": [
+          { "s": "A", "ko": "箱子重不重？我帮你吧。", "rom": "Xiāngzi zhòng bu zhòng? Wǒ bāng nǐ ba.", "en": "Is the suitcase heavy? Let me help you." },
+          { "s": "B", "ko": "不用，很轻。", "rom": "Bùyòng, hěn qīng.", "en": "No need, it's light." }] }] }] },
+
+    { "unit": 56, "lemma": "人数", "pos": "noun", "rom": "rénshù",
+      "senses": [{ "gloss": ["number of people"],
+        "examples": [
+          { "ko": "今天来的人数比昨天多。", "rom": "Jīntiān lái de rénshù bǐ zuótiān duō.", "en": "More people came today than yesterday.", "form": "人数" },
+          { "ko": "请先说一下人数。", "rom": "Qǐng xiān shuō yīxià rénshù.", "en": "Please tell us how many people first.", "form": "人数" }],
+        "dialogues": [{ "form": "人数", "lines": [
+          { "s": "A", "ko": "明天去爬山的人数是多少？", "rom": "Míngtiān qù páshān de rénshù shì duōshao?", "en": "How many people are going hiking tomorrow?" },
+          { "s": "B", "ko": "一共十二个人。", "rom": "Yīgòng shí'èr ge rén.", "en": "Twelve in total." }] }] }] }
+  ]
+}

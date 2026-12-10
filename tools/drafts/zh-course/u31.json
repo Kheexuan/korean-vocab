@@ -1,0 +1,168 @@
+{
+  "tier": "hsk2",
+  "units": [{ "id": 31, "title": "Shopping", "goal": "Buy things, pay by card, and talk about size and price." }],
+  "entries": [
+    { "unit": 31, "lemma": "卖", "pos": "verb", "rom": "mài", "note": "卖 mài (fourth tone) is 'sell'; 买 mǎi (third tone) is 'buy'.", "related": ["买"],
+      "senses": [{ "gloss": ["to sell"],
+        "examples": [
+          { "ko": "这家店的水果卖得很便宜。", "rom": "Zhè jiā diàn de shuǐguǒ mài de hěn piányi.", "en": "This shop sells its fruit cheaply.", "form": "卖" },
+          { "ko": "他的旧车已经卖了。", "rom": "Tā de jiù chē yǐjīng mài le.", "en": "His old car has already been sold.", "form": "卖" }],
+        "dialogues": [{ "form": "卖", "lines": [
+          { "s": "A", "ko": "请问，这里卖咖啡吗？", "rom": "Qǐngwèn, zhèlǐ mài kāfēi ma?", "en": "Excuse me, do you sell coffee here?" },
+          { "s": "B", "ko": "不好意思，我们只卖茶。", "rom": "Bù hǎoyìsi, wǒmen zhǐ mài chá.", "en": "Sorry, we only sell tea." }] }] }] },
+
+    { "unit": 31, "lemma": "便宜", "pos": "adjective", "rom": "piányi", "note": "In 便宜 the first character is read pián, not biàn.", "related": ["贵"],
+      "senses": [{ "gloss": ["cheap", "inexpensive"],
+        "examples": [
+          { "ko": "这件衣服比那件便宜。", "rom": "Zhè jiàn yīfu bǐ nà jiàn piányi.", "en": "This top is cheaper than that one.", "form": "便宜" },
+          { "ko": "坐地铁又快又便宜。", "rom": "Zuò dìtiě yòu kuài yòu piányi.", "en": "Taking the metro is fast and cheap.", "form": "便宜" }],
+        "dialogues": [{ "form": "便宜", "lines": [
+          { "s": "A", "ko": "一百块太贵了，能便宜一点儿吗？", "rom": "Yībǎi kuài tài guì le, néng piányi yīdiǎnr ma?", "en": "A hundred kuai is too much. Can you make it a bit cheaper?" },
+          { "s": "B", "ko": "好吧，八十块卖给你。", "rom": "Hǎo ba, bāshí kuài mài gěi nǐ.", "en": "All right, you can have it for eighty." }] }] }] },
+
+    { "unit": 31, "lemma": "一共", "pos": "adverb", "rom": "yīgòng",
+      "senses": [{ "gloss": ["altogether", "in total"],
+        "examples": [
+          { "ko": "这些东西一共多少钱？", "rom": "Zhèxiē dōngxi yīgòng duōshao qián?", "en": "How much is all this altogether?", "form": "一共" },
+          { "ko": "我们班一共有三十个学生。", "rom": "Wǒmen bān yīgòng yǒu sānshí ge xuésheng.", "en": "There are thirty students in our class in total.", "form": "一共" }],
+        "dialogues": [{ "form": "一共", "lines": [
+          { "s": "A", "ko": "两杯咖啡，一个蛋糕，一共六十八块。", "rom": "Liǎng bēi kāfēi, yī ge dàngāo, yīgòng liùshíbā kuài.", "en": "Two coffees and a cake, that's sixty-eight kuai altogether." },
+          { "s": "B", "ko": "好的，给你一百块。", "rom": "Hǎo de, gěi nǐ yībǎi kuài.", "en": "OK, here's a hundred." }] }] }] },
+
+    { "unit": 31, "lemma": "卡", "pos": "noun", "rom": "kǎ", "related": ["信用卡", "银行卡"],
+      "senses": [{ "gloss": ["card"],
+        "examples": [
+          { "ko": "我的饭卡里没有钱了。", "rom": "Wǒ de fànkǎ li méiyǒu qián le.", "en": "There's no money left on my meal card.", "form": "卡" },
+          { "ko": "这张卡在超市能用吗？", "rom": "Zhè zhāng kǎ zài chāoshì néng yòng ma?", "en": "Can I use this card at the supermarket?", "form": "卡" }],
+        "dialogues": [{ "form": "卡", "lines": [
+          { "s": "A", "ko": "我可以用卡付钱吗？", "rom": "Wǒ kěyǐ yòng kǎ fù qián ma?", "en": "Can I pay by card?" },
+          { "s": "B", "ko": "可以，什么卡都行。", "rom": "Kěyǐ, shénme kǎ dōu xíng.", "en": "Yes, any card is fine." }] }] }] },
+
+    { "unit": 31, "lemma": "信用卡", "pos": "noun", "rom": "xìnyòngkǎ", "related": ["卡", "银行卡"],
+      "senses": [{ "gloss": ["credit card"],
+        "examples": [
+          { "ko": "我很少用信用卡。", "rom": "Wǒ hěn shǎo yòng xìnyòngkǎ.", "en": "I rarely use a credit card.", "form": "信用卡" },
+          { "ko": "这家饭馆不能用信用卡。", "rom": "Zhè jiā fànguǎn bù néng yòng xìnyòngkǎ.", "en": "This restaurant doesn't take credit cards.", "form": "信用卡" }],
+        "dialogues": [{ "form": "信用卡", "lines": [
+          { "s": "A", "ko": "您怎么付钱？", "rom": "Nín zěnme fù qián?", "en": "How would you like to pay?" },
+          { "s": "B", "ko": "用信用卡吧。", "rom": "Yòng xìnyòngkǎ ba.", "en": "By credit card, please." }] }] }] },
+
+    { "unit": 31, "lemma": "银行卡", "pos": "noun", "rom": "yínhángkǎ", "related": ["卡", "银行"],
+      "senses": [{ "gloss": ["bank card", "debit card"],
+        "examples": [
+          { "ko": "我的银行卡找不到了。", "rom": "Wǒ de yínhángkǎ zhǎo bù dào le.", "en": "I can't find my bank card.", "form": "银行卡" },
+          { "ko": "我想去银行办一张银行卡。", "rom": "Wǒ xiǎng qù yínháng bàn yī zhāng yínhángkǎ.", "en": "I want to go to the bank and get a bank card.", "form": "银行卡" }],
+        "dialogues": [{ "form": "银行卡", "lines": [
+          { "s": "A", "ko": "你带银行卡了吗？", "rom": "Nǐ dài yínhángkǎ le ma?", "en": "Did you bring your bank card?" },
+          { "s": "B", "ko": "带了，在我的包里。", "rom": "Dài le, zài wǒ de bāo li.", "en": "Yes, it's in my bag." }] }] }] },
+
+    { "unit": 31, "lemma": "银行", "pos": "noun", "rom": "yínháng", "note": "行 is read háng here, not xíng.",
+      "senses": [{ "gloss": ["bank"],
+        "examples": [
+          { "ko": "我姐姐在银行工作。", "rom": "Wǒ jiějie zài yínháng gōngzuò.", "en": "My older sister works at a bank.", "form": "银行" },
+          { "ko": "银行几点关门？", "rom": "Yínháng jǐ diǎn guānmén?", "en": "What time does the bank close?", "form": "银行" }],
+        "dialogues": [{ "form": "银行", "lines": [
+          { "s": "A", "ko": "请问，这附近有银行吗？", "rom": "Qǐngwèn, zhè fùjìn yǒu yínháng ma?", "en": "Excuse me, is there a bank near here?" },
+          { "s": "B", "ko": "有，超市旁边就有一家。", "rom": "Yǒu, chāoshì pángbiān jiù yǒu yī jiā.", "en": "Yes, there's one right next to the supermarket." }] }] }] },
+
+    { "unit": 31, "lemma": "鞋", "pos": "noun", "rom": "xié", "forms": ["鞋子"], "note": "Shoes are counted in pairs with 双 (一双鞋).",
+      "senses": [{ "gloss": ["shoe", "shoes"],
+        "examples": [
+          { "ko": "进门请换鞋。", "rom": "Jìn mén qǐng huàn xié.", "en": "Please change your shoes when you come in.", "form": "鞋" },
+          { "ko": "这双鞋穿着很舒服。", "rom": "Zhè shuāng xié chuān zhe hěn shūfu.", "en": "These shoes are really comfortable.", "form": "鞋" }],
+        "dialogues": [{ "form": "鞋", "lines": [
+          { "s": "A", "ko": "你穿多大的鞋？", "rom": "Nǐ chuān duō dà de xié?", "en": "What size shoes do you wear?" },
+          { "s": "B", "ko": "四十二号的。", "rom": "Sìshí'èr hào de.", "en": "Size 42." }] }] }] },
+
+    { "unit": 31, "lemma": "球鞋", "pos": "noun", "rom": "qiúxié", "related": ["鞋"],
+      "senses": [{ "gloss": ["sneakers", "sports shoes"],
+        "examples": [
+          { "ko": "上体育课要穿球鞋。", "rom": "Shàng tǐyù kè yào chuān qiúxié.", "en": "You have to wear sneakers for PE class.", "form": "球鞋" },
+          { "ko": "弟弟想买一双新球鞋。", "rom": "Dìdi xiǎng mǎi yī shuāng xīn qiúxié.", "en": "My younger brother wants a new pair of sneakers.", "form": "球鞋" }],
+        "dialogues": [{ "form": "球鞋", "lines": [
+          { "s": "A", "ko": "明天去爬山，你有球鞋吗？", "rom": "Míngtiān qù pá shān, nǐ yǒu qiúxié ma?", "en": "We're going hiking tomorrow. Do you have sneakers?" },
+          { "s": "B", "ko": "有一双，不过有点儿旧了。", "rom": "Yǒu yī shuāng, bùguò yǒudiǎnr jiù le.", "en": "I have a pair, but they're a bit old." }] }] }] },
+
+    { "unit": 31, "lemma": "大衣", "pos": "noun", "rom": "dàyī",
+      "senses": [{ "gloss": ["overcoat", "coat"],
+        "examples": [
+          { "ko": "外面很冷，你穿大衣吧。", "rom": "Wàimiàn hěn lěng, nǐ chuān dàyī ba.", "en": "It's cold out. Wear your coat.", "form": "大衣" },
+          { "ko": "这件大衣是妈妈送我的。", "rom": "Zhè jiàn dàyī shì māma sòng wǒ de.", "en": "My mom gave me this coat.", "form": "大衣" }],
+        "dialogues": [{ "form": "大衣", "lines": [
+          { "s": "A", "ko": "这件黑色的大衣多少钱？", "rom": "Zhè jiàn hēisè de dàyī duōshao qián?", "en": "How much is this black coat?" },
+          { "s": "B", "ko": "九百九十九。", "rom": "Jiǔbǎi jiǔshíjiǔ.", "en": "Nine hundred and ninety-nine." },
+          { "s": "A", "ko": "太贵了，我再看看别的。", "rom": "Tài guì le, wǒ zài kànkan biéde.", "en": "That's too expensive. I'll look at some others." }] }] }] },
+
+    { "unit": 31, "lemma": "手表", "pos": "noun", "rom": "shǒubiǎo", "note": "A watch is counted with 块 (一块手表).",
+      "senses": [{ "gloss": ["wristwatch", "watch"],
+        "examples": [
+          { "ko": "我的手表慢了五分钟。", "rom": "Wǒ de shǒubiǎo màn le wǔ fēnzhōng.", "en": "My watch is five minutes slow.", "form": "手表" },
+          { "ko": "我送了爸爸一块手表。", "rom": "Wǒ sòng le bàba yī kuài shǒubiǎo.", "en": "I gave my dad a watch.", "form": "手表" }],
+        "dialogues": [{ "form": "手表", "lines": [
+          { "s": "A", "ko": "你的手表真好看，在哪儿买的？", "rom": "Nǐ de shǒubiǎo zhēn hǎokàn, zài nǎr mǎi de?", "en": "Your watch looks great. Where did you buy it?" },
+          { "s": "B", "ko": "在网上买的，不太贵。", "rom": "Zài wǎngshàng mǎi de, bù tài guì.", "en": "Online. It wasn't very expensive." }] }] }] },
+
+    { "unit": 31, "lemma": "礼物", "pos": "noun", "rom": "lǐwù",
+      "senses": [{ "gloss": ["gift", "present"],
+        "examples": [
+          { "ko": "这是我给你的生日礼物。", "rom": "Zhè shì wǒ gěi nǐ de shēngrì lǐwù.", "en": "This is my birthday present for you.", "form": "礼物" },
+          { "ko": "我还没想好送什么礼物。", "rom": "Wǒ hái méi xiǎng hǎo sòng shénme lǐwù.", "en": "I haven't decided what present to give yet.", "form": "礼物" }],
+        "dialogues": [{ "form": "礼物", "lines": [
+          { "s": "A", "ko": "谢谢你的礼物，我很喜欢！", "rom": "Xièxie nǐ de lǐwù, wǒ hěn xǐhuan!", "en": "Thanks for the present, I love it!" },
+          { "s": "B", "ko": "你喜欢就好。", "rom": "Nǐ xǐhuan jiù hǎo.", "en": "I'm glad you like it." }] }] }] },
+
+    { "unit": 31, "lemma": "大小", "pos": "noun", "rom": "dàxiǎo",
+      "senses": [{ "gloss": ["size"],
+        "examples": [
+          { "ko": "这双鞋大小正好。", "rom": "Zhè shuāng xié dàxiǎo zhènghǎo.", "en": "These shoes are just the right size.", "form": "大小" },
+          { "ko": "这两个房间大小差不多。", "rom": "Zhè liǎng ge fángjiān dàxiǎo chàbuduō.", "en": "These two rooms are about the same size.", "form": "大小" }],
+        "dialogues": [{ "form": "大小", "lines": [
+          { "s": "A", "ko": "这件衣服大小怎么样？", "rom": "Zhè jiàn yīfu dàxiǎo zěnmeyàng?", "en": "How's the size of this one?" },
+          { "s": "B", "ko": "有点儿小，有大一号的吗？", "rom": "Yǒudiǎnr xiǎo, yǒu dà yī hào de ma?", "en": "It's a bit small. Do you have one a size bigger?" }] }] }] },
+
+    { "unit": 31, "lemma": "合适", "pos": "adjective", "rom": "héshì",
+      "senses": [{ "gloss": ["suitable", "right", "fitting"],
+        "examples": [
+          { "ko": "这个时间对我很合适。", "rom": "Zhège shíjiān duì wǒ hěn héshì.", "en": "This time suits me well.", "form": "合适" },
+          { "ko": "我觉得他做这个工作最合适。", "rom": "Wǒ juéde tā zuò zhège gōngzuò zuì héshì.", "en": "I think he's the right person for this job.", "form": "合适" }],
+        "dialogues": [{ "form": "合适", "lines": [
+          { "s": "A", "ko": "这条裤子你穿着合适吗？", "rom": "Zhè tiáo kùzi nǐ chuān zhe héshì ma?", "en": "Do these trousers fit you?" },
+          { "s": "B", "ko": "不太合适，有点儿长。", "rom": "Bù tài héshì, yǒudiǎnr cháng.", "en": "Not really, they're a bit long." }] }] }] },
+
+    { "unit": 31, "lemma": "换", "pos": "verb", "rom": "huàn",
+      "senses": [{ "gloss": ["to change", "to exchange", "to swap"],
+        "examples": [
+          { "ko": "这件太小了，能换一件吗？", "rom": "Zhè jiàn tài xiǎo le, néng huàn yī jiàn ma?", "en": "This one's too small. Can I exchange it?", "form": "换" },
+          { "ko": "我想换个新手机。", "rom": "Wǒ xiǎng huàn ge xīn shǒujī.", "en": "I want to get a new phone.", "form": "换" }],
+        "dialogues": [{ "form": "换", "lines": [
+          { "s": "A", "ko": "下一站我们要换车。", "rom": "Xià yī zhàn wǒmen yào huàn chē.", "en": "We need to change at the next stop." },
+          { "s": "B", "ko": "好，换几号线？", "rom": "Hǎo, huàn jǐ hào xiàn?", "en": "OK, which line do we change to?" }] }] }] },
+
+    { "unit": 31, "lemma": "取", "pos": "verb", "rom": "qǔ",
+      "senses": [{ "gloss": ["to take out", "to withdraw (money)", "to collect"],
+        "examples": [
+          { "ko": "我去银行取点儿钱。", "rom": "Wǒ qù yínháng qǔ diǎnr qián.", "en": "I'm going to the bank to take out some money.", "form": "取" },
+          { "ko": "你的衣服明天可以来取。", "rom": "Nǐ de yīfu míngtiān kěyǐ lái qǔ.", "en": "You can come and collect your clothes tomorrow.", "form": "取" }],
+        "dialogues": [{ "form": "取", "lines": [
+          { "s": "A", "ko": "请问，火车票在哪儿取？", "rom": "Qǐngwèn, huǒchēpiào zài nǎr qǔ?", "en": "Excuse me, where do I pick up my train ticket?" },
+          { "s": "B", "ko": "就在一楼，进门右边。", "rom": "Jiù zài yī lóu, jìn mén yòubian.", "en": "On the ground floor, on the right as you come in." }] }] }] },
+
+    { "unit": 31, "lemma": "广告", "pos": "noun", "rom": "guǎnggào",
+      "senses": [{ "gloss": ["advertisement", "ad"],
+        "examples": [
+          { "ko": "电视上的广告太多了。", "rom": "Diànshì shang de guǎnggào tài duō le.", "en": "There are too many ads on TV.", "form": "广告" },
+          { "ko": "我在网上看到了这个广告。", "rom": "Wǒ zài wǎngshàng kàndào le zhège guǎnggào.", "en": "I saw this ad online.", "form": "广告" }],
+        "dialogues": [{ "form": "广告", "lines": [
+          { "s": "A", "ko": "你怎么知道这家店的？", "rom": "Nǐ zěnme zhīdào zhè jiā diàn de?", "en": "How did you hear about this shop?" },
+          { "s": "B", "ko": "在地铁里看到了他们的广告。", "rom": "Zài dìtiě li kàndào le tāmen de guǎnggào.", "en": "I saw their ad in the metro." }] }] }] },
+
+    { "unit": 31, "lemma": "超市", "pos": "noun", "rom": "chāoshì",
+      "senses": [{ "gloss": ["supermarket"],
+        "examples": [
+          { "ko": "我家楼下就有一个超市。", "rom": "Wǒ jiā lóu xià jiù yǒu yī ge chāoshì.", "en": "There's a supermarket right downstairs from my flat.", "form": "超市" },
+          { "ko": "周末超市里人很多。", "rom": "Zhōumò chāoshì li rén hěn duō.", "en": "The supermarket is crowded at weekends.", "form": "超市" }],
+        "dialogues": [{ "form": "超市", "lines": [
+          { "s": "A", "ko": "我去超市，你要买什么吗？", "rom": "Wǒ qù chāoshì, nǐ yào mǎi shénme ma?", "en": "I'm going to the supermarket. Do you need anything?" },
+          { "s": "B", "ko": "帮我买点儿牛奶和鸡蛋吧。", "rom": "Bāng wǒ mǎi diǎnr niúnǎi hé jīdàn ba.", "en": "Could you get me some milk and eggs?" }] }] }] }
+  ]
+}

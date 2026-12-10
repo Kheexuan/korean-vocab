@@ -1,0 +1,176 @@
+{
+  "tier": "hsk2",
+  "units": [{ "id": 38, "title": "Nature and animals", "goal": "Talk about the sea, rivers, sky, plants and animals." }],
+  "entries": [
+    { "unit": 38, "lemma": "大自然", "pos": "noun", "rom": "dàzìrán",
+      "senses": [{ "gloss": ["nature", "the natural world"],
+        "examples": [
+          { "ko": "我很喜欢大自然。", "rom": "Wǒ hěn xǐhuan dàzìrán.", "en": "I love nature.", "form": "大自然" },
+          { "ko": "周末我们去山里走走，看看大自然。", "rom": "Zhōumò wǒmen qù shān li zǒuzou, kànkan dàzìrán.", "en": "At the weekend we're going for a walk in the hills to enjoy nature.", "form": "大自然" }],
+        "dialogues": [{ "form": "大自然", "lines": [
+          { "s": "A", "ko": "你为什么喜欢爬山？", "rom": "Nǐ wèishénme xǐhuan páshān?", "en": "Why do you like hiking?" },
+          { "s": "B", "ko": "因为我喜欢大自然，空气也好。", "rom": "Yīnwèi wǒ xǐhuan dàzìrán, kōngqì yě hǎo.", "en": "Because I love nature, and the air's good too." }] }] }] },
+
+    { "unit": 38, "lemma": "大海", "pos": "noun", "rom": "dàhǎi",
+      "senses": [{ "gloss": ["the sea", "the ocean"],
+        "examples": [
+          { "ko": "我还没见过大海。", "rom": "Wǒ hái méi jiànguo dàhǎi.", "en": "I've never seen the sea.", "form": "大海" },
+          { "ko": "站在这里能看到大海。", "rom": "Zhàn zài zhèli néng kàndào dàhǎi.", "en": "You can see the sea from here.", "form": "大海" }],
+        "dialogues": [{ "form": "大海", "lines": [
+          { "s": "A", "ko": "你觉得大海是什么颜色的？", "rom": "Nǐ juéde dàhǎi shì shénme yánsè de?", "en": "What colour do you think the sea is?" },
+          { "s": "B", "ko": "天好的时候是蓝色的。", "rom": "Tiān hǎo de shíhou shì lánsè de.", "en": "Blue, when the weather's good." }] }] }] },
+
+    { "unit": 38, "lemma": "海", "pos": "noun", "rom": "hǎi", "note": "Often in compounds: 海边 'seaside', 海水 'sea water', and in place names like 上海.",
+      "senses": [{ "gloss": ["sea"],
+        "examples": [
+          { "ko": "这里的海水很干净。", "rom": "Zhèli de hǎishuǐ hěn gānjìng.", "en": "The sea water here is very clean.", "form": "海" },
+          { "ko": "夏天我们去海里游泳。", "rom": "Xiàtiān wǒmen qù hǎi li yóuyǒng.", "en": "In summer we go swimming in the sea.", "form": "海" }],
+        "dialogues": [{ "form": "海", "lines": [
+          { "s": "A", "ko": "你敢在海里游泳吗？", "rom": "Nǐ gǎn zài hǎi li yóuyǒng ma?", "en": "Would you dare to swim in the sea?" },
+          { "s": "B", "ko": "不敢，我有点儿怕水。", "rom": "Bù gǎn, wǒ yǒudiǎnr pà shuǐ.", "en": "No, I'm a bit scared of water." }] }] }] },
+
+    { "unit": 38, "lemma": "海边", "pos": "noun", "rom": "hǎibiān",
+      "senses": [{ "gloss": ["seaside", "beach", "coast"],
+        "examples": [
+          { "ko": "我们晚上去海边走走吧。", "rom": "Wǒmen wǎnshang qù hǎibiān zǒuzou ba.", "en": "Let's go for a walk by the sea this evening.", "form": "海边" },
+          { "ko": "他家就在海边。", "rom": "Tā jiā jiù zài hǎibiān.", "en": "His home is right by the sea.", "form": "海边" }],
+        "dialogues": [{ "form": "海边", "lines": [
+          { "s": "A", "ko": "放假你想去哪儿玩？", "rom": "Fàngjià nǐ xiǎng qù nǎr wán?", "en": "Where do you want to go in the holidays?" },
+          { "s": "B", "ko": "去海边，我想看看大海。", "rom": "Qù hǎibiān, wǒ xiǎng kànkan dàhǎi.", "en": "The seaside. I want to see the sea." }] }] }] },
+
+    { "unit": 38, "lemma": "河", "pos": "noun", "rom": "hé", "note": "Measure word: 一条河.",
+      "senses": [{ "gloss": ["river"],
+        "examples": [
+          { "ko": "我家后面有一条河。", "rom": "Wǒ jiā hòumiàn yǒu yī tiáo hé.", "en": "There's a river behind my house.", "form": "河" },
+          { "ko": "这条河里有很多鱼。", "rom": "Zhè tiáo hé li yǒu hěn duō yú.", "en": "There are lots of fish in this river.", "form": "河" }],
+        "dialogues": [{ "form": "河", "lines": [
+          { "s": "A", "ko": "这条河可以游泳吗？", "rom": "Zhè tiáo hé kěyǐ yóuyǒng ma?", "en": "Can you swim in this river?" },
+          { "s": "B", "ko": "不行，河水太深了。", "rom": "Bù xíng, héshuǐ tài shēn le.", "en": "No, the water's too deep." }] }] }] },
+
+    { "unit": 38, "lemma": "湖", "pos": "noun", "rom": "hú",
+      "senses": [{ "gloss": ["lake"],
+        "examples": [
+          { "ko": "杭州的西湖很有名。", "rom": "Hángzhōu de Xīhú hěn yǒumíng.", "en": "Hangzhou's West Lake is very famous.", "form": "湖", "compound": true },
+          { "ko": "我们在湖边坐了一个下午。", "rom": "Wǒmen zài hú biān zuò le yī ge xiàwǔ.", "en": "We sat by the lake all afternoon.", "form": "湖" }],
+        "dialogues": [{ "form": "湖", "lines": [
+          { "s": "A", "ko": "学校里有个小湖，很漂亮。", "rom": "Xuéxiào li yǒu ge xiǎo hú, hěn piàoliang.", "en": "There's a little lake at school. It's lovely." },
+          { "s": "B", "ko": "是吗？吃完饭带我去看看。", "rom": "Shì ma? Chīwán fàn dài wǒ qù kànkan.", "en": "Really? Take me to see it after we eat." }] }] }] },
+
+    { "unit": 38, "lemma": "草", "pos": "noun", "rom": "cǎo",
+      "senses": [{ "gloss": ["grass", "plants"],
+        "examples": [
+          { "ko": "春天到了，草都绿了。", "rom": "Chūntiān dào le, cǎo dōu lǜ le.", "en": "Spring is here and the grass has turned green.", "form": "草" },
+          { "ko": "院子里的草长得很高。", "rom": "Yuànzi li de cǎo zhǎng de hěn gāo.", "en": "The grass in the yard has grown tall.", "form": "草" }],
+        "dialogues": [{ "form": "草", "lines": [
+          { "s": "A", "ko": "请不要走在草上。", "rom": "Qǐng bù yào zǒu zài cǎo shang.", "en": "Please keep off the grass." },
+          { "s": "B", "ko": "对不起，我没看见。", "rom": "Duìbuqǐ, wǒ méi kànjiàn.", "en": "Sorry, I didn't see." }] }] }] },
+
+    { "unit": 38, "lemma": "草地", "pos": "noun", "rom": "cǎodì",
+      "senses": [{ "gloss": ["lawn", "grass", "meadow"],
+        "examples": [
+          { "ko": "孩子们在草地上玩儿。", "rom": "Háizimen zài cǎodì shang wánr.", "en": "The children are playing on the grass.", "form": "草地" },
+          { "ko": "公园里的草地很大。", "rom": "Gōngyuán li de cǎodì hěn dà.", "en": "The lawns in the park are huge.", "form": "草地" }],
+        "dialogues": [{ "form": "草地", "lines": [
+          { "s": "A", "ko": "我们坐在草地上吃吧。", "rom": "Wǒmen zuò zài cǎodì shang chī ba.", "en": "Let's sit on the grass and eat." },
+          { "s": "B", "ko": "好啊，今天太阳真好。", "rom": "Hǎo a, jīntiān tàiyang zhēn hǎo.", "en": "Sure, the sun's lovely today." }] }] }] },
+
+    { "unit": 38, "lemma": "地球", "pos": "noun", "rom": "dìqiú",
+      "senses": [{ "gloss": ["the earth", "the globe"],
+        "examples": [
+          { "ko": "地球是我们的家。", "rom": "Dìqiú shì wǒmen de jiā.", "en": "The earth is our home.", "form": "地球" },
+          { "ko": "地球上有很多动物。", "rom": "Dìqiú shang yǒu hěn duō dòngwù.", "en": "There are many animals on earth.", "form": "地球" }],
+        "dialogues": [{ "form": "地球", "lines": [
+          { "s": "A", "ko": "地球和月亮，哪个大？", "rom": "Dìqiú hé yuèliang, nǎge dà?", "en": "Which is bigger, the earth or the moon?" },
+          { "s": "B", "ko": "当然是地球大。", "rom": "Dāngrán shì dìqiú dà.", "en": "The earth, of course." }] }] }] },
+
+    { "unit": 38, "lemma": "太阳", "pos": "noun", "rom": "tàiyang", "note": "太阳 also means sunshine: 今天太阳很大 'the sun is strong today'.",
+      "senses": [{ "gloss": ["the sun", "sunshine"],
+        "examples": [
+          { "ko": "雨停了，太阳出来了。", "rom": "Yǔ tíng le, tàiyang chūlai le.", "en": "The rain has stopped and the sun is out.", "form": "太阳" },
+          { "ko": "今天太阳很大，别忘了带水。", "rom": "Jīntiān tàiyang hěn dà, bié wàng le dài shuǐ.", "en": "The sun's strong today. Don't forget to bring water.", "form": "太阳" }],
+        "dialogues": [{ "form": "太阳", "lines": [
+          { "s": "A", "ko": "太阳下山了，我们回家吧。", "rom": "Tàiyang xià shān le, wǒmen huí jiā ba.", "en": "The sun's gone down. Let's go home." },
+          { "s": "B", "ko": "好，再玩五分钟。", "rom": "Hǎo, zài wán wǔ fēnzhōng.", "en": "OK, five more minutes." }] }] }] },
+
+    { "unit": 38, "lemma": "月亮", "pos": "noun", "rom": "yuèliang",
+      "senses": [{ "gloss": ["the moon"],
+        "examples": [
+          { "ko": "今天晚上的月亮真大。", "rom": "Jīntiān wǎnshang de yuèliang zhēn dà.", "en": "The moon is so big tonight.", "form": "月亮" },
+          { "ko": "中秋节的时候，人们一起看月亮。", "rom": "Zhōngqiūjié de shíhou, rénmen yīqǐ kàn yuèliang.", "en": "At the Mid-Autumn Festival, people get together to look at the moon.", "form": "月亮" }],
+        "dialogues": [{ "form": "月亮", "lines": [
+          { "s": "A", "ko": "你看，月亮出来了！", "rom": "Nǐ kàn, yuèliang chūlai le!", "en": "Look, the moon's come out!" },
+          { "s": "B", "ko": "真好看！今天是十五吧？", "rom": "Zhēn hǎokàn! Jīntiān shì shíwǔ ba?", "en": "Beautiful! It's the fifteenth today, isn't it?" }] }] }] },
+
+    { "unit": 38, "lemma": "星星", "pos": "noun", "rom": "xīngxing",
+      "senses": [{ "gloss": ["star"],
+        "examples": [
+          { "ko": "城市里很少看到星星。", "rom": "Chéngshì li hěn shǎo kàndào xīngxing.", "en": "You rarely see stars in the city.", "form": "星星" },
+          { "ko": "山上晚上能看见很多星星。", "rom": "Shān shang wǎnshang néng kànjiàn hěn duō xīngxing.", "en": "Up in the mountains you can see lots of stars at night.", "form": "星星" }],
+        "dialogues": [{ "form": "星星", "lines": [
+          { "s": "A", "ko": "爸爸，星星为什么晚上才出来？", "rom": "Bàba, xīngxing wèishénme wǎnshang cái chūlai?", "en": "Dad, why do the stars only come out at night?" },
+          { "s": "B", "ko": "白天也有，只是太阳太亮，看不见。", "rom": "Báitiān yě yǒu, zhǐshì tàiyang tài liàng, kàn bu jiàn.", "en": "They're there in the day too. The sun is just too bright to see them." }] }] }] },
+
+    { "unit": 38, "lemma": "天上", "pos": "noun", "rom": "tiānshàng",
+      "senses": [{ "gloss": ["in the sky", "the sky"],
+        "examples": [
+          { "ko": "天上一点儿云都没有。", "rom": "Tiānshàng yīdiǎnr yún dōu méiyǒu.", "en": "There isn't a cloud in the sky.", "form": "天上" },
+          { "ko": "你看，天上有一只鸟。", "rom": "Nǐ kàn, tiānshàng yǒu yī zhī niǎo.", "en": "Look, there's a bird in the sky.", "form": "天上" }],
+        "dialogues": [{ "form": "天上", "lines": [
+          { "s": "A", "ko": "天上那个亮亮的是什么？", "rom": "Tiānshàng nàge liàngliàng de shì shénme?", "en": "What's that bright thing in the sky?" },
+          { "s": "B", "ko": "是飞机，不是星星。", "rom": "Shì fēijī, bù shì xīngxing.", "en": "It's a plane, not a star." }] }] }] },
+
+    { "unit": 38, "lemma": "动物", "pos": "noun", "rom": "dòngwù",
+      "senses": [{ "gloss": ["animal"],
+        "examples": [
+          { "ko": "你最喜欢什么动物？", "rom": "Nǐ zuì xǐhuan shénme dòngwù?", "en": "What's your favourite animal?", "form": "动物" },
+          { "ko": "熊猫是很可爱的动物。", "rom": "Xióngmāo shì hěn kě'ài de dòngwù.", "en": "Pandas are very cute animals.", "form": "动物" }],
+        "dialogues": [{ "form": "动物", "lines": [
+          { "s": "A", "ko": "你家有什么小动物吗？", "rom": "Nǐ jiā yǒu shénme xiǎo dòngwù ma?", "en": "Do you have any pets at home?" },
+          { "s": "B", "ko": "有一只狗，已经十岁了。", "rom": "Yǒu yī zhī gǒu, yǐjīng shí suì le.", "en": "A dog. It's ten already." }] }] }] },
+
+    { "unit": 38, "lemma": "动物园", "pos": "noun", "rom": "dòngwùyuán",
+      "senses": [{ "gloss": ["zoo"],
+        "examples": [
+          { "ko": "明天我带孩子去动物园。", "rom": "Míngtiān wǒ dài háizi qù dòngwùyuán.", "en": "Tomorrow I'm taking the kids to the zoo.", "form": "动物园" },
+          { "ko": "动物园离这儿不远，坐车十分钟。", "rom": "Dòngwùyuán lí zhèr bù yuǎn, zuò chē shí fēnzhōng.", "en": "The zoo isn't far from here, ten minutes by bus.", "form": "动物园" }],
+        "dialogues": [{ "form": "动物园", "lines": [
+          { "s": "A", "ko": "你上次去动物园是什么时候？", "rom": "Nǐ shàng cì qù dòngwùyuán shì shénme shíhou?", "en": "When did you last go to the zoo?" },
+          { "s": "B", "ko": "很久以前了，还是小时候。", "rom": "Hěn jiǔ yǐqián le, hái shì xiǎoshíhou.", "en": "Ages ago, when I was little." }] }] }] },
+
+    { "unit": 38, "lemma": "狗", "pos": "noun", "rom": "gǒu", "note": "Measure word: 一只狗 (also 一条狗).",
+      "senses": [{ "gloss": ["dog"],
+        "examples": [
+          { "ko": "我们楼下有一只小白狗。", "rom": "Wǒmen lóu xià yǒu yī zhī xiǎo bái gǒu.", "en": "There's a little white dog downstairs from us.", "form": "狗" },
+          { "ko": "他每天带狗去公园。", "rom": "Tā měitiān dài gǒu qù gōngyuán.", "en": "He takes his dog to the park every day.", "form": "狗" }],
+        "dialogues": [{ "form": "狗", "lines": [
+          { "s": "A", "ko": "这只狗真可爱，叫什么名字？", "rom": "Zhè zhī gǒu zhēn kě'ài, jiào shénme míngzi?", "en": "This dog's so cute. What's its name?" },
+          { "s": "B", "ko": "它叫小黑，三岁了。", "rom": "Tā jiào Xiǎohēi, sān suì le.", "en": "It's called Xiaohei. It's three." }] }] }] },
+
+    { "unit": 38, "lemma": "猫", "pos": "noun", "rom": "māo", "note": "Measure word: 一只猫.",
+      "senses": [{ "gloss": ["cat"],
+        "examples": [
+          { "ko": "我的猫很喜欢睡觉。", "rom": "Wǒ de māo hěn xǐhuan shuìjiào.", "en": "My cat loves sleeping.", "form": "猫" },
+          { "ko": "小猫在桌子下面。", "rom": "Xiǎo māo zài zhuōzi xiàmiàn.", "en": "The kitten is under the table.", "form": "猫" }],
+        "dialogues": [{ "form": "猫", "lines": [
+          { "s": "A", "ko": "你喜欢猫还是狗？", "rom": "Nǐ xǐhuan māo háishi gǒu?", "en": "Do you prefer cats or dogs?" },
+          { "s": "B", "ko": "都喜欢，不过我家只有猫。", "rom": "Dōu xǐhuan, bùguò wǒ jiā zhǐ yǒu māo.", "en": "I like both, but we only have a cat." }] }] }] },
+
+    { "unit": 38, "lemma": "鸟", "pos": "noun", "rom": "niǎo", "note": "Measure word: 一只鸟.",
+      "senses": [{ "gloss": ["bird"],
+        "examples": [
+          { "ko": "早上我听到鸟在叫。", "rom": "Zǎoshang wǒ tīngdào niǎo zài jiào.", "en": "In the morning I heard the birds singing.", "form": "鸟" },
+          { "ko": "这只鸟会说话。", "rom": "Zhè zhī niǎo huì shuōhuà.", "en": "This bird can talk.", "form": "鸟" }],
+        "dialogues": [{ "form": "鸟", "lines": [
+          { "s": "A", "ko": "那是什么鸟？真好看。", "rom": "Nà shì shénme niǎo? Zhēn hǎokàn.", "en": "What bird is that? It's beautiful." },
+          { "s": "B", "ko": "我也不知道，第一次看见。", "rom": "Wǒ yě bù zhīdào, dìyī cì kànjiàn.", "en": "I don't know either. It's the first time I've seen one." }] }] }] },
+
+    { "unit": 38, "lemma": "花园", "pos": "noun", "rom": "huāyuán",
+      "senses": [{ "gloss": ["garden", "flower garden"],
+        "examples": [
+          { "ko": "我们家楼下有个小花园。", "rom": "Wǒmen jiā lóu xià yǒu ge xiǎo huāyuán.", "en": "There's a little garden below our flat.", "form": "花园" },
+          { "ko": "花园里的花都开了。", "rom": "Huāyuán li de huā dōu kāi le.", "en": "The flowers in the garden are all out.", "form": "花园" }],
+        "dialogues": [{ "form": "花园", "lines": [
+          { "s": "A", "ko": "奶奶在哪儿？", "rom": "Nǎinai zài nǎr?", "en": "Where's Grandma?" },
+          { "s": "B", "ko": "在花园里，她每天下午都在那儿坐坐。", "rom": "Zài huāyuán li, tā měitiān xiàwǔ dōu zài nàr zuòzuo.", "en": "In the garden. She sits there every afternoon." }] }] }] }
+  ]
+}

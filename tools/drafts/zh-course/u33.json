@@ -1,0 +1,167 @@
+{
+  "tier": "hsk2",
+  "units": [{ "id": 33, "title": "Getting around", "goal": "Take the metro, bus, taxi or bike, and park the car." }],
+  "entries": [
+    { "unit": 33, "lemma": "地铁", "pos": "noun", "rom": "dìtiě", "related": ["地铁站"],
+      "senses": [{ "gloss": ["metro", "subway", "underground"],
+        "examples": [
+          { "ko": "我每天坐地铁上班。", "rom": "Wǒ měi tiān zuò dìtiě shàngbān.", "en": "I take the metro to work every day.", "form": "地铁" },
+          { "ko": "地铁里人太多了。", "rom": "Dìtiě li rén tài duō le.", "en": "The metro is so crowded.", "form": "地铁" }],
+        "dialogues": [{ "form": "地铁", "lines": [
+          { "s": "A", "ko": "去机场坐地铁方便吗？", "rom": "Qù jīchǎng zuò dìtiě fāngbiàn ma?", "en": "Is it easy to get to the airport by metro?" },
+          { "s": "B", "ko": "很方便，四十分钟就到。", "rom": "Hěn fāngbiàn, sìshí fēnzhōng jiù dào.", "en": "Very easy. It only takes forty minutes." }] }] }] },
+
+    { "unit": 33, "lemma": "地铁站", "pos": "noun", "rom": "dìtiězhàn", "related": ["地铁"],
+      "senses": [{ "gloss": ["metro station", "subway station"],
+        "examples": [
+          { "ko": "地铁站离我家很近。", "rom": "Dìtiězhàn lí wǒ jiā hěn jìn.", "en": "The metro station is close to my home.", "form": "地铁站" },
+          { "ko": "我们在地铁站门口见吧。", "rom": "Wǒmen zài dìtiězhàn ménkǒu jiàn ba.", "en": "Let's meet at the entrance of the metro station.", "form": "地铁站" }],
+        "dialogues": [{ "form": "地铁站", "lines": [
+          { "s": "A", "ko": "请问，最近的地铁站在哪儿？", "rom": "Qǐngwèn, zuì jìn de dìtiězhàn zài nǎr?", "en": "Excuse me, where's the nearest metro station?" },
+          { "s": "B", "ko": "往前走两百米就是。", "rom": "Wǎng qián zǒu liǎngbǎi mǐ jiù shì.", "en": "Two hundred metres straight ahead." }] }] }] },
+
+    { "unit": 33, "lemma": "公共汽车", "pos": "noun", "rom": "gōnggòng qìchē", "note": "In everyday speech 公交车 is more common.", "related": ["公交车"],
+      "senses": [{ "gloss": ["bus"],
+        "examples": [
+          { "ko": "坐公共汽车去要一个小时。", "rom": "Zuò gōnggòng qìchē qù yào yī ge xiǎoshí.", "en": "It takes an hour by bus.", "form": "公共汽车" },
+          { "ko": "这里的公共汽车很干净。", "rom": "Zhèlǐ de gōnggòng qìchē hěn gānjìng.", "en": "The buses here are very clean.", "form": "公共汽车" }],
+        "dialogues": [{ "form": "公共汽车", "lines": [
+          { "s": "A", "ko": "去动物园坐几路公共汽车？", "rom": "Qù dòngwùyuán zuò jǐ lù gōnggòng qìchē?", "en": "Which bus goes to the zoo?" },
+          { "s": "B", "ko": "坐十五路，在前边上车。", "rom": "Zuò shíwǔ lù, zài qiánbian shàng chē.", "en": "The number 15. You get on just up ahead." }] }] }] },
+
+    { "unit": 33, "lemma": "公交车", "pos": "noun", "rom": "gōngjiāochē", "related": ["公共汽车"],
+      "senses": [{ "gloss": ["bus"],
+        "examples": [
+          { "ko": "公交车来了，快跑！", "rom": "Gōngjiāochē lái le, kuài pǎo!", "en": "The bus is here, run!", "form": "公交车" },
+          { "ko": "我坐公交车去学校。", "rom": "Wǒ zuò gōngjiāochē qù xuéxiào.", "en": "I go to school by bus.", "form": "公交车" }],
+        "dialogues": [{ "form": "公交车", "lines": [
+          { "s": "A", "ko": "这路公交车到火车站吗？", "rom": "Zhè lù gōngjiāochē dào huǒchēzhàn ma?", "en": "Does this bus go to the railway station?" },
+          { "s": "B", "ko": "到，坐五站就到了。", "rom": "Dào, zuò wǔ zhàn jiù dào le.", "en": "Yes, it's five stops." }] }] }] },
+
+    { "unit": 33, "lemma": "出租", "pos": "verb", "rom": "chūzū", "note": "出租 is to rent something out (you are the owner); 租 is to rent from someone.", "related": ["租", "出租车"],
+      "senses": [{ "gloss": ["to rent out", "to let", "for rent"],
+        "examples": [
+          { "ko": "这套房子出租吗？", "rom": "Zhè tào fángzi chūzū ma?", "en": "Is this flat for rent?", "form": "出租" },
+          { "ko": "楼下有一个房间要出租。", "rom": "Lóu xià yǒu yī ge fángjiān yào chūzū.", "en": "There's a room to let downstairs.", "form": "出租" }],
+        "dialogues": [{ "form": "出租", "lines": [
+          { "s": "A", "ko": "你在北京的房子现在谁住？", "rom": "Nǐ zài Běijīng de fángzi xiànzài shéi zhù?", "en": "Who lives in your Beijing flat now?" },
+          { "s": "B", "ko": "我出租给一个大学生了。", "rom": "Wǒ chūzū gěi yī ge dàxuéshēng le.", "en": "I've rented it out to a university student." }] }] }] },
+
+    { "unit": 33, "lemma": "出租车", "pos": "noun", "rom": "chūzūchē", "note": "Taking a taxi is often just 打车.", "related": ["司机"],
+      "senses": [{ "gloss": ["taxi"],
+        "examples": [
+          { "ko": "太晚了，我们坐出租车回去吧。", "rom": "Tài wǎn le, wǒmen zuò chūzūchē huíqu ba.", "en": "It's too late. Let's take a taxi back.", "form": "出租车" },
+          { "ko": "路边有很多人在等出租车。", "rom": "Lùbiān yǒu hěn duō rén zài děng chūzūchē.", "en": "Lots of people are waiting for taxis by the road.", "form": "出租车" }],
+        "dialogues": [{ "form": "出租车", "lines": [
+          { "s": "A", "ko": "从这儿坐出租车到机场要多少钱？", "rom": "Cóng zhèr zuò chūzūchē dào jīchǎng yào duōshao qián?", "en": "How much is a taxi from here to the airport?" },
+          { "s": "B", "ko": "大概一百块。", "rom": "Dàgài yībǎi kuài.", "en": "About a hundred kuai." }] }] }] },
+
+    { "unit": 33, "lemma": "自行车", "pos": "noun", "rom": "zìxíngchē", "note": "Counted with 辆 (一辆自行车).", "related": ["骑"],
+      "senses": [{ "gloss": ["bicycle", "bike"],
+        "examples": [
+          { "ko": "我每天骑自行车上学。", "rom": "Wǒ měi tiān qí zìxíngchē shàngxué.", "en": "I ride my bike to school every day.", "form": "自行车" },
+          { "ko": "我的自行车坏了，得修一修。", "rom": "Wǒ de zìxíngchē huài le, děi xiū yī xiū.", "en": "My bike's broken and needs fixing.", "form": "自行车" }],
+        "dialogues": [{ "form": "自行车", "lines": [
+          { "s": "A", "ko": "你的自行车是新买的吗？", "rom": "Nǐ de zìxíngchē shì xīn mǎi de ma?", "en": "Is your bike new?" },
+          { "s": "B", "ko": "不是，是我哥哥以前骑的。", "rom": "Bù shì, shì wǒ gēge yǐqián qí de.", "en": "No, my older brother used to ride it." }] }] }] },
+
+    { "unit": 33, "lemma": "骑", "pos": "verb", "rom": "qí", "note": "For things you sit on with your legs apart (bikes, horses, motorbikes); for cars, buses and trains use 坐 or 开.", "related": ["骑车", "坐"],
+      "senses": [{ "gloss": ["to ride (a bike, horse)"],
+        "examples": [
+          { "ko": "你会骑马吗？", "rom": "Nǐ huì qí mǎ ma?", "en": "Can you ride a horse?", "form": "骑" },
+          { "ko": "我七岁就学会骑自行车了。", "rom": "Wǒ qī suì jiù xuéhuì qí zìxíngchē le.", "en": "I learned to ride a bike when I was seven.", "form": "骑" }],
+        "dialogues": [{ "form": "骑", "lines": [
+          { "s": "A", "ko": "从这儿到你们公司远吗？", "rom": "Cóng zhèr dào nǐmen gōngsī yuǎn ma?", "en": "Is it far from here to your office?" },
+          { "s": "B", "ko": "不远，骑十分钟就到了。", "rom": "Bù yuǎn, qí shí fēnzhōng jiù dào le.", "en": "Not far. Ten minutes by bike." }] }] }] },
+
+    { "unit": 33, "lemma": "骑车", "pos": "verb", "rom": "qíchē", "related": ["骑", "自行车"],
+      "senses": [{ "gloss": ["to ride a bike", "to cycle"],
+        "examples": [
+          { "ko": "骑车的时候别看手机。", "rom": "Qíchē de shíhou bié kàn shǒujī.", "en": "Don't look at your phone while you're cycling.", "form": "骑车" },
+          { "ko": "周末我们一起去骑车吧。", "rom": "Zhōumò wǒmen yīqǐ qù qíchē ba.", "en": "Let's go cycling together at the weekend.", "form": "骑车" }],
+        "dialogues": [{ "form": "骑车", "lines": [
+          { "s": "A", "ko": "你每天怎么去学校？", "rom": "Nǐ měi tiān zěnme qù xuéxiào?", "en": "How do you get to school every day?" },
+          { "s": "B", "ko": "骑车去，比坐公交车快。", "rom": "Qíchē qù, bǐ zuò gōngjiāochē kuài.", "en": "By bike. It's faster than the bus." }] }] }] },
+
+    { "unit": 33, "lemma": "车辆", "pos": "noun", "rom": "chēliàng", "note": "A general, rather formal word for vehicles, seen on signs and in the news.",
+      "senses": [{ "gloss": ["vehicles", "traffic"],
+        "examples": [
+          { "ko": "这条路上车辆很多。", "rom": "Zhè tiáo lù shang chēliàng hěn duō.", "en": "There's a lot of traffic on this road.", "form": "车辆" },
+          { "ko": "学校门口，车辆请慢行。", "rom": "Xuéxiào ménkǒu, chēliàng qǐng màn xíng.", "en": "School entrance: drivers, please slow down.", "form": "车辆" }],
+        "dialogues": [{ "form": "车辆", "lines": [
+          { "s": "A", "ko": "这条街上怎么没有车？", "rom": "Zhè tiáo jiē shang zěnme méiyǒu chē?", "en": "Why are there no cars on this street?" },
+          { "s": "B", "ko": "这里不让车辆进来。", "rom": "Zhèlǐ bù ràng chēliàng jìnlai.", "en": "Vehicles aren't allowed in here." }] }] }] },
+
+    { "unit": 33, "lemma": "司机", "pos": "noun", "rom": "sījī", "note": "To speak to a driver, people usually say 师傅.",
+      "senses": [{ "gloss": ["driver"],
+        "examples": [
+          { "ko": "我爸爸是出租车司机。", "rom": "Wǒ bàba shì chūzūchē sījī.", "en": "My dad is a taxi driver.", "form": "司机" },
+          { "ko": "这位司机开车开得很稳。", "rom": "Zhè wèi sījī kāichē kāi de hěn wěn.", "en": "This driver drives very smoothly.", "form": "司机" }],
+        "dialogues": [{ "form": "司机", "lines": [
+          { "s": "A", "ko": "你今天怎么这么早就到了？", "rom": "Nǐ jīntiān zěnme zhème zǎo jiù dào le?", "en": "How come you're here so early today?" },
+          { "s": "B", "ko": "出租车司机知道一条近路。", "rom": "Chūzūchē sījī zhīdào yī tiáo jìn lù.", "en": "The taxi driver knew a shortcut." }] }] }] },
+
+    { "unit": 33, "lemma": "停", "pos": "verb", "rom": "tíng", "related": ["停车"],
+      "senses": [{ "gloss": ["to stop", "to park"],
+        "examples": [
+          { "ko": "雨停了，我们走吧。", "rom": "Yǔ tíng le, wǒmen zǒu ba.", "en": "The rain has stopped. Let's go.", "form": "停" },
+          { "ko": "我的车停在楼下了。", "rom": "Wǒ de chē tíng zài lóu xià le.", "en": "My car is parked downstairs.", "form": "停" }],
+        "dialogues": [{ "form": "停", "lines": [
+          { "s": "A", "ko": "师傅，就停这儿吧。", "rom": "Shīfu, jiù tíng zhèr ba.", "en": "You can stop here, thanks." },
+          { "s": "B", "ko": "好的，一共二十五块。", "rom": "Hǎo de, yīgòng èrshíwǔ kuài.", "en": "OK, that's twenty-five kuai." }] }] }] },
+
+    { "unit": 33, "lemma": "停车", "pos": "verb", "rom": "tíngchē", "related": ["停", "停车场"],
+      "senses": [{ "gloss": ["to park", "to stop (a vehicle)"],
+        "examples": [
+          { "ko": "这里不能停车。", "rom": "Zhèlǐ bù néng tíngchē.", "en": "You can't park here.", "form": "停车" },
+          { "ko": "在商场停车要花钱。", "rom": "Zài shāngchǎng tíngchē yào huā qián.", "en": "Parking at the mall costs money.", "form": "停车" }],
+        "dialogues": [{ "form": "停车", "lines": [
+          { "s": "A", "ko": "明天你开车去吗？", "rom": "Míngtiān nǐ kāichē qù ma?", "en": "Are you driving there tomorrow?" },
+          { "s": "B", "ko": "不开了，那边不好停车。", "rom": "Bù kāi le, nàbiān bù hǎo tíngchē.", "en": "No, it's hard to park there." }] }] }] },
+
+    { "unit": 33, "lemma": "停车场", "pos": "noun", "rom": "tíngchēchǎng", "related": ["停车"],
+      "senses": [{ "gloss": ["car park", "parking lot"],
+        "examples": [
+          { "ko": "停车场在大楼下面。", "rom": "Tíngchēchǎng zài dàlóu xiàmiàn.", "en": "The car park is under the building.", "form": "停车场" },
+          { "ko": "停车场已经没有地方了。", "rom": "Tíngchēchǎng yǐjīng méiyǒu dìfang le.", "en": "The car park is already full.", "form": "停车场" }],
+        "dialogues": [{ "form": "停车场", "lines": [
+          { "s": "A", "ko": "你的车停在哪儿了？", "rom": "Nǐ de chē tíng zài nǎr le?", "en": "Where did you park?" },
+          { "s": "B", "ko": "在超市后边的停车场。", "rom": "Zài chāoshì hòubian de tíngchēchǎng.", "en": "In the car park behind the supermarket." }] }] }] },
+
+    { "unit": 33, "lemma": "交通", "pos": "noun", "rom": "jiāotōng",
+      "senses": [{ "gloss": ["traffic", "transport"],
+        "examples": [
+          { "ko": "过马路要注意交通安全。", "rom": "Guò mǎlù yào zhùyì jiāotōng ānquán.", "en": "Watch out for traffic when you cross the road.", "form": "交通" },
+          { "ko": "这里交通很方便，出门就是地铁站。", "rom": "Zhèlǐ jiāotōng hěn fāngbiàn, chū mén jiù shì dìtiězhàn.", "en": "Transport is very convenient here: the metro is right outside.", "form": "交通" }],
+        "dialogues": [{ "form": "交通", "lines": [
+          { "s": "A", "ko": "你住的地方交通怎么样？", "rom": "Nǐ zhù de dìfang jiāotōng zěnmeyàng?", "en": "What's transport like where you live?" },
+          { "s": "B", "ko": "不太好，附近没有地铁。", "rom": "Bù tài hǎo, fùjìn méiyǒu dìtiě.", "en": "Not great. There's no metro nearby." }] }] }] },
+
+    { "unit": 33, "lemma": "行人", "pos": "noun", "rom": "xíngrén",
+      "senses": [{ "gloss": ["pedestrian", "people on foot"],
+        "examples": [
+          { "ko": "晚上路上没有什么行人。", "rom": "Wǎnshang lùshang méiyǒu shénme xíngrén.", "en": "There's hardly anyone on the streets at night.", "form": "行人" },
+          { "ko": "开车的时候要让行人先走。", "rom": "Kāichē de shíhou yào ràng xíngrén xiān zǒu.", "en": "When you're driving, let pedestrians go first.", "form": "行人" }],
+        "dialogues": [{ "form": "行人", "lines": [
+          { "s": "A", "ko": "这条路能骑车吗？", "rom": "Zhè tiáo lù néng qíchē ma?", "en": "Can you cycle on this road?" },
+          { "s": "B", "ko": "不能，这条路只让行人走。", "rom": "Bù néng, zhè tiáo lù zhǐ ràng xíngrén zǒu.", "en": "No, it's for pedestrians only." }] }] }] },
+
+    { "unit": 33, "lemma": "问路", "pos": "verb", "rom": "wènlù",
+      "senses": [{ "gloss": ["to ask the way", "to ask for directions"],
+        "examples": [
+          { "ko": "找不到地方的时候可以问路。", "rom": "Zhǎo bù dào dìfang de shíhou kěyǐ wènlù.", "en": "If you can't find the place, you can ask for directions.", "form": "问路" },
+          { "ko": "一个外国人在向我问路。", "rom": "Yī ge wàiguórén zài xiàng wǒ wènlù.", "en": "A foreigner is asking me for directions.", "form": "问路" }],
+        "dialogues": [{ "form": "问路", "lines": [
+          { "s": "A", "ko": "我们好像走错了。", "rom": "Wǒmen hǎoxiàng zǒu cuò le.", "en": "I think we've gone the wrong way." },
+          { "s": "B", "ko": "别急，我去问问路。", "rom": "Bié jí, wǒ qù wènwen lù.", "en": "Don't worry, I'll go and ask the way." }] }] }] },
+
+    { "unit": 33, "lemma": "船", "pos": "noun", "rom": "chuán", "note": "Counted with 条 or 艘; 坐船 is 'go by boat'.",
+      "senses": [{ "gloss": ["boat", "ship"],
+        "examples": [
+          { "ko": "湖上有很多小船。", "rom": "Hú shang yǒu hěn duō xiǎo chuán.", "en": "There are lots of little boats on the lake.", "form": "船" },
+          { "ko": "坐船比坐飞机慢多了。", "rom": "Zuò chuán bǐ zuò fēijī màn duō le.", "en": "Going by boat is much slower than flying.", "form": "船" }],
+        "dialogues": [{ "form": "船", "lines": [
+          { "s": "A", "ko": "去河对面要坐船吗？", "rom": "Qù hé duìmiàn yào zuò chuán ma?", "en": "Do we need to take a boat to the other side of the river?" },
+          { "s": "B", "ko": "对，船半个小时一班。", "rom": "Duì, chuán bàn ge xiǎoshí yī bān.", "en": "Yes, there's a boat every half hour." }] }] }] }
+  ]
+}

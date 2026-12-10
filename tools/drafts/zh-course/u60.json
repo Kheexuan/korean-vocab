@@ -1,0 +1,201 @@
+{
+  "tier": "hsk2",
+  "units": [{ "id": 60, "title": "Moving things", "goal": "Take out, put down, carry, give, lend and receive things." }],
+  "entries": [
+    { "unit": 60, "lemma": "拿出", "pos": "verb", "rom": "náchū",
+      "senses": [{ "gloss": ["to take out"],
+        "examples": [
+          { "ko": "他从包里拿出一本书。", "rom": "Tā cóng bāo li náchū yī běn shū.", "en": "He took a book out of his bag.", "form": "拿出" },
+          { "ko": "上车请拿出你的票。", "rom": "Shàng chē qǐng náchū nǐ de piào.", "en": "Please have your ticket ready when you board.", "form": "拿出" }],
+        "dialogues": [{ "form": "拿出", "lines": [
+          { "s": "A", "ko": "上课了，请大家把书拿出来。", "rom": "Shàngkè le, qǐng dàjiā bǎ shū ná chūlai.", "en": "Class is starting. Please take out your books." },
+          { "s": "B", "ko": "老师，我忘带书了。", "rom": "Lǎoshī, wǒ wàng dài shū le.", "en": "Sorry, I forgot to bring my book." }] }] }] },
+
+    { "unit": 60, "lemma": "拿到", "pos": "verb", "rom": "nádào",
+      "senses": [{ "gloss": ["to get", "to receive", "to obtain"],
+        "examples": [
+          { "ko": "我已经拿到票了。", "rom": "Wǒ yǐjīng nádào piào le.", "en": "I've already got the tickets.", "form": "拿到" },
+          { "ko": "你拿到考试成绩了吗？", "rom": "Nǐ nádào kǎoshì chéngjì le ma?", "en": "Have you got your exam results?", "form": "拿到" }],
+        "dialogues": [{ "form": "拿到", "lines": [
+          { "s": "A", "ko": "钱拿到了吗？", "rom": "Qián nádào le ma?", "en": "Did you get the money?" },
+          { "s": "B", "ko": "拿到了，一分不少。", "rom": "Nádào le, yī fēn bù shǎo.", "en": "Yes, every last cent." }] }] }] },
+
+    { "unit": 60, "lemma": "放下", "pos": "verb", "rom": "fàngxià",
+      "senses": [{ "gloss": ["to put down"],
+        "examples": [
+          { "ko": "先把包放下吧。", "rom": "Xiān bǎ bāo fàngxià ba.", "en": "Put your bag down first.", "form": "放下" },
+          { "ko": "他放下手机，开始看书。", "rom": "Tā fàngxià shǒujī, kāishǐ kàn shū.", "en": "He put down his phone and started reading.", "form": "放下" }],
+        "dialogues": [{ "form": "放下", "lines": [
+          { "s": "A", "ko": "这些东西放在哪儿？", "rom": "Zhèxiē dōngxi fàng zài nǎr?", "en": "Where do these things go?" },
+          { "s": "B", "ko": "先放下吧，一会儿我来收。", "rom": "Xiān fàngxià ba, yīhuìr wǒ lái shōu.", "en": "Just put them down. I'll sort them out later." }] }] }] },
+
+    { "unit": 60, "lemma": "举", "pos": "verb", "rom": "jǔ",
+      "senses": [{ "gloss": ["to raise", "to lift", "to hold up"],
+        "examples": [
+          { "ko": "知道的同学请举手。", "rom": "Zhīdao de tóngxué qǐng jǔ shǒu.", "en": "If you know, put your hand up.", "form": "举" },
+          { "ko": "他把孩子举得高高的。", "rom": "Tā bǎ háizi jǔ de gāogāo de.", "en": "He lifted the child up high.", "form": "举" }],
+        "dialogues": [{ "form": "举", "lines": [
+          { "s": "A", "ko": "谁想去北京？举手！", "rom": "Shéi xiǎng qù Běijīng? Jǔ shǒu!", "en": "Who wants to go to Beijing? Hands up!" },
+          { "s": "B", "ko": "我！我想去！", "rom": "Wǒ! Wǒ xiǎng qù!", "en": "Me! I want to go!" }] }] }] },
+
+    { "unit": 60, "lemma": "掉", "pos": "verb", "rom": "diào",
+      "senses": [{ "gloss": ["to fall", "to drop", "to lose"],
+        "examples": [
+          { "ko": "我的手机掉在地上了。", "rom": "Wǒ de shǒujī diào zài dì shang le.", "en": "My phone fell on the floor.", "form": "掉" },
+          { "ko": "你的东西掉了。", "rom": "Nǐ de dōngxi diào le.", "en": "You dropped something.", "form": "掉" }],
+        "dialogues": [{ "form": "掉", "lines": [
+          { "s": "A", "ko": "我的钥匙掉了，你看见了吗？", "rom": "Wǒ de yàoshi diào le, nǐ kànjiàn le ma?", "en": "I've lost my keys. Have you seen them?" },
+          { "s": "B", "ko": "是不是掉在车里了？", "rom": "Shì bu shì diào zài chē li le?", "en": "Could they have fallen in the car?" }] }] }] },
+
+    { "unit": 60, "lemma": "倒", "pos": "verb", "rom": "dǎo", "note": "倒 dǎo is 'fall over'; 倒 dào is 'pour'.",
+      "senses": [{ "gloss": ["to fall over", "to fall down"],
+        "examples": [
+          { "ko": "他累得倒在床上就睡了。", "rom": "Tā lèi de dǎo zài chuáng shang jiù shuì le.", "en": "He was so tired he fell onto the bed and slept.", "form": "倒" },
+          { "ko": "门口的自行车都倒了。", "rom": "Ménkǒu de zìxíngchē dōu dǎo le.", "en": "All the bikes by the door have fallen over.", "form": "倒" }],
+        "dialogues": [{ "form": "倒", "lines": [
+          { "s": "A", "ko": "外面怎么了？", "rom": "Wàimiàn zěnme le?", "en": "What's happened outside?" },
+          { "s": "B", "ko": "风太大，一棵树倒了。", "rom": "Fēng tài dà, yī kē shù dǎo le.", "en": "The wind's so strong a tree has come down." }] }] }] },
+
+    { "unit": 60, "lemma": "倒", "pos": "verb", "rom": "dào", "note": "倒 dào is 'pour'; 倒 dǎo is 'fall over'.",
+      "senses": [{ "gloss": ["to pour"],
+        "examples": [
+          { "ko": "我给你倒杯茶。", "rom": "Wǒ gěi nǐ dào bēi chá.", "en": "Let me pour you a cup of tea.", "form": "倒" },
+          { "ko": "别把水倒在这里。", "rom": "Bié bǎ shuǐ dào zài zhèli.", "en": "Don't pour the water here.", "form": "倒" }],
+        "dialogues": [{ "form": "倒", "lines": [
+          { "s": "A", "ko": "要不要喝点儿水？", "rom": "Yào bu yào hē diǎnr shuǐ?", "en": "Would you like some water?" },
+          { "s": "B", "ko": "好，帮我倒一杯吧，谢谢。", "rom": "Hǎo, bāng wǒ dào yī bēi ba, xièxie.", "en": "Yes, pour me a glass, thanks." }] }] }] },
+
+    { "unit": 60, "lemma": "装", "pos": "verb", "rom": "zhuāng",
+      "senses": [{ "gloss": ["to pack", "to load", "to hold"],
+        "examples": [
+          { "ko": "我把衣服装进箱子里了。", "rom": "Wǒ bǎ yīfu zhuāng jìn xiāngzi li le.", "en": "I've packed my clothes into the suitcase.", "form": "装" },
+          { "ko": "这个包能装很多东西。", "rom": "Zhège bāo néng zhuāng hěn duō dōngxi.", "en": "This bag can hold a lot.", "form": "装" }],
+        "dialogues": [{ "form": "装", "lines": [
+          { "s": "A", "ko": "东西都装好了吗？", "rom": "Dōngxi dōu zhuāng hǎo le ma?", "en": "Is everything packed?" },
+          { "s": "B", "ko": "装好了，我们走吧。", "rom": "Zhuāng hǎo le, wǒmen zǒu ba.", "en": "Yes, let's go." }] }] }] },
+
+    { "unit": 60, "lemma": "带", "pos": "verb", "rom": "dài",
+      "senses": [{ "gloss": ["to bring", "to take", "to carry"],
+        "examples": [
+          { "ko": "出门别忘了带伞。", "rom": "Chūmén bié wàng le dài sǎn.", "en": "Don't forget to take an umbrella when you go out.", "form": "带" },
+          { "ko": "我带你去看看我们学校。", "rom": "Wǒ dài nǐ qù kànkan wǒmen xuéxiào.", "en": "I'll show you around our school.", "form": "带" }],
+        "dialogues": [{ "form": "带", "lines": [
+          { "s": "A", "ko": "你带钱了吗？", "rom": "Nǐ dài qián le ma?", "en": "Have you got money on you?" },
+          { "s": "B", "ko": "带了，我还带了手机。", "rom": "Dài le, wǒ hái dài le shǒujī.", "en": "Yes, and I've got my phone too." }] }] }] },
+
+    { "unit": 60, "lemma": "带来", "pos": "verb", "rom": "dàilái",
+      "senses": [{ "gloss": ["to bring (here)", "to bring about"],
+        "examples": [
+          { "ko": "我给你带来了一些水果。", "rom": "Wǒ gěi nǐ dàilái le yīxiē shuǐguǒ.", "en": "I've brought you some fruit.", "form": "带来" },
+          { "ko": "这次旅游给我带来了很多快乐。", "rom": "Zhè cì lǚyóu gěi wǒ dàilái le hěn duō kuàilè.", "en": "This trip brought me a lot of happiness.", "form": "带来" }],
+        "dialogues": [{ "form": "带来", "lines": [
+          { "s": "A", "ko": "明天的晚会我带什么？", "rom": "Míngtiān de wǎnhuì wǒ dài shénme?", "en": "What should I bring to the party tomorrow?" },
+          { "s": "B", "ko": "把你做的饺子带来吧。", "rom": "Bǎ nǐ zuò de jiǎozi dàilái ba.", "en": "Bring the dumplings you make." }] }] }] },
+
+    { "unit": 60, "lemma": "送到", "pos": "verb", "rom": "sòngdào",
+      "senses": [{ "gloss": ["to deliver to", "to take (someone) to"],
+        "examples": [
+          { "ko": "东西明天上午能送到。", "rom": "Dōngxi míngtiān shàngwǔ néng sòngdào.", "en": "The things can be delivered tomorrow morning.", "form": "送到" },
+          { "ko": "我把孩子送到学校就去上班。", "rom": "Wǒ bǎ háizi sòngdào xuéxiào jiù qù shàngbān.", "en": "I take my child to school and then go to work.", "form": "送到" }],
+        "dialogues": [{ "form": "送到", "lines": [
+          { "s": "A", "ko": "你好，请送到人民路八号。", "rom": "Nǐ hǎo, qǐng sòngdào Rénmín Lù bā hào.", "en": "Hi, please deliver it to 8 Renmin Road." },
+          { "s": "B", "ko": "好的，四十分钟左右到。", "rom": "Hǎo de, sìshí fēnzhōng zuǒyòu dào.", "en": "OK, it'll be there in about forty minutes." }] }] }] },
+
+    { "unit": 60, "lemma": "送给", "pos": "verb", "rom": "sònggěi",
+      "senses": [{ "gloss": ["to give (as a gift)"],
+        "examples": [
+          { "ko": "这本书送给你。", "rom": "Zhè běn shū sònggěi nǐ.", "en": "This book is for you.", "form": "送给" },
+          { "ko": "我想送给妈妈一件衣服。", "rom": "Wǒ xiǎng sònggěi māma yī jiàn yīfu.", "en": "I want to give my mum some clothes.", "form": "送给" }],
+        "dialogues": [{ "form": "送给", "lines": [
+          { "s": "A", "ko": "这块表真好看！", "rom": "Zhè kuài biǎo zhēn hǎokàn!", "en": "That's a really nice watch!" },
+          { "s": "B", "ko": "是我男朋友送给我的。", "rom": "Shì wǒ nánpéngyou sònggěi wǒ de.", "en": "My boyfriend gave it to me." }] }] }] },
+
+    { "unit": 60, "lemma": "交", "pos": "verb", "rom": "jiāo",
+      "senses": [
+        { "gloss": ["to hand in", "to pay (a bill or fee)"],
+        "examples": [
+          { "ko": "作业明天上午交。", "rom": "Zuòyè míngtiān shàngwǔ jiāo.", "en": "The homework is due tomorrow morning.", "form": "交" },
+          { "ko": "写完的同学可以先交。", "rom": "Xiě wán de tóngxué kěyǐ xiān jiāo.", "en": "Those who have finished can hand in now.", "form": "交" }],
+        "dialogues": [{ "form": "交", "lines": [
+          { "s": "A", "ko": "你的作业交了没有？", "rom": "Nǐ de zuòyè jiāo le méiyǒu?", "en": "Have you handed in your homework?" },
+          { "s": "B", "ko": "还没呢，下午交。", "rom": "Hái méi ne, xiàwǔ jiāo.", "en": "Not yet. This afternoon." }] }] },
+        { "gloss": ["to make (friends)"],
+        "examples": [
+          { "ko": "他在大学交了很多朋友。", "rom": "Tā zài dàxué jiāo le hěn duō péngyou.", "en": "He made lots of friends at university.", "form": "交" },
+          { "ko": "我想交几个中国朋友。", "rom": "Wǒ xiǎng jiāo jǐ ge Zhōngguó péngyou.", "en": "I'd like to make some Chinese friends.", "form": "交" }],
+        "dialogues": [{ "form": "交", "lines": [
+          { "s": "A", "ko": "你刚来上海，习惯吗？", "rom": "Nǐ gāng lái Shànghǎi, xíguàn ma?", "en": "You've just come to Shanghai. Are you settling in?" },
+          { "s": "B", "ko": "挺好的，已经交了几个朋友。", "rom": "Tǐng hǎo de, yǐjīng jiāo le jǐ ge péngyou.", "en": "Pretty well. I've made a few friends already." }] }] }] },
+
+    { "unit": 60, "lemma": "交给", "pos": "verb", "rom": "jiāogěi",
+      "senses": [{ "gloss": ["to hand over to", "to give to"],
+        "examples": [
+          { "ko": "请把这个交给王老师。", "rom": "Qǐng bǎ zhège jiāogěi Wáng lǎoshī.", "en": "Please give this to Teacher Wang.", "form": "交给" },
+          { "ko": "这件事就交给我吧。", "rom": "Zhè jiàn shì jiù jiāogěi wǒ ba.", "en": "Leave this to me.", "form": "交给" }],
+        "dialogues": [{ "form": "交给", "lines": [
+          { "s": "A", "ko": "我走了以后，钥匙给谁？", "rom": "Wǒ zǒu le yǐhòu, yàoshi gěi shéi?", "en": "Who do I give the keys to when I leave?" },
+          { "s": "B", "ko": "交给楼下的张阿姨就行。", "rom": "Jiāogěi lóu xià de Zhāng āyí jiù xíng.", "en": "Just give them to Auntie Zhang downstairs." }] }] }] },
+
+    { "unit": 60, "lemma": "借", "pos": "verb", "rom": "jiè", "note": "借 means both 'borrow' and 'lend': 我借了他的书 'I borrowed his book', 借给我 'lend to me'.",
+      "senses": [{ "gloss": ["to borrow", "to lend"],
+        "examples": [
+          { "ko": "我可以借一下你的笔吗？", "rom": "Wǒ kěyǐ jiè yīxià nǐ de bǐ ma?", "en": "Can I borrow your pen?", "form": "借" },
+          { "ko": "我从图书馆借了两本书。", "rom": "Wǒ cóng túshūguǎn jiè le liǎng běn shū.", "en": "I borrowed two books from the library.", "form": "借" }],
+        "dialogues": [{ "form": "借", "lines": [
+          { "s": "A", "ko": "你能借我一百块钱吗？", "rom": "Nǐ néng jiè wǒ yībǎi kuài qián ma?", "en": "Could you lend me 100 yuan?" },
+          { "s": "B", "ko": "可以，什么时候还我？", "rom": "Kěyǐ, shénme shíhou huán wǒ?", "en": "Sure. When will you pay me back?" },
+          { "s": "A", "ko": "下个星期一。", "rom": "Xià ge xīngqīyī.", "en": "Next Monday." }] }] }] },
+
+    { "unit": 60, "lemma": "收", "pos": "verb", "rom": "shōu",
+      "senses": [
+        { "gloss": ["to accept", "to receive", "to take on"],
+        "examples": [
+          { "ko": "老师不收学生的礼物。", "rom": "Lǎoshī bù shōu xuésheng de lǐwù.", "en": "Teachers don't accept gifts from students.", "form": "收" },
+          { "ko": "这个月他收了三个新学生。", "rom": "Zhège yuè tā shōu le sān ge xīn xuésheng.", "en": "He took on three new students this month.", "form": "收" }],
+        "dialogues": [{ "form": "收", "lines": [
+          { "s": "A", "ko": "这是一点儿小礼物，请您收下。", "rom": "Zhè shì yīdiǎnr xiǎo lǐwù, qǐng nín shōuxià.", "en": "This is a little gift. Please accept it." },
+          { "s": "B", "ko": "太客气了，谢谢您！", "rom": "Tài kèqi le, xièxie nín!", "en": "You shouldn't have. Thank you!" }] }] },
+        { "gloss": ["to put away", "to collect", "to clear"],
+        "examples": [
+          { "ko": "下雨了，快把衣服收进来。", "rom": "Xià yǔ le, kuài bǎ yīfu shōu jìnlai.", "en": "It's raining, bring the washing in quickly.", "form": "收" },
+          { "ko": "吃完饭我来收碗。", "rom": "Chī wán fàn wǒ lái shōu wǎn.", "en": "I'll clear the bowls after we eat.", "form": "收" }],
+        "dialogues": [{ "form": "收", "lines": [
+          { "s": "A", "ko": "桌子上的东西要收吗？", "rom": "Zhuōzi shang de dōngxi yào shōu ma?", "en": "Should I put away the things on the table?" },
+          { "s": "B", "ko": "收一下吧，一会儿有客人来。", "rom": "Shōu yīxià ba, yīhuìr yǒu kèrén lái.", "en": "Yes, please. Some guests are coming soon." }] }] }] },
+
+    { "unit": 60, "lemma": "收到", "pos": "verb", "rom": "shōudào",
+      "senses": [{ "gloss": ["to receive", "to get"],
+        "examples": [
+          { "ko": "我收到了你的信。", "rom": "Wǒ shōudào le nǐ de xìn.", "en": "I got your letter.", "form": "收到" },
+          { "ko": "生日那天我收到了很多礼物。", "rom": "Shēngrì nà tiān wǒ shōudào le hěn duō lǐwù.", "en": "I got lots of presents on my birthday.", "form": "收到" }],
+        "dialogues": [{ "form": "收到", "lines": [
+          { "s": "A", "ko": "照片你收到了吗？", "rom": "Zhàopiàn nǐ shōudào le ma?", "en": "Did you get the photos?" },
+          { "s": "B", "ko": "收到了，拍得真好！", "rom": "Shōudào le, pāi de zhēn hǎo!", "en": "Yes, they're really good!" }] }] }] },
+
+    { "unit": 60, "lemma": "接", "pos": "verb", "rom": "jiē",
+      "senses": [
+        { "gloss": ["to pick up", "to meet (someone arriving)"],
+        "examples": [
+          { "ko": "我去机场接朋友。", "rom": "Wǒ qù jīchǎng jiē péngyou.", "en": "I'm going to the airport to pick up a friend.", "form": "接" },
+          { "ko": "下午五点我去学校接孩子。", "rom": "Xiàwǔ wǔ diǎn wǒ qù xuéxiào jiē háizi.", "en": "I pick up my child from school at five.", "form": "接" }],
+        "dialogues": [{ "form": "接", "lines": [
+          { "s": "A", "ko": "你到了给我打电话，我去接你。", "rom": "Nǐ dào le gěi wǒ dǎ diànhuà, wǒ qù jiē nǐ.", "en": "Call me when you arrive and I'll come and get you." },
+          { "s": "B", "ko": "好，我六点下火车。", "rom": "Hǎo, wǒ liù diǎn xià huǒchē.", "en": "OK, my train gets in at six." }] }] },
+        { "gloss": ["to answer (the phone)", "to catch"],
+        "examples": [
+          { "ko": "我刚才在开会，没接电话。", "rom": "Wǒ gāngcái zài kāihuì, méi jiē diànhuà.", "en": "I was in a meeting just now, so I didn't answer.", "form": "接" },
+          { "ko": "球来了，快接！", "rom": "Qiú lái le, kuài jiē!", "en": "Here comes the ball, catch!", "form": "接" }],
+        "dialogues": [{ "form": "接", "lines": [
+          { "s": "A", "ko": "有电话，你接一下吧。", "rom": "Yǒu diànhuà, nǐ jiē yīxià ba.", "en": "The phone's ringing. Can you get it?" },
+          { "s": "B", "ko": "我在做饭，你帮我接吧。", "rom": "Wǒ zài zuòfàn, nǐ bāng wǒ jiē ba.", "en": "I'm cooking. Could you answer it for me?" }] }] }] },
+
+    { "unit": 60, "lemma": "接到", "pos": "verb", "rom": "jiēdào",
+      "senses": [{ "gloss": ["to receive (a call, a notice)", "to pick up (someone)"],
+        "examples": [
+          { "ko": "我接到了妈妈的电话。", "rom": "Wǒ jiēdào le māma de diànhuà.", "en": "I got a call from my mum.", "form": "接到" },
+          { "ko": "你接到小王了吗？", "rom": "Nǐ jiēdào Xiǎo Wáng le ma?", "en": "Did you pick up Xiao Wang?", "form": "接到" }],
+        "dialogues": [{ "form": "接到", "lines": [
+          { "s": "A", "ko": "你接到学校的通知了吗？", "rom": "Nǐ jiēdào xuéxiào de tōngzhī le ma?", "en": "Have you had the notice from the school?" },
+          { "s": "B", "ko": "接到了，下个星期一开学。", "rom": "Jiēdào le, xià ge xīngqīyī kāixué.", "en": "Yes, term starts next Monday." }] }] }] }
+  ]
+}

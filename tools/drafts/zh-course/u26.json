@@ -1,0 +1,185 @@
+{
+  "tier": "hsk2",
+  "units": [{ "id": 26, "title": "Weather and seasons", "goal": "Talk about the weather, the temperature and the four seasons." }],
+  "entries": [
+    { "unit": 26, "lemma": "春天", "pos": "noun", "rom": "chūntiān", "related": ["夏天", "秋天", "冬天"],
+      "senses": [{ "gloss": ["spring"],
+        "examples": [
+          { "ko": "北京的春天风很大。", "rom": "Běijīng de chūntiān fēng hěn dà.", "en": "Spring in Beijing is very windy.", "form": "春天" },
+          { "ko": "我最喜欢春天，不冷也不热。", "rom": "Wǒ zuì xǐhuan chūntiān, bù lěng yě bù rè.", "en": "I like spring best: it's neither cold nor hot.", "form": "春天" }],
+        "dialogues": [{ "form": "春天", "lines": [
+          { "s": "A", "ko": "春天你想去哪儿玩儿？", "rom": "Chūntiān nǐ xiǎng qù nǎr wánr?", "en": "Where do you want to go in spring?" },
+          { "s": "B", "ko": "我想去杭州看花。", "rom": "Wǒ xiǎng qù Hángzhōu kàn huā.", "en": "I want to go to Hangzhou to see the flowers." }] }] }] },
+
+    { "unit": 26, "lemma": "夏天", "pos": "noun", "rom": "xiàtiān", "related": ["春天", "秋天", "冬天"],
+      "senses": [{ "gloss": ["summer"],
+        "examples": [
+          { "ko": "上海的夏天又热又长。", "rom": "Shànghǎi de xiàtiān yòu rè yòu cháng.", "en": "Summers in Shanghai are hot and long.", "form": "夏天" },
+          { "ko": "夏天我每天都去游泳。", "rom": "Xiàtiān wǒ měi tiān dōu qù yóuyǒng.", "en": "In summer I go swimming every day.", "form": "夏天" }],
+        "dialogues": [{ "form": "夏天", "lines": [
+          { "s": "A", "ko": "今年夏天你回家吗？", "rom": "Jīnnián xiàtiān nǐ huí jiā ma?", "en": "Are you going home this summer?" },
+          { "s": "B", "ko": "回，七月就走。", "rom": "Huí, qī yuè jiù zǒu.", "en": "Yes, I'm leaving in July." }] }] }] },
+
+    { "unit": 26, "lemma": "秋天", "pos": "noun", "rom": "qiūtiān", "related": ["春天", "夏天", "冬天"],
+      "senses": [{ "gloss": ["autumn", "fall"],
+        "examples": [
+          { "ko": "秋天是北京最好的时候。", "rom": "Qiūtiān shì Běijīng zuì hǎo de shíhou.", "en": "Autumn is the best time of year in Beijing.", "form": "秋天" },
+          { "ko": "秋天的苹果很好吃。", "rom": "Qiūtiān de píngguǒ hěn hǎochī.", "en": "Apples in autumn are delicious.", "form": "秋天" }],
+        "dialogues": [{ "form": "秋天", "lines": [
+          { "s": "A", "ko": "我什么时候来北京好？", "rom": "Wǒ shénme shíhou lái Běijīng hǎo?", "en": "When's a good time for me to come to Beijing?" },
+          { "s": "B", "ko": "秋天来吧，天气最好。", "rom": "Qiūtiān lái ba, tiānqì zuì hǎo.", "en": "Come in autumn; the weather's best then." }] }] }] },
+
+    { "unit": 26, "lemma": "冬天", "pos": "noun", "rom": "dōngtiān", "related": ["春天", "夏天", "秋天"],
+      "senses": [{ "gloss": ["winter"],
+        "examples": [
+          { "ko": "哈尔滨的冬天非常冷。", "rom": "Hā'ěrbīn de dōngtiān fēicháng lěng.", "en": "Winters in Harbin are extremely cold.", "form": "冬天" },
+          { "ko": "冬天我早上不想起床。", "rom": "Dōngtiān wǒ zǎoshang bù xiǎng qǐchuáng.", "en": "In winter I don't want to get up in the morning.", "form": "冬天" }],
+        "dialogues": [{ "form": "冬天", "lines": [
+          { "s": "A", "ko": "广州冬天冷吗？", "rom": "Guǎngzhōu dōngtiān lěng ma?", "en": "Is it cold in Guangzhou in winter?" },
+          { "s": "B", "ko": "不太冷，不用穿很多衣服。", "rom": "Bù tài lěng, bù yòng chuān hěn duō yīfu.", "en": "Not very; you don't need to wear much." }] }] }] },
+
+    { "unit": 26, "lemma": "晴", "pos": "adjective", "rom": "qíng", "related": ["晴天", "阴"],
+      "senses": [{ "gloss": ["sunny", "clear (sky)"],
+        "examples": [
+          { "ko": "雨停了，天晴了。", "rom": "Yǔ tíng le, tiān qíng le.", "en": "The rain has stopped and the sky has cleared.", "form": "晴" },
+          { "ko": "明天天气晴，可以去爬山。", "rom": "Míngtiān tiānqì qíng, kěyǐ qù páshān.", "en": "It'll be sunny tomorrow, so we can go hiking.", "form": "晴" }],
+        "dialogues": [{ "form": "晴", "lines": [
+          { "s": "A", "ko": "外边还下雨吗？", "rom": "Wàibian hái xiàyǔ ma?", "en": "Is it still raining outside?" },
+          { "s": "B", "ko": "不下了，已经晴了。", "rom": "Bù xià le, yǐjīng qíng le.", "en": "No, it's already cleared up." }] }] }] },
+
+    { "unit": 26, "lemma": "晴天", "pos": "noun", "rom": "qíngtiān", "related": ["晴", "阴天"],
+      "senses": [{ "gloss": ["sunny day", "fine weather"],
+        "examples": [
+          { "ko": "今天是个大晴天。", "rom": "Jīntiān shì ge dà qíngtiān.", "en": "It's a lovely sunny day today.", "form": "晴天" },
+          { "ko": "晴天的时候，我喜欢出去走走。", "rom": "Qíngtiān de shíhou, wǒ xǐhuan chūqu zǒuzou.", "en": "On sunny days I like to go out for a walk.", "form": "晴天" }],
+        "dialogues": [{ "form": "晴天", "lines": [
+          { "s": "A", "ko": "这个星期都是晴天吗？", "rom": "Zhège xīngqī dōu shì qíngtiān ma?", "en": "Is it going to be sunny all week?" },
+          { "s": "B", "ko": "对，一直到星期天都不下雨。", "rom": "Duì, yīzhí dào xīngqītiān dōu bù xiàyǔ.", "en": "Yes, no rain all the way to Sunday." }] }] }] },
+
+    { "unit": 26, "lemma": "阴", "pos": "adjective", "rom": "yīn", "related": ["阴天", "晴"],
+      "senses": [{ "gloss": ["cloudy", "overcast"],
+        "examples": [
+          { "ko": "天阴了，可能要下雨。", "rom": "Tiān yīn le, kěnéng yào xiàyǔ.", "en": "It's clouded over; it might rain.", "form": "阴" },
+          { "ko": "今天上午阴，下午有雨。", "rom": "Jīntiān shàngwǔ yīn, xiàwǔ yǒu yǔ.", "en": "This morning will be overcast, with rain in the afternoon.", "form": "阴" }],
+        "dialogues": [{ "form": "阴", "lines": [
+          { "s": "A", "ko": "天怎么这么阴？", "rom": "Tiān zěnme zhème yīn?", "en": "Why is it so overcast?" },
+          { "s": "B", "ko": "带把伞吧，可能会下雨。", "rom": "Dài bǎ sǎn ba, kěnéng huì xiàyǔ.", "en": "Take an umbrella; it might rain." }] }] }] },
+
+    { "unit": 26, "lemma": "阴天", "pos": "noun", "rom": "yīntiān", "related": ["阴", "晴天"],
+      "senses": [{ "gloss": ["cloudy day", "overcast weather"],
+        "examples": [
+          { "ko": "阴天的时候我不想出门。", "rom": "Yīntiān de shíhou wǒ bù xiǎng chūmén.", "en": "On overcast days I don't feel like going out.", "form": "阴天" },
+          { "ko": "明天是阴天，不太热。", "rom": "Míngtiān shì yīntiān, bù tài rè.", "en": "Tomorrow will be overcast and not too hot.", "form": "阴天" }],
+        "dialogues": [{ "form": "阴天", "lines": [
+          { "s": "A", "ko": "今天出太阳了吗？", "rom": "Jīntiān chū tàiyáng le ma?", "en": "Has the sun come out today?" },
+          { "s": "B", "ko": "没有，还是阴天。", "rom": "Méiyǒu, háishi yīntiān.", "en": "No, it's still cloudy." }] }] }] },
+
+    { "unit": 26, "lemma": "多云", "pos": "adjective", "rom": "duōyún", "note": "A weather-forecast word: 多云 is partly cloudy, 阴 is fully overcast.", "related": ["云", "阴"],
+      "senses": [{ "gloss": ["cloudy", "partly cloudy"],
+        "examples": [
+          { "ko": "明天北京多云，有风。", "rom": "Míngtiān Běijīng duōyún, yǒu fēng.", "en": "Tomorrow Beijing will be cloudy and windy.", "form": "多云" },
+          { "ko": "今天多云，没有太阳。", "rom": "Jīntiān duōyún, méiyǒu tàiyáng.", "en": "It's cloudy today, with no sun.", "form": "多云" }],
+        "dialogues": [{ "form": "多云", "lines": [
+          { "s": "A", "ko": "手机上说明天天气怎么样？", "rom": "Shǒujī shang shuō míngtiān tiānqì zěnmeyàng?", "en": "What does your phone say the weather will be like tomorrow?" },
+          { "s": "B", "ko": "多云，最高二十六度。", "rom": "Duōyún, zuì gāo èrshíliù dù.", "en": "Cloudy, with a high of 26 degrees." }] }] }] },
+
+    { "unit": 26, "lemma": "下雪", "pos": "verb", "rom": "xiàxuě", "related": ["雪", "下雨"],
+      "senses": [{ "gloss": ["to snow"],
+        "examples": [
+          { "ko": "昨天晚上下雪了。", "rom": "Zuótiān wǎnshang xiàxuě le.", "en": "It snowed last night.", "form": "下雪" },
+          { "ko": "上海很少下雪。", "rom": "Shànghǎi hěn shǎo xiàxuě.", "en": "It rarely snows in Shanghai.", "form": "下雪" }],
+        "dialogues": [{ "form": "下雪", "lines": [
+          { "s": "A", "ko": "外面下雪了！", "rom": "Wàimiàn xiàxuě le!", "en": "It's snowing outside!" },
+          { "s": "B", "ko": "真的？走，我们下楼玩儿雪！", "rom": "Zhēn de? Zǒu, wǒmen xià lóu wánr xuě!", "en": "Really? Come on, let's go down and play in the snow!" }] }] }] },
+
+    { "unit": 26, "lemma": "雪", "pos": "noun", "rom": "xuě", "related": ["下雪"],
+      "senses": [{ "gloss": ["snow"],
+        "examples": [
+          { "ko": "雪下得很大。", "rom": "Xuě xià de hěn dà.", "en": "It's snowing heavily.", "form": "雪" },
+          { "ko": "孩子们在外面玩儿雪。", "rom": "Háizimen zài wàimiàn wánr xuě.", "en": "The kids are playing in the snow outside.", "form": "雪" }],
+        "dialogues": [{ "form": "雪", "lines": [
+          { "s": "A", "ko": "路上雪多吗？", "rom": "Lù shang xuě duō ma?", "en": "Is there much snow on the roads?" },
+          { "s": "B", "ko": "很多，开车要慢一点儿。", "rom": "Hěn duō, kāichē yào màn yīdiǎnr.", "en": "Lots; you need to drive slowly." }] }] }] },
+
+    { "unit": 26, "lemma": "云", "pos": "noun", "rom": "yún", "related": ["多云"],
+      "senses": [{ "gloss": ["cloud"],
+        "examples": [
+          { "ko": "今天天上没有云。", "rom": "Jīntiān tiān shang méiyǒu yún.", "en": "There are no clouds in the sky today.", "form": "云" },
+          { "ko": "你看，那朵云像一只狗。", "rom": "Nǐ kàn, nà duǒ yún xiàng yī zhī gǒu.", "en": "Look, that cloud looks like a dog.", "form": "云" }],
+        "dialogues": [{ "form": "云", "lines": [
+          { "s": "A", "ko": "云越来越多了。", "rom": "Yún yuè lái yuè duō le.", "en": "There are more and more clouds." },
+          { "s": "B", "ko": "是啊，快下雨了。", "rom": "Shì a, kuài xiàyǔ le.", "en": "Yeah, it's about to rain." }] }] }] },
+
+    { "unit": 26, "lemma": "气温", "pos": "noun", "rom": "qìwēn", "note": "气温 is the air temperature in weather reports; 温度 is any temperature (a room, water, a body).", "related": ["温度", "度"],
+      "senses": [{ "gloss": ["(air) temperature"],
+        "examples": [
+          { "ko": "今天气温很高。", "rom": "Jīntiān qìwēn hěn gāo.", "en": "The temperature is high today.", "form": "气温" },
+          { "ko": "晚上气温比白天低很多。", "rom": "Wǎnshang qìwēn bǐ báitiān dī hěn duō.", "en": "It's much colder at night than during the day.", "form": "气温" }],
+        "dialogues": [{ "form": "气温", "lines": [
+          { "s": "A", "ko": "明天气温多少度？", "rom": "Míngtiān qìwēn duōshao dù?", "en": "What's the temperature tomorrow?" },
+          { "s": "B", "ko": "最低五度，最高十二度。", "rom": "Zuì dī wǔ dù, zuì gāo shí'èr dù.", "en": "A low of 5 and a high of 12 degrees." }] }] }] },
+
+    { "unit": 26, "lemma": "温度", "pos": "noun", "rom": "wēndù", "related": ["气温", "度"],
+      "senses": [{ "gloss": ["temperature"],
+        "examples": [
+          { "ko": "房间里的温度太低了。", "rom": "Fángjiān li de wēndù tài dī le.", "en": "The temperature in the room is too low.", "form": "温度" },
+          { "ko": "我们先看看水的温度。", "rom": "Wǒmen xiān kànkan shuǐ de wēndù.", "en": "Let's check the water temperature first.", "form": "温度" }],
+        "dialogues": [{ "form": "温度", "lines": [
+          { "s": "A", "ko": "这儿温度有点儿高。", "rom": "Zhèr wēndù yǒudiǎnr gāo.", "en": "It's a bit warm in here." },
+          { "s": "B", "ko": "我开一下窗户吧。", "rom": "Wǒ kāi yīxià chuānghu ba.", "en": "I'll open the window." }] }] }] },
+
+    { "unit": 26, "lemma": "度", "pos": "measure word", "rom": "dù", "note": "Temperatures in China are in degrees Celsius.", "related": ["温度", "零下"],
+      "senses": [{ "gloss": ["degree (of temperature)"],
+        "examples": [
+          { "ko": "今天三十五度，太热了！", "rom": "Jīntiān sānshíwǔ dù, tài rè le!", "en": "It's 35 degrees today; it's way too hot!", "form": "度" },
+          { "ko": "他发烧三十八度。", "rom": "Tā fāshāo sānshíbā dù.", "en": "He has a fever of 38 degrees.", "form": "度" }],
+        "dialogues": [{ "form": "度", "lines": [
+          { "s": "A", "ko": "外面多少度？", "rom": "Wàimiàn duōshao dù?", "en": "What's the temperature outside?" },
+          { "s": "B", "ko": "只有八度，多穿点儿衣服。", "rom": "Zhǐyǒu bā dù, duō chuān diǎnr yīfu.", "en": "Only eight degrees; put on more clothes." }] }] }] },
+
+    { "unit": 26, "lemma": "零下", "pos": "noun", "rom": "língxià", "related": ["度"],
+      "senses": [{ "gloss": ["below zero", "minus (temperature)"],
+        "examples": [
+          { "ko": "哈尔滨今天零下二十度。", "rom": "Hā'ěrbīn jīntiān língxià èrshí dù.", "en": "It's minus 20 in Harbin today.", "form": "零下" },
+          { "ko": "晚上会到零下，多穿点儿。", "rom": "Wǎnshang huì dào língxià, duō chuān diǎnr.", "en": "It'll drop below zero tonight, so wrap up warm.", "form": "零下" }],
+        "dialogues": [{ "form": "零下", "lines": [
+          { "s": "A", "ko": "你们那儿冬天冷吗？", "rom": "Nǐmen nàr dōngtiān lěng ma?", "en": "Is it cold where you live in winter?" },
+          { "s": "B", "ko": "很冷，常常零下十几度。", "rom": "Hěn lěng, chángcháng língxià shí jǐ dù.", "en": "Very cold; it's often more than ten below zero." }] }] }] },
+
+    { "unit": 26, "lemma": "凉", "pos": "adjective", "rom": "liáng", "note": "凉 is cool or cold to the touch (food, water, a breeze); 冷 is cold weather.", "related": ["凉快", "冷"],
+      "senses": [{ "gloss": ["cool", "cold (food, water)"],
+        "examples": [
+          { "ko": "饭凉了，我去热一下。", "rom": "Fàn liáng le, wǒ qù rè yīxià.", "en": "The food's gone cold; I'll heat it up.", "form": "凉" },
+          { "ko": "早上有点儿凉，多穿一件吧。", "rom": "Zǎoshang yǒudiǎnr liáng, duō chuān yī jiàn ba.", "en": "It's a bit chilly in the morning; wear an extra layer.", "form": "凉" }],
+        "dialogues": [{ "form": "凉", "lines": [
+          { "s": "A", "ko": "我想喝点儿凉的。", "rom": "Wǒ xiǎng hē diǎnr liáng de.", "en": "I want something cold to drink." },
+          { "s": "B", "ko": "冰箱里有凉水。", "rom": "Bīngxiāng li yǒu liángshuǐ.", "en": "There's cold water in the fridge." }] }] }] },
+
+    { "unit": 26, "lemma": "凉快", "pos": "adjective", "rom": "liángkuai", "related": ["凉"],
+      "senses": [{ "gloss": ["nice and cool", "pleasantly cool"],
+        "examples": [
+          { "ko": "下了雨，天气凉快多了。", "rom": "Xià le yǔ, tiānqì liángkuai duō le.", "en": "After the rain it's much cooler.", "form": "凉快" },
+          { "ko": "树下很凉快，我们坐一会儿吧。", "rom": "Shù xià hěn liángkuai, wǒmen zuò yīhuìr ba.", "en": "It's nice and cool under the tree; let's sit for a while.", "form": "凉快" }],
+        "dialogues": [{ "form": "凉快", "lines": [
+          { "s": "A", "ko": "今天真热啊！", "rom": "Jīntiān zhēn rè a!", "en": "It's so hot today!" },
+          { "s": "B", "ko": "快进来吧，房间里凉快。", "rom": "Kuài jìnlai ba, fángjiān li liángkuai.", "en": "Come on in; it's cool in the room." }] }] }] },
+
+    { "unit": 26, "lemma": "吹", "pos": "verb", "rom": "chuī",
+      "senses": [{ "gloss": ["to blow", "to dry (hair)"],
+        "examples": [
+          { "ko": "海边的风吹着很舒服。", "rom": "Hǎibiān de fēng chuīzhe hěn shūfu.", "en": "The breeze at the seaside feels lovely.", "form": "吹" },
+          { "ko": "别一直吹空调，会感冒的。", "rom": "Bié yīzhí chuī kōngtiáo, huì gǎnmào de.", "en": "Don't sit in the air conditioning all the time; you'll catch a cold.", "form": "吹" }],
+        "dialogues": [{ "form": "吹", "lines": [
+          { "s": "A", "ko": "你的头发怎么是湿的？", "rom": "Nǐ de tóufa zěnme shì shī de?", "en": "Why is your hair wet?" },
+          { "s": "B", "ko": "刚洗完，还没吹呢。", "rom": "Gāng xǐwán, hái méi chuī ne.", "en": "I've just washed it and haven't dried it yet." }] }] }] },
+
+    { "unit": 26, "lemma": "空气", "pos": "noun", "rom": "kōngqì",
+      "senses": [{ "gloss": ["air"],
+        "examples": [
+          { "ko": "山上的空气很好。", "rom": "Shān shang de kōngqì hěn hǎo.", "en": "The air in the mountains is great.", "form": "空气" },
+          { "ko": "开开窗户，换换空气。", "rom": "Kāikai chuānghu, huànhuan kōngqì.", "en": "Open the window and let some fresh air in.", "form": "空气" }],
+        "dialogues": [{ "form": "空气", "lines": [
+          { "s": "A", "ko": "今天的空气怎么样？", "rom": "Jīntiān de kōngqì zěnmeyàng?", "en": "How's the air today?" },
+          { "s": "B", "ko": "不太好，别去外面跑步了。", "rom": "Bù tài hǎo, bié qù wàimiàn pǎobù le.", "en": "Not great; don't go running outside." }] }] }] }
+  ]
+}

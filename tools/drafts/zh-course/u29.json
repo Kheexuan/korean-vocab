@@ -1,0 +1,193 @@
+{
+  "tier": "hsk2",
+  "units": [{ "id": 29, "title": "Cooking at home", "goal": "Talk about food, cooking, tastes and things in the kitchen and home." }],
+  "entries": [
+    { "unit": 29, "lemma": "饺子", "pos": "noun", "rom": "jiǎozi", "note": "Families in the north make 饺子 together for Chinese New Year; 包饺子 is 'to make dumplings'.",
+      "senses": [{ "gloss": ["dumplings", "jiaozi"],
+        "examples": [
+          { "ko": "过年的时候，北方人喜欢吃饺子。", "rom": "Guònián de shíhou, běifāngrén xǐhuan chī jiǎozi.", "en": "At Chinese New Year, people in the north like to eat dumplings.", "form": "饺子" },
+          { "ko": "我妈妈包的饺子特别好吃。", "rom": "Wǒ māma bāo de jiǎozi tèbié hǎochī.", "en": "The dumplings my mum makes are especially good.", "form": "饺子" }],
+        "dialogues": [{ "form": "饺子", "lines": [
+          { "s": "A", "ko": "你想吃饺子还是面条？", "rom": "Nǐ xiǎng chī jiǎozi háishi miàntiáo?", "en": "Do you want dumplings or noodles?" },
+          { "s": "B", "ko": "饺子吧，我好久没吃了。", "rom": "Jiǎozi ba, wǒ hǎojiǔ méi chī le.", "en": "Dumplings; I haven't had them for ages." }] }] }] },
+
+    { "unit": 29, "lemma": "鸡", "pos": "noun", "rom": "jī", "note": "The meat is 鸡肉; a chicken egg is 鸡蛋.", "related": ["鸡蛋", "蛋"],
+      "senses": [{ "gloss": ["chicken"],
+        "examples": [
+          { "ko": "我奶奶家养了很多鸡。", "rom": "Wǒ nǎinai jiā yǎng le hěn duō jī.", "en": "My grandma keeps lots of chickens.", "form": "鸡" },
+          { "ko": "这只鸡做得真好吃。", "rom": "Zhè zhī jī zuò de zhēn hǎochī.", "en": "This chicken is really well cooked.", "form": "鸡" }],
+        "dialogues": [{ "form": "鸡", "lines": [
+          { "s": "A", "ko": "你要鸡肉还是牛肉？", "rom": "Nǐ yào jīròu háishi niúròu?", "en": "Would you like chicken or beef?" },
+          { "s": "B", "ko": "鸡肉，谢谢。", "rom": "Jīròu, xièxie.", "en": "Chicken, please." }] }] }] },
+
+    { "unit": 29, "lemma": "蛋", "pos": "noun", "rom": "dàn", "note": "In everyday speech an egg is usually 鸡蛋.", "related": ["鸡蛋", "鸡"],
+      "senses": [{ "gloss": ["egg"],
+        "examples": [
+          { "ko": "西红柿炒蛋是我最会做的菜。", "rom": "Xīhóngshì chǎo dàn shì wǒ zuì huì zuò de cài.", "en": "Tomato and egg stir-fry is the dish I cook best.", "form": "蛋" },
+          { "ko": "早上我吃了一个蛋，喝了一杯牛奶。", "rom": "Zǎoshang wǒ chī le yī ge dàn, hē le yī bēi niúnǎi.", "en": "This morning I had an egg and a glass of milk.", "form": "蛋" }],
+        "dialogues": [{ "form": "蛋", "lines": [
+          { "s": "A", "ko": "冰箱里还有蛋吗？", "rom": "Bīngxiāng li hái yǒu dàn ma?", "en": "Are there any eggs left in the fridge?" },
+          { "s": "B", "ko": "没有了，我下班去买。", "rom": "Méiyǒu le, wǒ xiàbān qù mǎi.", "en": "No, I'll buy some after work." }] }] }] },
+
+    { "unit": 29, "lemma": "鱼", "pos": "noun", "rom": "yú", "note": "A whole fish is served at Chinese New Year because 鱼 sounds like 余 'to have plenty left over'.",
+      "senses": [{ "gloss": ["fish"],
+        "examples": [
+          { "ko": "我不太会做鱼。", "rom": "Wǒ bù tài huì zuò yú.", "en": "I'm not very good at cooking fish.", "form": "鱼" },
+          { "ko": "这条鱼很新鲜。", "rom": "Zhè tiáo yú hěn xīnxiān.", "en": "This fish is very fresh.", "form": "鱼" }],
+        "dialogues": [{ "form": "鱼", "lines": [
+          { "s": "A", "ko": "师傅，这条鱼多少钱？", "rom": "Shīfu, zhè tiáo yú duōshao qián?", "en": "Excuse me, how much is this fish?" },
+          { "s": "B", "ko": "三十五块一条。", "rom": "Sānshíwǔ kuài yī tiáo.", "en": "Thirty-five kuai each." }] }] }] },
+
+    { "unit": 29, "lemma": "米", "pos": "noun", "rom": "mǐ", "related": ["米饭"],
+      "senses": [
+        { "gloss": ["rice (uncooked)"], "note": "Cooked rice is 米饭.",
+          "examples": [
+            { "ko": "家里没有米了，我去买一袋。", "rom": "Jiā li méiyǒu mǐ le, wǒ qù mǎi yī dài.", "en": "We're out of rice; I'll go and buy a bag.", "form": "米" },
+            { "ko": "南方人爱吃米，北方人爱吃面。", "rom": "Nánfāngrén ài chī mǐ, běifāngrén ài chī miàn.", "en": "Southerners love rice and northerners love noodles.", "form": "米" }],
+          "dialogues": [{ "form": "米", "lines": [
+            { "s": "A", "ko": "这种米怎么卖？", "rom": "Zhè zhǒng mǐ zěnme mài?", "en": "How much is this rice?" },
+            { "s": "B", "ko": "五块一斤。", "rom": "Wǔ kuài yī jīn.", "en": "Five kuai a jin (half a kilo)." }] }] },
+        { "gloss": ["metre"],
+          "examples": [
+            { "ko": "我每天跑五千米。", "rom": "Wǒ měi tiān pǎo wǔqiān mǐ.", "en": "I run five thousand metres every day.", "form": "米" },
+            { "ko": "这张桌子有两米长。", "rom": "Zhè zhāng zhuōzi yǒu liǎng mǐ cháng.", "en": "This table is two metres long.", "form": "米" }],
+          "dialogues": [{ "form": "米", "lines": [
+            { "s": "A", "ko": "你儿子现在多高了？", "rom": "Nǐ érzi xiànzài duō gāo le?", "en": "How tall is your son now?" },
+            { "s": "B", "ko": "已经一米五了。", "rom": "Yǐjīng yī mǐ wǔ le.", "en": "Already one metre fifty." }] }] }] },
+
+    { "unit": 29, "lemma": "面", "pos": "noun", "rom": "miàn", "related": ["面条", "方便面"],
+      "senses": [{ "gloss": ["noodles", "flour"],
+        "examples": [
+          { "ko": "我中午吃了一碗面。", "rom": "Wǒ zhōngwǔ chī le yī wǎn miàn.", "en": "I had a bowl of noodles for lunch.", "form": "面" },
+          { "ko": "这家店的牛肉面很有名。", "rom": "Zhè jiā diàn de niúròumiàn hěn yǒumíng.", "en": "This place is famous for its beef noodles.", "form": "面" }],
+        "dialogues": [{ "form": "面", "lines": [
+          { "s": "A", "ko": "你想吃米饭还是吃面？", "rom": "Nǐ xiǎng chī mǐfàn háishi chī miàn?", "en": "Do you want rice or noodles?" },
+          { "s": "B", "ko": "吃面吧，快一点儿。", "rom": "Chī miàn ba, kuài yīdiǎnr.", "en": "Noodles; they're quicker." }] }] }] },
+
+    { "unit": 29, "lemma": "油", "pos": "noun", "rom": "yóu",
+      "senses": [{ "gloss": ["oil", "petrol"],
+        "examples": [
+          { "ko": "做菜别放太多油。", "rom": "Zuò cài bié fàng tài duō yóu.", "en": "Don't use too much oil when you cook.", "form": "油" },
+          { "ko": "车快没油了。", "rom": "Chē kuài méi yóu le.", "en": "The car's nearly out of petrol.", "form": "油" }],
+        "dialogues": [{ "form": "油", "lines": [
+          { "s": "A", "ko": "这个菜怎么这么油？", "rom": "Zhège cài zěnme zhème yóu?", "en": "Why is this dish so oily?" },
+          { "s": "B", "ko": "对不起，下次少放点儿油。", "rom": "Duìbuqǐ, xià cì shǎo fàng diǎnr yóu.", "en": "Sorry, I'll use less oil next time." }] }] }] },
+
+    { "unit": 29, "lemma": "方便面", "pos": "noun", "rom": "fāngbiànmiàn", "related": ["面"],
+      "senses": [{ "gloss": ["instant noodles"],
+        "examples": [
+          { "ko": "我晚上饿了，吃了一包方便面。", "rom": "Wǒ wǎnshang è le, chī le yī bāo fāngbiànmiàn.", "en": "I got hungry in the evening and had a packet of instant noodles.", "form": "方便面" },
+          { "ko": "方便面不能天天吃。", "rom": "Fāngbiànmiàn bù néng tiāntiān chī.", "en": "You shouldn't eat instant noodles every day.", "form": "方便面" }],
+        "dialogues": [{ "form": "方便面", "lines": [
+          { "s": "A", "ko": "坐火车你带什么吃的？", "rom": "Zuò huǒchē nǐ dài shénme chī de?", "en": "What food do you take on the train?" },
+          { "s": "B", "ko": "方便面，车上有热水。", "rom": "Fāngbiànmiàn, chē shang yǒu rè shuǐ.", "en": "Instant noodles; there's hot water on board." }] }] }] },
+
+    { "unit": 29, "lemma": "食物", "pos": "noun", "rom": "shíwù", "note": "A slightly formal word, common on signs and in writing; in speech people often say 吃的.",
+      "senses": [{ "gloss": ["food"],
+        "examples": [
+          { "ko": "冰箱里的食物不多了。", "rom": "Bīngxiāng li de shíwù bù duō le.", "en": "There isn't much food left in the fridge.", "form": "食物" },
+          { "ko": "这些食物对身体很好。", "rom": "Zhèxiē shíwù duì shēntǐ hěn hǎo.", "en": "These foods are very good for you.", "form": "食物" }],
+        "dialogues": [{ "form": "食物", "lines": [
+          { "s": "A", "ko": "不能带食物进去吗？", "rom": "Bù néng dài shíwù jìnqu ma?", "en": "Can't I take food in?" },
+          { "s": "B", "ko": "对，里面不能吃东西。", "rom": "Duì, lǐmiàn bù néng chī dōngxi.", "en": "That's right, no eating inside." }] }] }] },
+
+    { "unit": 29, "lemma": "做饭", "pos": "verb", "rom": "zuòfàn",
+      "senses": [{ "gloss": ["to cook", "to make a meal"],
+        "examples": [
+          { "ko": "我爸爸做饭做得很好。", "rom": "Wǒ bàba zuòfàn zuò de hěn hǎo.", "en": "My dad is a great cook.", "form": "做饭" },
+          { "ko": "今天太累了，不想做饭。", "rom": "Jīntiān tài lèi le, bù xiǎng zuòfàn.", "en": "I'm too tired today; I don't feel like cooking.", "form": "做饭" }],
+        "dialogues": [{ "form": "做饭", "lines": [
+          { "s": "A", "ko": "你们家谁做饭？", "rom": "Nǐmen jiā shéi zuòfàn?", "en": "Who does the cooking in your family?" },
+          { "s": "B", "ko": "一般是我先生，我洗碗。", "rom": "Yībān shì wǒ xiānsheng, wǒ xǐ wǎn.", "en": "Usually my husband; I do the washing-up." }] }] }] },
+
+    { "unit": 29, "lemma": "熟", "pos": "adjective", "rom": "shú", "note": "In everyday speech it is often pronounced shóu.",
+      "senses": [{ "gloss": ["cooked", "ripe", "familiar"],
+        "examples": [
+          { "ko": "肉还没熟，再等一会儿。", "rom": "Ròu hái méi shú, zài děng yīhuìr.", "en": "The meat isn't cooked yet; wait a bit longer.", "form": "熟" },
+          { "ko": "这些西瓜已经熟了。", "rom": "Zhèxiē xīguā yǐjīng shú le.", "en": "These watermelons are ripe now.", "form": "熟" }],
+        "dialogues": [{ "form": "熟", "lines": [
+          { "s": "A", "ko": "你跟小张熟吗？", "rom": "Nǐ gēn Xiǎo Zhāng shú ma?", "en": "Do you know Xiao Zhang well?" },
+          { "s": "B", "ko": "很熟，我们是大学同学。", "rom": "Hěn shú, wǒmen shì dàxué tóngxué.", "en": "Very well; we were at university together." }] }] }] },
+
+    { "unit": 29, "lemma": "饱", "pos": "adjective", "rom": "bǎo", "note": "吃饱了 'I've eaten my fill' is the polite way to say you are done.",
+      "senses": [{ "gloss": ["full (after eating)"],
+        "examples": [
+          { "ko": "我吃饱了，谢谢。", "rom": "Wǒ chībǎo le, xièxie.", "en": "I'm full, thanks.", "form": "饱" },
+          { "ko": "吃得太饱对身体不好。", "rom": "Chī de tài bǎo duì shēntǐ bù hǎo.", "en": "Eating too much isn't good for you.", "form": "饱" }],
+        "dialogues": [{ "form": "饱", "lines": [
+          { "s": "A", "ko": "再吃一点儿吧！", "rom": "Zài chī yīdiǎnr ba!", "en": "Have a bit more!" },
+          { "s": "B", "ko": "不了，我已经很饱了。", "rom": "Bù le, wǒ yǐjīng hěn bǎo le.", "en": "No thanks, I'm already really full." }] }] }] },
+
+    { "unit": 29, "lemma": "味道", "pos": "noun", "rom": "wèidao", "related": ["闻"],
+      "senses": [{ "gloss": ["taste", "flavour", "smell"],
+        "examples": [
+          { "ko": "这个菜味道很好。", "rom": "Zhège cài wèidao hěn hǎo.", "en": "This dish tastes great.", "form": "味道" },
+          { "ko": "房间里有什么味道？", "rom": "Fángjiān li yǒu shénme wèidao?", "en": "What's that smell in the room?", "form": "味道" }],
+        "dialogues": [{ "form": "味道", "lines": [
+          { "s": "A", "ko": "你尝尝，味道怎么样？", "rom": "Nǐ chángchang, wèidao zěnmeyàng?", "en": "Try it. How does it taste?" },
+          { "s": "B", "ko": "有点儿咸，不过很好吃。", "rom": "Yǒudiǎnr xián, bùguò hěn hǎochī.", "en": "A bit salty, but really good." }] }] }] },
+
+    { "unit": 29, "lemma": "闻", "pos": "verb", "rom": "wén", "related": ["味道"],
+      "senses": [{ "gloss": ["to smell"],
+        "examples": [
+          { "ko": "你闻闻，这是什么味道？", "rom": "Nǐ wénwen, zhè shì shénme wèidao?", "en": "Smell this. What is it?", "form": "闻" },
+          { "ko": "这花闻着很香。", "rom": "Zhè huā wénzhe hěn xiāng.", "en": "These flowers smell lovely.", "form": "闻" }],
+        "dialogues": [{ "form": "闻", "lines": [
+          { "s": "A", "ko": "你闻，什么东西坏了？", "rom": "Nǐ wén, shénme dōngxi huài le?", "en": "Can you smell that? Something's gone off." },
+          { "s": "B", "ko": "好像是冰箱里的牛奶。", "rom": "Hǎoxiàng shì bīngxiāng li de niúnǎi.", "en": "I think it's the milk in the fridge." }] }] }] },
+
+    { "unit": 29, "lemma": "早餐", "pos": "noun", "rom": "zǎocān", "note": "A little more formal than 早饭; used in hotels and on menus.", "related": ["早饭", "午餐", "晚餐"],
+      "senses": [{ "gloss": ["breakfast"],
+        "examples": [
+          { "ko": "酒店的早餐几点开始？", "rom": "Jiǔdiàn de zǎocān jǐ diǎn kāishǐ?", "en": "What time does breakfast start at the hotel?", "form": "早餐" },
+          { "ko": "早餐一定要吃。", "rom": "Zǎocān yīdìng yào chī.", "en": "You really should eat breakfast.", "form": "早餐" }],
+        "dialogues": [{ "form": "早餐", "lines": [
+          { "s": "A", "ko": "你早餐一般吃什么？", "rom": "Nǐ zǎocān yībān chī shénme?", "en": "What do you usually have for breakfast?" },
+          { "s": "B", "ko": "一杯豆浆，两个包子。", "rom": "Yī bēi dòujiāng, liǎng ge bāozi.", "en": "A glass of soy milk and two steamed buns." }] }] }] },
+
+    { "unit": 29, "lemma": "午餐", "pos": "noun", "rom": "wǔcān", "related": ["午饭", "早餐", "晚餐"],
+      "senses": [{ "gloss": ["lunch"],
+        "examples": [
+          { "ko": "公司的午餐还不错。", "rom": "Gōngsī de wǔcān hái bùcuò.", "en": "The lunches at work are pretty good.", "form": "午餐" },
+          { "ko": "我们十二点吃午餐。", "rom": "Wǒmen shí'èr diǎn chī wǔcān.", "en": "We have lunch at twelve.", "form": "午餐" }],
+        "dialogues": [{ "form": "午餐", "lines": [
+          { "s": "A", "ko": "一起吃午餐吧？", "rom": "Yīqǐ chī wǔcān ba?", "en": "Shall we have lunch together?" },
+          { "s": "B", "ko": "好啊，去哪儿吃？", "rom": "Hǎo a, qù nǎr chī?", "en": "Sure, where shall we go?" }] }] }] },
+
+    { "unit": 29, "lemma": "筷子", "pos": "noun", "rom": "kuàizi", "note": "Counted with 双 (a pair): 一双筷子.",
+      "senses": [{ "gloss": ["chopsticks"],
+        "examples": [
+          { "ko": "你会用筷子吗？", "rom": "Nǐ huì yòng kuàizi ma?", "en": "Can you use chopsticks?", "form": "筷子" },
+          { "ko": "服务员，请再给我一双筷子。", "rom": "Fúwùyuán, qǐng zài gěi wǒ yī shuāng kuàizi.", "en": "Excuse me, could I have another pair of chopsticks?", "form": "筷子" }],
+        "dialogues": [{ "form": "筷子", "lines": [
+          { "s": "A", "ko": "哎呀，我的筷子掉了。", "rom": "Āiyā, wǒ de kuàizi diào le.", "en": "Oops, I've dropped my chopsticks." },
+          { "s": "B", "ko": "别用了，我给你拿一双新的。", "rom": "Bié yòng le, wǒ gěi nǐ ná yī shuāng xīn de.", "en": "Don't use them; I'll get you a new pair." }] }] }] },
+
+    { "unit": 29, "lemma": "瓶子", "pos": "noun", "rom": "píngzi",
+      "senses": [{ "gloss": ["bottle"],
+        "examples": [
+          { "ko": "瓶子里还有水吗？", "rom": "Píngzi li hái yǒu shuǐ ma?", "en": "Is there any water left in the bottle?", "form": "瓶子" },
+          { "ko": "这个瓶子是空的。", "rom": "Zhège píngzi shì kōng de.", "en": "This bottle is empty.", "form": "瓶子" }],
+        "dialogues": [{ "form": "瓶子", "lines": [
+          { "s": "A", "ko": "这些瓶子怎么办？", "rom": "Zhèxiē píngzi zěnme bàn?", "en": "What shall we do with these bottles?" },
+          { "s": "B", "ko": "放在门口，我明天拿下去。", "rom": "Fàng zài ménkǒu, wǒ míngtiān ná xiàqu.", "en": "Put them by the door; I'll take them down tomorrow." }] }] }] },
+
+    { "unit": 29, "lemma": "洗衣机", "pos": "noun", "rom": "xǐyījī",
+      "senses": [{ "gloss": ["washing machine"],
+        "examples": [
+          { "ko": "洗衣机坏了，得找人修。", "rom": "Xǐyījī huài le, děi zhǎo rén xiū.", "en": "The washing machine is broken; we need someone to fix it.", "form": "洗衣机" },
+          { "ko": "我把衣服放进洗衣机了。", "rom": "Wǒ bǎ yīfu fàngjìn xǐyījī le.", "en": "I've put the clothes in the washing machine.", "form": "洗衣机" }],
+        "dialogues": [{ "form": "洗衣机", "lines": [
+          { "s": "A", "ko": "这个洗衣机怎么用？", "rom": "Zhège xǐyījī zěnme yòng?", "en": "How do you use this washing machine?" },
+          { "s": "B", "ko": "很简单，我教你。", "rom": "Hěn jiǎndān, wǒ jiāo nǐ.", "en": "It's easy; I'll show you." }] }] }] },
+
+    { "unit": 29, "lemma": "椅子", "pos": "noun", "rom": "yǐzi", "note": "Counted with 把: 一把椅子.",
+      "senses": [{ "gloss": ["chair"],
+        "examples": [
+          { "ko": "这把椅子很舒服。", "rom": "Zhè bǎ yǐzi hěn shūfu.", "en": "This chair is very comfortable.", "form": "椅子" },
+          { "ko": "教室里有三十把椅子。", "rom": "Jiàoshì li yǒu sānshí bǎ yǐzi.", "en": "There are thirty chairs in the classroom.", "form": "椅子" }],
+        "dialogues": [{ "form": "椅子", "lines": [
+          { "s": "A", "ko": "人太多了，椅子不够。", "rom": "Rén tài duō le, yǐzi bù gòu.", "en": "There are too many people; there aren't enough chairs." },
+          { "s": "B", "ko": "我再去拿几把。", "rom": "Wǒ zài qù ná jǐ bǎ.", "en": "I'll go and get a few more." }] }] }] }
+  ]
+}

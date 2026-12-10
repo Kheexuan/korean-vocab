@@ -1,7 +1,8 @@
 {
  "version": 1,
  "sets": [
-  { "name": "Set 1 · First sentences", "from": 0, "to": 10 }
+  { "name": "Set 1 · First sentences", "from": 0, "to": 10 },
+  { "name": "Set 2 · Linking and comparing", "from": 10, "to": 20 }
  ],
  "points": [
   {
@@ -1061,6 +1062,1058 @@
      "answer": ["你", "会", "说", "汉语", "吗？"],
      "extra": ["想"],
      "why": "A language is a learned skill: 会说汉语. 想 would be \"would you like to\"."
+    }
+   ]
+  },
+  {
+   "id": "yinwei-suoyi",
+   "title": "因为…所以 (because … so)",
+   "pattern": "因为 + reason，所以 + result",
+   "meaning": "因为 gives the reason and 所以 gives the result: 因为下雨，所以我没去 = \"I didn't go because it was raining.\"",
+   "explain": [
+    "The reason comes first with 因为, then the result with 所以: 因为我很忙，所以没来. English uses \"because\" or \"so\", but Chinese often uses both together.",
+    "Either word can also be used alone: 因为下雨，我没去 or 下雨了，所以我没去. 因为 can come second too, to give the reason after: 我没去，因为下雨了.",
+    "To ask why, use 为什么: 你为什么没来？ The answer often starts with 因为."
+   ],
+   "forms": [
+    { "when": "Reason and result", "add": "因为 …，所以 …", "eg": "因为很累，所以我睡觉了。" },
+    { "when": "Reason only", "add": "因为 …，…", "eg": "因为下雨，我没去。" },
+    { "when": "Result only", "add": "…，所以 …", "eg": "我很忙，所以没来。" },
+    { "when": "Reason after", "add": "…，因为 …", "eg": "我没去，因为下雨了。" }
+   ],
+   "examples": [
+    { "ko": "因为下雨，所以我们没去。", "en": "We didn't go because it was raining." },
+    { "ko": "因为他生病了，所以没来上课。", "en": "He was sick, so he didn't come to class." },
+    { "ko": "我很喜欢中国菜，所以常常去饭馆。", "en": "I really like Chinese food, so I often go to restaurants." },
+    { "ko": "我今天没去学校，因为我生病了。", "en": "I didn't go to school today because I was sick." }
+   ],
+   "tags": [{ "f": "因为", "id": "z522" }, { "f": "所以", "id": "z523" }],
+   "understand": [
+    {
+     "ko": "因为太贵了，所以我没买。",
+     "q": "What does it mean?",
+     "options": ["It was too expensive, so I didn't buy it.", "I didn't buy it, so it got more expensive.", "It was cheap, so I bought it.", "Is it too expensive?"],
+     "answer": 0,
+     "why": "因为 gives the reason (too expensive) and 所以 the result (I didn't buy it)."
+    },
+    {
+     "ko": "因为下雨，所以我在家。",
+     "q": "Which part is the reason?",
+     "options": ["下雨 (it's raining)", "在家 (being at home)", "我 (I)", "所以 (so)"],
+     "answer": 0,
+     "why": "The reason follows 因为: it's raining. 所以 leads to the result: I'm at home."
+    },
+    {
+     "ko": "我很累，所以想睡觉。",
+     "q": "What does 所以 mean?",
+     "options": ["so", "because", "but", "or"],
+     "answer": 0,
+     "why": "所以 = so: \"I'm tired, so I want to sleep.\""
+    },
+    {
+     "ko": "我没去，因为我生病了。",
+     "q": "Why does 因为 come second here?",
+     "options": [
+      "因为 can also follow the result, to give the reason after it",
+      "It's a question",
+      "所以 was left out by mistake",
+      "因为 means \"so\" here"
+     ],
+     "answer": 0,
+     "why": "Like English \"because\", 因为 can come after the result: \"I didn't go because I was sick.\""
+    },
+    {
+     "ko": "你为什么不吃？——因为我不饿。",
+     "q": "What does the answer mean?",
+     "options": ["Because I'm not hungry.", "So I'm hungry.", "I'm eating now.", "Why aren't you hungry?"],
+     "answer": 0,
+     "why": "为什么 asks why, and the answer gives the reason with 因为."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "___下雨，所以我们不去了。",
+     "en": "It's raining, so we're not going.",
+     "options": ["因为", "所以", "但是", "或者"],
+     "answer": 0,
+     "why": "The reason (下雨) starts with 因为, and the result with 所以."
+    },
+    {
+     "kind": "choose",
+     "ko": "因为他很忙，___没来。",
+     "en": "He was busy, so he didn't come.",
+     "options": ["所以", "因为", "虽然", "还是"],
+     "answer": 0,
+     "why": "After a reason with 因为, the result starts with 所以."
+    },
+    {
+     "kind": "choose",
+     "ko": "我今天不去学校，___我生病了。",
+     "en": "I'm not going to school today because I'm sick.",
+     "options": ["因为", "所以", "但是", "可以"],
+     "answer": 0,
+     "why": "The reason comes second here, so it starts with 因为 (because)."
+    },
+    {
+     "kind": "build",
+     "en": "It's too expensive, so I'm not buying it.",
+     "answer": ["因为", "太贵了，", "所以", "我", "不买。"],
+     "extra": ["但是"],
+     "why": "因为 + reason (太贵了), then 所以 + result (我不买)."
+    },
+    {
+     "kind": "build",
+     "en": "I'm very tired, so I want to sleep.",
+     "answer": ["我", "很累，", "所以", "想", "睡觉。"],
+     "extra": ["因为"],
+     "why": "The result (want to sleep) starts with 所以 (so). 因为 would put a reason there."
+    }
+   ]
+  },
+  {
+   "id": "suiran-danshi",
+   "title": "虽然…但是 (although … but)",
+   "pattern": "虽然 + A，但是 + B",
+   "meaning": "虽然 means \"although\" and 但是 means \"but\". Chinese uses both together, where English uses only one: 虽然很贵，但是很好 = \"It's expensive, but it's good.\"",
+   "explain": [
+    "虽然 goes in the first part and 但是 starts the second: 虽然汉语很难，但是很有意思. In English, say \"although\" or \"but\", not both.",
+    "虽然 can go before or after the subject: 虽然我很累 or 我虽然很累. 但是 always starts the second part.",
+    "但是 is often used alone: 我想去，但是没有时间 (I'd like to go, but I don't have time)."
+   ],
+   "forms": [
+    { "when": "Although … but", "add": "虽然 …，但是 …", "eg": "虽然很贵，但是很好吃。" },
+    { "when": "After the subject", "add": "Subject + 虽然 …，但是 …", "eg": "他虽然很忙，但是常常来。" },
+    { "when": "But only", "add": "…，但是 …", "eg": "我想去，但是没有时间。" }
+   ],
+   "examples": [
+    { "ko": "虽然很贵，但是很好吃。", "en": "It's expensive, but it's delicious." },
+    { "ko": "虽然下雨了，但是我们都来了。", "en": "Although it rained, we all came." },
+    { "ko": "我虽然很累，但是很高兴。", "en": "I'm tired, but I'm happy." },
+    { "ko": "汉语很难，但是很有意思。", "en": "Chinese is hard, but it's interesting." }
+   ],
+   "tags": [{ "f": "虽然", "id": "z528" }, { "f": "但是", "id": "z525" }],
+   "understand": [
+    {
+     "ko": "虽然很远，但是我想去。",
+     "q": "What does it mean?",
+     "options": ["It's far, but I'd like to go.", "It's far, so I don't want to go.", "It's near, so I'll go.", "Is it far?"],
+     "answer": 0,
+     "why": "虽然 (although) 很远 (it's far), 但是 (but) 我想去 (I'd like to go)."
+    },
+    {
+     "ko": "虽然很贵，但是很好。",
+     "q": "How is it best said in English?",
+     "options": [
+      "It's expensive, but it's good.",
+      "Although it's expensive, but it's good.",
+      "Because it's expensive, it's good.",
+      "It's expensive and it isn't good."
+     ],
+     "answer": 0,
+     "why": "Chinese uses both 虽然 and 但是; English uses just one: \"although\" or \"but\"."
+    },
+    {
+     "ko": "他虽然很忙，但是每天都运动。",
+     "q": "Is 虽然 in the right place?",
+     "options": [
+      "Yes: 虽然 can come after the subject 他",
+      "No: 虽然 must be the first word",
+      "No: 虽然 must come after 但是",
+      "No: 虽然 can't go with 很"
+     ],
+     "answer": 0,
+     "why": "虽然 can go before or after the subject: 他虽然很忙 and 虽然他很忙 are both fine."
+    },
+    {
+     "ko": "我想买，但是没有钱。",
+     "q": "What does 但是 mean?",
+     "options": ["but", "so", "because", "or"],
+     "answer": 0,
+     "why": "但是 = but: \"I'd like to buy it, but I don't have money.\""
+    },
+    {
+     "ko": "虽然下雨了，但是我们都来了。",
+     "q": "What does it mean?",
+     "options": ["Although it rained, we all came.", "It rained, so we didn't come.", "It didn't rain, so we all came.", "Did it rain?"],
+     "answer": 0,
+     "why": "虽然 (although) it rained, 但是 (but) we all came anyway."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "___很贵，但是很好吃。",
+     "en": "It's expensive, but it's delicious.",
+     "options": ["虽然", "因为", "所以", "还是"],
+     "answer": 0,
+     "why": "但是 in the second part goes with 虽然 (although) in the first."
+    },
+    {
+     "kind": "choose",
+     "ko": "虽然汉语很难，___很有意思。",
+     "en": "Chinese is hard, but it's interesting.",
+     "options": ["但是", "所以", "因为", "或者"],
+     "answer": 0,
+     "why": "After 虽然, the second part starts with 但是 (but)."
+    },
+    {
+     "kind": "choose",
+     "ko": "我很想去，___没有时间。",
+     "en": "I'd really like to go, but I don't have time.",
+     "options": ["但是", "所以", "因为", "比"],
+     "answer": 0,
+     "why": "The two parts go against each other, so the second starts with 但是 (but)."
+    },
+    {
+     "kind": "build",
+     "en": "It's far, but I'd like to go.",
+     "answer": ["虽然", "很远，", "但是", "我", "想去。"],
+     "extra": ["所以"],
+     "why": "虽然 + A, 但是 + B. 所以 (so) would make going the result of it being far."
+    },
+    {
+     "kind": "build",
+     "en": "I'm tired, but I'm happy.",
+     "answer": ["我", "虽然", "很累，", "但是", "很高兴。"],
+     "alt": [["虽然", "我", "很累，", "但是", "很高兴。"]],
+     "extra": ["因为"],
+     "why": "虽然 can go before or after 我; 但是 starts the second part."
+    }
+   ]
+  },
+  {
+   "id": "bi",
+   "title": "比 (comparing)",
+   "pattern": "A + 比 + B + describing word",
+   "meaning": "比 compares two things: 他比我高 = \"He's taller than me.\" The describing word comes last.",
+   "explain": [
+    "A 比 B + describing word: 今天比昨天冷 (Today is colder than yesterday). The describing word doesn't change: there's no \"-er\" ending.",
+    "Don't use 很 in a 比 sentence: say 他比我高, not 他比我很高. For \"even more\", put 更 before the describing word; for \"a little\" or \"much\", add 一点儿 or 多了 after it.",
+    "For \"not as … as\", use 没有: 我没有他高 (I'm not as tall as him)."
+   ],
+   "forms": [
+    { "when": "More than", "add": "A 比 B + describing word", "eg": "他比我高。" },
+    { "when": "Even more", "add": "A 比 B + 更 + describing word", "eg": "今天比昨天更冷。" },
+    { "when": "A little, much", "add": "A 比 B + describing word + 一点儿 / 多了", "eg": "这个比那个贵一点儿。" },
+    { "when": "Not as … as", "add": "A 没有 B + describing word", "eg": "我没有他高。" }
+   ],
+   "examples": [
+    { "ko": "我哥哥比我高。", "en": "My older brother is taller than me." },
+    { "ko": "今天比昨天冷。", "en": "Today is colder than yesterday." },
+    { "ko": "这个比那个贵一点儿。", "en": "This one is a little more expensive than that one." },
+    { "ko": "坐地铁比坐出租车更快。", "en": "Taking the subway is even faster than taking a taxi." }
+   ],
+   "tags": [{ "f": "比", "id": "z473" }, { "f": "更", "id": "z627" }],
+   "understand": [
+    {
+     "ko": "他比我大。",
+     "q": "What does it mean?",
+     "options": ["He's older than me.", "I'm older than him.", "He's as old as me.", "He's very old."],
+     "answer": 0,
+     "why": "A 比 B 大: A (他) is older than B (我)."
+    },
+    {
+     "ko": "北京比上海冷。",
+     "q": "Which city is colder?",
+     "options": ["北京 (Beijing)", "上海 (Shanghai)", "They're the same.", "Neither is cold."],
+     "answer": 0,
+     "why": "The first one, before 比, has more of the describing word: Beijing is colder."
+    },
+    {
+     "ko": "今天比昨天更热。",
+     "q": "What does 更 add?",
+     "options": ["\"Even more\": today is even hotter", "\"Not\": today isn't hot", "That it's a question", "That yesterday was hotter"],
+     "answer": 0,
+     "why": "更 = even more: yesterday was hot, and today is hotter still."
+    },
+    {
+     "ko": "我没有他高。",
+     "q": "What does it mean?",
+     "options": ["I'm not as tall as him.", "I'm taller than him.", "He's not as tall as me.", "He isn't tall."],
+     "answer": 0,
+     "why": "A 没有 B 高 = A is not as tall as B."
+    },
+    {
+     "ko": "这个比那个便宜多了。",
+     "q": "What does it mean?",
+     "options": ["This one is much cheaper than that one.", "That one is much cheaper than this one.", "This one is a bit more expensive.", "They cost the same."],
+     "answer": 0,
+     "why": "这个 (this one) 比 那个 (that one) 便宜 (cheaper), and 多了 = much."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "我___我妹妹高。",
+     "en": "I'm taller than my younger sister.",
+     "options": ["比", "很", "是", "和"],
+     "answer": 0,
+     "why": "\"Taller than\" is A 比 B 高."
+    },
+    {
+     "kind": "choose",
+     "ko": "今天比昨天___冷。",
+     "en": "Today is even colder than yesterday.",
+     "options": ["更", "很", "太", "不"],
+     "answer": 0,
+     "why": "\"Even more\" in a 比 sentence is 更. 很 and 太 can't go there."
+    },
+    {
+     "kind": "choose",
+     "ko": "我___有他高。",
+     "en": "I'm not as tall as him.",
+     "options": ["没", "不", "比", "很"],
+     "answer": 0,
+     "why": "\"Not as … as\" is 没有: 我没有他高."
+    },
+    {
+     "kind": "build",
+     "en": "This one is more expensive than that one.",
+     "answer": ["这个", "比", "那个", "贵。"],
+     "extra": ["很"],
+     "why": "A 比 B + describing word. 很 doesn't go in a 比 sentence."
+    },
+    {
+     "kind": "build",
+     "en": "My older brother is a little taller than me.",
+     "answer": ["我哥哥", "比", "我", "高", "一点儿。"],
+     "extra": ["很"],
+     "why": "一点儿 (a little) goes after the describing word: 比我高一点儿."
+    }
+   ]
+  },
+  {
+   "id": "yijing-le",
+   "title": "已经…了 (already)",
+   "pattern": "已经 + verb / describing word + 了",
+   "meaning": "已经 means \"already\". It usually comes with 了 at the end: 他已经走了 = \"He's already left.\"",
+   "explain": [
+    "已经 goes before the verb, and 了 usually goes at the end: 我已经吃饭了 (I've already eaten).",
+    "It works with times, ages and describing words too: 已经十点了 (It's already ten o'clock), 我已经好了 (I'm better now).",
+    "For \"not yet\", use 还没 + verb, with no 了: 我还没吃饭 (I haven't eaten yet)."
+   ],
+   "forms": [
+    { "when": "Done already", "add": "已经 + verb + 了", "eg": "我已经吃饭了。" },
+    { "when": "Time, age", "add": "已经 + number + 了", "eg": "已经十点了。" },
+    { "when": "Describing", "add": "已经 + describing word + 了", "eg": "我已经好了。" },
+    { "when": "Not yet", "add": "还没 + verb (no 了)", "eg": "我还没吃。" }
+   ],
+   "examples": [
+    { "ko": "他已经走了。", "en": "He's already left." },
+    { "ko": "已经十一点了，快睡觉吧。", "en": "It's already eleven. Go to bed." },
+    { "ko": "我已经到家了。", "en": "I'm home now." },
+    { "ko": "妈妈，我已经做完作业了。", "en": "Mom, I've already finished my homework." }
+   ],
+   "tags": [{ "f": "已经", "id": "z618" }],
+   "understand": [
+    {
+     "ko": "我已经吃饭了。",
+     "q": "What does it mean?",
+     "options": ["I've already eaten.", "I haven't eaten yet.", "I'm going to eat.", "I'm eating now."],
+     "answer": 0,
+     "why": "已经 + verb + 了 = have already done it."
+    },
+    {
+     "ko": "已经十二点了。",
+     "q": "What does it mean?",
+     "options": ["It's already twelve o'clock.", "It isn't twelve yet.", "It's twelve every day.", "Is it twelve o'clock?"],
+     "answer": 0,
+     "why": "已经 + time + 了 = it's already that time."
+    },
+    {
+     "ko": "我还没吃。",
+     "q": "What does it mean?",
+     "options": ["I haven't eaten yet.", "I've already eaten.", "I never eat.", "I'm eating too."],
+     "answer": 0,
+     "why": "还没 + verb = not yet, with no 了."
+    },
+    {
+     "ko": "他已经走了。",
+     "q": "What does 了 do here?",
+     "options": [
+      "It goes with 已经 to show it has happened",
+      "It makes it a question",
+      "It means \"not\"",
+      "It means \"very\""
+     ],
+     "answer": 0,
+     "why": "已经…了 go together: he has already left."
+    },
+    {
+     "ko": "我女儿已经上大学了。",
+     "q": "What does it mean?",
+     "options": ["My daughter is already at university.", "My daughter wants to go to university.", "My daughter isn't at university yet.", "Is my daughter at university?"],
+     "answer": 0,
+     "why": "已经…了 = already: she's at university now."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "他___回家了。",
+     "en": "He's already gone home.",
+     "options": ["已经", "还", "很", "没"],
+     "answer": 0,
+     "why": "\"Already\" is 已经, before the verb, with 了 at the end."
+    },
+    {
+     "kind": "choose",
+     "ko": "我已经到北京___。",
+     "en": "I'm in Beijing now.",
+     "options": ["了", "吗", "的", "呢"],
+     "answer": 0,
+     "why": "已经 usually takes 了 at the end: 已经到北京了."
+    },
+    {
+     "kind": "choose",
+     "ko": "我___没吃饭。",
+     "en": "I haven't eaten yet.",
+     "options": ["还", "已经", "很", "了"],
+     "answer": 0,
+     "why": "\"Not yet\" is 还没 + verb."
+    },
+    {
+     "kind": "build",
+     "en": "It's already ten o'clock.",
+     "answer": ["已经", "十点", "了。"],
+     "extra": ["没"],
+     "why": "已经 + time + 了 = it's already that time."
+    },
+    {
+     "kind": "build",
+     "en": "I've already bought the tickets.",
+     "answer": ["我", "已经", "买", "票", "了。"],
+     "extra": ["还没"],
+     "why": "已经 goes before the verb 买, and 了 at the end. 还没 would mean \"not yet\"."
+    }
+   ]
+  },
+  {
+   "id": "guo",
+   "title": "过 (have done before)",
+   "pattern": "Verb + 过",
+   "meaning": "过 after a verb says you have done something at some time before: 我去过北京 = \"I've been to Beijing.\"",
+   "explain": [
+    "Verb + 过 is about experience: it has happened at least once. 我吃过中国菜 (I've had Chinese food).",
+    "For \"have never\", use 没(有) + verb + 过: 我没去过上海 (I've never been to Shanghai). Unlike 了, 过 stays in the negative.",
+    "To ask, add 吗: 你去过北京吗？ 了 says something happened; 过 says it's something you have done before."
+   ],
+   "forms": [
+    { "when": "Have done before", "add": "Verb + 过", "eg": "我去过北京。" },
+    { "when": "Have never", "add": "没(有) + verb + 过", "eg": "我没看过。" },
+    { "when": "Question", "add": "Verb + 过 … 吗？", "eg": "你吃过吗？" }
+   ],
+   "examples": [
+    { "ko": "我去过上海。", "en": "I've been to Shanghai." },
+    { "ko": "你学过汉语吗？", "en": "Have you studied Chinese before?" },
+    { "ko": "我没见过他。", "en": "I've never met him." },
+    { "ko": "这个电影我看过两次。", "en": "I've seen this movie twice." }
+   ],
+   "tags": [{ "f": "过", "id": "z437" }],
+   "understand": [
+    {
+     "ko": "我去过北京。",
+     "q": "What does it mean?",
+     "options": ["I've been to Beijing.", "I'm going to Beijing.", "I'm in Beijing now.", "I've never been to Beijing."],
+     "answer": 0,
+     "why": "去过 = have been: it has happened before."
+    },
+    {
+     "ko": "他没吃过中国菜。",
+     "q": "What does it mean?",
+     "options": ["He's never had Chinese food.", "He often eats Chinese food.", "He's eating Chinese food now.", "He'd like some Chinese food."],
+     "answer": 0,
+     "why": "没 + verb + 过 = have never done it."
+    },
+    {
+     "ko": "你学过汉语吗？",
+     "q": "What is it asking?",
+     "options": ["Have you ever studied Chinese?", "Are you studying Chinese now?", "Will you study Chinese?", "Where do you study Chinese?"],
+     "answer": 0,
+     "why": "学过 = have studied before, and 吗 makes it a question."
+    },
+    {
+     "ko": "我没去过。",
+     "q": "Why is 过 still there after 没?",
+     "options": [
+      "The negative keeps 过: 没 + verb + 过",
+      "过 means \"not\"",
+      "It's a mistake",
+      "过 makes it a question"
+     ],
+     "answer": 0,
+     "why": "了 drops out after 没, but 过 stays: 我没去过 = \"I've never been.\""
+    },
+    {
+     "ko": "这个电影我看过两次。",
+     "q": "What does it mean?",
+     "options": ["I've seen this movie twice.", "I'll see this movie twice.", "I've never seen this movie.", "I don't like this movie."],
+     "answer": 0,
+     "why": "看过 = have seen, 两次 = twice."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "我去___上海。",
+     "en": "I've been to Shanghai.",
+     "options": ["过", "的", "吗", "很"],
+     "answer": 0,
+     "why": "\"Have been\" is 去过: verb + 过."
+    },
+    {
+     "kind": "choose",
+     "ko": "我没看___这本书。",
+     "en": "I've never read this book.",
+     "options": ["过", "了", "吗", "很"],
+     "answer": 0,
+     "why": "\"Have never\" is 没 + verb + 过. 了 can't go after 没."
+    },
+    {
+     "kind": "choose",
+     "ko": "你吃___中国菜吗？",
+     "en": "Have you ever had Chinese food?",
+     "options": ["过", "在", "很", "不"],
+     "answer": 0,
+     "why": "Asking about experience: verb + 过 … 吗？"
+    },
+    {
+     "kind": "build",
+     "en": "I've been to Beijing.",
+     "answer": ["我", "去", "过", "北京。"],
+     "extra": ["在"],
+     "why": "过 goes right after the verb: 去过北京."
+    },
+    {
+     "kind": "build",
+     "en": "I've never met him.",
+     "answer": ["我", "没", "见", "过", "他。"],
+     "extra": ["了"],
+     "why": "没 + verb + 过 = have never. 了 doesn't go with 没."
+    }
+   ]
+  },
+  {
+   "id": "de-complement",
+   "title": "得 (how something is done)",
+   "pattern": "Verb + 得 + description",
+   "meaning": "得 after a verb says how something is done: 他说得很好 = \"He speaks well.\"",
+   "explain": [
+    "Verb + 得 + description says how the action goes: 她跑得很快 (She runs fast). The description comes after the verb, not before.",
+    "If there's an object, say the verb twice, or put the object first: 他说汉语说得很好 or 他汉语说得很好. Not 他说汉语得很好.",
+    "For the negative, 不 goes after 得: 我写得不好 (I don't write well). This 得 sounds like 的 (de), but it's a different word."
+   ],
+   "forms": [
+    { "when": "How it's done", "add": "Verb + 得 + (很) + describing word", "eg": "他跑得很快。" },
+    { "when": "With an object", "add": "Object + verb + 得 + …", "eg": "她汉语说得很好。" },
+    { "when": "Not well, not fast …", "add": "Verb + 得 + 不 + describing word", "eg": "我写得不好。" },
+    { "when": "Question", "add": "Verb + 得 + 怎么样？", "eg": "他唱得怎么样？" }
+   ],
+   "examples": [
+    { "ko": "你说得很好！", "en": "You speak really well!" },
+    { "ko": "他汉语说得很好。", "en": "He speaks Chinese well." },
+    { "ko": "我今天起得很早。", "en": "I got up early today." },
+    { "ko": "她唱歌唱得不好。", "en": "She doesn't sing well." }
+   ],
+   "tags": [{ "f": "得", "id": "z799" }],
+   "understand": [
+    {
+     "ko": "他跑得很快。",
+     "q": "What does it mean?",
+     "options": ["He runs fast.", "He runs every day.", "He'd like to run.", "He's running now."],
+     "answer": 0,
+     "why": "跑得很快 = runs fast: 得 + description says how he runs."
+    },
+    {
+     "ko": "我写得不好。",
+     "q": "What does it mean?",
+     "options": ["I don't write well.", "I didn't write.", "I write well.", "I'd like to write."],
+     "answer": 0,
+     "why": "不 after 得 says the action isn't done well."
+    },
+    {
+     "ko": "你说得很对。",
+     "q": "What does it mean?",
+     "options": ["You're quite right.", "You talk a lot.", "Are you right?", "You're wrong."],
+     "answer": 0,
+     "why": "说得很对 = said it right: \"You're quite right.\""
+    },
+    {
+     "ko": "她汉语说得很好。",
+     "q": "Why does 汉语 come before 说?",
+     "options": [
+      "With 得, the object goes first (or the verb is said twice)",
+      "汉语 is the person speaking",
+      "It makes it a question",
+      "汉语 always comes first in a sentence"
+     ],
+     "answer": 0,
+     "why": "得 has to come right after the verb, so the object 汉语 moves in front: 汉语说得很好."
+    },
+    {
+     "ko": "他今天来得很晚。",
+     "q": "What does it mean?",
+     "options": ["He came late today.", "He didn't come today.", "He came early today.", "He comes every day."],
+     "answer": 0,
+     "why": "来得很晚 = came late: 得 + description says how he came."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "她跑___很快。",
+     "en": "She runs fast.",
+     "options": ["得", "的", "了", "在"],
+     "answer": 0,
+     "why": "How an action is done: verb + 得 + description."
+    },
+    {
+     "kind": "choose",
+     "ko": "我唱得___好。",
+     "en": "I don't sing well.",
+     "options": ["不", "没", "很", "了"],
+     "answer": 0,
+     "why": "The negative goes after 得: 唱得不好."
+    },
+    {
+     "kind": "choose",
+     "ko": "他说汉语说___很快。",
+     "en": "He speaks Chinese fast.",
+     "options": ["得", "的", "了", "吗"],
+     "answer": 0,
+     "why": "With an object, the verb is said again before 得: 说汉语说得很快."
+    },
+    {
+     "kind": "build",
+     "en": "He speaks Chinese well.",
+     "answer": ["他", "汉语", "说", "得", "很好。"],
+     "extra": ["的"],
+     "why": "The object 汉语 goes first, then 说得很好. 的 is a different word."
+    },
+    {
+     "kind": "build",
+     "en": "I got up very early today.",
+     "answer": ["我", "今天", "起", "得", "很早。"],
+     "alt": [["今天", "我", "起", "得", "很早。"]],
+     "extra": ["的"],
+     "why": "起得很早 = got up early. 今天 can go before or after 我."
+    }
+   ]
+  },
+  {
+   "id": "jiu-cai",
+   "title": "就 and 才 (sooner and later than expected)",
+   "pattern": "Time + 就 + verb + 了 · Time + 才 + verb",
+   "meaning": "就 says something happened early or quickly: 他七点就来了 (He came as early as seven). 才 says it happened late: 他十点才来 (He didn't come until ten).",
+   "explain": [
+    "Both go after the time and before the verb. 就 = sooner than expected, and usually takes 了: 我六点就起床了.",
+    "才 = later than expected, and doesn't take 了: 他十一点才睡觉 (He didn't go to bed until eleven).",
+    "就 also means \"right away\": 我马上就来 (I'm coming right away)."
+   ],
+   "forms": [
+    { "when": "Early, quickly", "add": "Time + 就 + verb + 了", "eg": "他七点就来了。" },
+    { "when": "Late", "add": "Time + 才 + verb (no 了)", "eg": "他十点才来。" },
+    { "when": "Right away", "add": "马上就 + verb", "eg": "我马上就来。" }
+   ],
+   "examples": [
+    { "ko": "我六点就起床了。", "en": "I was up as early as six." },
+    { "ko": "他十二点才睡觉。", "en": "He didn't go to bed until twelve." },
+    { "ko": "等一下，我马上就来！", "en": "Wait a moment, I'm coming right away!" },
+    { "ko": "你怎么现在才来？", "en": "Why are you only getting here now?" }
+   ],
+   "tags": [{ "f": "就", "id": "z451" }, { "f": "才", "id": "z619" }],
+   "understand": [
+    {
+     "ko": "他八点就到了。",
+     "q": "What does 就 suggest?",
+     "options": ["He got there early.", "He got there late.", "He didn't get there.", "He'll get there at eight."],
+     "answer": 0,
+     "why": "Time + 就 + verb + 了 = sooner than expected."
+    },
+    {
+     "ko": "他八点才到。",
+     "q": "What does 才 suggest?",
+     "options": ["He got there late.", "He got there early.", "He didn't come.", "He's never late."],
+     "answer": 0,
+     "why": "Time + 才 + verb = later than expected: he didn't get there until eight."
+    },
+    {
+     "ko": "我马上就来。",
+     "q": "What does it mean?",
+     "options": ["I'm coming right away.", "I came yesterday.", "I'm not coming.", "Are you coming?"],
+     "answer": 0,
+     "why": "马上就 = right away."
+    },
+    {
+     "ko": "他十点才起床。",
+     "q": "Why is there no 了?",
+     "options": [
+      "才 (later than expected) doesn't take 了",
+      "起床 can never take 了",
+      "It's about the future",
+      "It's a question"
+     ],
+     "answer": 0,
+     "why": "就 usually takes 了, but 才 doesn't: 他十点才起床."
+    },
+    {
+     "ko": "你怎么现在才来？",
+     "q": "What does it mean?",
+     "options": ["Why are you only getting here now?", "Why did you come so early?", "When are you coming?", "Are you coming now?"],
+     "answer": 0,
+     "why": "现在才来 = only coming now, later than expected."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "我七点___起床了。",
+     "en": "I was already up at seven.",
+     "options": ["就", "才", "很", "吗"],
+     "answer": 0,
+     "why": "Early, with 了 at the end: time + 就 + verb + 了."
+    },
+    {
+     "kind": "choose",
+     "ko": "他晚上十二点___回家。",
+     "en": "He didn't get home until midnight.",
+     "options": ["才", "就", "很", "吗"],
+     "answer": 0,
+     "why": "Later than expected, with no 了: time + 才 + verb."
+    },
+    {
+     "kind": "choose",
+     "ko": "你等一下，我马上___来。",
+     "en": "Wait a moment, I'll be right there.",
+     "options": ["就", "才", "过", "很"],
+     "answer": 0,
+     "why": "\"Right away\" is 马上就."
+    },
+    {
+     "kind": "build",
+     "en": "He didn't come until ten.",
+     "answer": ["他", "十点", "才", "来。"],
+     "extra": ["了"],
+     "why": "Time + 才 + verb, with no 了."
+    },
+    {
+     "kind": "build",
+     "en": "I was up as early as six.",
+     "answer": ["我", "六点", "就", "起床", "了。"],
+     "extra": ["才"],
+     "why": "Time + 就 + verb + 了 = earlier than expected. 才 would mean \"not until six\"."
+    }
+   ]
+  },
+  {
+   "id": "yibian",
+   "title": "一边…一边 (doing two things at once)",
+   "pattern": "一边 + verb A，一边 + verb B",
+   "meaning": "一边…一边 says someone does two things at the same time: 他一边吃饭，一边看电视 = \"He watches TV while he eats.\"",
+   "explain": [
+    "Put 一边 before each verb: 我一边听音乐，一边做作业 (I do my homework while listening to music).",
+    "The subject comes once, before the first 一边. Both actions are done by the same person at the same time.",
+    "In quick speech the 一 is often dropped: 边吃边说 (talking while eating)."
+   ],
+   "forms": [
+    { "when": "Two things at once", "add": "一边 A，一边 B", "eg": "他一边走，一边唱歌。" },
+    { "when": "With objects", "add": "一边 + verb + object，一边 + verb + object", "eg": "我一边吃饭，一边看手机。" },
+    { "when": "Short spoken form", "add": "边 A 边 B", "eg": "边吃边说" }
+   ],
+   "examples": [
+    { "ko": "他一边吃饭，一边看电视。", "en": "He watches TV while he eats." },
+    { "ko": "我们一边走，一边说话。", "en": "We talked as we walked." },
+    { "ko": "她一边听音乐，一边做作业。", "en": "She does her homework while listening to music." },
+    { "ko": "别一边开车，一边打电话！", "en": "Don't talk on the phone while you drive!" }
+   ],
+   "tags": [{ "f": "一边", "id": "z462" }],
+   "understand": [
+    {
+     "ko": "他一边喝茶，一边看书。",
+     "q": "What does it mean?",
+     "options": ["He reads while drinking tea.", "He drinks tea, then reads.", "He doesn't drink tea or read.", "He'd like to drink tea and read."],
+     "answer": 0,
+     "why": "一边…一边 = doing both at the same time."
+    },
+    {
+     "ko": "我们一边走，一边说话。",
+     "q": "When do the two actions happen?",
+     "options": ["At the same time", "One after the other", "Never", "Tomorrow"],
+     "answer": 0,
+     "why": "一边…一边 means both actions happen at once: talking while walking."
+    },
+    {
+     "ko": "她一边听音乐，一边学习。",
+     "q": "Who does both things?",
+     "options": ["She does both.", "Someone else listens to the music.", "Nobody studies.", "Her teacher does them."],
+     "answer": 0,
+     "why": "The subject 她 comes once and does both actions."
+    },
+    {
+     "ko": "妈妈一边做饭，一边唱歌。",
+     "q": "What does it mean?",
+     "options": ["Mom sings while she cooks.", "Mom cooks, and then sings.", "Mom can't cook or sing.", "Mom likes cooking more than singing."],
+     "answer": 0,
+     "why": "一边 做饭 (cooking), 一边 唱歌 (singing): both at once."
+    },
+    {
+     "ko": "别一边开车，一边打电话。",
+     "q": "What does it mean?",
+     "options": ["Don't talk on the phone while driving.", "Drive, then call me.", "Don't drive.", "You can phone while driving."],
+     "answer": 0,
+     "why": "别 = don't; 一边…一边 = both at once: don't drive and phone at the same time."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "他___吃饭，一边看手机。",
+     "en": "He looks at his phone while eating.",
+     "options": ["一边", "因为", "已经", "比"],
+     "answer": 0,
+     "why": "Two things at once: 一边 before each verb."
+    },
+    {
+     "kind": "choose",
+     "ko": "我一边听音乐，___做作业。",
+     "en": "I do my homework while listening to music.",
+     "options": ["一边", "所以", "但是", "已经"],
+     "answer": 0,
+     "why": "The first 一边 needs a second 一边 before the other verb."
+    },
+    {
+     "kind": "choose",
+     "ko": "妈妈一边做饭，一边___歌。",
+     "en": "Mom sings while she cooks.",
+     "options": ["唱", "比", "过", "得"],
+     "answer": 0,
+     "why": "一边 is followed by a verb: 唱歌 (sing). The others aren't verbs that fit."
+    },
+    {
+     "kind": "build",
+     "en": "He watches TV while eating.",
+     "answer": ["他", "一边吃饭，", "一边", "看电视。"],
+     "extra": ["已经"],
+     "why": "The subject 他 comes first, then 一边 before each verb."
+    },
+    {
+     "kind": "build",
+     "en": "We talked as we walked.",
+     "answer": ["我们", "一边", "走，", "一边说话。"],
+     "extra": ["所以"],
+     "why": "一边 走 (walking), 一边 说话 (talking): both at the same time."
+    }
+   ]
+  },
+  {
+   "id": "haishi-huozhe",
+   "title": "还是 and 或者 (or)",
+   "pattern": "A 还是 B？ (question) · A 或者 B (statement)",
+   "meaning": "Both mean \"or\". 还是 is for questions that ask someone to choose: 你喝茶还是咖啡？ 或者 is for statements: 茶或者咖啡都可以 (Tea or coffee, either is fine).",
+   "explain": [
+    "还是 asks \"A or B?\": 你去还是我去？ (Are you going, or am I?) Don't add 吗: 还是 already makes it a question.",
+    "或者 is used in statements: 我明天或者后天去 (I'm going tomorrow or the day after).",
+    "A quick test: if you're asking someone to pick, use 还是. If you're saying either one is possible, use 或者."
+   ],
+   "forms": [
+    { "when": "Asking to choose", "add": "A 还是 B？", "eg": "你喝茶还是喝咖啡？" },
+    { "when": "Statement", "add": "A 或者 B", "eg": "我星期六或者星期天去。" },
+    { "when": "Either is fine", "add": "A 或者 B 都可以", "eg": "茶或者咖啡都可以。" }
+   ],
+   "examples": [
+    { "ko": "你喝茶还是喝咖啡？", "en": "Would you like tea or coffee?" },
+    { "ko": "你今天去还是明天去？", "en": "Are you going today or tomorrow?" },
+    { "ko": "我星期六或者星期天去看你。", "en": "I'll come and see you on Saturday or Sunday." },
+    { "ko": "坐地铁或者坐出租车都可以。", "en": "You can take the subway or a taxi." }
+   ],
+   "tags": [{ "f": "还是", "id": "z452" }, { "f": "或者", "id": "z532" }],
+   "understand": [
+    {
+     "ko": "你要米饭还是面条？",
+     "q": "What kind of sentence is it?",
+     "options": [
+      "A question: rice or noodles?",
+      "A statement: I want rice and noodles.",
+      "An order: eat your rice!",
+      "A negative: no rice or noodles."
+     ],
+     "answer": 0,
+     "why": "还是 asks someone to choose: \"Do you want rice or noodles?\""
+    },
+    {
+     "ko": "我明天或者后天去。",
+     "q": "What does it mean?",
+     "options": ["I'm going tomorrow or the day after.", "Am I going tomorrow or the day after?", "I went yesterday.", "I'm not going."],
+     "answer": 0,
+     "why": "或者 = or, in a statement: either day is possible."
+    },
+    {
+     "ko": "你去还是我去？",
+     "q": "Why is there no 吗?",
+     "options": [
+      "还是 already makes it a question",
+      "去 can't take 吗",
+      "It isn't a question",
+      "吗 only goes after 是"
+     ],
+     "answer": 0,
+     "why": "A 还是 B is already a question, so it doesn't take 吗."
+    },
+    {
+     "ko": "茶或者咖啡都可以。",
+     "q": "What does it mean?",
+     "options": ["Tea or coffee, either is fine.", "Do you want tea or coffee?", "I don't want tea or coffee.", "Tea is better than coffee."],
+     "answer": 0,
+     "why": "或者 = or in a statement; 都可以 = either is fine."
+    },
+    {
+     "ko": "这是你的还是他的？",
+     "q": "What does it mean?",
+     "options": ["Is this yours or his?", "This is yours and his.", "This isn't yours.", "This is his, not yours."],
+     "answer": 0,
+     "why": "还是 asks which one: yours or his?"
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "你喝茶___喝咖啡？",
+     "en": "Would you like tea or coffee?",
+     "options": ["还是", "或者", "和", "也"],
+     "answer": 0,
+     "why": "A question asking someone to choose uses 还是."
+    },
+    {
+     "kind": "choose",
+     "ko": "我星期六___星期天去。",
+     "en": "I'll go on Saturday or Sunday.",
+     "options": ["或者", "还是", "比", "都"],
+     "answer": 0,
+     "why": "\"Or\" in a statement is 或者. 还是 would make it a question."
+    },
+    {
+     "kind": "choose",
+     "ko": "你是学生___老师？",
+     "en": "Are you a student or a teacher?",
+     "options": ["还是", "或者", "吗", "也"],
+     "answer": 0,
+     "why": "It asks someone to choose, so it's 还是."
+    },
+    {
+     "kind": "build",
+     "en": "Are you going today or tomorrow?",
+     "answer": ["你", "今天", "还是", "明天", "去？"],
+     "extra": ["或者"],
+     "why": "A question asking to choose uses 还是. 或者 is for statements."
+    },
+    {
+     "kind": "build",
+     "en": "Tea or coffee, either is fine.",
+     "answer": ["茶", "或者", "咖啡", "都", "可以。"],
+     "extra": ["还是"],
+     "why": "It's a statement, not a question, so \"or\" is 或者."
+    }
+   ]
+  },
+  {
+   "id": "yinggai-keyi",
+   "title": "应该, 可以, 可能 (should, may, might)",
+   "pattern": "应该 / 可以 / 可能 + verb",
+   "meaning": "These go before a verb. 应该 = should, 可以 = may, can (allowed), 可能 = might, maybe.",
+   "explain": [
+    "应该 says what is right to do: 你应该多休息 (You should rest more). \"Shouldn't\" is 不应该.",
+    "可以 says something is allowed: 我可以进来吗？ (May I come in?) \"Not allowed\" is 不可以 or 不能.",
+    "可能 says something might be so: 他可能不来了 (He might not come). It can also go before the subject: 可能他忘了 (Maybe he forgot)."
+   ],
+   "forms": [
+    { "when": "Should", "add": "应该 + verb", "eg": "你应该去医院。" },
+    { "when": "May, allowed", "add": "可以 + verb", "eg": "我可以坐这儿吗？" },
+    { "when": "Might, maybe", "add": "可能 + verb", "eg": "明天可能下雨。" },
+    { "when": "Shouldn't", "add": "不应该 + verb", "eg": "你不应该这么晚睡觉。" }
+   ],
+   "examples": [
+    { "ko": "你应该多喝水。", "en": "You should drink more water." },
+    { "ko": "我可以用你的手机吗？", "en": "Can I use your phone?" },
+    { "ko": "明天可能会下雨。", "en": "It might rain tomorrow." },
+    { "ko": "他可能不在家。", "en": "He might not be home." }
+   ],
+   "tags": [{ "f": "应该", "id": "z790" }, { "f": "可以", "id": "z794" }, { "f": "可能", "id": "z801" }],
+   "understand": [
+    {
+     "ko": "你应该休息一下。",
+     "q": "What does it mean?",
+     "options": ["You should take a rest.", "You can't rest.", "You rested.", "Are you resting?"],
+     "answer": 0,
+     "why": "应该 + verb = should."
+    },
+    {
+     "ko": "我可以坐这儿吗？",
+     "q": "What does it mean?",
+     "options": ["May I sit here?", "I should sit here.", "I might sit here.", "I sat here."],
+     "answer": 0,
+     "why": "可以 asks if something is allowed: \"May I …?\""
+    },
+    {
+     "ko": "他可能不来了。",
+     "q": "What does 可能 mean here?",
+     "options": ["might, maybe", "should", "may (allowed)", "already"],
+     "answer": 0,
+     "why": "可能 = might: \"He might not come.\""
+    },
+    {
+     "ko": "上课的时候不可以玩儿手机。",
+     "q": "What does it mean?",
+     "options": ["You can't play on your phone in class.", "You should play on your phone in class.", "I played on my phone in class.", "Can I use my phone in class?"],
+     "answer": 0,
+     "why": "不可以 = not allowed."
+    },
+    {
+     "ko": "你不应该这么晚睡觉。",
+     "q": "What does it mean?",
+     "options": ["You shouldn't go to bed so late.", "You might go to bed late.", "You can go to bed late.", "You went to bed late."],
+     "answer": 0,
+     "why": "不应该 = shouldn't."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "你病了，___去医院。",
+     "en": "You're sick. You should go to the hospital.",
+     "options": ["应该", "可能", "已经", "还是"],
+     "answer": 0,
+     "why": "\"Should\" is 应该."
+    },
+    {
+     "kind": "choose",
+     "ko": "我___进来吗？",
+     "en": "May I come in?",
+     "options": ["可以", "应该", "可能", "比"],
+     "answer": 0,
+     "why": "Asking if something is allowed: 可以 … 吗？"
+    },
+    {
+     "kind": "choose",
+     "ko": "他___不在家。",
+     "en": "He might not be home.",
+     "options": ["可能", "可以", "比", "过"],
+     "answer": 0,
+     "why": "\"Might\" is 可能. 可以 is about being allowed."
+    },
+    {
+     "kind": "build",
+     "en": "You should drink more water.",
+     "answer": ["你", "应该", "多", "喝", "水。"],
+     "extra": ["可能"],
+     "why": "应该 (should) goes before the verb; 多喝 = drink more."
+    },
+    {
+     "kind": "build",
+     "en": "Can I use your phone?",
+     "answer": ["我", "可以", "用", "你的", "手机", "吗？"],
+     "extra": ["应该"],
+     "why": "Asking if something is allowed: 我可以 + verb + 吗？"
     }
    ]
   }

@@ -1,0 +1,167 @@
+{
+  "tier": "hsk2",
+  "units": [{ "id": 36, "title": "Travel", "goal": "Plan a trip abroad, set off and wish someone a good journey." }],
+  "entries": [
+    { "unit": 36, "lemma": "旅行", "pos": "verb", "rom": "lǚxíng",
+      "senses": [{ "gloss": ["to travel", "to take a trip"],
+        "examples": [
+          { "ko": "我们今年夏天去云南旅行。", "rom": "Wǒmen jīnnián xiàtiān qù Yúnnán lǚxíng.", "en": "We're travelling to Yunnan this summer.", "form": "旅行" },
+          { "ko": "他一个人去旅行了。", "rom": "Tā yī ge rén qù lǚxíng le.", "en": "He went travelling on his own.", "form": "旅行" }],
+        "dialogues": [{ "form": "旅行", "lines": [
+          { "s": "A", "ko": "你喜欢旅行吗？", "rom": "Nǐ xǐhuan lǚxíng ma?", "en": "Do you like travelling?" },
+          { "s": "B", "ko": "很喜欢，我每年都出去旅行。", "rom": "Hěn xǐhuan, wǒ měinián dōu chūqu lǚxíng.", "en": "I love it. I go travelling every year." }] }] }] },
+
+    { "unit": 36, "lemma": "旅游", "pos": "verb", "rom": "lǚyóu", "note": "旅游 is a trip for fun and sightseeing; 旅行 is any journey.",
+      "senses": [{ "gloss": ["to go sightseeing", "to travel (for pleasure)", "tourism"],
+        "examples": [
+          { "ko": "很多人放假的时候去旅游。", "rom": "Hěn duō rén fàngjià de shíhou qù lǚyóu.", "en": "Lots of people go on trips during the holidays.", "form": "旅游" },
+          { "ko": "杭州是旅游的好地方。", "rom": "Hángzhōu shì lǚyóu de hǎo dìfang.", "en": "Hangzhou is a great place for a holiday.", "form": "旅游" }],
+        "dialogues": [{ "form": "旅游", "lines": [
+          { "s": "A", "ko": "放假你去哪儿旅游？", "rom": "Fàngjià nǐ qù nǎr lǚyóu?", "en": "Where are you going on holiday?" },
+          { "s": "B", "ko": "我想去西安看看。", "rom": "Wǒ xiǎng qù Xī'ān kànkan.", "en": "I want to go and see Xi'an." }] }] }] },
+
+    { "unit": 36, "lemma": "旅客", "pos": "noun", "rom": "lǚkè",
+      "senses": [{ "gloss": ["passenger", "traveller"],
+        "examples": [
+          { "ko": "火车站里有很多旅客。", "rom": "Huǒchēzhàn li yǒu hěn duō lǚkè.", "en": "There are lots of passengers in the railway station.", "form": "旅客" },
+          { "ko": "请旅客们拿好自己的东西。", "rom": "Qǐng lǚkèmen náhǎo zìjǐ de dōngxi.", "en": "Passengers, please keep hold of your belongings.", "form": "旅客" }],
+        "dialogues": [{ "form": "旅客", "lines": [
+          { "s": "A", "ko": "今天坐飞机的旅客多吗？", "rom": "Jīntiān zuò fēijī de lǚkè duō ma?", "en": "Are there many passengers flying today?" },
+          { "s": "B", "ko": "很多，因为快过年了。", "rom": "Hěn duō, yīnwèi kuài guònián le.", "en": "Lots, because it's nearly New Year." }] }] }] },
+
+    { "unit": 36, "lemma": "游客", "pos": "noun", "rom": "yóukè",
+      "senses": [{ "gloss": ["tourist", "visitor"],
+        "examples": [
+          { "ko": "长城上的游客真多。", "rom": "Chángchéng shang de yóukè zhēn duō.", "en": "There are so many tourists on the Great Wall.", "form": "游客" },
+          { "ko": "这里夏天的游客比冬天多。", "rom": "Zhèli xiàtiān de yóukè bǐ dōngtiān duō.", "en": "There are more tourists here in summer than in winter.", "form": "游客" }],
+        "dialogues": [{ "form": "游客", "lines": [
+          { "s": "A", "ko": "你是来这儿玩的游客吗？", "rom": "Nǐ shì lái zhèr wán de yóukè ma?", "en": "Are you a tourist here?" },
+          { "s": "B", "ko": "不是，我就住在附近。", "rom": "Bù shì, wǒ jiù zhù zài fùjìn.", "en": "No, I live nearby." }] }] }] },
+
+    { "unit": 36, "lemma": "护照", "pos": "noun", "rom": "hùzhào",
+      "senses": [{ "gloss": ["passport"],
+        "examples": [
+          { "ko": "出国要带护照。", "rom": "Chūguó yào dài hùzhào.", "en": "You need your passport to go abroad.", "form": "护照" },
+          { "ko": "我的护照找不到了。", "rom": "Wǒ de hùzhào zhǎo bu dào le.", "en": "I can't find my passport.", "form": "护照" }],
+        "dialogues": [{ "form": "护照", "lines": [
+          { "s": "A", "ko": "您好，请给我看一下您的护照。", "rom": "Nín hǎo, qǐng gěi wǒ kàn yīxià nín de hùzhào.", "en": "Hello, may I see your passport, please?" },
+          { "s": "B", "ko": "好的，在这儿。", "rom": "Hǎo de, zài zhèr.", "en": "Sure, here it is." }] }] }] },
+
+    { "unit": 36, "lemma": "酒店", "pos": "noun", "rom": "jiǔdiàn",
+      "senses": [{ "gloss": ["hotel"],
+        "examples": [
+          { "ko": "我们住的酒店离海边很近。", "rom": "Wǒmen zhù de jiǔdiàn lí hǎibiān hěn jìn.", "en": "Our hotel is close to the seaside.", "form": "酒店" },
+          { "ko": "这家酒店一个晚上五百块。", "rom": "Zhè jiā jiǔdiàn yī ge wǎnshang wǔbǎi kuài.", "en": "This hotel is 500 yuan a night.", "form": "酒店" }],
+        "dialogues": [{ "form": "酒店", "lines": [
+          { "s": "A", "ko": "酒店找好了吗？", "rom": "Jiǔdiàn zhǎohǎo le ma?", "en": "Have you found a hotel?" },
+          { "s": "B", "ko": "找好了，就在火车站旁边。", "rom": "Zhǎohǎo le, jiù zài huǒchēzhàn pángbiān.", "en": "Yes, it's right next to the railway station." }] }] }] },
+
+    { "unit": 36, "lemma": "出发", "pos": "verb", "rom": "chūfā",
+      "senses": [{ "gloss": ["to set off", "to leave", "to start out"],
+        "examples": [
+          { "ko": "我们明天早上七点出发。", "rom": "Wǒmen míngtiān zǎoshang qī diǎn chūfā.", "en": "We set off at seven tomorrow morning.", "form": "出发" },
+          { "ko": "大家都到了，我们出发吧！", "rom": "Dàjiā dōu dào le, wǒmen chūfā ba!", "en": "Everyone's here, let's go!", "form": "出发" }],
+        "dialogues": [{ "form": "出发", "lines": [
+          { "s": "A", "ko": "你们什么时候出发？", "rom": "Nǐmen shénme shíhou chūfā?", "en": "When are you leaving?" },
+          { "s": "B", "ko": "已经出发了，现在在路上。", "rom": "Yǐjīng chūfā le, xiànzài zài lù shang.", "en": "We've already left. We're on the way now." }] }] }] },
+
+    { "unit": 36, "lemma": "出国", "pos": "verb", "rom": "chūguó",
+      "senses": [{ "gloss": ["to go abroad"],
+        "examples": [
+          { "ko": "她明年想出国读书。", "rom": "Tā míngnián xiǎng chūguó dúshū.", "en": "She wants to go abroad to study next year.", "form": "出国" },
+          { "ko": "我还没出国旅游过。", "rom": "Wǒ hái méi chūguó lǚyóu guo.", "en": "I've never been abroad on holiday.", "form": "出国" }],
+        "dialogues": [{ "form": "出国", "lines": [
+          { "s": "A", "ko": "你第一次出国是什么时候？", "rom": "Nǐ dìyī cì chūguó shì shénme shíhou?", "en": "When did you first go abroad?" },
+          { "s": "B", "ko": "上大学的时候，去了日本。", "rom": "Shàng dàxué de shíhou, qù le Rìběn.", "en": "When I was at university. I went to Japan." }] }] }] },
+
+    { "unit": 36, "lemma": "回国", "pos": "verb", "rom": "huíguó",
+      "senses": [{ "gloss": ["to return to one's country", "to go back home (from abroad)"],
+        "examples": [
+          { "ko": "他在美国工作，过年才回国。", "rom": "Tā zài Měiguó gōngzuò, guònián cái huíguó.", "en": "He works in America and only comes home for New Year.", "form": "回国" },
+          { "ko": "我回国以后给你打电话。", "rom": "Wǒ huíguó yǐhòu gěi nǐ dǎ diànhuà.", "en": "I'll call you when I'm back home.", "form": "回国" }],
+        "dialogues": [{ "form": "回国", "lines": [
+          { "s": "A", "ko": "你什么时候回国？", "rom": "Nǐ shénme shíhou huíguó?", "en": "When are you going back to your country?" },
+          { "s": "B", "ko": "下个星期，机票已经买好了。", "rom": "Xià ge xīngqī, jīpiào yǐjīng mǎihǎo le.", "en": "Next week. I've already bought the ticket." }] }] }] },
+
+    { "unit": 36, "lemma": "起飞", "pos": "verb", "rom": "qǐfēi",
+      "senses": [{ "gloss": ["to take off (of a plane)"],
+        "examples": [
+          { "ko": "飞机十点半起飞。", "rom": "Fēijī shí diǎn bàn qǐfēi.", "en": "The plane takes off at half past ten.", "form": "起飞" },
+          { "ko": "因为下大雨，飞机还没起飞。", "rom": "Yīnwèi xià dàyǔ, fēijī hái méi qǐfēi.", "en": "Because of the heavy rain, the plane hasn't taken off yet.", "form": "起飞" }],
+        "dialogues": [{ "form": "起飞", "lines": [
+          { "s": "A", "ko": "飞机几点起飞？", "rom": "Fēijī jǐ diǎn qǐfēi?", "en": "What time does the plane take off?" },
+          { "s": "B", "ko": "下午三点，我们得早点儿去机场。", "rom": "Xiàwǔ sān diǎn, wǒmen děi zǎo diǎnr qù jīchǎng.", "en": "Three in the afternoon. We'd better get to the airport early." }] }] }] },
+
+    { "unit": 36, "lemma": "一路平安", "pos": "expression", "rom": "yīlù píng'ān", "note": "Said to someone setting off on a journey; it suits any trip, including flights.",
+      "senses": [{ "gloss": ["have a safe trip", "safe travels"],
+        "examples": [
+          { "ko": "祝你一路平安！", "rom": "Zhù nǐ yīlù píng'ān!", "en": "Have a safe trip!", "form": "一路平安" },
+          { "ko": "到了给我打电话，一路平安！", "rom": "Dào le gěi wǒ dǎ diànhuà, yīlù píng'ān!", "en": "Call me when you get there. Safe travels!", "form": "一路平安" }],
+        "dialogues": [{ "form": "一路平安", "lines": [
+          { "s": "A", "ko": "我走了，明年见！", "rom": "Wǒ zǒu le, míngnián jiàn!", "en": "I'm off. See you next year!" },
+          { "s": "B", "ko": "好，一路平安！", "rom": "Hǎo, yīlù píng'ān!", "en": "OK, have a safe trip!" }] }] }] },
+
+    { "unit": 36, "lemma": "一路顺风", "pos": "expression", "rom": "yīlù shùnfēng", "note": "Literally 'a following wind all the way'. Some people avoid saying it to someone about to fly and say 一路平安 instead.",
+      "senses": [{ "gloss": ["have a good journey", "bon voyage"],
+        "examples": [
+          { "ko": "祝你们一路顺风！", "rom": "Zhù nǐmen yīlù shùnfēng!", "en": "Have a good journey, all of you!", "form": "一路顺风" },
+          { "ko": "开车慢点儿，一路顺风！", "rom": "Kāichē màn diǎnr, yīlù shùnfēng!", "en": "Drive carefully. Have a good trip!", "form": "一路顺风" }],
+        "dialogues": [{ "form": "一路顺风", "lines": [
+          { "s": "A", "ko": "车来了，我得走了。", "rom": "Chē lái le, wǒ děi zǒu le.", "en": "My ride's here, I have to go." },
+          { "s": "B", "ko": "一路顺风，到家说一声。", "rom": "Yīlù shùnfēng, dào jiā shuō yī shēng.", "en": "Have a good trip, and let me know when you're home." }] }] }] },
+
+    { "unit": 36, "lemma": "外地", "pos": "noun", "rom": "wàidì",
+      "senses": [{ "gloss": ["other parts of the country", "out of town", "somewhere else"],
+        "examples": [
+          { "ko": "我爸爸常常去外地工作。", "rom": "Wǒ bàba chángcháng qù wàidì gōngzuò.", "en": "My dad often works out of town.", "form": "外地" },
+          { "ko": "这里很多人是从外地来的。", "rom": "Zhèli hěn duō rén shì cóng wàidì lái de.", "en": "Many people here come from other parts of the country.", "form": "外地" }],
+        "dialogues": [{ "form": "外地", "lines": [
+          { "s": "A", "ko": "听你说话，你是外地人吧？", "rom": "Tīng nǐ shuōhuà, nǐ shì wàidìrén ba?", "en": "From the way you talk, you're not from around here, are you?" },
+          { "s": "B", "ko": "对，我是从四川来的。", "rom": "Duì, wǒ shì cóng Sìchuān lái de.", "en": "Right, I'm from Sichuan." }] }] }] },
+
+    { "unit": 36, "lemma": "参观", "pos": "verb", "rom": "cānguān", "note": "参观 is for visiting places (a school, a factory, a museum); to visit a person, use 看 or 去…家.",
+      "senses": [{ "gloss": ["to visit (a place)", "to look around", "to tour"],
+        "examples": [
+          { "ko": "我们下午去参观大学。", "rom": "Wǒmen xiàwǔ qù cānguān dàxué.", "en": "We're going to look around the university this afternoon.", "form": "参观" },
+          { "ko": "欢迎大家来我们公司参观！", "rom": "Huānyíng dàjiā lái wǒmen gōngsī cānguān!", "en": "Welcome, everyone, to our company!", "form": "参观" }],
+        "dialogues": [{ "form": "参观", "lines": [
+          { "s": "A", "ko": "这个学校可以进去参观吗？", "rom": "Zhège xuéxiào kěyǐ jìnqu cānguān ma?", "en": "Can we go in and look around this school?" },
+          { "s": "B", "ko": "可以，不过要先写名字。", "rom": "Kěyǐ, bùguò yào xiān xiě míngzi.", "en": "Yes, but you have to write your name first." }] }] }] },
+
+    { "unit": 36, "lemma": "留学生", "pos": "noun", "rom": "liúxuéshēng",
+      "senses": [{ "gloss": ["international student", "student studying abroad"],
+        "examples": [
+          { "ko": "我们班有十个留学生。", "rom": "Wǒmen bān yǒu shí ge liúxuéshēng.", "en": "There are ten international students in our class.", "form": "留学生" },
+          { "ko": "他是从美国来的留学生。", "rom": "Tā shì cóng Měiguó lái de liúxuéshēng.", "en": "He's an international student from America.", "form": "留学生" }],
+        "dialogues": [{ "form": "留学生", "lines": [
+          { "s": "A", "ko": "你是留学生吗？", "rom": "Nǐ shì liúxuéshēng ma?", "en": "Are you an international student?" },
+          { "s": "B", "ko": "是的，我在这儿学习中文。", "rom": "Shì de, wǒ zài zhèr xuéxí Zhōngwén.", "en": "Yes, I'm studying Chinese here." }] }] }] },
+
+    { "unit": 36, "lemma": "来自", "pos": "verb", "rom": "láizì", "note": "A little formal; in everyday talk people often say 从…来.",
+      "senses": [{ "gloss": ["to come from", "to be from"],
+        "examples": [
+          { "ko": "我们的老师来自上海。", "rom": "Wǒmen de lǎoshī láizì Shànghǎi.", "en": "Our teacher comes from Shanghai.", "form": "来自" },
+          { "ko": "这些游客来自很多国家。", "rom": "Zhèxiē yóukè láizì hěn duō guójiā.", "en": "These tourists come from many countries.", "form": "来自" }],
+        "dialogues": [{ "form": "来自", "lines": [
+          { "s": "A", "ko": "请问你来自哪里？", "rom": "Qǐngwèn nǐ láizì nǎli?", "en": "May I ask where you're from?" },
+          { "s": "B", "ko": "我来自广州。", "rom": "Wǒ láizì Guǎngzhōu.", "en": "I'm from Guangzhou." }] }] }] },
+
+    { "unit": 36, "lemma": "机会", "pos": "noun", "rom": "jīhuì",
+      "senses": [{ "gloss": ["chance", "opportunity"],
+        "examples": [
+          { "ko": "这是一个很好的机会。", "rom": "Zhè shì yī ge hěn hǎo de jīhuì.", "en": "This is a great opportunity.", "form": "机会" },
+          { "ko": "有机会我想去北京看看。", "rom": "Yǒu jīhuì wǒ xiǎng qù Běijīng kànkan.", "en": "If I get the chance, I'd like to go and see Beijing.", "form": "机会" }],
+        "dialogues": [{ "form": "机会", "lines": [
+          { "s": "A", "ko": "公司让我去上海工作一年。", "rom": "Gōngsī ràng wǒ qù Shànghǎi gōngzuò yī nián.", "en": "My company wants me to work in Shanghai for a year." },
+          { "s": "B", "ko": "太好了，这样的机会不多！", "rom": "Tài hǎo le, zhèyàng de jīhuì bù duō!", "en": "Great, chances like that don't come often!" }] }] }] },
+
+    { "unit": 36, "lemma": "平安", "pos": "adjective", "rom": "píng'ān",
+      "senses": [{ "gloss": ["safe and sound", "safe", "peaceful"],
+        "examples": [
+          { "ko": "我平安到家了。", "rom": "Wǒ píng'ān dào jiā le.", "en": "I got home safely.", "form": "平安" },
+          { "ko": "爸爸妈妈只希望我们平安。", "rom": "Bàba māma zhǐ xīwàng wǒmen píng'ān.", "en": "Mum and Dad just want us to be safe.", "form": "平安" }],
+        "dialogues": [{ "form": "平安", "lines": [
+          { "s": "A", "ko": "路上平安吗？", "rom": "Lù shang píng'ān ma?", "en": "Did you have a safe journey?" },
+          { "s": "B", "ko": "很平安，就是有点儿累。", "rom": "Hěn píng'ān, jiùshì yǒudiǎnr lèi.", "en": "Yes, all fine. Just a bit tired." }] }] }] }
+  ]
+}

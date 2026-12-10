@@ -1,0 +1,185 @@
+{
+  "tier": "hsk2",
+  "units": [{ "id": 27, "title": "Because and but", "goal": "Give reasons and contrasts with because, so, but, although and if." }],
+  "entries": [
+    { "unit": 27, "lemma": "因为", "pos": "conjunction", "rom": "yīnwèi", "note": "Often paired with 所以: 因为……，所以……. Either half can be left out.", "related": ["所以", "为什么", "原因"],
+      "senses": [{ "gloss": ["because"],
+        "examples": [
+          { "ko": "因为下雨，我们没去公园。", "rom": "Yīnwèi xiàyǔ, wǒmen méi qù gōngyuán.", "en": "Because it rained, we didn't go to the park.", "form": "因为" },
+          { "ko": "我很累，因为昨天睡得很晚。", "rom": "Wǒ hěn lèi, yīnwèi zuótiān shuì de hěn wǎn.", "en": "I'm tired because I went to bed late last night.", "form": "因为" }],
+        "dialogues": [{ "form": "因为", "lines": [
+          { "s": "A", "ko": "你昨天怎么没来上课？", "rom": "Nǐ zuótiān zěnme méi lái shàngkè?", "en": "Why didn't you come to class yesterday?" },
+          { "s": "B", "ko": "因为我生病了，在家休息。", "rom": "Yīnwèi wǒ shēngbìng le, zài jiā xiūxi.", "en": "Because I was ill and stayed home to rest." }] }] }] },
+
+    { "unit": 27, "lemma": "所以", "pos": "conjunction", "rom": "suǒyǐ", "related": ["因为"],
+      "senses": [{ "gloss": ["so", "therefore"],
+        "examples": [
+          { "ko": "因为太忙，所以我没给你打电话。", "rom": "Yīnwèi tài máng, suǒyǐ wǒ méi gěi nǐ dǎ diànhuà.", "en": "I was too busy, so I didn't call you.", "form": "所以" },
+          { "ko": "路上车很多，所以我来晚了。", "rom": "Lù shang chē hěn duō, suǒyǐ wǒ lái wǎn le.", "en": "There was a lot of traffic, so I was late.", "form": "所以" }],
+        "dialogues": [{ "form": "所以", "lines": [
+          { "s": "A", "ko": "小王今天怎么不高兴？", "rom": "Xiǎo Wáng jīntiān zěnme bù gāoxìng?", "en": "Why is Xiao Wang unhappy today?" },
+          { "s": "B", "ko": "他考得不好，所以不高兴。", "rom": "Tā kǎo de bù hǎo, suǒyǐ bù gāoxìng.", "en": "He did badly in his exam, so he's upset." }] }] }] },
+
+    { "unit": 27, "lemma": "但", "pos": "conjunction", "rom": "dàn", "note": "A shorter 但是, a little more common in writing.", "related": ["但是", "可是", "不过"],
+      "senses": [{ "gloss": ["but"],
+        "examples": [
+          { "ko": "这件衣服很好看，但太贵了。", "rom": "Zhè jiàn yīfu hěn hǎokàn, dàn tài guì le.", "en": "This top looks great, but it's too expensive.", "form": "但" },
+          { "ko": "我想去，但没有时间。", "rom": "Wǒ xiǎng qù, dàn méiyǒu shíjiān.", "en": "I want to go, but I don't have time.", "form": "但" }],
+        "dialogues": [{ "form": "但", "lines": [
+          { "s": "A", "ko": "你会说上海话吗？", "rom": "Nǐ huì shuō Shànghǎihuà ma?", "en": "Can you speak Shanghainese?" },
+          { "s": "B", "ko": "听得懂，但不会说。", "rom": "Tīng de dǒng, dàn bù huì shuō.", "en": "I can understand it, but I can't speak it." }] }] }] },
+
+    { "unit": 27, "lemma": "但是", "pos": "conjunction", "rom": "dànshì", "note": "Often paired with 虽然: 虽然……，但是…… (although ..., ...). English uses only one of the two words.", "related": ["但", "虽然", "可是"],
+      "senses": [{ "gloss": ["but", "however"],
+        "examples": [
+          { "ko": "他个子不高，但是篮球打得很好。", "rom": "Tā gèzi bù gāo, dànshì lánqiú dǎ de hěn hǎo.", "en": "He's not tall, but he plays basketball really well.", "form": "但是" },
+          { "ko": "菜很好吃，但是有点儿辣。", "rom": "Cài hěn hǎochī, dànshì yǒudiǎnr là.", "en": "The food is tasty, but a bit spicy.", "form": "但是" }],
+        "dialogues": [{ "form": "但是", "lines": [
+          { "s": "A", "ko": "明天的会你能参加吗？", "rom": "Míngtiān de huì nǐ néng cānjiā ma?", "en": "Can you make tomorrow's meeting?" },
+          { "s": "B", "ko": "能，但是我可能晚到十分钟。", "rom": "Néng, dànshì wǒ kěnéng wǎn dào shí fēnzhōng.", "en": "Yes, but I might be ten minutes late." }] }] }] },
+
+    { "unit": 27, "lemma": "可是", "pos": "conjunction", "rom": "kěshì", "note": "Means the same as 但是 and is very common in speech.", "related": ["但是", "不过"],
+      "senses": [{ "gloss": ["but", "however"],
+        "examples": [
+          { "ko": "我给他打了电话，可是没人接。", "rom": "Wǒ gěi tā dǎ le diànhuà, kěshì méi rén jiē.", "en": "I called him, but nobody answered.", "form": "可是" },
+          { "ko": "这个房子很大，可是离公司太远。", "rom": "Zhège fángzi hěn dà, kěshì lí gōngsī tài yuǎn.", "en": "This flat is big, but it's too far from work.", "form": "可是" }],
+        "dialogues": [{ "form": "可是", "lines": [
+          { "s": "A", "ko": "晚上一起去看电影吧！", "rom": "Wǎnshang yīqǐ qù kàn diànyǐng ba!", "en": "Let's go to a film together tonight!" },
+          { "s": "B", "ko": "我很想去，可是今晚要加班。", "rom": "Wǒ hěn xiǎng qù, kěshì jīnwǎn yào jiābān.", "en": "I'd love to, but I have to work late tonight." }] }] }] },
+
+    { "unit": 27, "lemma": "不过", "pos": "conjunction", "rom": "bùguò", "note": "A softer, more relaxed 'but', good for adding a small point after something positive.", "related": ["但是", "可是"],
+      "senses": [{ "gloss": ["but", "however", "though"],
+        "examples": [
+          { "ko": "这家饭馆不大，不过菜很好吃。", "rom": "Zhè jiā fànguǎn bù dà, bùguò cài hěn hǎochī.", "en": "This restaurant isn't big, but the food is great.", "form": "不过" },
+          { "ko": "我可以帮你，不过要等一会儿。", "rom": "Wǒ kěyǐ bāng nǐ, bùguò yào děng yīhuìr.", "en": "I can help you, but you'll have to wait a bit.", "form": "不过" }],
+        "dialogues": [{ "form": "不过", "lines": [
+          { "s": "A", "ko": "这本书怎么样？", "rom": "Zhè běn shū zěnmeyàng?", "en": "What's this book like?" },
+          { "s": "B", "ko": "很有意思，不过有点儿难。", "rom": "Hěn yǒu yìsi, bùguò yǒudiǎnr nán.", "en": "It's interesting, though a bit hard." }] }] }] },
+
+    { "unit": 27, "lemma": "虽然", "pos": "conjunction", "rom": "suīrán", "note": "Usually followed by 但是, 可是 or 还是 in the second half: 虽然很累，但是很高兴.", "related": ["但是", "可是"],
+      "senses": [{ "gloss": ["although", "even though"],
+        "examples": [
+          { "ko": "虽然很累，但是我很高兴。", "rom": "Suīrán hěn lèi, dànshì wǒ hěn gāoxìng.", "en": "Although I'm tired, I'm very happy.", "form": "虽然" },
+          { "ko": "虽然下雨了，他们还是去爬山了。", "rom": "Suīrán xiàyǔ le, tāmen háishi qù páshān le.", "en": "Even though it rained, they still went hiking.", "form": "虽然" }],
+        "dialogues": [{ "form": "虽然", "lines": [
+          { "s": "A", "ko": "你的新手机怎么样？", "rom": "Nǐ de xīn shǒujī zěnmeyàng?", "en": "How's your new phone?" },
+          { "s": "B", "ko": "虽然有点儿贵，可是很好用。", "rom": "Suīrán yǒudiǎnr guì, kěshì hěn hǎoyòng.", "en": "It was a bit pricey, but it's great to use." }] }] }] },
+
+    { "unit": 27, "lemma": "而且", "pos": "conjunction", "rom": "érqiě", "note": "Adds a further point, often after 不但: 不但……，而且…….", "related": ["不但"],
+      "senses": [{ "gloss": ["and also", "what's more", "moreover"],
+        "examples": [
+          { "ko": "这儿的东西很便宜，而且很好。", "rom": "Zhèr de dōngxi hěn piányi, érqiě hěn hǎo.", "en": "Things here are cheap, and good too.", "form": "而且" },
+          { "ko": "她会唱歌，而且唱得很好。", "rom": "Tā huì chàng gē, érqiě chàng de hěn hǎo.", "en": "She can sing, and she sings really well.", "form": "而且" }],
+        "dialogues": [{ "form": "而且", "lines": [
+          { "s": "A", "ko": "你为什么喜欢住在这儿？", "rom": "Nǐ wèishénme xǐhuan zhù zài zhèr?", "en": "Why do you like living here?" },
+          { "s": "B", "ko": "离公司近，而且很安静。", "rom": "Lí gōngsī jìn, érqiě hěn ānjìng.", "en": "It's close to work, and it's quiet too." }] }] }] },
+
+    { "unit": 27, "lemma": "不但", "pos": "conjunction", "rom": "bùdàn", "note": "Used with 而且 or 还 in the second half: 不但……，而且…… (not only ..., but also ...).", "related": ["而且"],
+      "senses": [{ "gloss": ["not only"],
+        "examples": [
+          { "ko": "他不但会说英语，而且会说法语。", "rom": "Tā bùdàn huì shuō Yīngyǔ, érqiě huì shuō Fǎyǔ.", "en": "He speaks not only English but also French.", "form": "不但" },
+          { "ko": "这个菜不但好吃，而且很便宜。", "rom": "Zhège cài bùdàn hǎochī, érqiě hěn piányi.", "en": "This dish is not only tasty but also cheap.", "form": "不但" }],
+        "dialogues": [{ "form": "不但", "lines": [
+          { "s": "A", "ko": "你的新同事怎么样？", "rom": "Nǐ de xīn tóngshì zěnmeyàng?", "en": "What's your new colleague like?" },
+          { "s": "B", "ko": "不但工作认真，而且很喜欢帮助别人。", "rom": "Bùdàn gōngzuò rènzhēn, érqiě hěn xǐhuan bāngzhù biérén.", "en": "Not only a hard worker, but always happy to help others." }] }] }] },
+
+    { "unit": 27, "lemma": "或", "pos": "conjunction", "rom": "huò", "note": "A shorter 或者, for statements. In questions use 还是.", "related": ["或者", "还是"],
+      "senses": [{ "gloss": ["or"],
+        "examples": [
+          { "ko": "你可以坐地铁或打车来。", "rom": "Nǐ kěyǐ zuò dìtiě huò dǎchē lái.", "en": "You can come by metro or taxi.", "form": "或" },
+          { "ko": "周六或周日我都有空。", "rom": "Zhōuliù huò zhōurì wǒ dōu yǒu kòng.", "en": "I'm free on either Saturday or Sunday.", "form": "或" }],
+        "dialogues": [{ "form": "或", "lines": [
+          { "s": "A", "ko": "什么时候给您打电话好？", "rom": "Shénme shíhou gěi nín dǎ diànhuà hǎo?", "en": "When's a good time to call you?" },
+          { "s": "B", "ko": "中午或晚上都行。", "rom": "Zhōngwǔ huò wǎnshang dōu xíng.", "en": "Either noon or the evening is fine." }] }] }] },
+
+    { "unit": 27, "lemma": "或者", "pos": "conjunction", "rom": "huòzhě", "note": "或者 is for statements (喝茶或者咖啡都行). To ask 'A or B?', use 还是 (你喝茶还是咖啡？).", "related": ["或", "还是"],
+      "senses": [{ "gloss": ["or", "either ... or"],
+        "examples": [
+          { "ko": "你可以喝茶或者咖啡。", "rom": "Nǐ kěyǐ hē chá huòzhě kāfēi.", "en": "You can have tea or coffee.", "form": "或者" },
+          { "ko": "明天或者后天，我去看你。", "rom": "Míngtiān huòzhě hòutiān, wǒ qù kàn nǐ.", "en": "I'll come and see you tomorrow or the day after.", "form": "或者" }],
+        "dialogues": [{ "form": "或者", "lines": [
+          { "s": "A", "ko": "我们周末去哪儿？", "rom": "Wǒmen zhōumò qù nǎr?", "en": "Where shall we go at the weekend?" },
+          { "s": "B", "ko": "去公园或者去看电影都可以。", "rom": "Qù gōngyuán huòzhě qù kàn diànyǐng dōu kěyǐ.", "en": "The park or a film, either is fine." }] }] }] },
+
+    { "unit": 27, "lemma": "如果", "pos": "conjunction", "rom": "rúguǒ", "note": "The result often starts with 就: 如果下雨，我们就不去了. 的话 can be added at the end of the 'if' part.", "related": ["的话", "只要"],
+      "senses": [{ "gloss": ["if"],
+        "examples": [
+          { "ko": "如果明天下雨，我们就不去了。", "rom": "Rúguǒ míngtiān xiàyǔ, wǒmen jiù bù qù le.", "en": "If it rains tomorrow, we won't go.", "form": "如果" },
+          { "ko": "如果你有问题，就给我打电话。", "rom": "Rúguǒ nǐ yǒu wèntí, jiù gěi wǒ dǎ diànhuà.", "en": "If you have any questions, give me a call.", "form": "如果" }],
+        "dialogues": [{ "form": "如果", "lines": [
+          { "s": "A", "ko": "如果有时间，你想做什么？", "rom": "Rúguǒ yǒu shíjiān, nǐ xiǎng zuò shénme?", "en": "If you had time, what would you like to do?" },
+          { "s": "B", "ko": "我想去云南旅游。", "rom": "Wǒ xiǎng qù Yúnnán lǚyóu.", "en": "I'd like to travel to Yunnan." }] }] }] },
+
+    { "unit": 27, "lemma": "的话", "pos": "particle", "rom": "dehuà", "note": "Goes at the end of the 'if' part, with or without 如果 at the start.", "related": ["如果"],
+      "senses": [{ "gloss": ["if (at the end of a condition)"],
+        "examples": [
+          { "ko": "你忙的话就别来了。", "rom": "Nǐ máng dehuà jiù bié lái le.", "en": "If you're busy, don't come.", "form": "的话" },
+          { "ko": "明天有空的话，一起吃饭吧。", "rom": "Míngtiān yǒu kòng dehuà, yīqǐ chīfàn ba.", "en": "If you're free tomorrow, let's have a meal together.", "form": "的话" }],
+        "dialogues": [{ "form": "的话", "lines": [
+          { "s": "A", "ko": "如果太贵的话怎么办？", "rom": "Rúguǒ tài guì dehuà zěnme bàn?", "en": "What if it's too expensive?" },
+          { "s": "B", "ko": "太贵的话我们就不买了。", "rom": "Tài guì dehuà wǒmen jiù bù mǎi le.", "en": "If it's too expensive, we won't buy it." }] }] }] },
+
+    { "unit": 27, "lemma": "只要", "pos": "conjunction", "rom": "zhǐyào", "note": "Used with 就 in the second half: 只要……就…….", "related": ["如果"],
+      "senses": [{ "gloss": ["as long as", "provided that"],
+        "examples": [
+          { "ko": "只要你喜欢，就买吧。", "rom": "Zhǐyào nǐ xǐhuan, jiù mǎi ba.", "en": "As long as you like it, buy it.", "form": "只要" },
+          { "ko": "只要多练习，你的汉语就会越来越好。", "rom": "Zhǐyào duō liànxí, nǐ de Hànyǔ jiù huì yuè lái yuè hǎo.", "en": "As long as you practise a lot, your Chinese will keep getting better.", "form": "只要" }],
+        "dialogues": [{ "form": "只要", "lines": [
+          { "s": "A", "ko": "我能进去看看吗？", "rom": "Wǒ néng jìnqu kànkan ma?", "en": "Can I go in and have a look?" },
+          { "s": "B", "ko": "可以，只要不照相就行。", "rom": "Kěyǐ, zhǐyào bù zhàoxiàng jiù xíng.", "en": "Sure, as long as you don't take photos." }] }] }] },
+
+    { "unit": 27, "lemma": "然后", "pos": "conjunction", "rom": "ránhòu", "note": "Often follows 先: 先……，然后…… (first ..., then ...).", "related": ["后来"],
+      "senses": [{ "gloss": ["then", "after that"],
+        "examples": [
+          { "ko": "我们先吃饭，然后去看电影。", "rom": "Wǒmen xiān chīfàn, ránhòu qù kàn diànyǐng.", "en": "Let's eat first, then go and see a film.", "form": "然后" },
+          { "ko": "他每天早上先跑步，然后吃早饭。", "rom": "Tā měi tiān zǎoshang xiān pǎobù, ránhòu chī zǎofàn.", "en": "Every morning he goes for a run first, then has breakfast.", "form": "然后" }],
+        "dialogues": [{ "form": "然后", "lines": [
+          { "s": "A", "ko": "请问，去动物园怎么走？", "rom": "Qǐngwèn, qù dòngwùyuán zěnme zǒu?", "en": "Excuse me, how do I get to the zoo?" },
+          { "s": "B", "ko": "先坐地铁二号线，然后换公共汽车。", "rom": "Xiān zuò dìtiě èr hào xiàn, ránhòu huàn gōnggòng qìchē.", "en": "First take Metro Line 2, then change to a bus." }] }] }] },
+
+    { "unit": 27, "lemma": "后来", "pos": "noun", "rom": "hòulái", "note": "Only for the past (what happened afterwards). For the future, use 以后.", "related": ["然后", "以后"],
+      "senses": [{ "gloss": ["later", "afterwards"],
+        "examples": [
+          { "ko": "我们以前是同学，后来成了好朋友。", "rom": "Wǒmen yǐqián shì tóngxué, hòulái chéng le hǎo péngyou.", "en": "We were classmates, and later we became good friends.", "form": "后来" },
+          { "ko": "他一开始不习惯北京，后来就习惯了。", "rom": "Tā yī kāishǐ bù xíguàn Běijīng, hòulái jiù xíguàn le.", "en": "At first he wasn't used to Beijing, but later he got used to it.", "form": "后来" }],
+        "dialogues": [{ "form": "后来", "lines": [
+          { "s": "A", "ko": "你丢的手机找到了吗？", "rom": "Nǐ diū de shǒujī zhǎodào le ma?", "en": "Did you find the phone you lost?" },
+          { "s": "B", "ko": "找到了，后来有人给我送回来了。", "rom": "Zhǎodào le, hòulái yǒu rén gěi wǒ sòng huílai le.", "en": "Yes, someone brought it back to me later." }] }] }] },
+
+    { "unit": 27, "lemma": "为", "pos": "preposition", "rom": "wèi", "related": ["为什么"],
+      "senses": [{ "gloss": ["for", "for the sake of"],
+        "examples": [
+          { "ko": "妈妈为我们做了一桌菜。", "rom": "Māma wèi wǒmen zuò le yī zhuō cài.", "en": "Mum cooked a whole table of dishes for us.", "form": "为" },
+          { "ko": "大家都为他高兴。", "rom": "Dàjiā dōu wèi tā gāoxìng.", "en": "Everyone is happy for him.", "form": "为" }],
+        "dialogues": [{ "form": "为", "lines": [
+          { "s": "A", "ko": "这么多菜，都是为我做的？", "rom": "Zhème duō cài, dōu shì wèi wǒ zuò de?", "en": "All these dishes, you made them for me?" },
+          { "s": "B", "ko": "是啊，今天是你的生日嘛。", "rom": "Shì a, jīntiān shì nǐ de shēngrì ma.", "en": "Of course, it's your birthday today." }] }] }] },
+
+    { "unit": 27, "lemma": "为什么", "pos": "pronoun", "rom": "wèishénme", "note": "The answer usually starts with 因为.", "related": ["因为", "为", "原因"],
+      "senses": [{ "gloss": ["why"],
+        "examples": [
+          { "ko": "你为什么不吃早饭？", "rom": "Nǐ wèishénme bù chī zǎofàn?", "en": "Why don't you eat breakfast?", "form": "为什么" },
+          { "ko": "我不知道他为什么没来。", "rom": "Wǒ bù zhīdào tā wèishénme méi lái.", "en": "I don't know why he didn't come.", "form": "为什么" }],
+        "dialogues": [{ "form": "为什么", "lines": [
+          { "s": "A", "ko": "你为什么来上海工作？", "rom": "Nǐ wèishénme lái Shànghǎi gōngzuò?", "en": "Why did you come to work in Shanghai?" },
+          { "s": "B", "ko": "因为这儿机会多。", "rom": "Yīnwèi zhèr jīhuì duō.", "en": "Because there are lots of opportunities here." }] }] }] },
+
+    { "unit": 27, "lemma": "原因", "pos": "noun", "rom": "yuányīn", "related": ["因为", "结果"],
+      "senses": [{ "gloss": ["reason", "cause"],
+        "examples": [
+          { "ko": "他没说不来的原因。", "rom": "Tā méi shuō bù lái de yuányīn.", "en": "He didn't say why he wasn't coming.", "form": "原因" },
+          { "ko": "我们得找到问题的原因。", "rom": "Wǒmen děi zhǎodào wèntí de yuányīn.", "en": "We need to find the cause of the problem.", "form": "原因" }],
+        "dialogues": [{ "form": "原因", "lines": [
+          { "s": "A", "ko": "你为什么要换工作？", "rom": "Nǐ wèishénme yào huàn gōngzuò?", "en": "Why do you want to change jobs?" },
+          { "s": "B", "ko": "原因很简单，离家太远了。", "rom": "Yuányīn hěn jiǎndān, lí jiā tài yuǎn le.", "en": "The reason is simple: it's too far from home." }] }] }] },
+
+    { "unit": 27, "lemma": "结果", "pos": "noun", "rom": "jiéguǒ", "note": "At the start of a clause, 结果 means 'and in the end', often for something that didn't go to plan.", "related": ["原因"],
+      "senses": [{ "gloss": ["result", "outcome", "in the end"],
+        "examples": [
+          { "ko": "考试结果明天出来。", "rom": "Kǎoshì jiéguǒ míngtiān chūlai.", "en": "The exam results come out tomorrow.", "form": "结果" },
+          { "ko": "我想早点儿睡，结果看手机看到两点。", "rom": "Wǒ xiǎng zǎo diǎnr shuì, jiéguǒ kàn shǒujī kàn dào liǎng diǎn.", "en": "I meant to go to bed early, but ended up on my phone till two.", "form": "结果" }],
+        "dialogues": [{ "form": "结果", "lines": [
+          { "s": "A", "ko": "比赛结果怎么样？", "rom": "Bǐsài jiéguǒ zěnmeyàng?", "en": "How did the match turn out?" },
+          { "s": "B", "ko": "我们赢了，二比一！", "rom": "Wǒmen yíng le, èr bǐ yī!", "en": "We won, two-one!" }] }] }] }
+  ]
+}

@@ -28,6 +28,20 @@ const TIERS = {
       { words: 497, goal: 'Everything in HSK 1: short everyday conversations.' },
     ],
   },
+  // Word targets count from the start of the course, like the Korean tiers.
+  hsk2: {
+    id: 'hsk2',
+    name: 'HSK 2',
+    curriculum: 'HSK 3.0 (2021) level 2',
+    targetWords: 1244,
+    topik: 'HSK 3.0',
+    goal: 'Talk about your plans, health, weather, travel, work and study, give reasons and compare things, in short connected sentences.',
+    milestones: [
+      { words: 750, goal: 'Weather, health, travel and everyday plans.' },
+      { words: 1000, goal: 'Give reasons, compare things and say how often.' },
+      { words: 1244, goal: 'Everything in HSK 2: simple conversations on familiar topics.' },
+    ],
+  },
 };
 
 const draftPath = process.argv[2];

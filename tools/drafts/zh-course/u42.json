@@ -1,0 +1,185 @@
+{
+  "tier": "hsk2",
+  "units": [{ "id": 42, "title": "Feelings", "goal": "Say how you feel: happy, sad, moved, worried or afraid." }],
+  "entries": [
+    { "unit": 42, "lemma": "开心", "pos": "adjective", "rom": "kāixīn", "related": ["高兴", "快乐"],
+      "senses": [{ "gloss": ["happy", "glad", "having fun"],
+        "examples": [
+          { "ko": "今天和朋友们玩得很开心。", "rom": "Jīntiān hé péngyoumen wán de hěn kāixīn.", "en": "I had a lot of fun with my friends today.", "form": "开心" },
+          { "ko": "收到你的信，我非常开心。", "rom": "Shōudào nǐ de xìn, wǒ fēicháng kāixīn.", "en": "I was so happy to get your letter.", "form": "开心" }],
+        "dialogues": [{ "form": "开心", "lines": [
+          { "s": "A", "ko": "你今天怎么这么开心？", "rom": "Nǐ jīntiān zěnme zhème kāixīn?", "en": "Why are you so happy today?" },
+          { "s": "B", "ko": "我数学考了一百分！", "rom": "Wǒ shùxué kǎole yībǎi fēn!", "en": "I got a hundred in maths!" }] }] }] },
+
+    { "unit": 42, "lemma": "快乐", "pos": "adjective", "rom": "kuàilè", "note": "Common in wishes: 生日快乐 \"happy birthday\", 新年快乐 \"happy new year\".", "related": ["开心", "高兴"],
+      "senses": [{ "gloss": ["happy", "joyful"],
+        "examples": [
+          { "ko": "祝你新年快乐，身体健康！", "rom": "Zhù nǐ xīnnián kuàilè, shēntǐ jiànkāng!", "en": "Happy New Year, and wishing you good health!", "form": "快乐" },
+          { "ko": "和家人在一起，我觉得很快乐。", "rom": "Hé jiārén zài yīqǐ, wǒ juéde hěn kuàilè.", "en": "I feel very happy when I'm with my family.", "form": "快乐" }],
+        "dialogues": [{ "form": "快乐", "lines": [
+          { "s": "A", "ko": "王老师，祝您节日快乐！", "rom": "Wáng lǎoshī, zhù nín jiérì kuàilè!", "en": "Happy holidays, Teacher Wang!" },
+          { "s": "B", "ko": "谢谢你们，也祝大家快乐！", "rom": "Xièxie nǐmen, yě zhù dàjiā kuàilè!", "en": "Thank you, and happy holidays to you all too!" }] }] }] },
+
+    { "unit": 42, "lemma": "难过", "pos": "adjective", "rom": "nánguò", "related": ["开心"],
+      "senses": [{ "gloss": ["sad", "upset"],
+        "examples": [
+          { "ko": "听到这个消息，她很难过。", "rom": "Tīngdào zhège xiāoxi, tā hěn nánguò.", "en": "She was very sad to hear the news.", "form": "难过" },
+          { "ko": "别难过了，下次会更好的。", "rom": "Bié nánguò le, xià cì huì gèng hǎo de.", "en": "Don't be sad. It'll go better next time.", "form": "难过" }],
+        "dialogues": [{ "form": "难过", "lines": [
+          { "s": "A", "ko": "你怎么了？看起来很难过。", "rom": "Nǐ zěnme le? Kàn qǐlai hěn nánguò.", "en": "What's wrong? You look really sad." },
+          { "s": "B", "ko": "我的小狗找不到了。", "rom": "Wǒ de xiǎo gǒu zhǎo bu dào le.", "en": "I can't find my puppy." }] }] }] },
+
+    { "unit": 42, "lemma": "感动", "pos": "verb", "rom": "gǎndòng",
+      "senses": [{ "gloss": ["to move (someone)", "moved", "touched"],
+        "examples": [
+          { "ko": "这个电影让我很感动。", "rom": "Zhège diànyǐng ràng wǒ hěn gǎndòng.", "en": "This film really moved me.", "form": "感动" },
+          { "ko": "他说的话感动了大家。", "rom": "Tā shuō de huà gǎndòngle dàjiā.", "en": "What he said touched everyone.", "form": "感动" }],
+        "dialogues": [{ "form": "感动", "lines": [
+          { "s": "A", "ko": "你怎么哭了？", "rom": "Nǐ zěnme kū le?", "en": "Why are you crying?" },
+          { "s": "B", "ko": "这本书太让人感动了。", "rom": "Zhè běn shū tài ràng rén gǎndòng le.", "en": "This book is so moving." }] }] }] },
+
+    { "unit": 42, "lemma": "感到", "pos": "verb", "rom": "gǎndào", "related": ["感觉", "觉得"],
+      "senses": [{ "gloss": ["to feel"],
+        "examples": [
+          { "ko": "外面风很大，我感到有点儿冷。", "rom": "Wàimiàn fēng hěn dà, wǒ gǎndào yǒudiǎnr lěng.", "en": "It's very windy outside; I feel a bit cold.", "form": "感到" },
+          { "ko": "能和你们一起工作，我感到很高兴。", "rom": "Néng hé nǐmen yīqǐ gōngzuò, wǒ gǎndào hěn gāoxìng.", "en": "I'm very happy to be working with you all.", "form": "感到" }],
+        "dialogues": [{ "form": "感到", "lines": [
+          { "s": "A", "ko": "第一次来北京，你感到怎么样？", "rom": "Dì yī cì lái Běijīng, nǐ gǎndào zěnmeyàng?", "en": "How do you feel about your first time in Beijing?" },
+          { "s": "B", "ko": "感到很开心，这里的人都很热情。", "rom": "Gǎndào hěn kāixīn, zhèlǐ de rén dōu hěn rèqíng.", "en": "I'm really happy. People here are so friendly." }] }] }] },
+
+    { "unit": 42, "lemma": "感觉", "pos": "verb", "rom": "gǎnjué", "note": "Also a noun: 这种感觉 \"this feeling\".", "related": ["感到", "觉得"],
+      "senses": [{ "gloss": ["to feel", "feeling"],
+        "examples": [
+          { "ko": "我感觉今天比昨天热。", "rom": "Wǒ gǎnjué jīntiān bǐ zuótiān rè.", "en": "I feel like today is hotter than yesterday.", "form": "感觉" },
+          { "ko": "第一次坐飞机的感觉很好。", "rom": "Dì yī cì zuò fēijī de gǎnjué hěn hǎo.", "en": "Flying for the first time felt great.", "form": "感觉" }],
+        "dialogues": [{ "form": "感觉", "lines": [
+          { "s": "A", "ko": "吃了药以后，你感觉怎么样？", "rom": "Chīle yào yǐhòu, nǐ gǎnjué zěnmeyàng?", "en": "How do you feel after taking the medicine?" },
+          { "s": "B", "ko": "感觉好多了，谢谢。", "rom": "Gǎnjué hǎo duō le, xièxie.", "en": "I feel much better, thanks." }] }] }] },
+
+    { "unit": 42, "lemma": "心情", "pos": "noun", "rom": "xīnqíng",
+      "senses": [{ "gloss": ["mood", "frame of mind"],
+        "examples": [
+          { "ko": "天气好，心情也好。", "rom": "Tiānqì hǎo, xīnqíng yě hǎo.", "en": "Good weather, good mood.", "form": "心情" },
+          { "ko": "他今天心情不太好，别找他。", "rom": "Tā jīntiān xīnqíng bù tài hǎo, bié zhǎo tā.", "en": "He's not in a good mood today; leave him alone.", "form": "心情" }],
+        "dialogues": [{ "form": "心情", "lines": [
+          { "s": "A", "ko": "你今天心情不错啊！", "rom": "Nǐ jīntiān xīnqíng bùcuò a!", "en": "You're in a good mood today!" },
+          { "s": "B", "ko": "是啊，我找到新工作了。", "rom": "Shì a, wǒ zhǎodào xīn gōngzuò le.", "en": "Yes, I've found a new job." }] }] }] },
+
+    { "unit": 42, "lemma": "心里", "pos": "noun", "rom": "xīnli", "related": ["心中"],
+      "senses": [{ "gloss": ["in one's heart", "in one's mind"],
+        "examples": [
+          { "ko": "孩子还没回来，妈妈心里很着急。", "rom": "Háizi hái méi huílai, māma xīnli hěn zháojí.", "en": "The child isn't back yet, and Mum is very worried.", "form": "心里" },
+          { "ko": "有什么话就说吧，别放在心里。", "rom": "Yǒu shénme huà jiù shuō ba, bié fàng zài xīnli.", "en": "If you have something to say, say it. Don't keep it to yourself.", "form": "心里" }],
+        "dialogues": [{ "form": "心里", "lines": [
+          { "s": "A", "ko": "你一直不说话，心里在想什么？", "rom": "Nǐ yīzhí bù shuōhuà, xīnli zài xiǎng shénme?", "en": "You've been quiet the whole time. What's on your mind?" },
+          { "s": "B", "ko": "我在想明天的考试。", "rom": "Wǒ zài xiǎng míngtiān de kǎoshì.", "en": "I'm thinking about tomorrow's exam." }] }] }] },
+
+    { "unit": 42, "lemma": "心中", "pos": "noun", "rom": "xīnzhōng", "note": "A little more written than 心里.", "related": ["心里"],
+      "senses": [{ "gloss": ["in one's heart", "in one's mind"],
+        "examples": [
+          { "ko": "她是我心中最好的老师。", "rom": "Tā shì wǒ xīnzhōng zuì hǎo de lǎoshī.", "en": "In my heart, she's the best teacher.", "form": "心中" },
+          { "ko": "他心中只有工作。", "rom": "Tā xīnzhōng zhǐ yǒu gōngzuò.", "en": "All he cares about is work.", "form": "心中" }],
+        "dialogues": [{ "form": "心中", "lines": [
+          { "s": "A", "ko": "你心中最想去的大学是哪个？", "rom": "Nǐ xīnzhōng zuì xiǎng qù de dàxué shì nǎge?", "en": "Which university do you most want to go to?" },
+          { "s": "B", "ko": "北京大学，我一直想去那儿。", "rom": "Běijīng Dàxué, wǒ yīzhí xiǎng qù nàr.", "en": "Peking University. I've always wanted to go there." }] }] }] },
+
+    { "unit": 42, "lemma": "放心", "pos": "verb", "rom": "fàngxīn",
+      "senses": [{ "gloss": ["to not worry", "to feel at ease"],
+        "examples": [
+          { "ko": "放心吧，我到了就给你打电话。", "rom": "Fàngxīn ba, wǒ dàole jiù gěi nǐ dǎ diànhuà.", "en": "Don't worry, I'll call you as soon as I get there.", "form": "放心" },
+          { "ko": "孩子一个人出去，妈妈不放心。", "rom": "Háizi yī ge rén chūqu, māma bù fàngxīn.", "en": "Mum doesn't feel easy about the child going out alone.", "form": "放心" }],
+        "dialogues": [{ "form": "放心", "lines": [
+          { "s": "A", "ko": "你的病好了吗？", "rom": "Nǐ de bìng hǎo le ma?", "en": "Are you better now?" },
+          { "s": "B", "ko": "已经好了，你放心吧。", "rom": "Yǐjīng hǎo le, nǐ fàngxīn ba.", "en": "I'm fine now, don't worry." }] }] }] },
+
+    { "unit": 42, "lemma": "关心", "pos": "verb", "rom": "guānxīn",
+      "senses": [{ "gloss": ["to care about", "to be concerned about"],
+        "examples": [
+          { "ko": "张老师很关心学生的生活。", "rom": "Zhāng lǎoshī hěn guānxīn xuésheng de shēnghuó.", "en": "Teacher Zhang really cares about the students' lives.", "form": "关心" },
+          { "ko": "谢谢大家的关心，我已经好多了。", "rom": "Xièxie dàjiā de guānxīn, wǒ yǐjīng hǎo duō le.", "en": "Thank you all for your concern. I'm much better now.", "form": "关心" }],
+        "dialogues": [{ "form": "关心", "lines": [
+          { "s": "A", "ko": "你最近工作累不累？", "rom": "Nǐ zuìjìn gōngzuò lèi bu lèi?", "en": "Has work been tiring lately?" },
+          { "s": "B", "ko": "还好，谢谢你关心。", "rom": "Hái hǎo, xièxie nǐ guānxīn.", "en": "It's OK. Thanks for asking." }] }] }] },
+
+    { "unit": 42, "lemma": "急", "pos": "adjective", "rom": "jí", "related": ["着急"],
+      "senses": [{ "gloss": ["anxious", "in a hurry", "urgent"],
+        "examples": [
+          { "ko": "别急，慢慢说。", "rom": "Bié jí, mànmàn shuō.", "en": "Don't panic. Say it slowly.", "form": "急" },
+          { "ko": "我有急事，得先走了。", "rom": "Wǒ yǒu jíshì, děi xiān zǒu le.", "en": "Something urgent has come up; I have to go.", "form": "急" }],
+        "dialogues": [{ "form": "急", "lines": [
+          { "s": "A", "ko": "快点儿，电影马上就要开始了！", "rom": "Kuài diǎnr, diànyǐng mǎshàng jiù yào kāishǐ le!", "en": "Hurry up, the film's just about to start!" },
+          { "s": "B", "ko": "急什么？还有十分钟呢。", "rom": "Jí shénme? Hái yǒu shí fēnzhōng ne.", "en": "What's the rush? There are still ten minutes." }] }] }] },
+
+    { "unit": 42, "lemma": "怕", "pos": "verb", "rom": "pà", "related": ["可怕"],
+      "senses": [{ "gloss": ["to be afraid of", "to fear", "to worry that"],
+        "examples": [
+          { "ko": "我妹妹很怕狗。", "rom": "Wǒ mèimei hěn pà gǒu.", "en": "My little sister is really afraid of dogs.", "form": "怕" },
+          { "ko": "我怕路上车多，所以早点儿出门。", "rom": "Wǒ pà lùshang chē duō, suǒyǐ zǎo diǎnr chūmén.", "en": "I was worried about traffic, so I left early.", "form": "怕" }],
+        "dialogues": [{ "form": "怕", "lines": [
+          { "s": "A", "ko": "哈尔滨冬天很冷，你怕不怕冷？", "rom": "Hā'ěrbīn dōngtiān hěn lěng, nǐ pà bu pà lěng?", "en": "Harbin is very cold in winter. Do you mind the cold?" },
+          { "s": "B", "ko": "不怕，我是东北人。", "rom": "Bù pà, wǒ shì Dōngběirén.", "en": "Not at all, I'm from the Northeast." }] }] }] },
+
+    { "unit": 42, "lemma": "可怕", "pos": "adjective", "rom": "kěpà", "related": ["怕"],
+      "senses": [{ "gloss": ["scary", "terrible", "frightening"],
+        "examples": [
+          { "ko": "昨天晚上的雨真可怕。", "rom": "Zuótiān wǎnshang de yǔ zhēn kěpà.", "en": "Last night's rain was really frightening.", "form": "可怕" },
+          { "ko": "这个电影太可怕了，我不想看。", "rom": "Zhège diànyǐng tài kěpà le, wǒ bù xiǎng kàn.", "en": "This film is too scary; I don't want to watch it.", "form": "可怕" }],
+        "dialogues": [{ "form": "可怕", "lines": [
+          { "s": "A", "ko": "你听说了吗？前面路上出事了。", "rom": "Nǐ tīngshuō le ma? Qiánmiàn lùshang chūshì le.", "en": "Have you heard? There's been an accident on the road ahead." },
+          { "s": "B", "ko": "真可怕，大家都没事吧？", "rom": "Zhēn kěpà, dàjiā dōu méishì ba?", "en": "How awful. Is everyone all right?" }] }] }] },
+
+    { "unit": 42, "lemma": "哭", "pos": "verb", "rom": "kū", "related": ["笑"],
+      "senses": [{ "gloss": ["to cry", "to weep"],
+        "examples": [
+          { "ko": "孩子饿了，一直在哭。", "rom": "Háizi è le, yīzhí zài kū.", "en": "The baby is hungry and has been crying the whole time.", "form": "哭" },
+          { "ko": "别哭了，我们再找找。", "rom": "Bié kū le, wǒmen zài zhǎozhao.", "en": "Don't cry. Let's look again.", "form": "哭" }],
+        "dialogues": [{ "form": "哭", "lines": [
+          { "s": "A", "ko": "小红为什么哭了？", "rom": "Xiǎohóng wèishénme kū le?", "en": "Why is Xiaohong crying?" },
+          { "s": "B", "ko": "她的新手机丢了。", "rom": "Tā de xīn shǒujī diū le.", "en": "She lost her new phone." }] }] }] },
+
+    { "unit": 42, "lemma": "满意", "pos": "adjective", "rom": "mǎnyì", "note": "Say who you are pleased with using 对: 我对他很满意.", "related": ["不满"],
+      "senses": [{ "gloss": ["satisfied", "pleased"],
+        "examples": [
+          { "ko": "老师对我的作文很满意。", "rom": "Lǎoshī duì wǒ de zuòwén hěn mǎnyì.", "en": "The teacher was pleased with my essay.", "form": "满意" },
+          { "ko": "这个房间您满意吗？", "rom": "Zhège fángjiān nín mǎnyì ma?", "en": "Are you happy with this room?", "form": "满意" }],
+        "dialogues": [{ "form": "满意", "lines": [
+          { "s": "A", "ko": "您对我们的服务满意吗？", "rom": "Nín duì wǒmen de fúwù mǎnyì ma?", "en": "Are you satisfied with our service?" },
+          { "s": "B", "ko": "很满意，菜也很好吃。", "rom": "Hěn mǎnyì, cài yě hěn hǎochī.", "en": "Very. The food was delicious too." }] }] }] },
+
+    { "unit": 42, "lemma": "不满", "pos": "adjective", "rom": "bùmǎn", "related": ["满意"],
+      "senses": [{ "gloss": ["dissatisfied", "unhappy (with)"],
+        "examples": [
+          { "ko": "他对新工作有点儿不满。", "rom": "Tā duì xīn gōngzuò yǒudiǎnr bùmǎn.", "en": "He's a bit unhappy with his new job.", "form": "不满" },
+          { "ko": "大家对这家饭馆的服务很不满。", "rom": "Dàjiā duì zhè jiā fànguǎn de fúwù hěn bùmǎn.", "en": "Everyone was unhappy with the service at this restaurant.", "form": "不满" }],
+        "dialogues": [{ "form": "不满", "lines": [
+          { "s": "A", "ko": "你对这次的成绩不满吗？", "rom": "Nǐ duì zhè cì de chéngjì bùmǎn ma?", "en": "Are you unhappy with your results this time?" },
+          { "s": "B", "ko": "有一点儿，我觉得我能考得更好。", "rom": "Yǒu yīdiǎnr, wǒ juéde wǒ néng kǎo de gèng hǎo.", "en": "A little. I think I could have done better." }] }] }] },
+
+    { "unit": 42, "lemma": "信心", "pos": "noun", "rom": "xìnxīn",
+      "senses": [{ "gloss": ["confidence"],
+        "examples": [
+          { "ko": "我对明天的比赛很有信心。", "rom": "Wǒ duì míngtiān de bǐsài hěn yǒu xìnxīn.", "en": "I'm very confident about tomorrow's match.", "form": "信心" },
+          { "ko": "别没有信心，你一定行。", "rom": "Bié méiyǒu xìnxīn, nǐ yīdìng xíng.", "en": "Don't lose confidence. You can definitely do it.", "form": "信心" }],
+        "dialogues": [{ "form": "信心", "lines": [
+          { "s": "A", "ko": "你有信心考上大学吗？", "rom": "Nǐ yǒu xìnxīn kǎoshàng dàxué ma?", "en": "Are you confident you'll get into university?" },
+          { "s": "B", "ko": "有，我每天都在努力复习。", "rom": "Yǒu, wǒ měi tiān dōu zài nǔlì fùxí.", "en": "Yes, I'm revising hard every day." }] }] }] },
+
+    { "unit": 42, "lemma": "爱情", "pos": "noun", "rom": "àiqíng", "note": "Only romantic love; love for family or friends is 爱.", "related": ["爱"],
+      "senses": [{ "gloss": ["love (romantic)"],
+        "examples": [
+          { "ko": "这是一个美丽的爱情故事。", "rom": "Zhè shì yī ge měilì de àiqíng gùshi.", "en": "This is a beautiful love story.", "form": "爱情" },
+          { "ko": "他们的爱情让人很感动。", "rom": "Tāmen de àiqíng ràng rén hěn gǎndòng.", "en": "Their love for each other is very moving.", "form": "爱情" }],
+        "dialogues": [{ "form": "爱情", "lines": [
+          { "s": "A", "ko": "周末你想看什么电影？", "rom": "Zhōumò nǐ xiǎng kàn shénme diànyǐng?", "en": "What film do you want to see at the weekend?" },
+          { "s": "B", "ko": "我想看那个新的爱情电影。", "rom": "Wǒ xiǎng kàn nàge xīn de àiqíng diànyǐng.", "en": "I'd like to see that new romance." }] }] }] },
+
+    { "unit": 42, "lemma": "气", "pos": "verb", "rom": "qì", "note": "气 also means air or gas, as in 空气 and 天气. 生气 is the usual word for \"to get angry\".", "related": ["生气"],
+      "senses": [{ "gloss": ["to make angry", "to be angry", "anger"],
+        "examples": [
+          { "ko": "他说的话真气人。", "rom": "Tā shuō de huà zhēn qì rén.", "en": "What he said is really infuriating.", "form": "气" },
+          { "ko": "妈妈气得一句话也不说。", "rom": "Māma qì de yī jù huà yě bù shuō.", "en": "Mum was too angry to say a word.", "form": "气" }],
+        "dialogues": [{ "form": "气", "lines": [
+          { "s": "A", "ko": "你还在气我吗？", "rom": "Nǐ hái zài qì wǒ ma?", "en": "Are you still angry with me?" },
+          { "s": "B", "ko": "不气了，下次别再迟到了。", "rom": "Bù qì le, xià cì bié zài chídào le.", "en": "Not any more. Just don't be late again." }] }] }] }
+  ]
+}

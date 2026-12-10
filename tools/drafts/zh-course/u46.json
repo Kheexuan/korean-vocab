@@ -1,0 +1,193 @@
+{
+  "tier": "hsk2",
+  "units": [{ "id": 46, "title": "This way and that way", "goal": "Compare things and give examples with like this, like that, the same and different." }],
+  "entries": [
+    { "unit": 46, "lemma": "这样", "pos": "pronoun", "rom": "zhèyàng", "related": ["那样", "这么"],
+      "senses": [{ "gloss": ["like this", "this way", "so"],
+        "examples": [
+          { "ko": "你别这样说，他会不高兴的。", "rom": "Nǐ bié zhèyàng shuō, tā huì bù gāoxìng de.", "en": "Don't put it like that, he'll be upset.", "form": "这样" },
+          { "ko": "这个字应该这样写。", "rom": "Zhège zì yīnggāi zhèyàng xiě.", "en": "This character should be written like this.", "form": "这样" }],
+        "dialogues": [{ "form": "这样", "lines": [
+          { "s": "A", "ko": "这个菜是怎么做的？", "rom": "Zhège cài shì zěnme zuò de?", "en": "How do you make this dish?" },
+          { "s": "B", "ko": "很简单，你看，这样做就行了。", "rom": "Hěn jiǎndān, nǐ kàn, zhèyàng zuò jiù xíng le.", "en": "It's easy. Look, you just do it like this." }] }] }] },
+
+    { "unit": 46, "lemma": "那样", "pos": "pronoun", "rom": "nàyàng", "related": ["这样", "那么"],
+      "senses": [{ "gloss": ["like that", "that way", "so"],
+        "examples": [
+          { "ko": "我也想像他那样说中文。", "rom": "Wǒ yě xiǎng xiàng tā nàyàng shuō Zhōngwén.", "en": "I want to speak Chinese like him too.", "form": "那样" },
+          { "ko": "那样做不太好吧？", "rom": "Nàyàng zuò bù tài hǎo ba?", "en": "Doing it that way isn't a good idea, is it?", "form": "那样" }],
+        "dialogues": [{ "form": "那样", "lines": [
+          { "s": "A", "ko": "我们坐飞机去上海吧？", "rom": "Wǒmen zuò fēijī qù Shànghǎi ba?", "en": "Shall we fly to Shanghai?" },
+          { "s": "B", "ko": "那样太贵了，还是坐高铁吧。", "rom": "Nàyàng tài guì le, háishi zuò gāotiě ba.", "en": "That's too expensive. Let's take the high-speed train instead." }] }] }] },
+
+    { "unit": 46, "lemma": "这么", "pos": "pronoun", "rom": "zhème", "note": "Goes before an adjective or verb: 这么热 'so hot', 这么做 'do it like this'.", "related": ["那么", "这样"],
+      "senses": [{ "gloss": ["so (this much)", "like this"],
+        "examples": [
+          { "ko": "今天怎么这么热？", "rom": "Jīntiān zěnme zhème rè?", "en": "Why is it so hot today?", "form": "这么" },
+          { "ko": "这么多菜，我们吃不完。", "rom": "Zhème duō cài, wǒmen chī bù wán.", "en": "There's so much food, we can't finish it.", "form": "这么" }],
+        "dialogues": [{ "form": "这么", "lines": [
+          { "s": "A", "ko": "你怎么这么早就来了？", "rom": "Nǐ zěnme zhème zǎo jiù lái le?", "en": "How come you're here so early?" },
+          { "s": "B", "ko": "我怕晚了，所以早点儿出门了。", "rom": "Wǒ pà wǎn le, suǒyǐ zǎo diǎnr chūmén le.", "en": "I was afraid of being late, so I left a bit early." }] }] }] },
+
+    { "unit": 46, "lemma": "那么", "pos": "pronoun", "rom": "nàme", "related": ["这么", "那样"],
+      "senses": [
+        { "gloss": ["so (that much)", "like that"], "note": "A 没有 B 那么… means A is not as … as B.",
+          "examples": [
+            { "ko": "他没有你那么高。", "rom": "Tā méiyǒu nǐ nàme gāo.", "en": "He isn't as tall as you.", "form": "那么" },
+            { "ko": "外面没有你想的那么冷。", "rom": "Wàimiàn méiyǒu nǐ xiǎng de nàme lěng.", "en": "It isn't as cold outside as you think.", "form": "那么" }],
+          "dialogues": [{ "form": "那么", "lines": [
+            { "s": "A", "ko": "这个包要两千块。", "rom": "Zhège bāo yào liǎngqiān kuài.", "en": "This bag costs two thousand yuan." },
+            { "s": "B", "ko": "那么贵？那我不买了。", "rom": "Nàme guì? Nà wǒ bù mǎi le.", "en": "That expensive? Then I won't buy it." }] }] },
+        { "gloss": ["then", "in that case"],
+          "examples": [
+            { "ko": "你不想去，那么我一个人去吧。", "rom": "Nǐ bù xiǎng qù, nàme wǒ yī ge rén qù ba.", "en": "If you don't want to go, then I'll go on my own.", "form": "那么" },
+            { "ko": "那么，我们明天见。", "rom": "Nàme, wǒmen míngtiān jiàn.", "en": "Well then, see you tomorrow.", "form": "那么" }],
+          "dialogues": [{ "form": "那么", "lines": [
+            { "s": "A", "ko": "我今天下午没有时间。", "rom": "Wǒ jīntiān xiàwǔ méiyǒu shíjiān.", "en": "I don't have time this afternoon." },
+            { "s": "B", "ko": "那么明天上午怎么样？", "rom": "Nàme míngtiān shàngwǔ zěnmeyàng?", "en": "Then how about tomorrow morning?" }] }] }] },
+
+    { "unit": 46, "lemma": "怎样", "pos": "pronoun", "rom": "zěnyàng", "note": "A little more formal than 怎么 and 怎么样; common in writing and in titles.", "related": ["怎么样"],
+      "senses": [{ "gloss": ["how", "in what way"],
+        "examples": [
+          { "ko": "怎样才能学好中文？", "rom": "Zěnyàng cái néng xuéhǎo Zhōngwén?", "en": "How can you learn Chinese well?", "form": "怎样" },
+          { "ko": "我不知道怎样回答他。", "rom": "Wǒ bù zhīdào zěnyàng huídá tā.", "en": "I don't know how to answer him.", "form": "怎样" }],
+        "dialogues": [{ "form": "怎样", "lines": [
+          { "s": "A", "ko": "请问，去火车站怎样走？", "rom": "Qǐngwèn, qù huǒchēzhàn zěnyàng zǒu?", "en": "Excuse me, how do I get to the railway station?" },
+          { "s": "B", "ko": "一直往前走，到路口往左。", "rom": "Yīzhí wǎng qián zǒu, dào lùkǒu wǎng zuǒ.", "en": "Go straight ahead and turn left at the crossing." }] }] }] },
+
+    { "unit": 46, "lemma": "怎么样", "pos": "pronoun", "rom": "zěnmeyàng", "note": "At the end of a suggestion it means 'how about it?'.", "related": ["怎样"],
+      "senses": [{ "gloss": ["how is it?", "how about…?"],
+        "examples": [
+          { "ko": "你的新家怎么样？", "rom": "Nǐ de xīn jiā zěnmeyàng?", "en": "How's your new place?", "form": "怎么样" },
+          { "ko": "晚上我们去看电影，怎么样？", "rom": "Wǎnshang wǒmen qù kàn diànyǐng, zěnmeyàng?", "en": "Let's see a film tonight. How about it?", "form": "怎么样" }],
+        "dialogues": [{ "form": "怎么样", "lines": [
+          { "s": "A", "ko": "这家饭馆的菜怎么样？", "rom": "Zhè jiā fànguǎn de cài zěnmeyàng?", "en": "What's the food like at this restaurant?" },
+          { "s": "B", "ko": "挺好吃的，就是有点儿贵。", "rom": "Tǐng hǎochī de, jiùshì yǒudiǎnr guì.", "en": "Pretty good, it's just a bit pricey." }] }] }] },
+
+    { "unit": 46, "lemma": "怎么办", "pos": "expression", "rom": "zěnmebàn",
+      "senses": [{ "gloss": ["what should I do?", "what can be done?"],
+        "examples": [
+          { "ko": "我的手机坏了，怎么办？", "rom": "Wǒ de shǒujī huài le, zěnmebàn?", "en": "My phone's broken. What do I do?", "form": "怎么办" },
+          { "ko": "要是明天下雨，怎么办？", "rom": "Yàoshi míngtiān xiàyǔ, zěnmebàn?", "en": "What if it rains tomorrow?", "form": "怎么办" }],
+        "dialogues": [{ "form": "怎么办", "lines": [
+          { "s": "A", "ko": "都十一点了，没有公交车了，怎么办？", "rom": "Dōu shíyī diǎn le, méiyǒu gōngjiāochē le, zěnmebàn?", "en": "It's already eleven and there are no more buses. What do we do?" },
+          { "s": "B", "ko": "别着急，我们打车回去吧。", "rom": "Bié zháojí, wǒmen dǎchē huíqu ba.", "en": "Don't worry, let's take a taxi back." }] }] }] },
+
+    { "unit": 46, "lemma": "多么", "pos": "adverb", "rom": "duōme", "note": "Used in exclamations, often with 啊 at the end. In speech 多 alone is also common: 多好啊！",
+      "senses": [{ "gloss": ["how (very)!", "so"],
+        "examples": [
+          { "ko": "今天的天气多么好啊！", "rom": "Jīntiān de tiānqì duōme hǎo a!", "en": "What lovely weather today!", "form": "多么" },
+          { "ko": "你不知道我多么想家。", "rom": "Nǐ bù zhīdào wǒ duōme xiǎng jiā.", "en": "You don't know how much I miss home.", "form": "多么" }],
+        "dialogues": [{ "form": "多么", "lines": [
+          { "s": "A", "ko": "你看，山上的花多么漂亮！", "rom": "Nǐ kàn, shān shang de huā duōme piàoliang!", "en": "Look how beautiful the flowers on the hill are!" },
+          { "s": "B", "ko": "是啊，我们在这儿照张相吧。", "rom": "Shì a, wǒmen zài zhèr zhào zhāng xiàng ba.", "en": "Yes, let's take a photo here." }] }] }] },
+
+    { "unit": 46, "lemma": "同样", "pos": "adjective", "rom": "tóngyàng", "related": ["相同", "一样"],
+      "senses": [{ "gloss": ["the same", "equally", "just as"],
+        "examples": [
+          { "ko": "我们俩买了同样的衣服。", "rom": "Wǒmen liǎ mǎi le tóngyàng de yīfu.", "en": "The two of us bought the same clothes.", "form": "同样" },
+          { "ko": "同样的问题，他问了三次。", "rom": "Tóngyàng de wèntí, tā wèn le sān cì.", "en": "He asked the same question three times.", "form": "同样" }],
+        "dialogues": [{ "form": "同样", "lines": [
+          { "s": "A", "ko": "学中文很难吧？", "rom": "Xué Zhōngwén hěn nán ba?", "en": "Learning Chinese is hard, isn't it?" },
+          { "s": "B", "ko": "是，不过对中国人来说，学英语同样难。", "rom": "Shì, bùguò duì Zhōngguórén lái shuō, xué Yīngyǔ tóngyàng nán.", "en": "Yes, but for Chinese people, learning English is just as hard." }] }] }] },
+
+    { "unit": 46, "lemma": "相同", "pos": "adjective", "rom": "xiāngtóng", "note": "A little more formal than 一样. The opposite is 不同.", "related": ["不同", "同样"],
+      "senses": [{ "gloss": ["the same", "identical"],
+        "examples": [
+          { "ko": "我们俩的生日相同。", "rom": "Wǒmen liǎ de shēngrì xiāngtóng.", "en": "The two of us have the same birthday.", "form": "相同" },
+          { "ko": "这两个房间大小相同。", "rom": "Zhè liǎng ge fángjiān dàxiǎo xiāngtóng.", "en": "These two rooms are the same size.", "form": "相同" }],
+        "dialogues": [{ "form": "相同", "lines": [
+          { "s": "A", "ko": "你和你姐姐有什么相同的地方？", "rom": "Nǐ hé nǐ jiějie yǒu shénme xiāngtóng de dìfang?", "en": "What do you and your older sister have in common?" },
+          { "s": "B", "ko": "我们都喜欢唱歌，也都爱吃辣的。", "rom": "Wǒmen dōu xǐhuan chànggē, yě dōu ài chī là de.", "en": "We both like singing, and we both love spicy food." }] }] }] },
+
+    { "unit": 46, "lemma": "不同", "pos": "adjective", "rom": "bùtóng", "related": ["相同"],
+      "senses": [{ "gloss": ["different", "difference"],
+        "examples": [
+          { "ko": "每个人的看法都不同。", "rom": "Měi ge rén de kànfǎ dōu bùtóng.", "en": "Everyone sees it differently.", "form": "不同" },
+          { "ko": "南方和北方的天气很不同。", "rom": "Nánfāng hé běifāng de tiānqì hěn bùtóng.", "en": "The weather in the south and the north is very different.", "form": "不同" }],
+        "dialogues": [{ "form": "不同", "lines": [
+          { "s": "A", "ko": "这两件衣服有什么不同？", "rom": "Zhè liǎng jiàn yīfu yǒu shénme bùtóng?", "en": "What's the difference between these two tops?" },
+          { "s": "B", "ko": "颜色不同，价钱也不一样。", "rom": "Yánsè bùtóng, jiàqián yě bù yīyàng.", "en": "The colours are different, and so are the prices." }] }] }] },
+
+    { "unit": 46, "lemma": "不如", "pos": "verb", "rom": "bùrú", "note": "A 不如 B means A is not as good as B. 不如 at the start of a suggestion means 'we might as well'.",
+      "senses": [{ "gloss": ["not as good as", "not as … as", "might as well"],
+        "examples": [
+          { "ko": "坐公交车不如坐地铁快。", "rom": "Zuò gōngjiāochē bùrú zuò dìtiě kuài.", "en": "The bus isn't as fast as the subway.", "form": "不如" },
+          { "ko": "我的中文不如我哥哥好。", "rom": "Wǒ de Zhōngwén bùrú wǒ gēge hǎo.", "en": "My Chinese isn't as good as my older brother's.", "form": "不如" }],
+        "dialogues": [{ "form": "不如", "lines": [
+          { "s": "A", "ko": "外面下雨了，我们还去公园吗？", "rom": "Wàimiàn xiàyǔ le, wǒmen hái qù gōngyuán ma?", "en": "It's raining outside. Are we still going to the park?" },
+          { "s": "B", "ko": "不如在家看电影吧。", "rom": "Bùrú zài jiā kàn diànyǐng ba.", "en": "We might as well watch a film at home." }] }] }] },
+
+    { "unit": 46, "lemma": "比如", "pos": "verb", "rom": "bǐrú", "forms": ["比如说"], "note": "比如说 means the same and is a little more spoken.", "related": ["例如"],
+      "senses": [{ "gloss": ["for example", "such as"],
+        "examples": [
+          { "ko": "我喜欢吃水果，比如苹果和西瓜。", "rom": "Wǒ xǐhuan chī shuǐguǒ, bǐrú píngguǒ hé xīguā.", "en": "I like fruit, such as apples and watermelon.", "form": "比如" },
+          { "ko": "北京有很多好玩的地方，比如说长城。", "rom": "Běijīng yǒu hěn duō hǎowán de dìfang, bǐrúshuō Chángchéng.", "en": "Beijing has lots of fun places, the Great Wall for example.", "form": "比如说" }],
+        "dialogues": [{ "form": "比如", "lines": [
+          { "s": "A", "ko": "周末你一般做什么？", "rom": "Zhōumò nǐ yībān zuò shénme?", "en": "What do you usually do at the weekend?" },
+          { "s": "B", "ko": "做家务，比如打扫房间、洗衣服。", "rom": "Zuò jiāwù, bǐrú dǎsǎo fángjiān, xǐ yīfu.", "en": "Housework, like cleaning my room and doing the laundry." }] }] }] },
+
+    { "unit": 46, "lemma": "例如", "pos": "verb", "rom": "lìrú", "note": "More formal than 比如; common in writing.", "related": ["比如", "例子"],
+      "senses": [{ "gloss": ["for example", "such as"],
+        "examples": [
+          { "ko": "他会说好几种语言，例如英语和法语。", "rom": "Tā huì shuō hǎo jǐ zhǒng yǔyán, lìrú Yīngyǔ hé Fǎyǔ.", "en": "He speaks several languages, such as English and French.", "form": "例如" },
+          { "ko": "学校有很多活动，例如唱歌、跳舞。", "rom": "Xuéxiào yǒu hěn duō huódòng, lìrú chànggē, tiàowǔ.", "en": "The school has lots of activities, such as singing and dancing.", "form": "例如" }],
+        "dialogues": [{ "form": "例如", "lines": [
+          { "s": "A", "ko": "中国有哪些有名的城市？", "rom": "Zhōngguó yǒu nǎxiē yǒumíng de chéngshì?", "en": "Which cities in China are famous?" },
+          { "s": "B", "ko": "很多，例如北京、上海、西安。", "rom": "Hěn duō, lìrú Běijīng, Shànghǎi, Xī'ān.", "en": "Lots of them, for example Beijing, Shanghai and Xi'an." }] }] }] },
+
+    { "unit": 46, "lemma": "例子", "pos": "noun", "rom": "lìzi", "note": "举例子 / 举个例子: 'give an example'.",
+      "senses": [{ "gloss": ["example"],
+        "examples": [
+          { "ko": "老师给我们举了一个例子。", "rom": "Lǎoshī gěi wǒmen jǔ le yī ge lìzi.", "en": "The teacher gave us an example.", "form": "例子" },
+          { "ko": "这个例子很好懂。", "rom": "Zhège lìzi hěn hǎo dǒng.", "en": "This example is easy to understand.", "form": "例子" }],
+        "dialogues": [{ "form": "例子", "lines": [
+          { "s": "A", "ko": "这个词我还是不太懂。", "rom": "Zhège cí wǒ háishi bù tài dǒng.", "en": "I still don't really understand this word." },
+          { "s": "B", "ko": "我再给你举几个例子吧。", "rom": "Wǒ zài gěi nǐ jǔ jǐ ge lìzi ba.", "en": "Let me give you a few more examples." },
+          { "s": "A", "ko": "好啊，谢谢你！", "rom": "Hǎo a, xièxie nǐ!", "en": "Great, thank you!" }] }] }] },
+
+    { "unit": 46, "lemma": "正是", "pos": "adverb", "rom": "zhèngshì",
+      "senses": [{ "gloss": ["exactly (is)", "precisely"],
+        "examples": [
+          { "ko": "这正是我想要的。", "rom": "Zhè zhèngshì wǒ xiǎng yào de.", "en": "This is exactly what I wanted.", "form": "正是" },
+          { "ko": "现在正是去海南的好时候。", "rom": "Xiànzài zhèngshì qù Hǎinán de hǎo shíhou.", "en": "Now is just the right time to go to Hainan.", "form": "正是" }],
+        "dialogues": [{ "form": "正是", "lines": [
+          { "s": "A", "ko": "你说的那个人是不是小王？", "rom": "Nǐ shuō de nàge rén shì bù shì Xiǎo Wáng?", "en": "Is the person you mean Xiao Wang?" },
+          { "s": "B", "ko": "对，正是他。", "rom": "Duì, zhèngshì tā.", "en": "Yes, that's exactly who I mean." }] }] }] },
+
+    { "unit": 46, "lemma": "正好", "pos": "adjective", "rom": "zhènghǎo",
+      "senses": [
+        { "gloss": ["just right"],
+          "examples": [
+            { "ko": "这双鞋我穿正好。", "rom": "Zhè shuāng xié wǒ chuān zhènghǎo.", "en": "These shoes fit me just right.", "form": "正好" },
+            { "ko": "水不冷也不热，正好。", "rom": "Shuǐ bù lěng yě bù rè, zhènghǎo.", "en": "The water's neither cold nor hot. Just right.", "form": "正好" }],
+          "dialogues": [{ "form": "正好", "lines": [
+            { "s": "A", "ko": "你看这件衣服大不大？", "rom": "Nǐ kàn zhè jiàn yīfu dà bù dà?", "en": "Do you think this jacket is too big?" },
+            { "s": "B", "ko": "不大不小，正好。", "rom": "Bù dà bù xiǎo, zhènghǎo.", "en": "Not too big, not too small. Just right." }] }] },
+        { "gloss": ["happen to", "as it happens", "just in time"],
+          "examples": [
+            { "ko": "你来得正好，我们正要吃饭。", "rom": "Nǐ lái de zhènghǎo, wǒmen zhèng yào chī fàn.", "en": "You're just in time, we're about to eat.", "form": "正好" },
+            { "ko": "我正好也要去银行，一起走吧。", "rom": "Wǒ zhènghǎo yě yào qù yínháng, yīqǐ zǒu ba.", "en": "I happen to be going to the bank too. Let's go together.", "form": "正好" }],
+          "dialogues": [{ "form": "正好", "lines": [
+            { "s": "A", "ko": "下个星期我要搬家，东西太多了。", "rom": "Xià ge xīngqī wǒ yào bānjiā, dōngxi tài duō le.", "en": "I'm moving next week and I've got too much stuff." },
+            { "s": "B", "ko": "我星期六正好有空儿，我来帮你吧。", "rom": "Wǒ xīngqīliù zhènghǎo yǒukòngr, wǒ lái bāng nǐ ba.", "en": "I happen to be free on Saturday. I'll come and help you." }] }] }] },
+
+    { "unit": 46, "lemma": "挺", "pos": "adverb", "rom": "tǐng", "note": "Spoken; often in the pattern 挺…的: 挺好吃的 'pretty tasty'.", "related": ["挺好", "很"],
+      "senses": [{ "gloss": ["quite", "pretty", "very"],
+        "examples": [
+          { "ko": "这本书挺有意思的。", "rom": "Zhè běn shū tǐng yǒu yìsi de.", "en": "This book is pretty interesting.", "form": "挺" },
+          { "ko": "今天挺冷的，多穿点儿。", "rom": "Jīntiān tǐng lěng de, duō chuān diǎnr.", "en": "It's quite cold today. Wrap up warm.", "form": "挺" }],
+        "dialogues": [{ "form": "挺", "lines": [
+          { "s": "A", "ko": "你觉得新来的同事怎么样？", "rom": "Nǐ juéde xīn lái de tóngshì zěnmeyàng?", "en": "What do you think of our new colleague?" },
+          { "s": "B", "ko": "挺热情的，工作也很认真。", "rom": "Tǐng rèqíng de, gōngzuò yě hěn rènzhēn.", "en": "Pretty friendly, and they work hard too." }] }] }] },
+
+    { "unit": 46, "lemma": "挺好", "pos": "expression", "rom": "tǐng hǎo", "related": ["挺"],
+      "senses": [{ "gloss": ["pretty good", "quite good", "fine"],
+        "examples": [
+          { "ko": "你这个办法挺好。", "rom": "Nǐ zhège bànfǎ tǐng hǎo.", "en": "That's a pretty good idea of yours.", "form": "挺好" },
+          { "ko": "我最近挺好的，别担心。", "rom": "Wǒ zuìjìn tǐng hǎo de, bié dānxīn.", "en": "I've been fine lately, don't worry.", "form": "挺好" }],
+        "dialogues": [{ "form": "挺好", "lines": [
+          { "s": "A", "ko": "这个周末我们去爬山，你觉得怎么样？", "rom": "Zhège zhōumò wǒmen qù páshān, nǐ juéde zěnmeyàng?", "en": "How about going hiking this weekend?" },
+          { "s": "B", "ko": "挺好啊，我也想运动运动。", "rom": "Tǐng hǎo a, wǒ yě xiǎng yùndòng yùndòng.", "en": "Sounds good. I could do with some exercise too." }] }] }] }
+  ]
+}

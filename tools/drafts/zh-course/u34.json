@@ -1,0 +1,194 @@
+{
+  "tier": "hsk2",
+  "units": [{ "id": 34, "title": "Directions", "goal": "Say which way to go and where things are." }],
+  "entries": [
+    { "unit": 34, "lemma": "东北", "pos": "noun", "rom": "dōngběi", "note": "Chinese says east or west first: 东北 is 'northeast'. 东北 also means Northeast China (Dōngběi).",
+      "senses": [{ "gloss": ["northeast", "Northeast China"],
+        "examples": [
+          { "ko": "机场在城市的东北。", "rom": "Jīchǎng zài chéngshì de dōngběi.", "en": "The airport is to the northeast of the city.", "form": "东北" },
+          { "ko": "我是东北人，不怕冷。", "rom": "Wǒ shì Dōngběirén, bù pà lěng.", "en": "I'm from the Northeast, so I don't mind the cold.", "form": "东北" }],
+        "dialogues": [{ "form": "东北", "lines": [
+          { "s": "A", "ko": "东北的冬天冷不冷？", "rom": "Dōngběi de dōngtiān lěng bù lěng?", "en": "Are winters in the Northeast cold?" },
+          { "s": "B", "ko": "很冷，常常零下二十多度。", "rom": "Hěn lěng, chángcháng língxià èrshí duō dù.", "en": "Very. It's often below minus twenty." }] }] }] },
+
+    { "unit": 34, "lemma": "东南", "pos": "noun", "rom": "dōngnán",
+      "senses": [{ "gloss": ["southeast"],
+        "examples": [
+          { "ko": "上海在北京的东南。", "rom": "Shànghǎi zài Běijīng de dōngnán.", "en": "Shanghai is southeast of Beijing.", "form": "东南" },
+          { "ko": "今天刮东南风。", "rom": "Jīntiān guā dōngnán fēng.", "en": "There's a southeasterly wind today.", "form": "东南" }],
+        "dialogues": [{ "form": "东南", "lines": [
+          { "s": "A", "ko": "你家在学校的哪边？", "rom": "Nǐ jiā zài xuéxiào de nǎ biān?", "en": "Which side of the school is your home?" },
+          { "s": "B", "ko": "在东南边，走路十分钟。", "rom": "Zài dōngnán biān, zǒulù shí fēnzhōng.", "en": "The southeast side, ten minutes' walk." }] }] }] },
+
+    { "unit": 34, "lemma": "西北", "pos": "noun", "rom": "xīběi", "note": "西北 also means Northwest China (Xīběi).",
+      "senses": [{ "gloss": ["northwest", "Northwest China"],
+        "examples": [
+          { "ko": "中国的西北很大，人不多。", "rom": "Zhōngguó de xīběi hěn dà, rén bù duō.", "en": "Northwest China is huge, but not many people live there.", "form": "西北" },
+          { "ko": "我们学校在城市的西北。", "rom": "Wǒmen xuéxiào zài chéngshì de xīběi.", "en": "Our school is in the northwest of the city.", "form": "西北" }],
+        "dialogues": [{ "form": "西北", "lines": [
+          { "s": "A", "ko": "你去过西北吗？", "rom": "Nǐ qù guo Xīběi ma?", "en": "Have you been to the Northwest?" },
+          { "s": "B", "ko": "去过，去年去了西安和兰州。", "rom": "Qù guo, qùnián qù le Xī'ān hé Lánzhōu.", "en": "Yes, I went to Xi'an and Lanzhou last year." }] }] }] },
+
+    { "unit": 34, "lemma": "西南", "pos": "noun", "rom": "xīnán",
+      "senses": [{ "gloss": ["southwest", "Southwest China"],
+        "examples": [
+          { "ko": "成都在中国的西南。", "rom": "Chéngdū zài Zhōngguó de xīnán.", "en": "Chengdu is in southwest China.", "form": "西南" },
+          { "ko": "公园的西南有一个小门。", "rom": "Gōngyuán de xīnán yǒu yī ge xiǎo mén.", "en": "There's a small gate on the southwest side of the park.", "form": "西南" }],
+        "dialogues": [{ "form": "西南", "lines": [
+          { "s": "A", "ko": "西南的菜辣不辣？", "rom": "Xīnán de cài là bù là?", "en": "Is food in the Southwest spicy?" },
+          { "s": "B", "ko": "很辣，不过很好吃。", "rom": "Hěn là, bùguò hěn hǎochī.", "en": "Very, but it's delicious." }] }] }] },
+
+    { "unit": 34, "lemma": "东方", "pos": "noun", "rom": "dōngfāng",
+      "senses": [{ "gloss": ["east", "the East (Asia)"],
+        "examples": [
+          { "ko": "太阳从东方出来。", "rom": "Tàiyáng cóng dōngfāng chūlai.", "en": "The sun rises in the east.", "form": "东方" },
+          { "ko": "他很喜欢东方文化。", "rom": "Tā hěn xǐhuan dōngfāng wénhuà.", "en": "He really likes Eastern culture.", "form": "东方" }],
+        "dialogues": [{ "form": "东方", "lines": [
+          { "s": "A", "ko": "天快亮了吧？", "rom": "Tiān kuài liàng le ba?", "en": "It's nearly light, isn't it?" },
+          { "s": "B", "ko": "对，你看，东方已经红了。", "rom": "Duì, nǐ kàn, dōngfāng yǐjīng hóng le.", "en": "Yes, look, the eastern sky is already red." }] }] }] },
+
+    { "unit": 34, "lemma": "西方", "pos": "noun", "rom": "xīfāng",
+      "senses": [{ "gloss": ["the West", "Western", "west"],
+        "examples": [
+          { "ko": "很多西方人喜欢吃中国菜。", "rom": "Hěn duō xīfāngrén xǐhuan chī Zhōngguó cài.", "en": "Lots of Westerners like Chinese food.", "form": "西方" },
+          { "ko": "圣诞节是西方的节日。", "rom": "Shèngdànjié shì xīfāng de jiérì.", "en": "Christmas is a Western holiday.", "form": "西方" }],
+        "dialogues": [{ "form": "西方", "lines": [
+          { "s": "A", "ko": "你觉得中国人和西方人有什么不一样？", "rom": "Nǐ juéde Zhōngguórén hé xīfāngrén yǒu shénme bù yīyàng?", "en": "What do you think is different between Chinese people and Westerners?" },
+          { "s": "B", "ko": "吃饭的习惯很不一样。", "rom": "Chī fàn de xíguàn hěn bù yīyàng.", "en": "Eating habits are very different." }] }] }] },
+
+    { "unit": 34, "lemma": "北方", "pos": "noun", "rom": "běifāng", "related": ["南方"],
+      "senses": [{ "gloss": ["the north", "northern China"],
+        "examples": [
+          { "ko": "北方人喜欢吃面条。", "rom": "Běifāngrén xǐhuan chī miàntiáo.", "en": "People in the north like noodles.", "form": "北方" },
+          { "ko": "北方的冬天比南方冷多了。", "rom": "Běifāng de dōngtiān bǐ nánfāng lěng duō le.", "en": "Winters in the north are much colder than in the south.", "form": "北方" }],
+        "dialogues": [{ "form": "北方", "lines": [
+          { "s": "A", "ko": "你是北方人还是南方人？", "rom": "Nǐ shì běifāngrén háishi nánfāngrén?", "en": "Are you from the north or the south?" },
+          { "s": "B", "ko": "北方人，我老家在山东。", "rom": "Běifāngrén, wǒ lǎojiā zài Shāndōng.", "en": "The north. My hometown is in Shandong." }] }] }] },
+
+    { "unit": 34, "lemma": "南方", "pos": "noun", "rom": "nánfāng", "related": ["北方"],
+      "senses": [{ "gloss": ["the south", "southern China"],
+        "examples": [
+          { "ko": "南方的夏天又热又长。", "rom": "Nánfāng de xiàtiān yòu rè yòu cháng.", "en": "Summers in the south are hot and long.", "form": "南方" },
+          { "ko": "冬天很多鸟飞到南方去。", "rom": "Dōngtiān hěn duō niǎo fēi dào nánfāng qù.", "en": "In winter, many birds fly south.", "form": "南方" }],
+        "dialogues": [{ "form": "南方", "lines": [
+          { "s": "A", "ko": "你更喜欢南方还是北方？", "rom": "Nǐ gèng xǐhuan nánfāng háishi běifāng?", "en": "Do you prefer the south or the north?" },
+          { "s": "B", "ko": "南方，因为冬天不太冷。", "rom": "Nánfāng, yīnwèi dōngtiān bù tài lěng.", "en": "The south, because the winters aren't too cold." }] }] }] },
+
+    { "unit": 34, "lemma": "方向", "pos": "noun", "rom": "fāngxiàng",
+      "senses": [{ "gloss": ["direction", "way"],
+        "examples": [
+          { "ko": "我们走错方向了。", "rom": "Wǒmen zǒu cuò fāngxiàng le.", "en": "We're going the wrong way.", "form": "方向" },
+          { "ko": "机场在哪个方向？", "rom": "Jīchǎng zài nǎge fāngxiàng?", "en": "Which direction is the airport?", "form": "方向" }],
+        "dialogues": [{ "form": "方向", "lines": [
+          { "s": "A", "ko": "去火车站是这个方向吗？", "rom": "Qù huǒchēzhàn shì zhège fāngxiàng ma?", "en": "Is this the way to the railway station?" },
+          { "s": "B", "ko": "不是，你要往回走。", "rom": "Bù shì, nǐ yào wǎng huí zǒu.", "en": "No, you need to go back the other way." }] }] }] },
+
+    { "unit": 34, "lemma": "对面", "pos": "noun", "rom": "duìmiàn",
+      "senses": [{ "gloss": ["opposite", "across (the road)"],
+        "examples": [
+          { "ko": "银行就在超市对面。", "rom": "Yínháng jiù zài chāoshì duìmiàn.", "en": "The bank is right opposite the supermarket.", "form": "对面" },
+          { "ko": "坐在我对面的是我同事。", "rom": "Zuò zài wǒ duìmiàn de shì wǒ tóngshì.", "en": "The person sitting opposite me is my colleague.", "form": "对面" }],
+        "dialogues": [{ "form": "对面", "lines": [
+          { "s": "A", "ko": "附近哪儿有吃饭的地方？", "rom": "Fùjìn nǎr yǒu chī fàn de dìfang?", "en": "Is there anywhere to eat nearby?" },
+          { "s": "B", "ko": "马路对面有一家面馆。", "rom": "Mǎlù duìmiàn yǒu yī jiā miànguǎn.", "en": "There's a noodle shop across the road." }] }] }] },
+
+    { "unit": 34, "lemma": "边", "pos": "noun", "rom": "biān", "note": "After a direction word it is usually toneless: 左边 zuǒbian, 外边 wàibian.",
+      "senses": [{ "gloss": ["side", "edge", "by (the river, the window)"],
+        "examples": [
+          { "ko": "河边有很多人在跑步。", "rom": "Hé biān yǒu hěn duō rén zài pǎobù.", "en": "Lots of people are jogging by the river.", "form": "边" },
+          { "ko": "他坐在床边看书。", "rom": "Tā zuò zài chuáng biān kàn shū.", "en": "He's sitting on the edge of the bed, reading.", "form": "边" }],
+        "dialogues": [{ "form": "边", "lines": [
+          { "s": "A", "ko": "我们坐哪儿？", "rom": "Wǒmen zuò nǎr?", "en": "Where shall we sit?" },
+          { "s": "B", "ko": "坐窗户边吧，能看到外面。", "rom": "Zuò chuānghu biān ba, néng kàndào wàimiàn.", "en": "By the window. We can see outside." }] }] }] },
+
+    { "unit": 34, "lemma": "里头", "pos": "noun", "rom": "lǐtou", "note": "Spoken form of 里边 / 里面.",
+      "senses": [{ "gloss": ["inside", "in"],
+        "examples": [
+          { "ko": "包里头有一把伞。", "rom": "Bāo lǐtou yǒu yī bǎ sǎn.", "en": "There's an umbrella in the bag.", "form": "里头" },
+          { "ko": "外头冷，快到里头来。", "rom": "Wàitou lěng, kuài dào lǐtou lái.", "en": "It's cold out there. Come inside.", "form": "里头" }],
+        "dialogues": [{ "form": "里头", "lines": [
+          { "s": "A", "ko": "这家饭馆外边看着很小。", "rom": "Zhè jiā fànguǎn wàibian kàn zhe hěn xiǎo.", "en": "This restaurant looks tiny from outside." },
+          { "s": "B", "ko": "里头可大了，有两层呢。", "rom": "Lǐtou kě dà le, yǒu liǎng céng ne.", "en": "It's actually big inside. There are two floors." }] }] }] },
+
+    { "unit": 34, "lemma": "身边", "pos": "noun", "rom": "shēnbiān",
+      "senses": [{ "gloss": ["by your side", "with you", "on you"],
+        "examples": [
+          { "ko": "孩子都不在身边，老人很想他们。", "rom": "Háizi dōu bù zài shēnbiān, lǎorén hěn xiǎng tāmen.", "en": "The children all live far away, and their elderly parents miss them a lot.", "form": "身边" },
+          { "ko": "他身边总是有很多朋友。", "rom": "Tā shēnbiān zǒngshì yǒu hěn duō péngyou.", "en": "He always has lots of friends around him.", "form": "身边" }],
+        "dialogues": [{ "form": "身边", "lines": [
+          { "s": "A", "ko": "你身边有笔吗？借我用一下。", "rom": "Nǐ shēnbiān yǒu bǐ ma? Jiè wǒ yòng yīxià.", "en": "Have you got a pen on you? Can I borrow it?" },
+          { "s": "B", "ko": "有，用完还给我就行。", "rom": "Yǒu, yòng wán huán gěi wǒ jiù xíng.", "en": "Sure, just give it back when you're done." }] }] }] },
+
+    { "unit": 34, "lemma": "面前", "pos": "noun", "rom": "miànqián",
+      "senses": [{ "gloss": ["in front of", "in the presence of"],
+        "examples": [
+          { "ko": "她站在我面前，我都没看见。", "rom": "Tā zhàn zài wǒ miànqián, wǒ dōu méi kànjiàn.", "en": "She was standing right in front of me and I didn't even see her.", "form": "面前" },
+          { "ko": "在大家面前说话，我有点儿紧张。", "rom": "Zài dàjiā miànqián shuōhuà, wǒ yǒudiǎnr jǐnzhāng.", "en": "Speaking in front of everyone makes me a bit nervous.", "form": "面前" }],
+        "dialogues": [{ "form": "面前", "lines": [
+          { "s": "A", "ko": "我的眼镜放哪儿了？", "rom": "Wǒ de yǎnjìng fàng nǎr le?", "en": "Where did I put my glasses?" },
+          { "s": "B", "ko": "不就在你面前吗？", "rom": "Bù jiù zài nǐ miànqián ma?", "en": "They're right in front of you!" }] }] }] },
+
+    { "unit": 34, "lemma": "往", "pos": "preposition", "rom": "wǎng", "related": ["向"],
+      "senses": [{ "gloss": ["towards", "to (a direction)"],
+        "examples": [
+          { "ko": "往左走就是地铁站。", "rom": "Wǎng zuǒ zǒu jiù shì dìtiězhàn.", "en": "Go left and the metro station is right there.", "form": "往" },
+          { "ko": "这趟火车开往上海。", "rom": "Zhè tàng huǒchē kāi wǎng Shànghǎi.", "en": "This train is going to Shanghai.", "form": "往" }],
+        "dialogues": [{ "form": "往", "lines": [
+          { "s": "A", "ko": "请问，洗手间在哪儿？", "rom": "Qǐngwèn, xǐshǒujiān zài nǎr?", "en": "Excuse me, where's the toilet?" },
+          { "s": "B", "ko": "往里走，在右边。", "rom": "Wǎng lǐ zǒu, zài yòubian.", "en": "Go further in. It's on the right." }] }] }] },
+
+    { "unit": 34, "lemma": "向", "pos": "preposition", "rom": "xiàng", "note": "Like 往 for directions, but 向 is also used with people: 向老师问好, 向他学习.", "related": ["往"],
+      "senses": [{ "gloss": ["towards", "to", "from (learn from someone)"],
+        "examples": [
+          { "ko": "向前走一百米就到了。", "rom": "Xiàng qián zǒu yībǎi mǐ jiù dào le.", "en": "Walk a hundred metres ahead and you're there.", "form": "向" },
+          { "ko": "我们都应该向他学习。", "rom": "Wǒmen dōu yīnggāi xiàng tā xuéxí.", "en": "We should all learn from him.", "form": "向" }],
+        "dialogues": [{ "form": "向", "lines": [
+          { "s": "A", "ko": "下了车向哪边走？", "rom": "Xià le chē xiàng nǎ biān zǒu?", "en": "Which way do I go when I get off?" },
+          { "s": "B", "ko": "向东走，过一个路口就到。", "rom": "Xiàng dōng zǒu, guò yī ge lùkǒu jiù dào.", "en": "Head east. It's just past the first junction." }] }] }] },
+
+    { "unit": 34, "lemma": "离", "pos": "preposition", "rom": "lí", "note": "A 离 B 远/近: 'A is far from / close to B'. Also for time: 离春节还有……",
+      "senses": [{ "gloss": ["from (distance)", "away from", "until (time)"],
+        "examples": [
+          { "ko": "我家离公司只有两站地铁。", "rom": "Wǒ jiā lí gōngsī zhǐ yǒu liǎng zhàn dìtiě.", "en": "My home is just two metro stops from the office.", "form": "离" },
+          { "ko": "离春节还有一个星期。", "rom": "Lí Chūnjié hái yǒu yī ge xīngqī.", "en": "There's one week to go until Spring Festival.", "form": "离" }],
+        "dialogues": [{ "form": "离", "lines": [
+          { "s": "A", "ko": "这儿离长城远吗？", "rom": "Zhèr lí Chángchéng yuǎn ma?", "en": "Is it far from here to the Great Wall?" },
+          { "s": "B", "ko": "挺远的，开车要两个小时。", "rom": "Tǐng yuǎn de, kāichē yào liǎng ge xiǎoshí.", "en": "Pretty far. It's two hours by car." }] }] }] },
+
+    { "unit": 34, "lemma": "近", "pos": "adjective", "rom": "jìn", "related": ["远"],
+      "senses": [{ "gloss": ["near", "close"],
+        "examples": [
+          { "ko": "超市很近，走路五分钟。", "rom": "Chāoshì hěn jìn, zǒulù wǔ fēnzhōng.", "en": "The supermarket's close, five minutes on foot.", "form": "近" },
+          { "ko": "我想找个离公司近一点儿的房子。", "rom": "Wǒ xiǎng zhǎo ge lí gōngsī jìn yīdiǎnr de fángzi.", "en": "I want to find a place a bit closer to work.", "form": "近" }],
+        "dialogues": [{ "form": "近", "lines": [
+          { "s": "A", "ko": "去医院走哪条路最近？", "rom": "Qù yīyuàn zǒu nǎ tiáo lù zuì jìn?", "en": "What's the quickest way to the hospital?" },
+          { "s": "B", "ko": "走这条小路，近多了。", "rom": "Zǒu zhè tiáo xiǎo lù, jìn duō le.", "en": "Take this little lane. It's much shorter." }] }] }] },
+
+    { "unit": 34, "lemma": "到处", "pos": "adverb", "rom": "dàochù", "note": "Often followed by 都: 到处都是……",
+      "senses": [{ "gloss": ["everywhere", "all over"],
+        "examples": [
+          { "ko": "春天公园里到处都是花。", "rom": "Chūntiān gōngyuán li dàochù dōu shì huā.", "en": "In spring there are flowers all over the park.", "form": "到处" },
+          { "ko": "我到处找你，你去哪儿了？", "rom": "Wǒ dàochù zhǎo nǐ, nǐ qù nǎr le?", "en": "I've been looking everywhere for you. Where did you go?", "form": "到处" }],
+        "dialogues": [{ "form": "到处", "lines": [
+          { "s": "A", "ko": "你的护照找到了吗？", "rom": "Nǐ de hùzhào zhǎo dào le ma?", "en": "Have you found your passport?" },
+          { "s": "B", "ko": "没有，家里到处都找了。", "rom": "Méiyǒu, jiāli dàochù dōu zhǎo le.", "en": "No, and I've looked all over the house." }] }] }] },
+
+    { "unit": 34, "lemma": "街", "pos": "noun", "rom": "jiē", "note": "逛街 means 'go shopping, stroll around the shops'.",
+      "senses": [{ "gloss": ["street"],
+        "examples": [
+          { "ko": "这条街上有很多好吃的。", "rom": "Zhè tiáo jiē shang yǒu hěn duō hǎochī de.", "en": "There's lots of good food on this street.", "form": "街" },
+          { "ko": "周末我们去逛街吧。", "rom": "Zhōumò wǒmen qù guàngjiē ba.", "en": "Let's go shopping at the weekend.", "form": "街", "compound": true }],
+        "dialogues": [{ "form": "街", "lines": [
+          { "s": "A", "ko": "你住在哪条街？", "rom": "Nǐ zhù zài nǎ tiáo jiē?", "en": "Which street do you live on?" },
+          { "s": "B", "ko": "和平街，就在银行对面。", "rom": "Hépíng Jiē, jiù zài yínháng duìmiàn.", "en": "Heping Street, right opposite the bank." }] }] }] },
+
+    { "unit": 34, "lemma": "路边", "pos": "noun", "rom": "lùbiān",
+      "senses": [{ "gloss": ["roadside", "by the road"],
+        "examples": [
+          { "ko": "路边有一家小饭馆。", "rom": "Lùbiān yǒu yī jiā xiǎo fànguǎn.", "en": "There's a little restaurant by the road.", "form": "路边" },
+          { "ko": "车可以停在路边吗？", "rom": "Chē kěyǐ tíng zài lùbiān ma?", "en": "Can I park by the road?", "form": "路边" }],
+        "dialogues": [{ "form": "路边", "lines": [
+          { "s": "A", "ko": "你在哪儿？我怎么看不到你？", "rom": "Nǐ zài nǎr? Wǒ zěnme kàn bù dào nǐ?", "en": "Where are you? Why can't I see you?" },
+          { "s": "B", "ko": "我在路边，穿红衣服。", "rom": "Wǒ zài lùbiān, chuān hóng yīfu.", "en": "I'm by the road, in red." }] }] }] }
+  ]
+}

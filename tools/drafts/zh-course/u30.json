@@ -1,0 +1,167 @@
+{
+  "tier": "hsk2",
+  "units": [{ "id": 30, "title": "Eating out", "goal": "Order food in a restaurant, ask for a little more, and treat friends." }],
+  "entries": [
+    { "unit": 30, "lemma": "中餐", "pos": "noun", "rom": "zhōngcān", "related": ["西餐", "快餐"],
+      "senses": [{ "gloss": ["Chinese food", "Chinese meal"],
+        "examples": [
+          { "ko": "我们今天吃中餐还是西餐？", "rom": "Wǒmen jīntiān chī zhōngcān háishi xīcān?", "en": "Shall we have Chinese or Western food today?", "form": "中餐" },
+          { "ko": "我在国外的时候，很想吃中餐。", "rom": "Wǒ zài guówài de shíhou, hěn xiǎng chī zhōngcān.", "en": "When I was abroad, I really missed Chinese food.", "form": "中餐" }],
+        "dialogues": [{ "form": "中餐", "lines": [
+          { "s": "A", "ko": "请问，这附近有中餐馆吗？", "rom": "Qǐngwèn, zhè fùjìn yǒu zhōngcānguǎn ma?", "en": "Excuse me, is there a Chinese restaurant near here?" },
+          { "s": "B", "ko": "有，往前走五分钟就到。", "rom": "Yǒu, wǎng qián zǒu wǔ fēnzhōng jiù dào.", "en": "Yes, it's five minutes straight ahead." }] }] }] },
+
+    { "unit": 30, "lemma": "西餐", "pos": "noun", "rom": "xīcān", "related": ["中餐"],
+      "senses": [{ "gloss": ["Western food", "Western meal"],
+        "examples": [
+          { "ko": "我不太习惯吃西餐。", "rom": "Wǒ bù tài xíguàn chī xīcān.", "en": "I'm not really used to Western food.", "form": "西餐" },
+          { "ko": "这家西餐厅很有名。", "rom": "Zhè jiā xīcāntīng hěn yǒumíng.", "en": "This Western restaurant is very well known.", "form": "西餐", "compound": true }],
+        "dialogues": [{ "form": "西餐", "lines": [
+          { "s": "A", "ko": "你生日那天我们去吃西餐吧。", "rom": "Nǐ shēngrì nà tiān wǒmen qù chī xīcān ba.", "en": "Let's go for Western food on your birthday." },
+          { "s": "B", "ko": "好啊，我想吃牛排。", "rom": "Hǎo a, wǒ xiǎng chī niúpái.", "en": "Great, I'd like a steak." }] }] }] },
+
+    { "unit": 30, "lemma": "快餐", "pos": "noun", "rom": "kuàicān", "related": ["外卖"],
+      "senses": [{ "gloss": ["fast food"],
+        "examples": [
+          { "ko": "快餐又快又便宜。", "rom": "Kuàicān yòu kuài yòu piányi.", "en": "Fast food is quick and cheap.", "form": "快餐" },
+          { "ko": "别老吃快餐，对身体不好。", "rom": "Bié lǎo chī kuàicān, duì shēntǐ bù hǎo.", "en": "Don't keep eating fast food; it's bad for you.", "form": "快餐" }],
+        "dialogues": [{ "form": "快餐", "lines": [
+          { "s": "A", "ko": "时间不多了，吃点儿快餐吧。", "rom": "Shíjiān bù duō le, chī diǎnr kuàicān ba.", "en": "We're short of time; let's grab some fast food." },
+          { "s": "B", "ko": "行，前面就有一家。", "rom": "Xíng, qiánmiàn jiù yǒu yī jiā.", "en": "OK, there's one just ahead." }] }] }] },
+
+    { "unit": 30, "lemma": "外卖", "pos": "noun", "rom": "wàimài", "note": "点外卖 or 叫外卖 is 'to order a delivery', usually on a phone app.", "related": ["快餐"],
+      "senses": [{ "gloss": ["takeaway", "food delivery"],
+        "examples": [
+          { "ko": "太晚了，我们点外卖吧。", "rom": "Tài wǎn le, wǒmen diǎn wàimài ba.", "en": "It's too late; let's order a takeaway.", "form": "外卖" },
+          { "ko": "外卖半个小时就到。", "rom": "Wàimài bàn ge xiǎoshí jiù dào.", "en": "The delivery will be here in half an hour.", "form": "外卖" }],
+        "dialogues": [{ "form": "外卖", "lines": [
+          { "s": "A", "ko": "你晚上做饭吗？", "rom": "Nǐ wǎnshang zuòfàn ma?", "en": "Are you cooking tonight?" },
+          { "s": "B", "ko": "不做，我叫了外卖。", "rom": "Bù zuò, wǒ jiào le wàimài.", "en": "No, I've ordered a takeaway." }] }] }] },
+
+    { "unit": 30, "lemma": "菜单", "pos": "noun", "rom": "càidān",
+      "senses": [{ "gloss": ["menu"],
+        "examples": [
+          { "ko": "服务员，请给我们菜单。", "rom": "Fúwùyuán, qǐng gěi wǒmen càidān.", "en": "Excuse me, could we have the menu, please?", "form": "菜单" },
+          { "ko": "菜单上的菜都很贵。", "rom": "Càidān shang de cài dōu hěn guì.", "en": "Everything on the menu is expensive.", "form": "菜单" }],
+        "dialogues": [{ "form": "菜单", "lines": [
+          { "s": "A", "ko": "你看看菜单，想吃什么？", "rom": "Nǐ kànkan càidān, xiǎng chī shénme?", "en": "Have a look at the menu. What would you like?" },
+          { "s": "B", "ko": "我不太会点菜，你来吧。", "rom": "Wǒ bù tài huì diǎn cài, nǐ lái ba.", "en": "I'm not good at ordering; you do it." }] }] }] },
+
+    { "unit": 30, "lemma": "饭馆", "pos": "noun", "rom": "fànguǎn", "note": "Counted with 家: 一家饭馆.",
+      "senses": [{ "gloss": ["restaurant"],
+        "examples": [
+          { "ko": "学校旁边有很多小饭馆。", "rom": "Xuéxiào pángbiān yǒu hěn duō xiǎo fànguǎn.", "en": "There are lots of little restaurants next to the school.", "form": "饭馆" },
+          { "ko": "这家饭馆的鱼做得最好。", "rom": "Zhè jiā fànguǎn de yú zuò de zuì hǎo.", "en": "This restaurant does the best fish.", "form": "饭馆" }],
+        "dialogues": [{ "form": "饭馆", "lines": [
+          { "s": "A", "ko": "今天我们去哪家饭馆？", "rom": "Jīntiān wǒmen qù nǎ jiā fànguǎn?", "en": "Which restaurant shall we go to today?" },
+          { "s": "B", "ko": "去上次那家吧，菜不错。", "rom": "Qù shàng cì nà jiā ba, cài bùcuò.", "en": "The one from last time; the food was good." }] }] }] },
+
+    { "unit": 30, "lemma": "请客", "pos": "verb", "rom": "qǐngkè", "note": "In China one person usually pays for everyone, and friends take turns.",
+      "senses": [{ "gloss": ["to treat (someone to a meal)", "to pay for everyone"],
+        "examples": [
+          { "ko": "今天我请客，大家随便点。", "rom": "Jīntiān wǒ qǐngkè, dàjiā suíbiàn diǎn.", "en": "It's my treat today; order whatever you like.", "form": "请客" },
+          { "ko": "上次是你请客，这次我来。", "rom": "Shàng cì shì nǐ qǐngkè, zhè cì wǒ lái.", "en": "You paid last time; this one's on me.", "form": "请客" }],
+        "dialogues": [{ "form": "请客", "lines": [
+          { "s": "A", "ko": "小王为什么请客？", "rom": "Xiǎo Wáng wèishénme qǐngkè?", "en": "Why is Xiao Wang treating everyone?" },
+          { "s": "B", "ko": "因为他找到新工作了。", "rom": "Yīnwèi tā zhǎodào xīn gōngzuò le.", "en": "Because he's found a new job." }] }] }] },
+
+    { "unit": 30, "lemma": "干杯", "pos": "verb", "rom": "gānbēi", "note": "Literally 'dry the glass'. To toast something, say 为……干杯.", "related": ["酒"],
+      "senses": [{ "gloss": ["cheers!", "to drink a toast"],
+        "examples": [
+          { "ko": "来，大家干杯！", "rom": "Lái, dàjiā gānbēi!", "en": "Come on, everyone, cheers!", "form": "干杯" },
+          { "ko": "为我们的新工作干杯！", "rom": "Wèi wǒmen de xīn gōngzuò gānbēi!", "en": "Here's to our new jobs!", "form": "干杯" }],
+        "dialogues": [{ "form": "干杯", "lines": [
+          { "s": "A", "ko": "祝你生日快乐！干杯！", "rom": "Zhù nǐ shēngrì kuàilè! Gānbēi!", "en": "Happy birthday! Cheers!" },
+          { "s": "B", "ko": "谢谢大家！干杯！", "rom": "Xièxie dàjiā! Gānbēi!", "en": "Thanks, everyone! Cheers!" }] }] }] },
+
+    { "unit": 30, "lemma": "酒", "pos": "noun", "rom": "jiǔ", "note": "酒 covers all alcoholic drinks; 啤酒 is beer and 白酒 is Chinese spirits.", "related": ["干杯"],
+      "senses": [{ "gloss": ["alcohol", "alcoholic drink", "wine"],
+        "examples": [
+          { "ko": "我不会喝酒。", "rom": "Wǒ bù huì hē jiǔ.", "en": "I don't drink.", "form": "酒" },
+          { "ko": "开车不能喝酒。", "rom": "Kāichē bù néng hē jiǔ.", "en": "You can't drink and drive.", "form": "酒" }],
+        "dialogues": [{ "form": "酒", "lines": [
+          { "s": "A", "ko": "来点儿酒吗？", "rom": "Lái diǎnr jiǔ ma?", "en": "Would you like a drink?" },
+          { "s": "B", "ko": "不了，我是开车来的。", "rom": "Bù le, wǒ shì kāichē lái de.", "en": "No thanks, I drove here." }] }] }] },
+
+    { "unit": 30, "lemma": "顾客", "pos": "noun", "rom": "gùkè",
+      "senses": [{ "gloss": ["customer"],
+        "examples": [
+          { "ko": "这家店的顾客很多。", "rom": "Zhè jiā diàn de gùkè hěn duō.", "en": "This shop has lots of customers.", "form": "顾客" },
+          { "ko": "服务员对顾客很热情。", "rom": "Fúwùyuán duì gùkè hěn rèqíng.", "en": "The staff are very friendly to customers.", "form": "顾客" }],
+        "dialogues": [{ "form": "顾客", "lines": [
+          { "s": "A", "ko": "今天顾客多吗？", "rom": "Jīntiān gùkè duō ma?", "en": "Have there been many customers today?" },
+          { "s": "B", "ko": "中午特别多，现在好一点儿了。", "rom": "Zhōngwǔ tèbié duō, xiànzài hǎo yīdiǎnr le.", "en": "Loads at lunchtime; it's a bit quieter now." }] }] }] },
+
+    { "unit": 30, "lemma": "服务", "pos": "noun", "rom": "fúwù", "related": ["服务员"],
+      "senses": [{ "gloss": ["service", "to serve"],
+        "examples": [
+          { "ko": "这家饭馆的服务很好。", "rom": "Zhè jiā fànguǎn de fúwù hěn hǎo.", "en": "The service in this restaurant is very good.", "form": "服务" },
+          { "ko": "很高兴为您服务。", "rom": "Hěn gāoxìng wèi nín fúwù.", "en": "Happy to be of service.", "form": "服务" }],
+        "dialogues": [{ "form": "服务", "lines": [
+          { "s": "A", "ko": "你觉得那家酒店怎么样？", "rom": "Nǐ juéde nà jiā jiǔdiàn zěnmeyàng?", "en": "What did you think of that hotel?" },
+          { "s": "B", "ko": "房间一般，但是服务不错。", "rom": "Fángjiān yībān, dànshì fúwù bùcuò.", "en": "The rooms were average, but the service was good." }] }] }] },
+
+    { "unit": 30, "lemma": "排队", "pos": "verb", "rom": "páiduì", "related": ["排"],
+      "senses": [{ "gloss": ["to queue", "to line up"],
+        "examples": [
+          { "ko": "买票要排队。", "rom": "Mǎi piào yào páiduì.", "en": "You have to queue for tickets.", "form": "排队" },
+          { "ko": "这家店每天都有人排队。", "rom": "Zhè jiā diàn měi tiān dōu yǒu rén páiduì.", "en": "There's a queue at this place every day.", "form": "排队" }],
+        "dialogues": [{ "form": "排队", "lines": [
+          { "s": "A", "ko": "前面怎么这么多人？", "rom": "Qiánmiàn zěnme zhème duō rén?", "en": "Why are there so many people up ahead?" },
+          { "s": "B", "ko": "都在排队买包子。", "rom": "Dōu zài páiduì mǎi bāozi.", "en": "They're all queuing for steamed buns." }] }] }] },
+
+    { "unit": 30, "lemma": "排", "pos": "noun", "rom": "pái", "related": ["排队"],
+      "senses": [{ "gloss": ["row", "line"],
+        "examples": [
+          { "ko": "我们坐在第一排。", "rom": "Wǒmen zuò zài dì yī pái.", "en": "We're sitting in the front row.", "form": "排" },
+          { "ko": "看电影我喜欢坐后排。", "rom": "Kàn diànyǐng wǒ xǐhuan zuò hòu pái.", "en": "At the cinema I like to sit in the back row.", "form": "排" }],
+        "dialogues": [{ "form": "排", "lines": [
+          { "s": "A", "ko": "电影票买好了吗？", "rom": "Diànyǐngpiào mǎihǎo le ma?", "en": "Have you got the cinema tickets?" },
+          { "s": "B", "ko": "买好了，第五排中间。", "rom": "Mǎihǎo le, dì wǔ pái zhōngjiān.", "en": "Yes, fifth row, in the middle." }] }] }] },
+
+    { "unit": 30, "lemma": "一点点", "pos": "expression", "rom": "yīdiǎndiǎn", "related": ["一点儿"],
+      "senses": [{ "gloss": ["a tiny bit", "just a little"],
+        "examples": [
+          { "ko": "我只会说一点点汉语。", "rom": "Wǒ zhǐ huì shuō yīdiǎndiǎn Hànyǔ.", "en": "I can only speak a tiny bit of Chinese.", "form": "一点点" },
+          { "ko": "再给我一点点就够了。", "rom": "Zài gěi wǒ yīdiǎndiǎn jiù gòu le.", "en": "Just a tiny bit more is enough.", "form": "一点点" }],
+        "dialogues": [{ "form": "一点点", "lines": [
+          { "s": "A", "ko": "你的咖啡要放糖吗？", "rom": "Nǐ de kāfēi yào fàng táng ma?", "en": "Do you take sugar in your coffee?" },
+          { "s": "B", "ko": "一点点就行，谢谢。", "rom": "Yīdiǎndiǎn jiù xíng, xièxie.", "en": "Just a little, thanks." }] }] }] },
+
+    { "unit": 30, "lemma": "快点儿", "pos": "expression", "rom": "kuàidiǎnr",
+      "senses": [{ "gloss": ["hurry up", "a bit faster"],
+        "examples": [
+          { "ko": "快点儿，电影要开始了！", "rom": "Kuàidiǎnr, diànyǐng yào kāishǐ le!", "en": "Hurry up, the film's about to start!", "form": "快点儿" },
+          { "ko": "师傅，能开快点儿吗？", "rom": "Shīfu, néng kāi kuàidiǎnr ma?", "en": "Could you drive a bit faster, please?", "form": "快点儿" }],
+        "dialogues": [{ "form": "快点儿", "lines": [
+          { "s": "A", "ko": "快点儿吃，我们要迟到了。", "rom": "Kuàidiǎnr chī, wǒmen yào chídào le.", "en": "Eat up, we're going to be late." },
+          { "s": "B", "ko": "好，马上就好。", "rom": "Hǎo, mǎshàng jiù hǎo.", "en": "OK, nearly done." }] }] }] },
+
+    { "unit": 30, "lemma": "够", "pos": "adjective", "rom": "gòu", "related": ["不够"],
+      "senses": [{ "gloss": ["enough", "to be enough"],
+        "examples": [
+          { "ko": "两个菜够了，别点了。", "rom": "Liǎng ge cài gòu le, bié diǎn le.", "en": "Two dishes is enough; don't order any more.", "form": "够" },
+          { "ko": "这些米够我们吃一个星期。", "rom": "Zhèxiē mǐ gòu wǒmen chī yī ge xīngqī.", "en": "This rice will last us a week.", "form": "够" }],
+        "dialogues": [{ "form": "够", "lines": [
+          { "s": "A", "ko": "带一瓶水够吗？", "rom": "Dài yī píng shuǐ gòu ma?", "en": "Is one bottle of water enough?" },
+          { "s": "B", "ko": "够了，路不太远。", "rom": "Gòu le, lù bù tài yuǎn.", "en": "That's enough; it's not far." }] }] }] },
+
+    { "unit": 30, "lemma": "不够", "pos": "adjective", "rom": "bùgòu", "related": ["够"],
+      "senses": [{ "gloss": ["not enough"],
+        "examples": [
+          { "ko": "我带的钱不够。", "rom": "Wǒ dài de qián bùgòu.", "en": "I haven't brought enough money.", "form": "不够" },
+          { "ko": "时间不够，我们明天再说吧。", "rom": "Shíjiān bùgòu, wǒmen míngtiān zài shuō ba.", "en": "There isn't enough time; let's talk about it tomorrow.", "form": "不够" }],
+        "dialogues": [{ "form": "不够", "lines": [
+          { "s": "A", "ko": "米饭不够了，再来一碗吧。", "rom": "Mǐfàn bùgòu le, zài lái yī wǎn ba.", "en": "We're short of rice; let's get another bowl." },
+          { "s": "B", "ko": "好的，马上来。", "rom": "Hǎo de, mǎshàng lái.", "en": "Sure, coming right up." }] }] }] },
+
+    { "unit": 30, "lemma": "晚餐", "pos": "noun", "rom": "wǎncān", "related": ["晚饭", "早餐", "午餐"],
+      "senses": [{ "gloss": ["dinner", "supper"],
+        "examples": [
+          { "ko": "晚餐七点开始。", "rom": "Wǎncān qī diǎn kāishǐ.", "en": "Dinner starts at seven.", "form": "晚餐" },
+          { "ko": "今天的晚餐是我做的。", "rom": "Jīntiān de wǎncān shì wǒ zuò de.", "en": "I cooked tonight's dinner.", "form": "晚餐" }],
+        "dialogues": [{ "form": "晚餐", "lines": [
+          { "s": "A", "ko": "我们晚餐吃什么？", "rom": "Wǒmen wǎncān chī shénme?", "en": "What shall we have for dinner?" },
+          { "s": "B", "ko": "吃火锅吧，天气这么冷。", "rom": "Chī huǒguō ba, tiānqì zhème lěng.", "en": "Let's have hotpot; it's so cold." }] }] }] }
+  ]
+}

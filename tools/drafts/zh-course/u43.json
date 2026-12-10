@@ -1,0 +1,185 @@
+{
+  "tier": "hsk2",
+  "units": [{ "id": 43, "title": "School life", "goal": "Talk about classrooms, teachers, terms and school years." }],
+  "entries": [
+    { "unit": 43, "lemma": "教室", "pos": "noun", "rom": "jiàoshì", "related": ["课堂"],
+      "senses": [{ "gloss": ["classroom"],
+        "examples": [
+          { "ko": "我们的教室在三楼。", "rom": "Wǒmen de jiàoshì zài sān lóu.", "en": "Our classroom is on the third floor.", "form": "教室" },
+          { "ko": "下课以后，教室里没有人了。", "rom": "Xiàkè yǐhòu, jiàoshì li méiyǒu rén le.", "en": "After class, the classroom was empty.", "form": "教室" }],
+        "dialogues": [{ "form": "教室", "lines": [
+          { "s": "A", "ko": "请问，二班的教室在哪儿？", "rom": "Qǐngwèn, èr bān de jiàoshì zài nǎr?", "en": "Excuse me, where is Class 2's classroom?" },
+          { "s": "B", "ko": "就在前面，左边第二个。", "rom": "Jiù zài qiánmiàn, zuǒbian dì èr ge.", "en": "Just ahead, the second one on the left." }] }] }] },
+
+    { "unit": 43, "lemma": "教师", "pos": "noun", "rom": "jiàoshī", "note": "A job title, more formal than 老师. To speak to a teacher, say 老师, not 教师.", "related": ["老师"],
+      "senses": [{ "gloss": ["teacher"],
+        "examples": [
+          { "ko": "我妈妈是一位中学教师。", "rom": "Wǒ māma shì yī wèi zhōngxué jiàoshī.", "en": "My mother is a secondary school teacher.", "form": "教师" },
+          { "ko": "这个学校有一百多位教师。", "rom": "Zhège xuéxiào yǒu yībǎi duō wèi jiàoshī.", "en": "This school has over a hundred teachers.", "form": "教师" }],
+        "dialogues": [{ "form": "教师", "lines": [
+          { "s": "A", "ko": "你以后想做什么工作？", "rom": "Nǐ yǐhòu xiǎng zuò shénme gōngzuò?", "en": "What job do you want to do in the future?" },
+          { "s": "B", "ko": "我想当小学教师，因为我喜欢孩子。", "rom": "Wǒ xiǎng dāng xiǎoxué jiàoshī, yīnwèi wǒ xǐhuan háizi.", "en": "I want to be a primary school teacher, because I like children." }] }] }] },
+
+    { "unit": 43, "lemma": "教育", "pos": "noun", "rom": "jiàoyù", "note": "Also a verb: 教育孩子 \"to bring up and teach children\".",
+      "senses": [{ "gloss": ["education", "to educate"],
+        "examples": [
+          { "ko": "父母都很关心孩子的教育。", "rom": "Fùmǔ dōu hěn guānxīn háizi de jiàoyù.", "en": "Parents all care a lot about their children's education.", "form": "教育" },
+          { "ko": "她在大学学的是教育。", "rom": "Tā zài dàxué xué de shì jiàoyù.", "en": "She studied education at university.", "form": "教育" }],
+        "dialogues": [{ "form": "教育", "lines": [
+          { "s": "A", "ko": "你姐姐现在做什么工作？", "rom": "Nǐ jiějie xiànzài zuò shénme gōngzuò?", "en": "What does your older sister do now?" },
+          { "s": "B", "ko": "她在一家教育公司工作。", "rom": "Tā zài yī jiā jiàoyù gōngsī gōngzuò.", "en": "She works at an education company." }] }] }] },
+
+    { "unit": 43, "lemma": "学期", "pos": "noun", "rom": "xuéqī",
+      "senses": [{ "gloss": ["term", "semester"],
+        "examples": [
+          { "ko": "这个学期我有五门课。", "rom": "Zhège xuéqī wǒ yǒu wǔ mén kè.", "en": "I have five courses this term.", "form": "学期" },
+          { "ko": "下个学期你还在这个班吗？", "rom": "Xià ge xuéqī nǐ hái zài zhège bān ma?", "en": "Will you still be in this class next term?", "form": "学期" }],
+        "dialogues": [{ "form": "学期", "lines": [
+          { "s": "A", "ko": "这个学期什么时候结束？", "rom": "Zhège xuéqī shénme shíhou jiéshù?", "en": "When does this term end?" },
+          { "s": "B", "ko": "一月底，然后就放假了。", "rom": "Yī yuè dǐ, ránhòu jiù fàngjià le.", "en": "At the end of January, and then it's the holidays." }] }] }] },
+
+    { "unit": 43, "lemma": "开学", "pos": "verb", "rom": "kāixué", "related": ["学期"],
+      "senses": [{ "gloss": ["(school) to start", "the start of term"],
+        "examples": [
+          { "ko": "我们九月一号开学。", "rom": "Wǒmen jiǔ yuè yī hào kāixué.", "en": "Our school starts on the first of September.", "form": "开学" },
+          { "ko": "快开学了，我的作业还没写完。", "rom": "Kuài kāixué le, wǒ de zuòyè hái méi xiěwán.", "en": "School starts soon, and I still haven't finished my homework.", "form": "开学" }],
+        "dialogues": [{ "form": "开学", "lines": [
+          { "s": "A", "ko": "你们什么时候开学？", "rom": "Nǐmen shénme shíhou kāixué?", "en": "When does your term start?" },
+          { "s": "B", "ko": "下个星期一，我得准备一下。", "rom": "Xià ge xīngqīyī, wǒ děi zhǔnbèi yīxià.", "en": "Next Monday. I need to get ready." }] }] }] },
+
+    { "unit": 43, "lemma": "年级", "pos": "noun", "rom": "niánjí",
+      "senses": [{ "gloss": ["grade", "year (at school)"],
+        "examples": [
+          { "ko": "我弟弟上小学三年级。", "rom": "Wǒ dìdi shàng xiǎoxué sān niánjí.", "en": "My little brother is in Year 3 of primary school.", "form": "年级" },
+          { "ko": "她是大学二年级的学生。", "rom": "Tā shì dàxué èr niánjí de xuésheng.", "en": "She's a second-year university student.", "form": "年级" }],
+        "dialogues": [{ "form": "年级", "lines": [
+          { "s": "A", "ko": "你几年级了？", "rom": "Nǐ jǐ niánjí le?", "en": "What year are you in?" },
+          { "s": "B", "ko": "我今年上高中一年级。", "rom": "Wǒ jīnnián shàng gāozhōng yī niánjí.", "en": "I'm in my first year of senior high this year." }] }] }] },
+
+    { "unit": 43, "lemma": "班长", "pos": "noun", "rom": "bānzhǎng",
+      "senses": [{ "gloss": ["class monitor", "class leader"],
+        "examples": [
+          { "ko": "李明是我们班的班长。", "rom": "Lǐ Míng shì wǒmen bān de bānzhǎng.", "en": "Li Ming is our class monitor.", "form": "班长" },
+          { "ko": "有问题可以先问班长。", "rom": "Yǒu wèntí kěyǐ xiān wèn bānzhǎng.", "en": "If you have a question, you can ask the class monitor first.", "form": "班长" }],
+        "dialogues": [{ "form": "班长", "lines": [
+          { "s": "A", "ko": "明天几点去公园？", "rom": "Míngtiān jǐ diǎn qù gōngyuán?", "en": "What time are we going to the park tomorrow?" },
+          { "s": "B", "ko": "我也不知道，问问班长吧。", "rom": "Wǒ yě bù zhīdào, wènwen bānzhǎng ba.", "en": "I don't know either. Let's ask the class monitor." }] }] }] },
+
+    { "unit": 43, "lemma": "校园", "pos": "noun", "rom": "xiàoyuán",
+      "senses": [{ "gloss": ["campus", "school grounds"],
+        "examples": [
+          { "ko": "我们的校园又大又漂亮。", "rom": "Wǒmen de xiàoyuán yòu dà yòu piàoliang.", "en": "Our campus is big and beautiful.", "form": "校园" },
+          { "ko": "晚饭后我喜欢在校园里走走。", "rom": "Wǎnfàn hòu wǒ xǐhuan zài xiàoyuán li zǒuzou.", "en": "After dinner I like to take a walk around campus.", "form": "校园" }],
+        "dialogues": [{ "form": "校园", "lines": [
+          { "s": "A", "ko": "你们大学的校园怎么样？", "rom": "Nǐmen dàxué de xiàoyuán zěnmeyàng?", "en": "What's your university campus like?" },
+          { "s": "B", "ko": "很漂亮，有很多树和花。", "rom": "Hěn piàoliang, yǒu hěn duō shù hé huā.", "en": "It's lovely, with lots of trees and flowers." }] }] }] },
+
+    { "unit": 43, "lemma": "校长", "pos": "noun", "rom": "xiàozhǎng",
+      "senses": [{ "gloss": ["head teacher", "principal", "president (of a university)"],
+        "examples": [
+          { "ko": "校长今天来我们班听课了。", "rom": "Xiàozhǎng jīntiān lái wǒmen bān tīngkè le.", "en": "The head teacher sat in on our class today.", "form": "校长" },
+          { "ko": "王校长每天早上都在门口。", "rom": "Wáng xiàozhǎng měi tiān zǎoshang dōu zài ménkǒu.", "en": "Head Teacher Wang is at the gate every morning.", "form": "校长" }],
+        "dialogues": [{ "form": "校长", "lines": [
+          { "s": "A", "ko": "那位穿白衣服的是谁？", "rom": "Nà wèi chuān bái yīfu de shì shéi?", "en": "Who's that in white?" },
+          { "s": "B", "ko": "那是我们的新校长。", "rom": "Nà shì wǒmen de xīn xiàozhǎng.", "en": "That's our new head teacher." }] }] }] },
+
+    { "unit": 43, "lemma": "中小学", "pos": "noun", "rom": "zhōngxiǎoxué", "note": "Short for 中学 and 小学. 中小学生 means school pupils.",
+      "senses": [{ "gloss": ["primary and secondary schools"],
+        "examples": [
+          { "ko": "这里的中小学八点上课。", "rom": "Zhèlǐ de zhōngxiǎoxué bā diǎn shàngkè.", "en": "Schools here start at eight.", "form": "中小学" },
+          { "ko": "中小学生每天都要运动一个小时。", "rom": "Zhōngxiǎoxuéshēng měi tiān dōu yào yùndòng yī ge xiǎoshí.", "en": "School pupils have to exercise for an hour every day.", "form": "中小学" }],
+        "dialogues": [{ "form": "中小学", "lines": [
+          { "s": "A", "ko": "中小学都放暑假了吗？", "rom": "Zhōngxiǎoxué dōu fàng shǔjià le ma?", "en": "Have the schools all broken up for the summer?" },
+          { "s": "B", "ko": "对，所以公园里的孩子特别多。", "rom": "Duì, suǒyǐ gōngyuán li de háizi tèbié duō.", "en": "Yes, that's why there are so many kids in the park." }] }] }] },
+
+    { "unit": 43, "lemma": "高中", "pos": "noun", "rom": "gāozhōng", "related": ["中学"],
+      "senses": [{ "gloss": ["senior high school"],
+        "examples": [
+          { "ko": "我哥哥今年在上高中。", "rom": "Wǒ gēge jīnnián zài shàng gāozhōng.", "en": "My older brother is in senior high this year.", "form": "高中" },
+          { "ko": "高中三年我学习很努力。", "rom": "Gāozhōng sān nián wǒ xuéxí hěn nǔlì.", "en": "I studied hard for my three years of high school.", "form": "高中" }],
+        "dialogues": [{ "form": "高中", "lines": [
+          { "s": "A", "ko": "你们两个是怎么认识的？", "rom": "Nǐmen liǎng ge shì zěnme rènshi de?", "en": "How did you two meet?" },
+          { "s": "B", "ko": "我们是高中同学。", "rom": "Wǒmen shì gāozhōng tóngxué.", "en": "We were in the same class at high school." }] }] }] },
+
+    { "unit": 43, "lemma": "课堂", "pos": "noun", "rom": "kètáng", "note": "The class as it happens; the room itself is 教室.", "related": ["教室"],
+      "senses": [{ "gloss": ["classroom", "class (in progress)"],
+        "examples": [
+          { "ko": "课堂上不能玩手机。", "rom": "Kètáng shang bù néng wán shǒujī.", "en": "No phones in class.", "form": "课堂" },
+          { "ko": "张老师的课堂很有意思。", "rom": "Zhāng lǎoshī de kètáng hěn yǒuyìsi.", "en": "Teacher Zhang's classes are really interesting.", "form": "课堂" }],
+        "dialogues": [{ "form": "课堂", "lines": [
+          { "s": "A", "ko": "今天课堂上学了什么？", "rom": "Jīntiān kètáng shang xuéle shénme?", "en": "What did you learn in class today?" },
+          { "s": "B", "ko": "学了十个生词和一篇课文。", "rom": "Xuéle shí ge shēngcí hé yī piān kèwén.", "en": "Ten new words and a text." }] }] }] },
+
+    { "unit": 43, "lemma": "黑板", "pos": "noun", "rom": "hēibǎn",
+      "senses": [{ "gloss": ["blackboard"],
+        "examples": [
+          { "ko": "老师在黑板上写了几个字。", "rom": "Lǎoshī zài hēibǎn shang xiěle jǐ ge zì.", "en": "The teacher wrote a few characters on the board.", "form": "黑板" },
+          { "ko": "后面的同学看得见黑板吗？", "rom": "Hòumiàn de tóngxué kàn de jiàn hēibǎn ma?", "en": "Can everyone at the back see the board?", "form": "黑板" }],
+        "dialogues": [{ "form": "黑板", "lines": [
+          { "s": "A", "ko": "老师，黑板上的字太小了。", "rom": "Lǎoshī, hēibǎn shang de zì tài xiǎo le.", "en": "Teacher, the writing on the board is too small." },
+          { "s": "B", "ko": "那你坐到前面来吧。", "rom": "Nà nǐ zuòdào qiánmiàn lái ba.", "en": "Then come and sit at the front." }] }] }] },
+
+    { "unit": 43, "lemma": "举手", "pos": "verb", "rom": "jǔshǒu",
+      "senses": [{ "gloss": ["to raise one's hand"],
+        "examples": [
+          { "ko": "有问题请举手。", "rom": "Yǒu wèntí qǐng jǔshǒu.", "en": "If you have a question, please raise your hand.", "form": "举手" },
+          { "ko": "同意的同学请举手。", "rom": "Tóngyì de tóngxué qǐng jǔshǒu.", "en": "Those who agree, please raise your hands.", "form": "举手" }],
+        "dialogues": [{ "form": "举手", "lines": [
+          { "s": "A", "ko": "谁想回答这个问题？请举手。", "rom": "Shéi xiǎng huídá zhège wèntí? Qǐng jǔshǒu.", "en": "Who wants to answer this question? Hands up, please." },
+          { "s": "B", "ko": "老师，我来回答。", "rom": "Lǎoshī, wǒ lái huídá.", "en": "Teacher, I'll answer." }] }] }] },
+
+    { "unit": 43, "lemma": "听讲", "pos": "verb", "rom": "tīngjiǎng",
+      "senses": [{ "gloss": ["to listen (to a lesson or talk)", "to pay attention in class"],
+        "examples": [
+          { "ko": "上课的时候要认真听讲。", "rom": "Shàngkè de shíhou yào rènzhēn tīngjiǎng.", "en": "You should listen carefully in class.", "form": "听讲" },
+          { "ko": "他上课不听讲，一直在看手机。", "rom": "Tā shàngkè bù tīngjiǎng, yīzhí zài kàn shǒujī.", "en": "He doesn't listen in class; he's on his phone the whole time.", "form": "听讲" }],
+        "dialogues": [{ "form": "听讲", "lines": [
+          { "s": "A", "ko": "你怎么不会做这个题？", "rom": "Nǐ zěnme bù huì zuò zhège tí?", "en": "How come you can't do this question?" },
+          { "s": "B", "ko": "老师讲的时候，我没好好听讲。", "rom": "Lǎoshī jiǎng de shíhou, wǒ méi hǎohǎo tīngjiǎng.", "en": "I wasn't really listening when the teacher explained it." }] }] }] },
+
+    { "unit": 43, "lemma": "考生", "pos": "noun", "rom": "kǎoshēng",
+      "senses": [{ "gloss": ["exam candidate", "examinee"],
+        "examples": [
+          { "ko": "考生请在八点前到教室。", "rom": "Kǎoshēng qǐng zài bā diǎn qián dào jiàoshì.", "en": "Candidates, please be in the room by eight.", "form": "考生" },
+          { "ko": "今年的考生比去年多。", "rom": "Jīnnián de kǎoshēng bǐ qùnián duō.", "en": "There are more candidates this year than last year.", "form": "考生" }],
+        "dialogues": [{ "form": "考生", "lines": [
+          { "s": "A", "ko": "这次考试有多少考生？", "rom": "Zhè cì kǎoshì yǒu duōshao kǎoshēng?", "en": "How many people are taking this exam?" },
+          { "s": "B", "ko": "差不多三百个。", "rom": "Chàbuduō sānbǎi ge.", "en": "About three hundred." }] }] }] },
+
+    { "unit": 43, "lemma": "成绩", "pos": "noun", "rom": "chéngjì", "related": ["分数"],
+      "senses": [{ "gloss": ["results", "grades", "achievement"],
+        "examples": [
+          { "ko": "他的学习成绩一直很好。", "rom": "Tā de xuéxí chéngjì yīzhí hěn hǎo.", "en": "His grades have always been good.", "form": "成绩" },
+          { "ko": "考试成绩什么时候出来？", "rom": "Kǎoshì chéngjì shénme shíhou chūlai?", "en": "When do the exam results come out?", "form": "成绩" }],
+        "dialogues": [{ "form": "成绩", "lines": [
+          { "s": "A", "ko": "这次的成绩怎么样？", "rom": "Zhè cì de chéngjì zěnmeyàng?", "en": "How were your results this time?" },
+          { "s": "B", "ko": "比上次好多了，我很满意。", "rom": "Bǐ shàng cì hǎo duō le, wǒ hěn mǎnyì.", "en": "Much better than last time. I'm very pleased." }] }] }] },
+
+    { "unit": 43, "lemma": "分数", "pos": "noun", "rom": "fēnshù", "related": ["成绩", "分"],
+      "senses": [{ "gloss": ["score", "mark"],
+        "examples": [
+          { "ko": "我这次的分数不太高。", "rom": "Wǒ zhè cì de fēnshù bù tài gāo.", "en": "My score wasn't very high this time.", "form": "分数" },
+          { "ko": "别只看分数，学到东西更重要。", "rom": "Bié zhǐ kàn fēnshù, xuédào dōngxi gèng zhòngyào.", "en": "Don't just look at the marks; learning something matters more.", "form": "分数" }],
+        "dialogues": [{ "form": "分数", "lines": [
+          { "s": "A", "ko": "你的英语考了多少分？", "rom": "Nǐ de Yīngyǔ kǎole duōshao fēn?", "en": "What did you get in English?" },
+          { "s": "B", "ko": "分数还没出来呢。", "rom": "Fēnshù hái méi chūlai ne.", "en": "The marks aren't out yet." }] }] }] },
+
+    { "unit": 43, "lemma": "科", "pos": "noun", "rom": "kē",
+      "senses": [{ "gloss": ["subject (of study)", "department (in a hospital)"],
+        "examples": [
+          { "ko": "你哪一科考得最好？", "rom": "Nǐ nǎ yī kē kǎo de zuì hǎo?", "en": "Which subject did you do best in?", "form": "科" },
+          { "ko": "这次期末我们一共考五科。", "rom": "Zhè cì qīmò wǒmen yīgòng kǎo wǔ kē.", "en": "We have exams in five subjects this end of term.", "form": "科" }],
+        "dialogues": [{ "form": "科", "lines": [
+          { "s": "A", "ko": "请问，眼睛不舒服要看哪个科？", "rom": "Qǐngwèn, yǎnjing bù shūfu yào kàn nǎge kē?", "en": "Excuse me, which department should I go to for my eyes?" },
+          { "s": "B", "ko": "去眼科，在二楼。", "rom": "Qù yǎnkē, zài èr lóu.", "en": "The eye department, on the second floor." }] }] }] },
+
+    { "unit": 43, "lemma": "科学", "pos": "noun", "rom": "kēxué", "note": "Also an adjective: 不科学 \"unscientific, not sensible\".",
+      "senses": [{ "gloss": ["science", "scientific"],
+        "examples": [
+          { "ko": "我对科学很有兴趣。", "rom": "Wǒ duì kēxué hěn yǒu xìngqù.", "en": "I'm very interested in science.", "form": "科学" },
+          { "ko": "这样学习不太科学。", "rom": "Zhèyàng xuéxí bù tài kēxué.", "en": "Studying like this isn't very sensible.", "form": "科学" }],
+        "dialogues": [{ "form": "科学", "lines": [
+          { "s": "A", "ko": "你长大以后想做什么？", "rom": "Nǐ zhǎngdà yǐhòu xiǎng zuò shénme?", "en": "What do you want to be when you grow up?" },
+          { "s": "B", "ko": "我想当科学家。", "rom": "Wǒ xiǎng dāng kēxuéjiā.", "en": "I want to be a scientist." }] }] }] }
+  ]
+}

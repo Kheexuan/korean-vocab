@@ -1,0 +1,185 @@
+{
+  "tier": "hsk2",
+  "units": [{ "id": 49, "title": "Thinking and opinions", "goal": "Say what you think, believe, understand and plan." }],
+  "entries": [
+    { "unit": 49, "lemma": "认为", "pos": "verb", "rom": "rènwéi", "note": "Gives a considered opinion; 觉得 is softer and more everyday.", "related": ["以为", "觉得"],
+      "senses": [{ "gloss": ["to think", "to believe", "to consider"],
+        "examples": [
+          { "ko": "我认为这个办法不错。", "rom": "Wǒ rènwéi zhège bànfǎ bùcuò.", "en": "I think this is a good way to do it.", "form": "认为" },
+          { "ko": "大家都认为他说得对。", "rom": "Dàjiā dōu rènwéi tā shuō de duì.", "en": "Everyone thinks he's right.", "form": "认为" }],
+        "dialogues": [{ "form": "认为", "lines": [
+          { "s": "A", "ko": "你认为我们应该什么时候去？", "rom": "Nǐ rènwéi wǒmen yīnggāi shénme shíhou qù?", "en": "When do you think we should go?" },
+          { "s": "B", "ko": "我认为越早越好。", "rom": "Wǒ rènwéi yuè zǎo yuè hǎo.", "en": "I think the sooner the better." }] }] }] },
+
+    { "unit": 49, "lemma": "以为", "pos": "verb", "rom": "yǐwéi", "note": "Usually means you thought something that turned out to be wrong.", "related": ["认为"],
+      "senses": [{ "gloss": ["to think (wrongly)", "to assume"],
+        "examples": [
+          { "ko": "我以为你不来了。", "rom": "Wǒ yǐwéi nǐ bù lái le.", "en": "I thought you weren't coming.", "form": "以为" },
+          { "ko": "我以为今天是星期五，原来是星期四。", "rom": "Wǒ yǐwéi jīntiān shì xīngqīwǔ, yuánlái shì xīngqīsì.", "en": "I thought today was Friday, but it's actually Thursday.", "form": "以为" }],
+        "dialogues": [{ "form": "以为", "lines": [
+          { "s": "A", "ko": "你怎么还在这儿？我以为你已经回家了。", "rom": "Nǐ zěnme hái zài zhèr? Wǒ yǐwéi nǐ yǐjīng huí jiā le.", "en": "Why are you still here? I thought you'd gone home." },
+          { "s": "B", "ko": "工作还没做完呢。", "rom": "Gōngzuò hái méi zuò wán ne.", "en": "I haven't finished my work yet." }] }] }] },
+
+    { "unit": 49, "lemma": "相信", "pos": "verb", "rom": "xiāngxìn",
+      "senses": [{ "gloss": ["to believe", "to trust", "to be sure"],
+        "examples": [
+          { "ko": "我相信你一定能做好。", "rom": "Wǒ xiāngxìn nǐ yīdìng néng zuò hǎo.", "en": "I'm sure you can do it well.", "form": "相信" },
+          { "ko": "他说的话，我不太相信。", "rom": "Tā shuō de huà, wǒ bù tài xiāngxìn.", "en": "I don't really believe what he says.", "form": "相信" }],
+        "dialogues": [{ "form": "相信", "lines": [
+          { "s": "A", "ko": "你相信吗？小王下个月要结婚了！", "rom": "Nǐ xiāngxìn ma? Xiǎo Wáng xià ge yuè yào jiéhūn le!", "en": "Can you believe it? Xiao Wang is getting married next month!" },
+          { "s": "B", "ko": "真的吗？他上个月才认识那个女孩儿。", "rom": "Zhēn de ma? Tā shàng ge yuè cái rènshi nàge nǚháir.", "en": "Really? He only met that girl last month." }] }] }] },
+
+    { "unit": 49, "lemma": "想到", "pos": "verb", "rom": "xiǎngdào", "note": "没想到 means 'I didn't expect…, who would have thought…'.",
+      "senses": [{ "gloss": ["to think of", "to expect"],
+        "examples": [
+          { "ko": "我突然想到一个好办法。", "rom": "Wǒ tūrán xiǎngdào yī ge hǎo bànfǎ.", "en": "I suddenly thought of a good idea.", "form": "想到" },
+          { "ko": "没想到今天这么冷。", "rom": "Méi xiǎngdào jīntiān zhème lěng.", "en": "I didn't expect it to be so cold today.", "form": "想到" }],
+        "dialogues": [{ "form": "想到", "lines": [
+          { "s": "A", "ko": "告诉你，我通过考试了！", "rom": "Gàosu nǐ, wǒ tōngguò kǎoshì le!", "en": "Guess what, I passed the exam!" },
+          { "s": "B", "ko": "真没想到！太好了！", "rom": "Zhēn méi xiǎngdào! Tài hǎo le!", "en": "I never expected that! That's great!" }] }] }] },
+
+    { "unit": 49, "lemma": "想起", "pos": "verb", "rom": "xiǎngqǐ", "note": "Often 想起来 'to remember, to come back to you'; 想不起来 'can't remember'.",
+      "senses": [{ "gloss": ["to remember", "to recall", "to be reminded of"],
+        "examples": [
+          { "ko": "看到这张照片，我想起了小时候。", "rom": "Kàn dào zhè zhāng zhàopiàn, wǒ xiǎngqǐ le xiǎo shíhou.", "en": "This photo reminds me of when I was little.", "form": "想起" },
+          { "ko": "我忽然想起明天是妈妈的生日。", "rom": "Wǒ hūrán xiǎngqǐ míngtiān shì māma de shēngrì.", "en": "I suddenly remembered that tomorrow is Mum's birthday.", "form": "想起" }],
+        "dialogues": [{ "form": "想起", "lines": [
+          { "s": "A", "ko": "我们上次吃饭的那家饭馆在哪儿？", "rom": "Wǒmen shàng cì chī fàn de nà jiā fànguǎn zài nǎr?", "en": "Where was that restaurant we ate at last time?" },
+          { "s": "B", "ko": "我想起来了，就在学校东门旁边。", "rom": "Wǒ xiǎng qǐlai le, jiù zài xuéxiào dōngmén pángbiān.", "en": "I remember now, it's right by the school's east gate." }] }] }] },
+
+    { "unit": 49, "lemma": "想法", "pos": "noun", "rom": "xiǎngfǎ", "related": ["看法"],
+      "senses": [{ "gloss": ["idea", "way of thinking", "what someone thinks"],
+        "examples": [
+          { "ko": "这是个好想法，我们试试吧。", "rom": "Zhè shì ge hǎo xiǎngfǎ, wǒmen shìshi ba.", "en": "That's a good idea. Let's give it a try.", "form": "想法" },
+          { "ko": "每个人的想法都不一样。", "rom": "Měi ge rén de xiǎngfǎ dōu bù yīyàng.", "en": "Everyone thinks differently.", "form": "想法" }],
+        "dialogues": [{ "form": "想法", "lines": [
+          { "s": "A", "ko": "我想明年去上海工作。", "rom": "Wǒ xiǎng míngnián qù Shànghǎi gōngzuò.", "en": "I'm thinking of working in Shanghai next year." },
+          { "s": "B", "ko": "你父母知道你的想法吗？", "rom": "Nǐ fùmǔ zhīdào nǐ de xiǎngfǎ ma?", "en": "Do your parents know what you're thinking?" }] }] }] },
+
+    { "unit": 49, "lemma": "看法", "pos": "noun", "rom": "kànfǎ", "note": "对…有什么看法？ 'What do you think about…?'", "related": ["想法", "观点"],
+      "senses": [{ "gloss": ["view", "opinion"],
+        "examples": [
+          { "ko": "你对这件事有什么看法？", "rom": "Nǐ duì zhè jiàn shì yǒu shénme kànfǎ?", "en": "What's your view on this?", "form": "看法" },
+          { "ko": "我同意你的看法。", "rom": "Wǒ tóngyì nǐ de kànfǎ.", "en": "I agree with you.", "form": "看法" }],
+        "dialogues": [{ "form": "看法", "lines": [
+          { "s": "A", "ko": "我觉得这个电影特别好看，你呢？", "rom": "Wǒ juéde zhège diànyǐng tèbié hǎokàn, nǐ ne?", "en": "I thought this film was really good. What about you?" },
+          { "s": "B", "ko": "我的看法跟你不一样，我觉得没意思。", "rom": "Wǒ de kànfǎ gēn nǐ bù yīyàng, wǒ juéde méi yìsi.", "en": "I see it differently. I found it boring." }] }] }] },
+
+    { "unit": 49, "lemma": "观点", "pos": "noun", "rom": "guāndiǎn", "note": "More formal than 看法; used in discussions and writing.", "related": ["看法", "角度"],
+      "senses": [{ "gloss": ["point of view", "viewpoint", "position"],
+        "examples": [
+          { "ko": "他的观点很清楚。", "rom": "Tā de guāndiǎn hěn qīngchu.", "en": "His position is very clear.", "form": "观点" },
+          { "ko": "在这个问题上，我们的观点不同。", "rom": "Zài zhège wèntí shang, wǒmen de guāndiǎn bùtóng.", "en": "We have different views on this question.", "form": "观点" }],
+        "dialogues": [{ "form": "观点", "lines": [
+          { "s": "A", "ko": "你能说说你的观点吗？", "rom": "Nǐ néng shuōshuo nǐ de guāndiǎn ma?", "en": "Could you tell us your point of view?" },
+          { "s": "B", "ko": "我认为学生不应该带手机去学校。", "rom": "Wǒ rènwéi xuésheng bù yīnggāi dài shǒujī qù xuéxiào.", "en": "I think students shouldn't take their phones to school." }] }] }] },
+
+    { "unit": 49, "lemma": "意见", "pos": "noun", "rom": "yìjiàn", "note": "对…有意见 usually means you are unhappy about something.",
+      "senses": [{ "gloss": ["opinion", "suggestion", "complaint"],
+        "examples": [
+          { "ko": "你有什么意见，可以说出来。", "rom": "Nǐ yǒu shénme yìjiàn, kěyǐ shuō chūlai.", "en": "If you have any thoughts, feel free to say so.", "form": "意见" },
+          { "ko": "他对这个计划有意见。", "rom": "Tā duì zhège jìhuà yǒu yìjiàn.", "en": "He isn't happy with this plan.", "form": "意见" }],
+        "dialogues": [{ "form": "意见", "lines": [
+          { "s": "A", "ko": "我想听听大家的意见。", "rom": "Wǒ xiǎng tīngting dàjiā de yìjiàn.", "en": "I'd like to hear what everyone thinks." },
+          { "s": "B", "ko": "我觉得时间有点儿太紧了。", "rom": "Wǒ juéde shíjiān yǒudiǎnr tài jǐn le.", "en": "I think the schedule is a bit too tight." }] }] }] },
+
+    { "unit": 49, "lemma": "角度", "pos": "noun", "rom": "jiǎodù", "note": "从…的角度看 'seen from …'s point of view'.",
+      "senses": [{ "gloss": ["angle", "point of view"],
+        "examples": [
+          { "ko": "换个角度拍，照片会更好看。", "rom": "Huàn ge jiǎodù pāi, zhàopiàn huì gèng hǎokàn.", "en": "Take it from a different angle and the photo will look better.", "form": "角度" },
+          { "ko": "你应该从别人的角度想一想。", "rom": "Nǐ yīnggāi cóng biérén de jiǎodù xiǎng yī xiǎng.", "en": "You should think about it from other people's point of view.", "form": "角度" }],
+        "dialogues": [{ "form": "角度", "lines": [
+          { "s": "A", "ko": "我不明白妈妈为什么不让我去。", "rom": "Wǒ bù míngbai māma wèishénme bù ràng wǒ qù.", "en": "I don't understand why Mum won't let me go." },
+          { "s": "B", "ko": "从她的角度看，她是担心你。", "rom": "Cóng tā de jiǎodù kàn, tā shì dānxīn nǐ.", "en": "From her point of view, she's worried about you." }] }] }] },
+
+    { "unit": 49, "lemma": "方面", "pos": "noun", "rom": "fāngmiàn", "note": "一方面…另一方面… 'on the one hand … on the other hand …'.",
+      "senses": [{ "gloss": ["aspect", "side", "respect"],
+        "examples": [
+          { "ko": "这个工作在很多方面都不错。", "rom": "Zhège gōngzuò zài hěn duō fāngmiàn dōu bùcuò.", "en": "This job is good in many ways.", "form": "方面" },
+          { "ko": "我们学校在体育方面很强。", "rom": "Wǒmen xuéxiào zài tǐyù fāngmiàn hěn qiáng.", "en": "Our school is strong in sport.", "form": "方面" }],
+        "dialogues": [{ "form": "方面", "lines": [
+          { "s": "A", "ko": "你为什么选这个房子？", "rom": "Nǐ wèishénme xuǎn zhège fángzi?", "en": "Why did you choose this flat?" },
+          { "s": "B", "ko": "一方面离公司近，另一方面也不贵。", "rom": "Yī fāngmiàn lí gōngsī jìn, lìng yī fāngmiàn yě bù guì.", "en": "On the one hand it's close to work, and on the other it isn't expensive." }] }] }] },
+
+    { "unit": 49, "lemma": "懂", "pos": "verb", "rom": "dǒng", "note": "After a verb it shows you understood: 听懂 'understand (by listening)', 看不懂 'can't read / can't follow'.", "related": ["懂得"],
+      "senses": [{ "gloss": ["to understand", "to know (about)"],
+        "examples": [
+          { "ko": "这个汉字我看不懂。", "rom": "Zhège Hànzì wǒ kàn bù dǒng.", "en": "I can't read this character.", "form": "懂" },
+          { "ko": "他很懂音乐。", "rom": "Tā hěn dǒng yīnyuè.", "en": "He knows a lot about music.", "form": "懂" }],
+        "dialogues": [{ "form": "懂", "lines": [
+          { "s": "A", "ko": "老师讲的你都懂了吗？", "rom": "Lǎoshī jiǎng de nǐ dōu dǒng le ma?", "en": "Did you understand everything the teacher said?" },
+          { "s": "B", "ko": "大部分懂了，还有一个问题不太懂。", "rom": "Dàbùfen dǒng le, hái yǒu yī ge wèntí bù tài dǒng.", "en": "Most of it. There's one question I don't quite get." }] }] }] },
+
+    { "unit": 49, "lemma": "懂得", "pos": "verb", "rom": "dǒngde", "note": "For understanding something deeper, such as a reason or how to behave: 懂得关心别人 'know how to care for others'.", "related": ["懂"],
+      "senses": [{ "gloss": ["to understand", "to know (how to)"],
+        "examples": [
+          { "ko": "孩子长大了，懂得帮妈妈做家务了。", "rom": "Háizi zhǎngdà le, dǒngde bāng māma zuò jiāwù le.", "en": "The kids have grown up and know to help Mum with the housework.", "form": "懂得" },
+          { "ko": "他不懂得怎么照顾自己。", "rom": "Tā bù dǒngde zěnme zhàogù zìjǐ.", "en": "He doesn't know how to look after himself.", "form": "懂得" }],
+        "dialogues": [{ "form": "懂得", "lines": [
+          { "s": "A", "ko": "生病以后，我才懂得身体最重要。", "rom": "Shēngbìng yǐhòu, wǒ cái dǒngde shēntǐ zuì zhòngyào.", "en": "It was only after I got ill that I understood health matters most." },
+          { "s": "B", "ko": "是啊，以后多注意休息。", "rom": "Shì a, yǐhòu duō zhùyì xiūxi.", "en": "Exactly. Make sure you get more rest from now on." }] }] }] },
+
+    { "unit": 49, "lemma": "道理", "pos": "noun", "rom": "dàoli", "note": "有道理 'makes sense, has a point'.",
+      "senses": [{ "gloss": ["reason", "sense", "principle"],
+        "examples": [
+          { "ko": "你说的很有道理。", "rom": "Nǐ shuō de hěn yǒu dàoli.", "en": "What you say makes a lot of sense.", "form": "道理" },
+          { "ko": "这个道理谁都懂。", "rom": "Zhège dàoli shéi dōu dǒng.", "en": "Everyone understands that.", "form": "道理" }],
+        "dialogues": [{ "form": "道理", "lines": [
+          { "s": "A", "ko": "我们早点儿出发吧，下班的时候会堵车。", "rom": "Wǒmen zǎo diǎnr chūfā ba, xiàbān de shíhou huì dǔchē.", "en": "Let's set off early. There'll be traffic at rush hour." },
+          { "s": "B", "ko": "有道理，那我们四点就走。", "rom": "Yǒu dàoli, nà wǒmen sì diǎn jiù zǒu.", "en": "Good point. Let's leave at four, then." }] }] }] },
+
+    { "unit": 49, "lemma": "清楚", "pos": "adjective", "rom": "qīngchu", "note": "不清楚 often means 'I'm not sure, I don't know'.",
+      "senses": [{ "gloss": ["clear", "to be clear about", "to know"],
+        "examples": [
+          { "ko": "黑板上的字我看不清楚。", "rom": "Hēibǎn shang de zì wǒ kàn bù qīngchu.", "en": "I can't see the writing on the blackboard clearly.", "form": "清楚" },
+          { "ko": "王老师讲得很清楚。", "rom": "Wáng lǎoshī jiǎng de hěn qīngchu.", "en": "Teacher Wang explains things very clearly.", "form": "清楚" }],
+        "dialogues": [{ "form": "清楚", "lines": [
+          { "s": "A", "ko": "明天的会几点开始？", "rom": "Míngtiān de huì jǐ diǎn kāishǐ?", "en": "What time does tomorrow's meeting start?" },
+          { "s": "B", "ko": "不太清楚，你问问小陈吧，他知道。", "rom": "Bù tài qīngchu, nǐ wènwen Xiǎo Chén ba, tā zhīdào.", "en": "I'm not sure. Ask Xiao Chen, he knows." }] }] }] },
+
+    { "unit": 49, "lemma": "发现", "pos": "verb", "rom": "fāxiàn",
+      "senses": [{ "gloss": ["to discover", "to find", "to notice"],
+        "examples": [
+          { "ko": "到了家，我才发现手机丢了。", "rom": "Dào le jiā, wǒ cái fāxiàn shǒujī diū le.", "en": "It was only when I got home that I noticed I'd lost my phone.", "form": "发现" },
+          { "ko": "我发现他最近瘦了。", "rom": "Wǒ fāxiàn tā zuìjìn shòu le.", "en": "I've noticed he's lost weight recently.", "form": "发现" }],
+        "dialogues": [{ "form": "发现", "lines": [
+          { "s": "A", "ko": "你发现了吗？小李今天穿了新衣服。", "rom": "Nǐ fāxiàn le ma? Xiǎo Lǐ jīntiān chuān le xīn yīfu.", "en": "Did you notice? Xiao Li is wearing new clothes today." },
+          { "s": "B", "ko": "发现了，还挺好看的。", "rom": "Fāxiàn le, hái tǐng hǎokàn de.", "en": "I did, and they look pretty good." }] }] }] },
+
+    { "unit": 49, "lemma": "得出", "pos": "verb", "rom": "déchū",
+      "senses": [{ "gloss": ["to reach (a result or conclusion)", "to come up with"],
+        "examples": [
+          { "ko": "我们讨论了很久，终于得出了结果。", "rom": "Wǒmen tǎolùn le hěn jiǔ, zhōngyú déchū le jiéguǒ.", "en": "We discussed it for ages and finally reached a decision.", "form": "得出" },
+          { "ko": "你是怎么得出这个答案的？", "rom": "Nǐ shì zěnme déchū zhège dá'àn de?", "en": "How did you come up with this answer?", "form": "得出" }],
+        "dialogues": [{ "form": "得出", "lines": [
+          { "s": "A", "ko": "开了一下午会，得出什么结果了吗？", "rom": "Kāi le yī xiàwǔ huì, déchū shénme jiéguǒ le ma?", "en": "You were in a meeting all afternoon. Did you decide anything?" },
+          { "s": "B", "ko": "还没有，明天还要接着讨论。", "rom": "Hái méiyǒu, míngtiān hái yào jiēzhe tǎolùn.", "en": "Not yet. We'll carry on discussing it tomorrow." }] }] }] },
+
+    { "unit": 49, "lemma": "打算", "pos": "verb", "rom": "dǎsuàn", "note": "Also a noun: 有什么打算？ 'What are your plans?'", "related": ["计划"],
+      "senses": [{ "gloss": ["to plan", "to intend", "plan"],
+        "examples": [
+          { "ko": "放假的时候你打算做什么？", "rom": "Fàngjià de shíhou nǐ dǎsuàn zuò shénme?", "en": "What are you planning to do over the holidays?", "form": "打算" },
+          { "ko": "我打算明年去云南旅游。", "rom": "Wǒ dǎsuàn míngnián qù Yúnnán lǚyóu.", "en": "I'm planning to travel to Yunnan next year.", "form": "打算" }],
+        "dialogues": [{ "form": "打算", "lines": [
+          { "s": "A", "ko": "毕业以后有什么打算？", "rom": "Bìyè yǐhòu yǒu shénme dǎsuàn?", "en": "What are your plans after graduation?" },
+          { "s": "B", "ko": "还没想好，可能留在北京工作。", "rom": "Hái méi xiǎng hǎo, kěnéng liú zài Běijīng gōngzuò.", "en": "I haven't decided yet. Maybe I'll stay and work in Beijing." }] }] }] },
+
+    { "unit": 49, "lemma": "讨论", "pos": "verb", "rom": "tǎolùn",
+      "senses": [{ "gloss": ["to discuss", "to talk over"],
+        "examples": [
+          { "ko": "我们明天再讨论这个问题吧。", "rom": "Wǒmen míngtiān zài tǎolùn zhège wèntí ba.", "en": "Let's discuss this again tomorrow.", "form": "讨论" },
+          { "ko": "同学们在讨论周末去哪儿玩儿。", "rom": "Tóngxuémen zài tǎolùn zhōumò qù nǎr wánr.", "en": "My classmates are discussing where to go at the weekend.", "form": "讨论" }],
+        "dialogues": [{ "form": "讨论", "lines": [
+          { "s": "A", "ko": "这件事你跟你爱人讨论过吗？", "rom": "Zhè jiàn shì nǐ gēn nǐ àiren tǎolùnguo ma?", "en": "Have you talked this over with your partner?" },
+          { "s": "B", "ko": "讨论过了，我们都同意。", "rom": "Tǎolùnguo le, wǒmen dōu tóngyì.", "en": "Yes, and we both agree." }] }] }] },
+
+    { "unit": 49, "lemma": "表示", "pos": "verb", "rom": "biǎoshì",
+      "senses": [{ "gloss": ["to express", "to show", "to mean"],
+        "examples": [
+          { "ko": "我想对你表示感谢。", "rom": "Wǒ xiǎng duì nǐ biǎoshì gǎnxiè.", "en": "I'd like to thank you.", "form": "表示" },
+          { "ko": "红灯表示不能过马路。", "rom": "Hóngdēng biǎoshì bù néng guò mǎlù.", "en": "A red light means you can't cross the road.", "form": "表示" }],
+        "dialogues": [{ "form": "表示", "lines": [
+          { "s": "A", "ko": "经理对我们的计划怎么说？", "rom": "Jīnglǐ duì wǒmen de jìhuà zěnme shuō?", "en": "What did the manager say about our plan?" },
+          { "s": "B", "ko": "他表示很满意，让我们马上开始。", "rom": "Tā biǎoshì hěn mǎnyì, ràng wǒmen mǎshàng kāishǐ.", "en": "He said he's very happy with it and wants us to start right away." }] }] }] }
+  ]
+}

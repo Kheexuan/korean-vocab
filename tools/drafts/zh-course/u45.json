@@ -1,0 +1,203 @@
+{
+  "tier": "hsk2",
+  "units": [{ "id": 45, "title": "Language", "goal": "Talk about languages, sounds, speaking clearly and names." }],
+  "entries": [
+    { "unit": 45, "lemma": "语言", "pos": "noun", "rom": "yǔyán",
+      "senses": [{ "gloss": ["language"],
+        "examples": [
+          { "ko": "她会说三种语言。", "rom": "Tā huì shuō sān zhǒng yǔyán.", "en": "She can speak three languages.", "form": "语言" },
+          { "ko": "学语言要多听多说。", "rom": "Xué yǔyán yào duō tīng duō shuō.", "en": "To learn a language, you need to listen and speak a lot.", "form": "语言" }],
+        "dialogues": [{ "form": "语言", "lines": [
+          { "s": "A", "ko": "你觉得汉语难吗？", "rom": "Nǐ juéde Hànyǔ nán ma?", "en": "Do you think Chinese is hard?" },
+          { "s": "B", "ko": "学什么语言都不容易，多练就好了。", "rom": "Xué shénme yǔyán dōu bù róngyì, duō liàn jiù hǎo le.", "en": "No language is easy to learn. You just have to practise a lot." }] }] }] },
+
+    { "unit": 45, "lemma": "普通话", "pos": "noun", "rom": "pǔtōnghuà", "related": ["汉语", "中文"],
+      "senses": [{ "gloss": ["Mandarin", "standard Chinese"],
+        "examples": [
+          { "ko": "在中国，大家都能听懂普通话。", "rom": "Zài Zhōngguó, dàjiā dōu néng tīngdǒng pǔtōnghuà.", "en": "In China, everyone can understand Mandarin.", "form": "普通话" },
+          { "ko": "我奶奶不太会说普通话。", "rom": "Wǒ nǎinai bù tài huì shuō pǔtōnghuà.", "en": "My grandma can't really speak Mandarin.", "form": "普通话" }],
+        "dialogues": [{ "form": "普通话", "lines": [
+          { "s": "A", "ko": "你的普通话真好，你是哪里人？", "rom": "Nǐ de pǔtōnghuà zhēn hǎo, nǐ shì nǎlǐ rén?", "en": "Your Mandarin is really good. Where are you from?" },
+          { "s": "B", "ko": "我是北京人，从小就说普通话。", "rom": "Wǒ shì Běijīngrén, cóngxiǎo jiù shuō pǔtōnghuà.", "en": "I'm from Beijing. I've spoken Mandarin since I was little." }] }] }] },
+
+    { "unit": 45, "lemma": "英文", "pos": "noun", "rom": "Yīngwén", "note": "英文 and 英语 both mean English; 英文 is used more for writing.", "related": ["英语", "中文"],
+      "senses": [{ "gloss": ["English (language, especially written)"],
+        "examples": [
+          { "ko": "这本书有英文的吗？", "rom": "Zhè běn shū yǒu Yīngwén de ma?", "en": "Is there an English version of this book?", "form": "英文" },
+          { "ko": "请用英文写你的名字。", "rom": "Qǐng yòng Yīngwén xiě nǐ de míngzi.", "en": "Please write your name in English.", "form": "英文" }],
+        "dialogues": [{ "form": "英文", "lines": [
+          { "s": "A", "ko": "服务员，菜单上有英文吗？", "rom": "Fúwùyuán, càidān shang yǒu Yīngwén ma?", "en": "Excuse me, is the menu in English too?" },
+          { "s": "B", "ko": "有，在后面那几页。", "rom": "Yǒu, zài hòumiàn nà jǐ yè.", "en": "Yes, on the last few pages." }] }] }] },
+
+    { "unit": 45, "lemma": "英语", "pos": "noun", "rom": "Yīngyǔ", "related": ["英文", "汉语"],
+      "senses": [{ "gloss": ["English (language)"],
+        "examples": [
+          { "ko": "我姐姐在中学教英语。", "rom": "Wǒ jiějie zài zhōngxué jiāo Yīngyǔ.", "en": "My older sister teaches English at a secondary school.", "form": "英语" },
+          { "ko": "他的英语比我好多了。", "rom": "Tā de Yīngyǔ bǐ wǒ hǎo duō le.", "en": "His English is much better than mine.", "form": "英语" }],
+        "dialogues": [{ "form": "英语", "lines": [
+          { "s": "A", "ko": "你学了多少年英语了？", "rom": "Nǐ xuéle duōshao nián Yīngyǔ le?", "en": "How many years have you been learning English?" },
+          { "s": "B", "ko": "十年了，但是说得还不太好。", "rom": "Shí nián le, dànshì shuō de hái bù tài hǎo.", "en": "Ten years, but I still don't speak it very well." }] }] }] },
+
+    { "unit": 45, "lemma": "流利", "pos": "adjective", "rom": "liúlì",
+      "senses": [{ "gloss": ["fluent"],
+        "examples": [
+          { "ko": "她能说一口流利的汉语。", "rom": "Tā néng shuō yī kǒu liúlì de Hànyǔ.", "en": "She speaks fluent Chinese.", "form": "流利" },
+          { "ko": "他英语说得很流利。", "rom": "Tā Yīngyǔ shuō de hěn liúlì.", "en": "He speaks English very fluently.", "form": "流利" }],
+        "dialogues": [{ "form": "流利", "lines": [
+          { "s": "A", "ko": "你的汉语怎么说得这么流利？", "rom": "Nǐ de Hànyǔ zěnme shuō de zhème liúlì?", "en": "How is your Chinese so fluent?" },
+          { "s": "B", "ko": "因为我在上海住了五年。", "rom": "Yīnwèi wǒ zài Shànghǎi zhùle wǔ nián.", "en": "Because I lived in Shanghai for five years." }] }] }] },
+
+    { "unit": 45, "lemma": "说明", "pos": "verb", "rom": "shuōmíng", "note": "Also a noun: 说明 or 说明书 is a set of instructions.",
+      "senses": [{ "gloss": ["to explain", "explanation", "instructions"],
+        "examples": [
+          { "ko": "请你说明一下为什么迟到。", "rom": "Qǐng nǐ shuōmíng yīxià wèishénme chídào.", "en": "Please explain why you were late.", "form": "说明" },
+          { "ko": "用以前先看看说明。", "rom": "Yòng yǐqián xiān kànkan shuōmíng.", "en": "Read the instructions before you use it.", "form": "说明" }],
+        "dialogues": [{ "form": "说明", "lines": [
+          { "s": "A", "ko": "这个药一天吃几次？", "rom": "Zhège yào yī tiān chī jǐ cì?", "en": "How many times a day do I take this medicine?" },
+          { "s": "B", "ko": "我也不知道，看看盒子上的说明吧。", "rom": "Wǒ yě bù zhīdào, kànkan hézi shang de shuōmíng ba.", "en": "I don't know either. Let's check the instructions on the box." }] }] }] },
+
+    { "unit": 45, "lemma": "意思", "pos": "noun", "rom": "yìsi", "note": "不好意思 means \"sorry, excuse me\" or \"embarrassed\".", "related": ["有意思"],
+      "senses": [{ "gloss": ["meaning", "idea", "what someone means"],
+        "examples": [
+          { "ko": "你知道这个字的意思吗？", "rom": "Nǐ zhīdào zhège zì de yìsi ma?", "en": "Do you know what this character means?", "form": "意思" },
+          { "ko": "对不起，我不明白你的意思。", "rom": "Duìbuqǐ, wǒ bù míngbai nǐ de yìsi.", "en": "Sorry, I don't understand what you mean.", "form": "意思" }],
+        "dialogues": [{ "form": "意思", "lines": [
+          { "s": "A", "ko": "你是说明天不去了吗？", "rom": "Nǐ shì shuō míngtiān bù qù le ma?", "en": "Are you saying you're not going tomorrow?" },
+          { "s": "B", "ko": "不是这个意思，我是说晚一点儿去。", "rom": "Bù shì zhège yìsi, wǒ shì shuō wǎn yīdiǎnr qù.", "en": "That's not what I meant. I mean I'll go a bit later." }] }] }] },
+
+    { "unit": 45, "lemma": "有意思", "pos": "adjective", "rom": "yǒuyìsi", "note": "The opposite is 没有意思 or 没意思 \"boring\".", "related": ["意思"],
+      "senses": [{ "gloss": ["interesting", "fun"],
+        "examples": [
+          { "ko": "这本小说很有意思。", "rom": "Zhè běn xiǎoshuō hěn yǒuyìsi.", "en": "This novel is really interesting.", "form": "有意思" },
+          { "ko": "这个游戏真有意思，再玩一次吧。", "rom": "Zhège yóuxì zhēn yǒuyìsi, zài wán yī cì ba.", "en": "This game is really fun. Let's play again.", "form": "有意思" }],
+        "dialogues": [{ "form": "有意思", "lines": [
+          { "s": "A", "ko": "你觉得这次去西安旅游怎么样？", "rom": "Nǐ juéde zhè cì qù Xī'ān lǚyóu zěnmeyàng?", "en": "How was your trip to Xi'an?" },
+          { "s": "B", "ko": "很有意思，下次还想去。", "rom": "Hěn yǒuyìsi, xià cì hái xiǎng qù.", "en": "Really interesting. I'd like to go again." }] }] }] },
+
+    { "unit": 45, "lemma": "讲", "pos": "verb", "rom": "jiǎng", "related": ["说", "讲话"],
+      "senses": [{ "gloss": ["to speak", "to explain", "to tell"],
+        "examples": [
+          { "ko": "李老师讲得很清楚。", "rom": "Lǐ lǎoshī jiǎng de hěn qīngchu.", "en": "Teacher Li explains things very clearly.", "form": "讲" },
+          { "ko": "爷爷给我讲了一个故事。", "rom": "Yéye gěi wǒ jiǎngle yī ge gùshi.", "en": "Grandpa told me a story.", "form": "讲" }],
+        "dialogues": [{ "form": "讲", "lines": [
+          { "s": "A", "ko": "这个题我还是不懂。", "rom": "Zhège tí wǒ háishi bù dǒng.", "en": "I still don't get this question." },
+          { "s": "B", "ko": "别急，我再给你讲一遍。", "rom": "Bié jí, wǒ zài gěi nǐ jiǎng yī biàn.", "en": "Don't worry, I'll explain it again." }] }] }] },
+
+    { "unit": 45, "lemma": "讲话", "pos": "verb", "rom": "jiǎnghuà", "note": "Also a noun: a speech or talk.", "related": ["讲", "说话"],
+      "senses": [{ "gloss": ["to speak", "to give a talk", "speech"],
+        "examples": [
+          { "ko": "明天开学，校长要给大家讲话。", "rom": "Míngtiān kāixué, xiàozhǎng yào gěi dàjiā jiǎnghuà.", "en": "Term starts tomorrow, and the head teacher will give everyone a talk.", "form": "讲话" },
+          { "ko": "别人讲话的时候，要认真听。", "rom": "Biérén jiǎnghuà de shíhou, yào rènzhēn tīng.", "en": "When someone else is speaking, listen carefully.", "form": "讲话" }],
+        "dialogues": [{ "form": "讲话", "lines": [
+          { "s": "A", "ko": "谁在外面大声讲话？", "rom": "Shéi zài wàimiàn dàshēng jiǎnghuà?", "en": "Who's talking so loudly outside?" },
+          { "s": "B", "ko": "是几个学生，我去看看。", "rom": "Shì jǐ ge xuésheng, wǒ qù kànkan.", "en": "Some students. I'll go and have a look." }] }] }] },
+
+    { "unit": 45, "lemma": "对话", "pos": "noun", "rom": "duìhuà", "related": ["讲话"],
+      "senses": [{ "gloss": ["dialogue", "conversation"],
+        "examples": [
+          { "ko": "请两个人一起练习这个对话。", "rom": "Qǐng liǎng ge rén yīqǐ liànxí zhège duìhuà.", "en": "Please practise this dialogue in pairs.", "form": "对话" },
+          { "ko": "这段对话我听懂了一半。", "rom": "Zhè duàn duìhuà wǒ tīngdǒngle yībàn.", "en": "I understood half of this conversation.", "form": "对话" }],
+        "dialogues": [{ "form": "对话", "lines": [
+          { "s": "A", "ko": "这个对话你们读了几遍？", "rom": "Zhège duìhuà nǐmen dúle jǐ biàn?", "en": "How many times have you read this dialogue?" },
+          { "s": "B", "ko": "读了三遍，我们已经会说了。", "rom": "Dúle sān biàn, wǒmen yǐjīng huì shuō le.", "en": "Three times. We can already say it." }] }] }] },
+
+    { "unit": 45, "lemma": "大声", "pos": "adverb", "rom": "dàshēng", "related": ["小声", "声音"],
+      "senses": [{ "gloss": ["loudly", "loud"],
+        "examples": [
+          { "ko": "请大家大声读一下课文。", "rom": "Qǐng dàjiā dàshēng dú yīxià kèwén.", "en": "Everyone, please read the text aloud.", "form": "大声" },
+          { "ko": "在图书馆里不能大声说话。", "rom": "Zài túshūguǎn li bù néng dàshēng shuōhuà.", "en": "You can't talk loudly in the library.", "form": "大声" }],
+        "dialogues": [{ "form": "大声", "lines": [
+          { "s": "A", "ko": "后面的同学听得见吗？", "rom": "Hòumiàn de tóngxué tīng de jiàn ma?", "en": "Can everyone at the back hear?" },
+          { "s": "B", "ko": "听不太清楚，请您大声一点儿。", "rom": "Tīng bu tài qīngchu, qǐng nín dàshēng yīdiǎnr.", "en": "Not very clearly. Could you speak up a bit, please?" }] }] }] },
+
+    { "unit": 45, "lemma": "小声", "pos": "adverb", "rom": "xiǎoshēng", "related": ["大声", "声音"],
+      "senses": [{ "gloss": ["quietly", "in a low voice"],
+        "examples": [
+          { "ko": "孩子在睡觉，我们小声点儿。", "rom": "Háizi zài shuìjiào, wǒmen xiǎoshēng diǎnr.", "en": "The baby's asleep, so let's keep our voices down.", "form": "小声" },
+          { "ko": "他们在后面小声说话。", "rom": "Tāmen zài hòumiàn xiǎoshēng shuōhuà.", "en": "They were talking quietly at the back.", "form": "小声" }],
+        "dialogues": [{ "form": "小声", "lines": [
+          { "s": "A", "ko": "小声点儿，大家都在看书。", "rom": "Xiǎoshēng diǎnr, dàjiā dōu zài kàn shū.", "en": "Keep it down, everyone's reading." },
+          { "s": "B", "ko": "对不起，我们出去说。", "rom": "Duìbuqǐ, wǒmen chūqu shuō.", "en": "Sorry, we'll talk outside." }] }] }] },
+
+    { "unit": 45, "lemma": "声音", "pos": "noun", "rom": "shēngyīn",
+      "senses": [{ "gloss": ["sound", "voice"],
+        "examples": [
+          { "ko": "外面是什么声音？", "rom": "Wàimiàn shì shénme shēngyīn?", "en": "What's that noise outside?", "form": "声音" },
+          { "ko": "她的声音很好听。", "rom": "Tā de shēngyīn hěn hǎotīng.", "en": "She has a lovely voice.", "form": "声音" }],
+        "dialogues": [{ "form": "声音", "lines": [
+          { "s": "A", "ko": "电视的声音太大了。", "rom": "Diànshì de shēngyīn tài dà le.", "en": "The TV is too loud." },
+          { "s": "B", "ko": "好，我关小一点儿。", "rom": "Hǎo, wǒ guān xiǎo yīdiǎnr.", "en": "OK, I'll turn it down a bit." }] }] }] },
+
+    { "unit": 45, "lemma": "叫作", "pos": "verb", "rom": "jiàozuò", "note": "A little more formal than 叫 for naming things.", "related": ["叫"],
+      "senses": [{ "gloss": ["to be called", "to be known as"],
+        "examples": [
+          { "ko": "这种水果叫作火龙果。", "rom": "Zhè zhǒng shuǐguǒ jiàozuò huǒlóngguǒ.", "en": "This kind of fruit is called dragon fruit.", "form": "叫作" },
+          { "ko": "北京以前叫作北平。", "rom": "Běijīng yǐqián jiàozuò Běipíng.", "en": "Beijing used to be called Beiping.", "form": "叫作" }],
+        "dialogues": [{ "form": "叫作", "lines": [
+          { "s": "A", "ko": "中国的“国语”现在叫作什么？", "rom": "Zhōngguó de \"guóyǔ\" xiànzài jiàozuò shénme?", "en": "What is China's \"national language\" called now?" },
+          { "s": "B", "ko": "叫作普通话。", "rom": "Jiàozuò pǔtōnghuà.", "en": "It's called Putonghua, or Mandarin." }] }] }] },
+
+    { "unit": 45, "lemma": "名称", "pos": "noun", "rom": "míngchēng", "note": "For the name of a thing, place or organisation; a person's name is 名字.", "related": ["名字"],
+      "senses": [{ "gloss": ["name (of a thing or organisation)"],
+        "examples": [
+          { "ko": "请写下你们公司的名称。", "rom": "Qǐng xiěxia nǐmen gōngsī de míngchēng.", "en": "Please write down your company's name.", "form": "名称" },
+          { "ko": "这个菜的名称很有意思。", "rom": "Zhège cài de míngchēng hěn yǒuyìsi.", "en": "This dish has an interesting name.", "form": "名称" }],
+        "dialogues": [{ "form": "名称", "lines": [
+          { "s": "A", "ko": "你们学校的名称是什么？", "rom": "Nǐmen xuéxiào de míngchēng shì shénme?", "en": "What's the name of your school?" },
+          { "s": "B", "ko": "北京第一中学。", "rom": "Běijīng Dì yī Zhōngxué.", "en": "Beijing No. 1 Middle School." }] }] }] },
+
+    { "unit": 45, "lemma": "姓", "pos": "verb", "rom": "xìng", "note": "您贵姓？ is the polite way to ask someone's surname. Also a noun: \"surname\".", "related": ["姓名", "叫"],
+      "senses": [{ "gloss": ["to be surnamed", "surname"],
+        "examples": [
+          { "ko": "我姓王，叫王小红。", "rom": "Wǒ xìng Wáng, jiào Wáng Xiǎohóng.", "en": "My surname is Wang; my name is Wang Xiaohong.", "form": "姓" },
+          { "ko": "在中国，姓李的人很多。", "rom": "Zài Zhōngguó, xìng Lǐ de rén hěn duō.", "en": "In China, lots of people have the surname Li.", "form": "姓" }],
+        "dialogues": [{ "form": "姓", "lines": [
+          { "s": "A", "ko": "您好，请问您贵姓？", "rom": "Nín hǎo, qǐngwèn nín guìxìng?", "en": "Hello, may I ask your surname?" },
+          { "s": "B", "ko": "我姓张，你可以叫我小张。", "rom": "Wǒ xìng Zhāng, nǐ kěyǐ jiào wǒ Xiǎo Zhāng.", "en": "My surname is Zhang. You can call me Xiao Zhang." }] }] }] },
+
+    { "unit": 45, "lemma": "姓名", "pos": "noun", "rom": "xìngmíng", "note": "Formal, used on forms.", "related": ["姓", "名字"],
+      "senses": [{ "gloss": ["full name", "name"],
+        "examples": [
+          { "ko": "请在这里写上您的姓名。", "rom": "Qǐng zài zhèlǐ xiěshang nín de xìngmíng.", "en": "Please write your full name here.", "form": "姓名" },
+          { "ko": "姓名和电话都要写。", "rom": "Xìngmíng hé diànhuà dōu yào xiě.", "en": "You need to write both your name and phone number.", "form": "姓名" }],
+        "dialogues": [{ "form": "姓名", "lines": [
+          { "s": "A", "ko": "您好，请说一下您的姓名。", "rom": "Nín hǎo, qǐng shuō yīxià nín de xìngmíng.", "en": "Hello, could you tell me your full name, please?" },
+          { "s": "B", "ko": "李明，明天的明。", "rom": "Lǐ Míng, míngtiān de míng.", "en": "Li Ming, with the Ming from mingtian, \"tomorrow\"." }] }] }] },
+
+    { "unit": 45, "lemma": "教学", "pos": "noun", "rom": "jiàoxué", "related": ["教育", "教"],
+      "senses": [{ "gloss": ["teaching", "education"],
+        "examples": [
+          { "ko": "她做了很多年汉语教学工作。", "rom": "Tā zuòle hěn duō nián Hànyǔ jiàoxué gōngzuò.", "en": "She worked in Chinese language teaching for many years.", "form": "教学" },
+          { "ko": "前面那个楼是我们的教学楼。", "rom": "Qiánmiàn nàge lóu shì wǒmen de jiàoxuélóu.", "en": "The building in front is our teaching block.", "form": "教学", "compound": true }],
+        "dialogues": [{ "form": "教学", "lines": [
+          { "s": "A", "ko": "当老师这么累，你还喜欢吗？", "rom": "Dāng lǎoshī zhème lèi, nǐ hái xǐhuan ma?", "en": "Being a teacher is so tiring. Do you still like it?" },
+          { "s": "B", "ko": "喜欢，我一直很喜欢教学。", "rom": "Xǐhuan, wǒ yīzhí hěn xǐhuan jiàoxué.", "en": "Yes, I've always loved teaching." }] }] }] },
+
+    { "unit": 45, "lemma": "句", "pos": "measure word", "rom": "jù", "related": ["句子"],
+      "senses": [{ "gloss": ["(measure word for sentences and lines)"],
+        "examples": [
+          { "ko": "他一句话也没说就走了。", "rom": "Tā yī jù huà yě méi shuō jiù zǒu le.", "en": "He left without saying a word.", "form": "句" },
+          { "ko": "我只会说几句汉语。", "rom": "Wǒ zhǐ huì shuō jǐ jù Hànyǔ.", "en": "I can only say a few sentences in Chinese.", "form": "句" }],
+        "dialogues": [{ "form": "句", "lines": [
+          { "s": "A", "ko": "我能问你几句话吗？", "rom": "Wǒ néng wèn nǐ jǐ jù huà ma?", "en": "Can I ask you a few things?" },
+          { "s": "B", "ko": "可以，你问吧。", "rom": "Kěyǐ, nǐ wèn ba.", "en": "Sure, go ahead." }] }] }] },
+
+    { "unit": 45, "lemma": "读音", "pos": "noun", "rom": "dúyīn", "related": ["音节"],
+      "senses": [{ "gloss": ["pronunciation (of a character or word)"],
+        "examples": [
+          { "ko": "这个字有两个读音。", "rom": "Zhège zì yǒu liǎng ge dúyīn.", "en": "This character has two pronunciations.", "form": "读音" },
+          { "ko": "请告诉我这个词的读音。", "rom": "Qǐng gàosu wǒ zhège cí de dúyīn.", "en": "Please tell me how to pronounce this word.", "form": "读音" }],
+        "dialogues": [{ "form": "读音", "lines": [
+          { "s": "A", "ko": "这个字的读音我总是记不住。", "rom": "Zhège zì de dúyīn wǒ zǒngshì jì bu zhù.", "en": "I can never remember how this character is pronounced." },
+          { "s": "B", "ko": "多读几遍就记住了。", "rom": "Duō dú jǐ biàn jiù jìzhù le.", "en": "Read it aloud a few more times and you'll remember it." }] }] }] },
+
+    { "unit": 45, "lemma": "音节", "pos": "noun", "rom": "yīnjié", "related": ["读音"],
+      "senses": [{ "gloss": ["syllable"],
+        "examples": [
+          { "ko": "一个汉字是一个音节。", "rom": "Yī ge Hànzì shì yī ge yīnjié.", "en": "Each Chinese character is one syllable.", "form": "音节" },
+          { "ko": "这个词有三个音节。", "rom": "Zhège cí yǒu sān ge yīnjié.", "en": "This word has three syllables.", "form": "音节" }],
+        "dialogues": [{ "form": "音节", "lines": [
+          { "s": "A", "ko": "汉语的音节多不多？", "rom": "Hànyǔ de yīnjié duō bu duō?", "en": "Does Chinese have a lot of syllables?" },
+          { "s": "B", "ko": "不太多，不算声调大概四百个。", "rom": "Bù tài duō, bù suàn shēngdiào dàgài sìbǎi ge.", "en": "Not many. Without counting tones, about four hundred." }] }] }] }
+  ]
+}

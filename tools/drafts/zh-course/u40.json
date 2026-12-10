@@ -1,0 +1,193 @@
+{
+  "tier": "hsk2",
+  "units": [{ "id": 40, "title": "Health and the doctor", "goal": "Say what hurts, see a doctor, take medicine and stay safe." }],
+  "entries": [
+    { "unit": 40, "lemma": "疼", "pos": "adjective", "rom": "téng", "note": "Put the body part first: 头疼 'headache', 肚子疼 'stomach ache'.",
+      "senses": [{ "gloss": ["to hurt", "sore", "painful"],
+        "examples": [
+          { "ko": "我肚子有点儿疼。", "rom": "Wǒ dùzi yǒudiǎnr téng.", "en": "My stomach hurts a bit.", "form": "疼" },
+          { "ko": "别怕，一点儿也不疼。", "rom": "Bié pà, yīdiǎnr yě bù téng.", "en": "Don't worry, it doesn't hurt at all.", "form": "疼" }],
+        "dialogues": [{ "form": "疼", "lines": [
+          { "s": "A", "ko": "哪儿疼？", "rom": "Nǎr téng?", "en": "Where does it hurt?" },
+          { "s": "B", "ko": "这儿，从昨天晚上开始疼的。", "rom": "Zhèr, cóng zuótiān wǎnshang kāishǐ téng de.", "en": "Here. It started last night." }] }] }] },
+
+    { "unit": 40, "lemma": "药", "pos": "noun", "rom": "yào", "note": "In Chinese you 'eat' medicine: 吃药, even for liquids.",
+      "senses": [{ "gloss": ["medicine", "drug"],
+        "examples": [
+          { "ko": "这个药一天吃三次。", "rom": "Zhège yào yī tiān chī sān cì.", "en": "Take this medicine three times a day.", "form": "药" },
+          { "ko": "吃了药以后，我好多了。", "rom": "Chī le yào yǐhòu, wǒ hǎo duō le.", "en": "I feel much better after taking the medicine.", "form": "药" }],
+        "dialogues": [{ "form": "药", "lines": [
+          { "s": "A", "ko": "你吃药了吗？", "rom": "Nǐ chī yào le ma?", "en": "Have you taken your medicine?" },
+          { "s": "B", "ko": "还没，医生说饭后吃。", "rom": "Hái méi, yīshēng shuō fàn hòu chī.", "en": "Not yet. The doctor said after meals." }] }] }] },
+
+    { "unit": 40, "lemma": "药店", "pos": "noun", "rom": "yàodiàn",
+      "senses": [{ "gloss": ["pharmacy", "chemist's"],
+        "examples": [
+          { "ko": "楼下就有一家药店。", "rom": "Lóu xià jiù yǒu yī jiā yàodiàn.", "en": "There's a pharmacy right downstairs.", "form": "药店" },
+          { "ko": "这家药店晚上十点关门。", "rom": "Zhè jiā yàodiàn wǎnshang shí diǎn guānmén.", "en": "This pharmacy closes at ten at night.", "form": "药店" }],
+        "dialogues": [{ "form": "药店", "lines": [
+          { "s": "A", "ko": "请问附近有药店吗？", "rom": "Qǐngwèn fùjìn yǒu yàodiàn ma?", "en": "Excuse me, is there a pharmacy nearby?" },
+          { "s": "B", "ko": "有，往前走一百米就是。", "rom": "Yǒu, wǎng qián zǒu yībǎi mǐ jiù shì.", "en": "Yes, it's about 100 metres ahead." }] }] }] },
+
+    { "unit": 40, "lemma": "药片", "pos": "noun", "rom": "yàopiàn",
+      "senses": [{ "gloss": ["tablet", "pill"],
+        "examples": [
+          { "ko": "这种药片一次吃两片。", "rom": "Zhè zhǒng yàopiàn yī cì chī liǎng piàn.", "en": "Take two of these tablets at a time.", "form": "药片" },
+          { "ko": "孩子不喜欢吃药片。", "rom": "Háizi bù xǐhuan chī yàopiàn.", "en": "Kids don't like taking tablets.", "form": "药片" }],
+        "dialogues": [{ "form": "药片", "lines": [
+          { "s": "A", "ko": "医生给你开的是药片吗？", "rom": "Yīshēng gěi nǐ kāi de shì yàopiàn ma?", "en": "Did the doctor give you tablets?" },
+          { "s": "B", "ko": "对，白色的，一天三次。", "rom": "Duì, báisè de, yī tiān sān cì.", "en": "Yes, white ones, three times a day." }] }] }] },
+
+    { "unit": 40, "lemma": "药水", "pos": "noun", "rom": "yàoshuǐ",
+      "senses": [{ "gloss": ["liquid medicine", "medicine drops", "lotion"],
+        "examples": [
+          { "ko": "这瓶药水有点儿苦。", "rom": "Zhè píng yàoshuǐ yǒudiǎnr kǔ.", "en": "This medicine is a bit bitter.", "form": "药水" },
+          { "ko": "眼睛不舒服，可以用点儿药水。", "rom": "Yǎnjing bù shūfu, kěyǐ yòng diǎnr yàoshuǐ.", "en": "If your eyes feel sore, you can use some drops.", "form": "药水" }],
+        "dialogues": [{ "form": "药水", "lines": [
+          { "s": "A", "ko": "这个药水怎么喝？", "rom": "Zhège yàoshuǐ zěnme hē?", "en": "How do I take this medicine?" },
+          { "s": "B", "ko": "一次喝一小杯，一天两次。", "rom": "Yī cì hē yī xiǎo bēi, yī tiān liǎng cì.", "en": "One small cup at a time, twice a day." }] }] }] },
+
+    { "unit": 40, "lemma": "西医", "pos": "noun", "rom": "xīyī",
+      "senses": [{ "gloss": ["Western medicine", "doctor of Western medicine"],
+        "examples": [
+          { "ko": "感冒的时候，我一般看西医。", "rom": "Gǎnmào de shíhou, wǒ yībān kàn xīyī.", "en": "When I have a cold, I usually see a Western-medicine doctor.", "form": "西医" },
+          { "ko": "我哥哥是西医，在大医院工作。", "rom": "Wǒ gēge shì xīyī, zài dà yīyuàn gōngzuò.", "en": "My older brother is a doctor of Western medicine at a big hospital.", "form": "西医" }],
+        "dialogues": [{ "form": "西医", "lines": [
+          { "s": "A", "ko": "你觉得中医好还是西医好？", "rom": "Nǐ juéde zhōngyī hǎo háishi xīyī hǎo?", "en": "Which do you think is better, Chinese or Western medicine?" },
+          { "s": "B", "ko": "都好，西医快一点儿。", "rom": "Dōu hǎo, xīyī kuài yīdiǎnr.", "en": "Both are good. Western medicine works a bit faster." }] }] }] },
+
+    { "unit": 40, "lemma": "中医", "pos": "noun", "rom": "zhōngyī",
+      "senses": [{ "gloss": ["traditional Chinese medicine", "doctor of Chinese medicine"],
+        "examples": [
+          { "ko": "奶奶身体不好，常常去看中医。", "rom": "Nǎinai shēntǐ bù hǎo, chángcháng qù kàn zhōngyī.", "en": "Grandma isn't well and often sees a Chinese-medicine doctor.", "form": "中医" },
+          { "ko": "这位中医已经七十多岁了。", "rom": "Zhè wèi zhōngyī yǐjīng qīshí duō suì le.", "en": "This Chinese-medicine doctor is over seventy.", "form": "中医" }],
+        "dialogues": [{ "form": "中医", "lines": [
+          { "s": "A", "ko": "中医的药好喝吗？", "rom": "Zhōngyī de yào hǎohē ma?", "en": "Does Chinese medicine taste nice?" },
+          { "s": "B", "ko": "不好喝，很苦，但是很有用。", "rom": "Bù hǎohē, hěn kǔ, dànshì hěn yǒuyòng.", "en": "No, it's bitter, but it really works." }] }] }] },
+
+    { "unit": 40, "lemma": "检查", "pos": "verb", "rom": "jiǎnchá",
+      "senses": [{ "gloss": ["to check", "to examine", "check-up"],
+        "examples": [
+          { "ko": "医生给我检查了一下。", "rom": "Yīshēng gěi wǒ jiǎnchá le yīxià.", "en": "The doctor gave me a quick examination.", "form": "检查" },
+          { "ko": "我每年都去医院检查身体。", "rom": "Wǒ měinián dōu qù yīyuàn jiǎnchá shēntǐ.", "en": "I go to the hospital for a check-up every year.", "form": "检查" }],
+        "dialogues": [{ "form": "检查", "lines": [
+          { "s": "A", "ko": "医生，我的检查怎么样？", "rom": "Yīshēng, wǒ de jiǎnchá zěnmeyàng?", "en": "Doctor, how did my tests go?" },
+          { "s": "B", "ko": "没什么问题，多休息就好了。", "rom": "Méi shénme wèntí, duō xiūxi jiù hǎo le.", "en": "Nothing serious. Just get plenty of rest." }] }] }] },
+
+    { "unit": 40, "lemma": "住院", "pos": "verb", "rom": "zhùyuàn",
+      "senses": [{ "gloss": ["to be in hospital", "to be admitted to hospital"],
+        "examples": [
+          { "ko": "爷爷生病住院了。", "rom": "Yéye shēngbìng zhùyuàn le.", "en": "Grandpa is ill and in hospital.", "form": "住院" },
+          { "ko": "医生说要住院三天。", "rom": "Yīshēng shuō yào zhùyuàn sān tiān.", "en": "The doctor says it means three days in hospital.", "form": "住院" }],
+        "dialogues": [{ "form": "住院", "lines": [
+          { "s": "A", "ko": "听说你妈妈住院了？", "rom": "Tīngshuō nǐ māma zhùyuàn le?", "en": "I heard your mum is in hospital?" },
+          { "s": "B", "ko": "是的，不过她已经好多了。", "rom": "Shì de, bùguò tā yǐjīng hǎo duō le.", "en": "Yes, but she's much better now." }] }] }] },
+
+    { "unit": 40, "lemma": "出院", "pos": "verb", "rom": "chūyuàn",
+      "senses": [{ "gloss": ["to leave hospital", "to be discharged"],
+        "examples": [
+          { "ko": "我下个星期就能出院了。", "rom": "Wǒ xià ge xīngqī jiù néng chūyuàn le.", "en": "I can leave hospital next week.", "form": "出院" },
+          { "ko": "出院以后要多休息。", "rom": "Chūyuàn yǐhòu yào duō xiūxi.", "en": "You need plenty of rest after leaving hospital.", "form": "出院" }],
+        "dialogues": [{ "form": "出院", "lines": [
+          { "s": "A", "ko": "你爸爸什么时候出院？", "rom": "Nǐ bàba shénme shíhou chūyuàn?", "en": "When is your dad leaving hospital?" },
+          { "s": "B", "ko": "明天上午，我去接他。", "rom": "Míngtiān shàngwǔ, wǒ qù jiē tā.", "en": "Tomorrow morning. I'm going to pick him up." }] }] }] },
+
+    { "unit": 40, "lemma": "院", "pos": "noun", "rom": "yuàn",
+      "senses": [
+        { "gloss": ["courtyard", "yard"],
+          "examples": [
+            { "ko": "孩子们在院里玩儿。", "rom": "Háizimen zài yuàn li wánr.", "en": "The children are playing in the yard.", "form": "院" },
+            { "ko": "我们院里有一棵大树。", "rom": "Wǒmen yuàn li yǒu yī kē dà shù.", "en": "There's a big tree in our courtyard.", "form": "院" }],
+          "dialogues": [{ "form": "院", "lines": [
+            { "s": "A", "ko": "你的自行车放哪儿了？", "rom": "Nǐ de zìxíngchē fàng nǎr le?", "en": "Where did you put your bike?" },
+            { "s": "B", "ko": "放在院里了。", "rom": "Fàng zài yuàn li le.", "en": "In the yard." }] }] },
+        { "gloss": ["hospital (short for 医院)", "institute, college (in names)"],
+          "examples": [
+            { "ko": "他在电影学院学习。", "rom": "Tā zài diànyǐng xuéyuàn xuéxí.", "en": "He studies at a film academy.", "form": "院", "compound": true },
+            { "ko": "我们院的医生都很好。", "rom": "Wǒmen yuàn de yīshēng dōu hěn hǎo.", "en": "The doctors at our hospital are all very good.", "form": "院" }],
+          "dialogues": [{ "form": "院", "lines": [
+            { "s": "A", "ko": "你在哪个医院工作？", "rom": "Nǐ zài nǎge yīyuàn gōngzuò?", "en": "Which hospital do you work at?" },
+            { "s": "B", "ko": "第一人民医院，离这儿不远。", "rom": "Dìyī Rénmín Yīyuàn, lí zhèr bù yuǎn.", "en": "The First People's Hospital, not far from here." }] }] }] },
+
+    { "unit": 40, "lemma": "院长", "pos": "noun", "rom": "yuànzhǎng",
+      "senses": [{ "gloss": ["head of a hospital", "dean (of a college)", "director"],
+        "examples": [
+          { "ko": "我们医院的院长姓王。", "rom": "Wǒmen yīyuàn de yuànzhǎng xìng Wáng.", "en": "The head of our hospital is called Wang.", "form": "院长" },
+          { "ko": "院长明天要来看病人。", "rom": "Yuànzhǎng míngtiān yào lái kàn bìngrén.", "en": "The director is coming to see the patients tomorrow.", "form": "院长" }],
+        "dialogues": [{ "form": "院长", "lines": [
+          { "s": "A", "ko": "请问院长在吗？", "rom": "Qǐngwèn yuànzhǎng zài ma?", "en": "Excuse me, is the director in?" },
+          { "s": "B", "ko": "院长去开会了，下午回来。", "rom": "Yuànzhǎng qù kāihuì le, xiàwǔ huílai.", "en": "The director is in a meeting and will be back this afternoon." }] }] }] },
+
+    { "unit": 40, "lemma": "健康", "pos": "adjective", "rom": "jiànkāng",
+      "senses": [{ "gloss": ["healthy", "health"],
+        "examples": [
+          { "ko": "祝爷爷身体健康！", "rom": "Zhù yéye shēntǐ jiànkāng!", "en": "Wishing Grandpa good health!", "form": "健康" },
+          { "ko": "早睡早起对健康很好。", "rom": "Zǎo shuì zǎo qǐ duì jiànkāng hěn hǎo.", "en": "Going to bed early and getting up early is good for your health.", "form": "健康" }],
+        "dialogues": [{ "form": "健康", "lines": [
+          { "s": "A", "ko": "你奶奶身体怎么样？", "rom": "Nǐ nǎinai shēntǐ zěnmeyàng?", "en": "How's your grandma's health?" },
+          { "s": "B", "ko": "很健康，她每天早上都去公园走走。", "rom": "Hěn jiànkāng, tā měitiān zǎoshang dōu qù gōngyuán zǒuzou.", "en": "Very healthy. She goes for a walk in the park every morning." }] }] }] },
+
+    { "unit": 40, "lemma": "舒服", "pos": "adjective", "rom": "shūfu", "note": "不舒服 is the usual way to say you feel unwell.",
+      "senses": [{ "gloss": ["comfortable", "feeling well"],
+        "examples": [
+          { "ko": "这张床很舒服。", "rom": "Zhè zhāng chuáng hěn shūfu.", "en": "This bed is very comfortable.", "form": "舒服" },
+          { "ko": "我今天有点儿不舒服，不想去上课。", "rom": "Wǒ jīntiān yǒudiǎnr bù shūfu, bù xiǎng qù shàngkè.", "en": "I'm feeling a bit unwell today and don't want to go to class.", "form": "舒服" }],
+        "dialogues": [{ "form": "舒服", "lines": [
+          { "s": "A", "ko": "你哪儿不舒服？", "rom": "Nǐ nǎr bù shūfu?", "en": "What seems to be the problem?" },
+          { "s": "B", "ko": "头疼，还有点儿发烧。", "rom": "Tóu téng, hái yǒudiǎnr fāshāo.", "en": "I've got a headache and a bit of a fever." }] }] }] },
+
+    { "unit": 40, "lemma": "难受", "pos": "adjective", "rom": "nánshòu",
+      "senses": [{ "gloss": ["to feel ill", "to feel awful", "to feel sad"],
+        "examples": [
+          { "ko": "我吃多了，肚子很难受。", "rom": "Wǒ chī duō le, dùzi hěn nánshòu.", "en": "I ate too much and my stomach feels awful.", "form": "难受" },
+          { "ko": "听到这个消息，她心里很难受。", "rom": "Tīngdào zhège xiāoxi, tā xīnli hěn nánshòu.", "en": "She felt terrible when she heard the news.", "form": "难受" }],
+        "dialogues": [{ "form": "难受", "lines": [
+          { "s": "A", "ko": "你的脸色不太好，哪儿难受？", "rom": "Nǐ de liǎnsè bù tài hǎo, nǎr nánshòu?", "en": "You don't look well. What's the matter?" },
+          { "s": "B", "ko": "没吃早饭，现在很难受。", "rom": "Méi chī zǎofàn, xiànzài hěn nánshòu.", "en": "I skipped breakfast and now I feel awful." }] }] }] },
+
+    { "unit": 40, "lemma": "小心", "pos": "verb", "rom": "xiǎoxīn",
+      "senses": [{ "gloss": ["to be careful", "to watch out", "careful"],
+        "examples": [
+          { "ko": "小心，这个碗很热！", "rom": "Xiǎoxīn, zhège wǎn hěn rè!", "en": "Careful, this bowl is hot!", "form": "小心" },
+          { "ko": "过马路的时候要小心。", "rom": "Guò mǎlù de shíhou yào xiǎoxīn.", "en": "Be careful when you cross the road.", "form": "小心" }],
+        "dialogues": [{ "form": "小心", "lines": [
+          { "s": "A", "ko": "我出去跑步了。", "rom": "Wǒ chūqu pǎobù le.", "en": "I'm going out for a run." },
+          { "s": "B", "ko": "外面下雪，小心点儿。", "rom": "Wàimian xià xuě, xiǎoxīn diǎnr.", "en": "It's snowing out there. Be careful." }] }] }] },
+
+    { "unit": 40, "lemma": "安全", "pos": "adjective", "rom": "ānquán",
+      "senses": [{ "gloss": ["safe", "safety"],
+        "examples": [
+          { "ko": "这里晚上很安全。", "rom": "Zhèli wǎnshang hěn ānquán.", "en": "It's very safe here at night.", "form": "安全" },
+          { "ko": "开车一定要注意安全。", "rom": "Kāichē yīdìng yào zhùyì ānquán.", "en": "Always drive safely.", "form": "安全" }],
+        "dialogues": [{ "form": "安全", "lines": [
+          { "s": "A", "ko": "一个人晚上坐出租车安全吗？", "rom": "Yī ge rén wǎnshang zuò chūzūchē ānquán ma?", "en": "Is it safe to take a taxi alone at night?" },
+          { "s": "B", "ko": "还可以，上车以后给家人发个消息。", "rom": "Hái kěyǐ, shàng chē yǐhòu gěi jiārén fā ge xiāoxi.", "en": "It's fine. Just text your family once you're in." }] }] }] },
+
+    { "unit": 40, "lemma": "正常", "pos": "adjective", "rom": "zhèngcháng",
+      "senses": [{ "gloss": ["normal", "regular"],
+        "examples": [
+          { "ko": "你的检查结果都很正常。", "rom": "Nǐ de jiǎnchá jiéguǒ dōu hěn zhèngcháng.", "en": "Your test results are all normal.", "form": "正常" },
+          { "ko": "刚来中国不习惯，这很正常。", "rom": "Gāng lái Zhōngguó bù xíguàn, zhè hěn zhèngcháng.", "en": "It's normal not to be used to things when you first come to China.", "form": "正常" }],
+        "dialogues": [{ "form": "正常", "lines": [
+          { "s": "A", "ko": "我最近晚上老是睡不着，正常吗？", "rom": "Wǒ zuìjìn wǎnshang lǎoshi shuì bu zháo, zhèngcháng ma?", "en": "I can't sleep at night lately. Is that normal?" },
+          { "s": "B", "ko": "工作太累也会这样，别太担心。", "rom": "Gōngzuò tài lèi yě huì zhèyàng, bié tài dānxīn.", "en": "That can happen when work is tiring. Don't worry too much." }] }] }] },
+
+    { "unit": 40, "lemma": "洗澡", "pos": "verb", "rom": "xǐzǎo", "note": "Covers both a shower and a bath. It can be split: 洗个澡 'have a wash'.",
+      "senses": [{ "gloss": ["to take a shower", "to have a bath", "to wash"],
+        "examples": [
+          { "ko": "我每天晚上洗澡。", "rom": "Wǒ měitiān wǎnshang xǐzǎo.", "en": "I shower every evening.", "form": "洗澡" },
+          { "ko": "发烧的时候最好别洗澡。", "rom": "Fāshāo de shíhou zuìhǎo bié xǐzǎo.", "en": "It's best not to shower when you have a fever.", "form": "洗澡" }],
+        "dialogues": [{ "form": "洗澡", "lines": [
+          { "s": "A", "ko": "小明，快去洗澡，水热了。", "rom": "Xiǎo Míng, kuài qù xǐzǎo, shuǐ rè le.", "en": "Xiao Ming, go and have your shower. The water's hot." },
+          { "s": "B", "ko": "好，看完这个就去。", "rom": "Hǎo, kànwán zhège jiù qù.", "en": "OK, I'll go after I finish watching this." }] }] }] },
+
+    { "unit": 40, "lemma": "午睡", "pos": "verb", "rom": "wǔshuì",
+      "senses": [{ "gloss": ["to take an afternoon nap", "nap after lunch"],
+        "examples": [
+          { "ko": "中午我一般午睡半个小时。", "rom": "Zhōngwǔ wǒ yībān wǔshuì bàn ge xiǎoshí.", "en": "I usually have a half-hour nap after lunch.", "form": "午睡" },
+          { "ko": "午睡对身体有好处。", "rom": "Wǔshuì duì shēntǐ yǒu hǎochù.", "en": "An afternoon nap is good for you.", "form": "午睡" }],
+        "dialogues": [{ "form": "午睡", "lines": [
+          { "s": "A", "ko": "下午两点见面怎么样？", "rom": "Xiàwǔ liǎng diǎn jiànmiàn zěnmeyàng?", "en": "How about meeting at two this afternoon?" },
+          { "s": "B", "ko": "三点吧，我想先午睡一下。", "rom": "Sān diǎn ba, wǒ xiǎng xiān wǔshuì yīxià.", "en": "Let's say three. I want to have a nap first." }] }] }] }
+  ]
+}

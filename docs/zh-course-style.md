@@ -60,6 +60,17 @@ and is learning Mandarin. All content is a draft until a native speaker reviews 
   she where the Chinese has none.
 - Translate the meaning, not word for word (你好吗？ → "How are you?").
 
+## HSK 2 (units 26 on)
+
+- Word list `tools/hsk/hsk30-2.tsv`, units `tools/hsk/hsk2-units.json`; drafts set `"tier": "hsk2"`.
+- Sentences may use any HSK 1 or HSK 2 word, and can be a little longer: examples up to about
+  16 characters, conversation lines up to about 20. Show the word in a typical HSK 2 use
+  (reasons with 因为…所以, comparisons with 比, 已经…了, 一边…一边 and so on) where it fits.
+- Words listed twice in HSK 2 get two entries when the reading differs (长 cháng "long" /
+  zhǎng "grow"; 倒 dǎo "fall over" / dào "pour"; 得 de "verb + 得 + how" / děi "must"; 头 tóu "head" and
+  the noun suffix 头 tou) and one entry with two meanings when it does not (省 "province" /
+  "save", 实在, 老).
+
 ## Draft file
 
 JSON as described at the top of `tools/zh-course/add-batch.cjs`. Before handing in a draft, set
