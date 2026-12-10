@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { emptyProgress } from '../../core/srs';
-import { appWidePart, importCheck, withAppWide } from './store';
+import { appWidePart, importCheck, koreanWithAppWide, withAppWide } from './store';
 
 describe('progress per course', () => {
   it('takes the app-wide settings from the Korean record and keeps the rest', () => {
@@ -20,5 +20,17 @@ describe('progress per course', () => {
     expect(importCheck({ version: 1, cards: {} }, 'zh')).toBe('ko');
     expect(importCheck({ version: 1, cards: {}, course: 'zh' }, 'zh')).toBe('ok');
     expect(importCheck({ version: 1, cards: {} }, 'ko')).toBe('ok');
+  });
+});
+
+describe('writing shared settings into the Korean record', () => {
+  it('never writes when the Korean record could not be read', () => {
+    expect(koreanWithAppWide(undefined, { ...emptyProgress(), settings: { quizSize: 5, dailyGoal: 50 } })).toBeUndefined();
+  });
+  it('keeps the Korean words and takes the shared settings', () => {
+    const ko = { ...emptyProgress(), learned: { w001: 'x' }, settings: { quizSize: 20, voice: 'yuna' } };
+    const next = koreanWithAppWide(ko, { ...emptyProgress(), settings: { quizSize: 5, dailyGoal: 50, voice: 'tingting' } })!;
+    expect(next.learned).toEqual({ w001: 'x' });
+    expect(next.settings).toEqual({ quizSize: 20, voice: 'yuna', dailyGoal: 50 });
   });
 });

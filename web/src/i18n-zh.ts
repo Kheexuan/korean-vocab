@@ -82,7 +82,7 @@ export const ZH: Record<string, string> = {
   'Level': '级别',
   'Units {a}–{b}': '第 {a}–{b} 单元',
   'Stage {n}': '阶段 {n}',
-  'Search {language} or English': '搜索{language}或中文',
+  'Search {language} or English': '搜索{language}或释义',
   'Search words': '搜索单词',
   'Show': '显示',
   'All': '全部',

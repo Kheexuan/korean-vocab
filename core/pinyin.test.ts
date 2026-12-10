@@ -1,4 +1,4 @@
-import { afterAll, describe, expect, it } from 'vitest';
+import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { checkTypedZh, normaliseHan, pinyinKey } from './pinyin';
 import { checkPhrase, checkDictation, typeable } from './listentest';
 import { checkTyped, setCourseScript } from './quiz';
@@ -30,7 +30,7 @@ describe('pinyin answers', () => {
 });
 
 describe('Chinese course checks', () => {
-  setCourseScript('zh');
+  beforeAll(() => setCourseScript('zh'));
   afterAll(() => setCourseScript('ko'));
   const entry = { id: 'z1', lemma: '你好', rom: 'nǐ hǎo', senses: [{ id: 's1', gloss: ['hello'], examples: [] }] } as unknown as Entry;
   const card: CardRef = { key: 'z1:s1', entry, sense: entry.senses[0] };
@@ -49,5 +49,15 @@ describe('Chinese course checks', () => {
     expect(typeable('我很好。')).toBe(true);
     expect(typeable('好。')).toBe(false);
     expect(typeable('我有3本书。')).toBe(false);
+  });
+});
+
+describe('Chinese sentences typed in pinyin', () => {
+  beforeAll(() => setCourseScript('zh'));
+  afterAll(() => setCourseScript('ko'));
+  it('accepts the sentence pinyin, with or without tones', () => {
+    expect(checkPhrase('wo3 hen3 hao3', '我很好。', 'Wǒ hěn hǎo.').verdict).toBe('right');
+    expect(checkPhrase('wo hen hao', '我很好。', 'Wǒ hěn hǎo.').verdict).toBe('right');
+    expect(checkPhrase('wo hen lei', '我很好。', 'Wǒ hěn hǎo.').verdict).not.toBe('right');
   });
 });

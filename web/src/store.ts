@@ -95,3 +95,27 @@ export async function requestPersistence(): Promise<boolean | undefined> {
     return undefined;
   }
 }
+
+/**
+ * The Korean record for writing app-wide settings into: undefined when it could not be read
+ * (so a failed read never replaces Korean progress with an empty record). Nothing stored yet is
+ * an empty record, not a failure.
+ */
+export async function readProgressStrict(key = KEY): Promise<Progress | undefined> {
+  try {
+    const db = await open();
+    const value = await new Promise<Progress | undefined>((resolve, reject) => {
+      const req = db.transaction(STORE).objectStore(STORE).get(key);
+      req.onsuccess = () => resolve(req.result);
+      req.onerror = () => reject(req.error);
+    });
+    return value ? normalise(value) : emptyProgress();
+  } catch {
+    return undefined;
+  }
+}
+
+/** The Korean record with another course's app-wide settings; undefined when Korean could not be read. */
+export function koreanWithAppWide(korean: Progress | undefined, from: Progress): Progress | undefined {
+  return korean && { ...korean, settings: { ...korean.settings, ...appWidePart(from) } };
+}

@@ -13,7 +13,7 @@ import { buildListenTest, checkDictation, checkPhrase, SPELL_PLAN, TEST_PLAN, WR
 import { exportReview, nextToReview, reviewSentences, type Reviews } from '../../core/review';
 import { isSaved, removeText, saveText } from '../../core/texts';
 import { dailyGoal, dayCount, DAILY_GOALS, lastWeek, logPractice } from '../../core/daily';
-import { appWidePart, importCheck, loadProgress, normalise, requestPersistence, saveProgress, withAppWide } from './store';
+import { importCheck, koreanWithAppWide, loadProgress, readProgressStrict, normalise, requestPersistence, saveProgress, withAppWide } from './store';
 import { dateText, lang, setCourseNames, setLang, t, tk, tn } from './i18n';
 import { applyGrammarOverlay, applyLevelsOverlay, applyVocabOverlay, vocabCoverage, type Lang } from '../../core/lang';
 
@@ -40,6 +40,16 @@ const storedCourse = (): string | null => {
     history.replaceState(null, '', '#home');
   }
 }
+/** False when the browser blocks storage (then the course choice could not be kept). */
+const canStore = (): boolean => {
+  try {
+    localStorage.setItem('storage-test', '1');
+    localStorage.removeItem('storage-test');
+    return true;
+  } catch {
+    return false;
+  }
+};
 const course = COURSES[courseFromStorage(storedCourse())];
 /** The `lang` attribute for text in the language being learned. */
 const la = `lang="${course.speechLang}"`;
@@ -250,8 +260,9 @@ async function commit(next: Progress) {
   progress = next;
   await saveProgress(progress, course.storeKey);
   if (course.id !== 'ko') {
-    const ko = await loadProgress();
-    await saveProgress({ ...ko, settings: { ...ko.settings, ...appWidePart(progress) } });
+    // Only when the Korean record was read: a failed read must never overwrite Korean progress.
+    const ko = koreanWithAppWide(await readProgressStrict(), progress);
+    if (ko) await saveProgress(ko);
   }
 }
 
@@ -1848,7 +1859,7 @@ async function answerDictation(text: string) {
   const item = lt.items[lt.i];
   lt.typed = text;
   if (item.kind === 'phrase') {
-    lt.phrase = checkPhrase(text, item.target ?? '');
+    lt.phrase = checkPhrase(text, item.target ?? '', item.rom);
     lt.verdict = lt.phrase.verdict;
   } else if (item.kind === 'spell') {
     const r = checkTyped(text, item.card, cards);
@@ -2437,7 +2448,9 @@ async function boot() {
     renderLangPicker();
     return;
   }
-  if (storedCourse() === null && OFFERED_COURSES.length > 1 && !Object.keys(progress.learned).length) {
+  // Ask only new users (no Korean progress of any kind), and only when the answer can be saved.
+  const started = [progress.learned, progress.cards, progress.days, progress.grammar ?? {}].some((r) => Object.keys(r).length);
+  if (storedCourse() === null && OFFERED_COURSES.length > 1 && !started && canStore()) {
     renderCoursePicker();
     return;
   }
@@ -2467,5 +2480,6 @@ async function registerOffline() {
 }
 
 boot().then(registerOffline).catch((e) => {
-  app.innerHTML = `<section class="card"><p>${t('Could not load the word list.')} ${esc(String(e))}</p></section>`;
+  app.innerHTML = `<section class="card"><p>${t('Could not load the word list.')} ${esc(String(e))}</p>${course.id !== 'ko' ? `<button class="btn primary block" id="back-ko" lang="ko">한국어</button>` : ''}</section>`;
+  document.getElementById('back-ko')?.addEventListener('click', () => chooseCourse('ko'));
 });

@@ -20,6 +20,8 @@ export interface ListenItem {
   audio: string[];
   /** What to type, for spell and dictation (the word) and phrase (the sentence). */
   target?: string;
+  /** Pinyin of the target sentence (Chinese course), so it can be typed in pinyin too. */
+  rom?: string;
   /** For spell: the English meaning and an English example to work from (nothing is played). */
   clue?: { gloss: string; en?: string };
   /** Choices to pick from (empty for dictation, where the answer is typed). */
@@ -206,14 +208,14 @@ export function typeable(ko: string): boolean {
 /** Hear a short sentence and type it: the shortest typeable example or conversation line of the card. */
 export function buildPhraseItem(card: CardRef, rng: Rng): ListenItem | null {
   const lines: DialogueLine[] = [
-    ...card.sense.examples.map((e) => ({ s: 'A' as const, ko: e.ko, en: e.en })),
+    ...card.sense.examples.map((e) => ({ s: 'A' as const, ko: e.ko, en: e.en, rom: e.rom })),
     ...(card.sense.dialogues ?? []).flatMap((d) => d.lines),
   ].filter((l) => typeable(l.ko));
   if (!lines.length) return null;
   // Prefer short lines, but not always the same one: pick among the shortest two.
   const short = [...lines].sort((a, b) => syllables(a.ko).length - syllables(b.ko).length).slice(0, 2);
   const line = short[Math.floor(rng() * short.length)];
-  return { kind: 'phrase', card, target: line.ko, audio: [line.ko], options: [], answerIndex: -1, reveal: [{ s: 'A', ko: line.ko, en: line.en }] };
+  return { kind: 'phrase', card, target: line.ko, ...(line.rom ? { rom: line.rom } : {}), audio: [line.ko], options: [], answerIndex: -1, reveal: [{ s: 'A', ko: line.ko, en: line.en }] };
 }
 
 export interface PhraseMark {
@@ -236,9 +238,14 @@ export interface PhraseResult {
  * every syllable sounds the same; 'close' = at most one syllable in five off (counted as wrong,
  * but the learner sees they nearly had it). `marks` shows which syllables of the sentence were missed.
  */
-export function checkPhrase(typed: string, target: string): PhraseResult {
-  const t = [...normaliseTyped(typed)];
+export function checkPhrase(typed: string, target: string, rom?: string): PhraseResult {
   const chars = [...target.normalize('NFC')];
+  // Chinese typed in pinyin (no characters): right when it is the sentence's pinyin, tones optional.
+  if (courseScript() === 'zh' && rom && !hasHan(typed) && checkTypedZh(typed, { lemma: target, rom }) !== 'wrong') {
+    const of = chars.filter(hasHan).length;
+    return { verdict: 'right', right: of, of, marks: chars.map((ch) => ({ ch, ok: true })) };
+  }
+  const t = [...normaliseTyped(typed)];
   const isSyl = (c: string) => (courseScript() === 'zh' ? hasHan(c) : /[가-힣]/.test(c));
   const goal = chars.filter(isSyl);
   // Longest common subsequence of syllables: the target syllables it keeps were heard right.
