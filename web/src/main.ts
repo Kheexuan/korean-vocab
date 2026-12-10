@@ -89,22 +89,27 @@ const sentenceByKey = new Map<string, { ko: string; en: string }>();
 let grammar: Grammar = { version: 1, points: [] };
 
 /** A part's gloss; grammar pieces (e.g. -어서) link to their grammar note. */
+/** Breakdown glosses in the chosen language (English gloss → translation); null in English. */
+let glossLang: Record<string, string> | null = null;
+/** A part's gloss as shown: the English, or its translation (nothing when there isn't one yet). */
+const shownGloss = (g: string) => (glossLang ? (glossLang[g] ?? '') : g);
+
+/** A part's gloss; grammar pieces (e.g. -어서) link to their grammar note. Matching uses the English gloss. */
 function grammarGloss(p: { f: string; g: string; id?: string }, cls = 'bd-g'): string {
-  if (!p.g) return '';
+  const text = p.g ? shownGloss(p.g) : '';
+  if (!text) return '';
   const gp = pointForPart(p, grammar.points);
   return gp
-    ? `<a class="${cls} g-link" href="#grammar=${gp.id}" title="${esc(t('Grammar: {x}', { x: gp.title }))}">${esc(p.g)}</a>`
-    : `<span class="${cls}">${esc(p.g)}</span>`;
+    ? `<a class="${cls} g-link" href="#grammar=${gp.id}" title="${esc(t('Grammar: {x}', { x: gp.title }))}">${esc(text)}</a>`
+    : `<span class="${cls}">${esc(text)}</span>`;
 }
 
 function breakdownHtml(ex: object): string {
   const words = breakdown[exampleKeys.get(ex) ?? ''];
   if (!words?.length) return '';
-  // A language without breakdown glosses yet shows the parts alone.
-  const glossed = lang() === 'en';
   const part = (p: Part) => {
     const ko = `<span class="bd-ko" lang="ko">${esc(p.f)}</span>`;
-    return `<span class="bd-part">${p.id ? `<a href="#word=${p.id}">${ko}</a>` : ko} ${glossed ? grammarGloss(p) : ''}</span>`;
+    return `<span class="bd-part">${p.id ? `<a href="#word=${p.id}">${ko}</a>` : ko} ${grammarGloss(p)}</span>`;
   };
   return `
     <details class="bd">
@@ -820,7 +825,7 @@ function readerSheet(t: Token): string {
   const entries = t.ids.map((id) => entryById!.get(id)).filter(Boolean) as Entry[];
   const parts = t.parts && t.parts.length > 1
     ? `<p class="rs-parts"><span lang="ko">${esc(t.text)}</span> = ${t.parts
-        .map((p) => `<span class="rs-part"><b lang="ko">${esc(p.f)}</b>${p.g && lang() === 'en' ? ` <small>${grammarGloss(p, 'rs-g')}</small>` : ''}</span>`)
+        .map((p) => `<span class="rs-part"><b lang="ko">${esc(p.f)}</b>${p.g && shownGloss(p.g) ? ` <small>${grammarGloss(p, 'rs-g')}</small>` : ''}</span>`)
         .join(' + ')}</p>`
     : '';
   return `
@@ -2276,7 +2281,8 @@ async function boot() {
   await setLang(chosen);
   if (chosen === 'zh') setGlossSeparator('；');
   if (chosen !== 'en') {
-    const [zv, zl, zg] = await Promise.all([fetchJson(`./${chosen}/vocab.json`), fetchJson(`./${chosen}/levels.json`), fetchJson(`./${chosen}/grammar.json`)]);
+    const [zv, zl, zg, zb] = await Promise.all([fetchJson(`./${chosen}/vocab.json`), fetchJson(`./${chosen}/levels.json`), fetchJson(`./${chosen}/grammar.json`), fetchJson(`./${chosen}/glosses.json`)]);
+    glossLang = zb ?? {};
     applyVocabOverlay(vocab.entries, zv ?? {});
     if (zl) applyLevelsOverlay(levels, zl);
     if (zg) applyGrammarOverlay(grammar, zg);
