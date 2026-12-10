@@ -1,0 +1,167 @@
+{
+  "tier": "hsk3",
+  "units": [{ "id": 65, "title": "People at work", "goal": "Name jobs, staff and workplaces and talk about pay, meetings and retiring." }],
+  "entries": [
+    { "unit": 65, "lemma": "老板", "pos": "noun", "rom": "lǎobǎn", "note": "Also how you address the owner of a small shop or restaurant.",
+      "senses": [{ "gloss": ["boss", "owner"],
+        "examples": [
+          { "ko": "我们老板人很好，从来不让大家加班。", "rom": "Wǒmen lǎobǎn rén hěn hǎo, cónglái bù ràng dàjiā jiābān.", "en": "Our boss is really nice and never makes us work overtime.", "form": "老板" },
+          { "ko": "这家饭馆的老板是四川人。", "rom": "Zhè jiā fànguǎn de lǎobǎn shì Sìchuān rén.", "en": "The owner of this restaurant is from Sichuan.", "form": "老板" }],
+        "dialogues": [{ "form": "老板", "lines": [
+          { "s": "A", "ko": "老板，能便宜一点儿吗？", "rom": "Lǎobǎn, néng piányi yīdiǎnr ma?", "en": "Could you make it a bit cheaper?" },
+          { "s": "B", "ko": "已经很便宜了，最多给你少五块。", "rom": "Yǐjīng hěn piányi le, zuìduō gěi nǐ shǎo wǔ kuài.", "en": "It's already cheap. I can take five yuan off at most." }] }] }] },
+
+    { "unit": 65, "lemma": "员工", "pos": "noun", "rom": "yuángōng",
+      "senses": [{ "gloss": ["employee", "staff"],
+        "examples": [
+          { "ko": "这家公司有两千多名员工。", "rom": "Zhè jiā gōngsī yǒu liǎngqiān duō míng yuángōng.", "en": "This company has over two thousand employees.", "form": "员工" },
+          { "ko": "新员工要先学习一个星期。", "rom": "Xīn yuángōng yào xiān xuéxí yī ge xīngqī.", "en": "New staff spend their first week training.", "form": "员工" }],
+        "dialogues": [{ "form": "员工", "lines": [
+          { "s": "A", "ko": "你们公司对员工怎么样？", "rom": "Nǐmen gōngsī duì yuángōng zěnmeyàng?", "en": "How does your company treat its staff?" },
+          { "s": "B", "ko": "挺好的，每年都给员工体检。", "rom": "Tǐng hǎo de, měi nián dōu gěi yuángōng tǐjiǎn.", "en": "Pretty well. They give staff a health check every year." }] }] }] },
+
+    { "unit": 65, "lemma": "职工", "pos": "noun", "rom": "zhígōng", "note": "Used for the staff of a factory, school or state body; 员工 is the general word for company staff.",
+      "senses": [{ "gloss": ["workers", "staff"],
+        "examples": [
+          { "ko": "工厂的职工大多住在附近。", "rom": "Gōngchǎng de zhígōng dàduō zhù zài fùjìn.", "en": "Most of the factory's workers live nearby.", "form": "职工" },
+          { "ko": "学校给每个职工发了一张卡。", "rom": "Xuéxiào gěi měi ge zhígōng fā le yī zhāng kǎ.", "en": "The school gave every staff member a card.", "form": "职工" }],
+        "dialogues": [{ "form": "职工", "lines": [
+          { "s": "A", "ko": "外边的人能在这个食堂吃饭吗？", "rom": "Wàibian de rén néng zài zhège shítáng chī fàn ma?", "en": "Can outsiders eat in this canteen?" },
+          { "s": "B", "ko": "不行，只对本单位职工开放。", "rom": "Bù xíng, zhǐ duì běn dānwèi zhígōng kāifàng.", "en": "No, it's only open to our own staff." }] }] }] },
+
+    { "unit": 65, "lemma": "员", "pos": "noun", "rom": "yuán", "note": "Mostly found inside words for people and jobs: 服务员, 售货员, 演员, 运动员.",
+      "senses": [{ "gloss": ["person doing a job (in words like 服务员)", "member"],
+        "examples": [
+          { "ko": "我姐姐是一名售货员。", "rom": "Wǒ jiějie shì yī míng shòuhuòyuán.", "en": "My older sister is a shop assistant.", "form": "员", "compound": true },
+          { "ko": "他是我们篮球队的队员。", "rom": "Tā shì wǒmen lánqiú duì de duìyuán.", "en": "He's a member of our basketball team.", "form": "员", "compound": true }],
+        "dialogues": [{ "form": "员", "lines": [
+          { "s": "A", "ko": "你小时候想当演员吗？", "rom": "Nǐ xiǎo shíhou xiǎng dāng yǎnyuán ma?", "en": "Did you want to be an actor when you were little?" },
+          { "s": "B", "ko": "不想，我那时候想当一名记者。", "rom": "Bù xiǎng, wǒ nà shíhou xiǎng dāng yī míng jìzhě.", "en": "No, back then I wanted to be a journalist." }] }] }] },
+
+    { "unit": 65, "lemma": "人员", "pos": "noun", "rom": "rényuán",
+      "senses": [{ "gloss": ["staff", "personnel"],
+        "examples": [
+          { "ko": "工作人员正在检查大家的票。", "rom": "Gōngzuò rényuán zhèngzài jiǎnchá dàjiā de piào.", "en": "Staff are checking everyone's tickets.", "form": "人员" },
+          { "ko": "公司今年要增加技术人员。", "rom": "Gōngsī jīnnián yào zēngjiā jìshù rényuán.", "en": "The company is taking on more technical staff this year.", "form": "人员" }],
+        "dialogues": [{ "form": "人员", "lines": [
+          { "s": "A", "ko": "请问，这里可以拍照吗？", "rom": "Qǐngwèn, zhèlǐ kěyǐ pāizhào ma?", "en": "Excuse me, can I take photos here?" },
+          { "s": "B", "ko": "您最好问问那边的服务人员。", "rom": "Nín zuìhǎo wènwen nàbiān de fúwù rényuán.", "en": "You'd better ask the staff over there." }] }] }] },
+
+    { "unit": 65, "lemma": "职业", "pos": "noun", "rom": "zhíyè",
+      "senses": [{ "gloss": ["occupation", "profession", "professional"],
+        "examples": [
+          { "ko": "你觉得什么职业最好？", "rom": "Nǐ juéde shénme zhíyè zuì hǎo?", "en": "What do you think is the best job?", "form": "职业" },
+          { "ko": "他是一名职业足球运动员。", "rom": "Tā shì yī míng zhíyè zúqiú yùndòngyuán.", "en": "He's a professional footballer.", "form": "职业" }],
+        "dialogues": [{ "form": "职业", "lines": [
+          { "s": "A", "ko": "这张表上的职业怎么填？", "rom": "Zhè zhāng biǎo shang de zhíyè zěnme tián?", "en": "What do I put for occupation on this form?" },
+          { "s": "B", "ko": "写你现在的工作就行，比如老师。", "rom": "Xiě nǐ xiànzài de gōngzuò jiù xíng, bǐrú lǎoshī.", "en": "Just write your current job, like teacher." }] }] }] },
+
+    { "unit": 65, "lemma": "工资", "pos": "noun", "rom": "gōngzī",
+      "senses": [{ "gloss": ["wages", "salary", "pay"],
+        "examples": [
+          { "ko": "我们公司每个月十号发工资。", "rom": "Wǒmen gōngsī měi ge yuè shí hào fā gōngzī.", "en": "Our company pays us on the 10th of every month.", "form": "工资" },
+          { "ko": "他的工资比去年高了不少。", "rom": "Tā de gōngzī bǐ qùnián gāo le bù shǎo.", "en": "His salary is a lot higher than last year.", "form": "工资" }],
+        "dialogues": [{ "form": "工资", "lines": [
+          { "s": "A", "ko": "新工作的工资怎么样？", "rom": "Xīn gōngzuò de gōngzī zěnmeyàng?", "en": "How's the pay at your new job?" },
+          { "s": "B", "ko": "不算高，但是离家很近。", "rom": "Bù suàn gāo, dànshì lí jiā hěn jìn.", "en": "Not that high, but it's close to home." }] }] }] },
+
+    { "unit": 65, "lemma": "部门", "pos": "noun", "rom": "bùmén",
+      "senses": [{ "gloss": ["department", "section"],
+        "examples": [
+          { "ko": "他上个月换到了别的部门。", "rom": "Tā shàng ge yuè huàn dào le bié de bùmén.", "en": "He moved to another department last month.", "form": "部门" },
+          { "ko": "我们部门一共有十二个人。", "rom": "Wǒmen bùmén yīgòng yǒu shí'èr ge rén.", "en": "There are twelve people in our department.", "form": "部门" }],
+        "dialogues": [{ "form": "部门", "lines": [
+          { "s": "A", "ko": "这件事应该找哪个部门？", "rom": "Zhè jiàn shì yīnggāi zhǎo nǎge bùmén?", "en": "Which department should I go to about this?" },
+          { "s": "B", "ko": "你去三楼问问人事部门吧。", "rom": "Nǐ qù sān lóu wènwen rénshì bùmén ba.", "en": "Try asking HR on the third floor." }] }] }] },
+
+    { "unit": 65, "lemma": "主任", "pos": "noun", "rom": "zhǔrèn", "note": "Used with a surname as a title: 王主任. 班主任 is the teacher in charge of a school class.",
+      "senses": [{ "gloss": ["director", "head (of an office or department)"],
+        "examples": [
+          { "ko": "王主任明天去上海开会。", "rom": "Wáng zhǔrèn míngtiān qù Shànghǎi kāihuì.", "en": "Director Wang is going to Shanghai for a meeting tomorrow.", "form": "主任" },
+          { "ko": "有问题可以找我们班主任。", "rom": "Yǒu wèntí kěyǐ zhǎo wǒmen bānzhǔrèn.", "en": "If you have a problem, you can talk to our class teacher.", "form": "主任", "compound": true }],
+        "dialogues": [{ "form": "主任", "lines": [
+          { "s": "A", "ko": "李主任在办公室吗？", "rom": "Lǐ zhǔrèn zài bàngōngshì ma?", "en": "Is Director Li in the office?" },
+          { "s": "B", "ko": "他刚出去，您半个小时以后再来吧。", "rom": "Tā gāng chūqu, nín bàn ge xiǎoshí yǐhòu zài lái ba.", "en": "He's just gone out. Please come back in half an hour." }] }] }] },
+
+    { "unit": 65, "lemma": "所长", "pos": "noun", "rom": "suǒzhǎng", "note": "The head of a place called 所, like a 研究所 (research institute) or 派出所 (local police station).",
+      "senses": [{ "gloss": ["director (of an institute)", "head (of a station or office)"],
+        "examples": [
+          { "ko": "研究所的所长是一位女科学家。", "rom": "Yánjiūsuǒ de suǒzhǎng shì yī wèi nǚ kēxuéjiā.", "en": "The director of the research institute is a woman scientist.", "form": "所长" },
+          { "ko": "派出所所长亲自来了解情况。", "rom": "Pàichūsuǒ suǒzhǎng qīnzì lái liǎojiě qíngkuàng.", "en": "The head of the police station came in person to find out what happened.", "form": "所长" }],
+        "dialogues": [{ "form": "所长", "lines": [
+          { "s": "A", "ko": "这个报告要给谁看？", "rom": "Zhège bàogào yào gěi shéi kàn?", "en": "Who needs to see this report?" },
+          { "s": "B", "ko": "先给张所长看，他同意了再交。", "rom": "Xiān gěi Zhāng suǒzhǎng kàn, tā tóngyì le zài jiāo.", "en": "Show it to Director Zhang first, and hand it in once he's approved it." }] }] }] },
+
+    { "unit": 65, "lemma": "公务员", "pos": "noun", "rom": "gōngwùyuán", "note": "考公务员 means to sit the civil service exam, a very popular choice for graduates in China.",
+      "senses": [{ "gloss": ["civil servant", "government employee"],
+        "examples": [
+          { "ko": "我表哥去年考上了公务员。", "rom": "Wǒ biǎogē qùnián kǎo shàng le gōngwùyuán.", "en": "My cousin passed the civil service exam last year.", "form": "公务员" },
+          { "ko": "很多年轻人觉得当公务员很稳定。", "rom": "Hěn duō niánqīng rén juéde dāng gōngwùyuán hěn wěndìng.", "en": "Many young people think a civil service job is secure.", "form": "公务员" }],
+        "dialogues": [{ "form": "公务员", "lines": [
+          { "s": "A", "ko": "你毕业以后想做什么？", "rom": "Nǐ bìyè yǐhòu xiǎng zuò shénme?", "en": "What do you want to do after you graduate?" },
+          { "s": "B", "ko": "我想考公务员，我爸妈也希望我去。", "rom": "Wǒ xiǎng kǎo gōngwùyuán, wǒ bàmā yě xīwàng wǒ qù.", "en": "I want to take the civil service exam. My parents want me to as well." }] }] }] },
+
+    { "unit": 65, "lemma": "就业", "pos": "verb", "rom": "jiùyè",
+      "senses": [{ "gloss": ["to get a job", "employment"],
+        "examples": [
+          { "ko": "今年大学生就业不太容易。", "rom": "Jīnnián dàxuéshēng jiùyè bù tài róngyì.", "en": "It isn't easy for graduates to find jobs this year.", "form": "就业" },
+          { "ko": "这个城市给年轻人提供了很多就业机会。", "rom": "Zhège chéngshì gěi niánqīng rén tígōng le hěn duō jiùyè jīhuì.", "en": "This city offers young people lots of job opportunities.", "form": "就业" }],
+        "dialogues": [{ "form": "就业", "lines": [
+          { "s": "A", "ko": "你为什么选这个专业？", "rom": "Nǐ wèishénme xuǎn zhège zhuānyè?", "en": "Why did you choose this subject?" },
+          { "s": "B", "ko": "因为这个专业就业比较好。", "rom": "Yīnwèi zhège zhuānyè jiùyè bǐjiào hǎo.", "en": "Because it's easier to find a job with it." }] }] }] },
+
+    { "unit": 65, "lemma": "退休", "pos": "verb", "rom": "tuìxiū",
+      "senses": [{ "gloss": ["to retire"],
+        "examples": [
+          { "ko": "我爸爸明年就要退休了。", "rom": "Wǒ bàba míngnián jiù yào tuìxiū le.", "en": "My dad is retiring next year.", "form": "退休" },
+          { "ko": "退休以后，奶奶每天去公园跳舞。", "rom": "Tuìxiū yǐhòu, nǎinai měi tiān qù gōngyuán tiàowǔ.", "en": "Since retiring, Grandma goes dancing in the park every day.", "form": "退休" }],
+        "dialogues": [{ "form": "退休", "lines": [
+          { "s": "A", "ko": "您退休多长时间了？", "rom": "Nín tuìxiū duō cháng shíjiān le?", "en": "How long have you been retired?" },
+          { "s": "B", "ko": "快五年了，现在每天帮女儿带孩子。", "rom": "Kuài wǔ nián le, xiànzài měi tiān bāng nǚ'ér dài háizi.", "en": "Almost five years. Now I help my daughter with the kids every day." }] }] }] },
+
+    { "unit": 65, "lemma": "会议", "pos": "noun", "rom": "huìyì", "note": "In speech people often just say 会: 开会 'have a meeting'.",
+      "senses": [{ "gloss": ["meeting", "conference"],
+        "examples": [
+          { "ko": "下午三点有一个重要的会议。", "rom": "Xiàwǔ sān diǎn yǒu yī ge zhòngyào de huìyì.", "en": "There's an important meeting at three this afternoon.", "form": "会议" },
+          { "ko": "会议室在八楼，出了电梯往右走。", "rom": "Huìyìshì zài bā lóu, chū le diàntī wǎng yòu zǒu.", "en": "The meeting room is on the eighth floor. Turn right out of the lift.", "form": "会议", "compound": true }],
+        "dialogues": [{ "form": "会议", "lines": [
+          { "s": "A", "ko": "今天的会议几点结束？", "rom": "Jīntiān de huìyì jǐ diǎn jiéshù?", "en": "What time does today's meeting finish?" },
+          { "s": "B", "ko": "应该五点左右，你有事吗？", "rom": "Yīnggāi wǔ diǎn zuǒyòu, nǐ yǒu shì ma?", "en": "Around five, I think. Do you need to be somewhere?" }] }] }] },
+
+    { "unit": 65, "lemma": "文件", "pos": "noun", "rom": "wénjiàn",
+      "senses": [{ "gloss": ["document", "file"],
+        "examples": [
+          { "ko": "这些文件明天上午之前要准备好。", "rom": "Zhèxiē wénjiàn míngtiān shàngwǔ zhīqián yào zhǔnbèi hǎo.", "en": "These documents need to be ready before tomorrow morning.", "form": "文件" },
+          { "ko": "我把文件发到你邮箱了。", "rom": "Wǒ bǎ wénjiàn fā dào nǐ yóuxiāng le.", "en": "I've sent the file to your email.", "form": "文件" }],
+        "dialogues": [{ "form": "文件", "lines": [
+          { "s": "A", "ko": "你看到我桌子上的文件了吗？", "rom": "Nǐ kàndào wǒ zhuōzi shang de wénjiàn le ma?", "en": "Have you seen the documents that were on my desk?" },
+          { "s": "B", "ko": "刚才小李拿去复印了。", "rom": "Gāngcái Xiǎo Lǐ ná qù fùyìn le.", "en": "Xiao Li just took them to make copies." }] }] }] },
+
+    { "unit": 65, "lemma": "报告", "pos": "noun", "rom": "bàogào",
+      "senses": [{ "gloss": ["report", "to report"],
+        "examples": [
+          { "ko": "这份报告我写了整整一个星期。", "rom": "Zhè fèn bàogào wǒ xiě le zhěngzhěng yī ge xīngqī.", "en": "It took me a whole week to write this report.", "form": "报告" },
+          { "ko": "有什么情况要马上向经理报告。", "rom": "Yǒu shénme qíngkuàng yào mǎshàng xiàng jīnglǐ bàogào.", "en": "If anything comes up, report it to the manager right away.", "form": "报告" }],
+        "dialogues": [{ "form": "报告", "lines": [
+          { "s": "A", "ko": "体检报告出来了吗？", "rom": "Tǐjiǎn bàogào chūlai le ma?", "en": "Are your health check results back?" },
+          { "s": "B", "ko": "出来了，医生说一切正常。", "rom": "Chūlai le, yīshēng shuō yīqiè zhèngcháng.", "en": "Yes. The doctor says everything is normal." }] }] }] },
+
+    { "unit": 65, "lemma": "者", "pos": "particle", "rom": "zhě", "note": "Added after a word to make a person: 作者 'author', 读者 'reader', 记者 'journalist'.",
+      "senses": [{ "gloss": ["person who … (word ending)", "-er"],
+        "examples": [
+          { "ko": "这本书的作者是一位老教师。", "rom": "Zhè běn shū de zuòzhě shì yī wèi lǎo jiàoshī.", "en": "The author of this book is an elderly teacher.", "form": "者", "compound": true },
+          { "ko": "很多记者在门口等着。", "rom": "Hěn duō jìzhě zài ménkǒu děngzhe.", "en": "Lots of journalists are waiting at the door.", "form": "者", "compound": true }],
+        "dialogues": [{ "form": "者", "lines": [
+          { "s": "A", "ko": "你们杂志的读者多吗？", "rom": "Nǐmen zázhì de dúzhě duō ma?", "en": "Does your magazine have many readers?" },
+          { "s": "B", "ko": "挺多的，大部分是年轻人。", "rom": "Tǐng duō de, dà bùfen shì niánqīng rén.", "en": "Quite a lot. Most of them are young people." }] }] }] },
+
+    { "unit": 65, "lemma": "任", "pos": "verb", "rom": "rèn", "note": "Formal. Also counts terms in office: 下一任 'the next (holder of the post)'.",
+      "senses": [{ "gloss": ["to serve as", "to hold (a post)", "term of office"],
+        "examples": [
+          { "ko": "他任公司总经理已经三年了。", "rom": "Tā rèn gōngsī zǒngjīnglǐ yǐjīng sān nián le.", "en": "He has been the company's general manager for three years.", "form": "任" },
+          { "ko": "新任经理是从北京来的。", "rom": "Xīnrèn jīnglǐ shì cóng Běijīng lái de.", "en": "The new manager has come from Beijing.", "form": "任" }],
+        "dialogues": [{ "form": "任", "lines": [
+          { "s": "A", "ko": "你知道下一任主任是谁吗？", "rom": "Nǐ zhīdào xià yī rèn zhǔrèn shì shéi ma?", "en": "Do you know who the next director will be?" },
+          { "s": "B", "ko": "听说是从别的部门调过来的。", "rom": "Tīngshuō shì cóng bié de bùmén diào guòlai de.", "en": "I hear they're being transferred from another department." }] }] }] }
+  ]
+}

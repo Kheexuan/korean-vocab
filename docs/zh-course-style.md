@@ -71,6 +71,16 @@ and is learning Mandarin. All content is a draft until a native speaker reviews 
   the noun suffix 头 tou) and one entry with two meanings when it does not (省 "province" /
   "save", 实在, 老).
 
+## HSK 3 (units 65 on)
+
+- Word list `tools/hsk/hsk30-3.tsv`, units `tools/hsk/hsk3-units.json`; drafts set `"tier": "hsk3"`.
+- Sentences may use any HSK 1–3 word: examples up to about 20 characters, conversation lines up
+  to about 25. Natural adult topics (work, study, health, travel, opinions) are fine now.
+- The reference pinyin often lists a capitalised surname or place reading (张 Zhāng/zhāng):
+  ignore those and draft the everyday word. Two entries only for two real readings with
+  different meanings (调 diào "transfer" / tiáo "adjust"; 种 zhǒng / zhòng; 转 zhuǎn / zhuàn when
+  both are needed); otherwise one entry, with extra meanings as senses.
+
 ## Draft file
 
 JSON as described at the top of `tools/zh-course/add-batch.cjs`. Before handing in a draft, set

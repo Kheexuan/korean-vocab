@@ -2,7 +2,8 @@
  "version": 1,
  "sets": [
   { "name": "Set 1 · First sentences", "from": 0, "to": 10 },
-  { "name": "Set 2 · Linking and comparing", "from": 10, "to": 20 }
+  { "name": "Set 2 · Linking and comparing", "from": 10, "to": 20 },
+  { "name": "Set 3 · Bigger sentences", "from": 20, "to": 30 }
  ],
  "points": [
   {
@@ -2114,6 +2115,1036 @@
      "answer": ["我", "可以", "用", "你的", "手机", "吗？"],
      "extra": ["应该"],
      "why": "Asking if something is allowed: 我可以 + verb + 吗？"
+    }
+   ]
+  },
+  {
+   "id": "ba",
+   "title": "把 (doing something to an object)",
+   "pattern": "Subject + 把 + object + verb + result",
+   "meaning": "把 brings the object in front of the verb, to say what you do to it and what happens to it: 把书放在桌子上 = \"Put the book on the table.\"",
+   "explain": [
+    "把 moves the object in front of the verb: 我把书放在桌子上 (I put the book on the table). It's used when you do something to a particular thing and it moves or changes.",
+    "The verb can't stand alone after 把: it needs something after it, like a place (放在桌子上), a result (做完, 关上) or 了. 我把饭吃了 is fine; 我把饭吃 is not.",
+    "Words like 没 and 不 go before 把, not before the verb: 我没把手机带来 (I didn't bring my phone). The object is a known thing: 把这本书, 把我的手机."
+   ],
+   "forms": [
+    { "when": "Put somewhere", "add": "把 + object + 放在 + place", "eg": "请把书放在桌子上。" },
+    { "when": "Finish or change", "add": "把 + object + verb + 完/好/上", "eg": "我把作业做完了。" },
+    { "when": "Give back to someone", "add": "把 + object + 还给 + person", "eg": "我把书还给他了。" },
+    { "when": "Not", "add": "没 + 把 + object + verb", "eg": "我没把手机带来。" }
+   ],
+   "examples": [
+    { "ko": "请把门关上。", "en": "Please close the door." },
+    { "ko": "我把作业做完了。", "en": "I've finished my homework." },
+    { "ko": "妈妈把菜放在冰箱里了。", "en": "Mom put the food in the fridge." },
+    { "ko": "你把我的手机放在哪儿了？", "en": "Where did you put my phone?" }
+   ],
+   "tags": [{ "f": "把", "id": "z1767" }],
+   "understand": [
+    {
+     "ko": "他把咖啡喝完了。",
+     "q": "What does it mean?",
+     "options": ["He finished the coffee.", "He wants to drink coffee.", "He didn't drink the coffee.", "He bought some coffee."],
+     "answer": 0,
+     "why": "把 brings 咖啡 (the coffee) before the verb, and 喝完了 says it was drunk up."
+    },
+    {
+     "ko": "请把书放在桌子上。",
+     "q": "Which thing is being moved?",
+     "options": ["书 (the book), which follows 把", "桌子 (the table)", "请 (please)", "The person speaking"],
+     "answer": 0,
+     "why": "The thing right after 把 is what you do something to: the book goes on the table."
+    },
+    {
+     "ko": "我没把手机带来。",
+     "q": "What does it mean?",
+     "options": ["I didn't bring my phone.", "I brought my phone.", "I bought a phone.", "Did you bring your phone?"],
+     "answer": 0,
+     "why": "没 goes before 把 to make it negative: I didn't bring my phone."
+    },
+    {
+     "ko": "我把饭吃了。",
+     "q": "Why is 我把饭吃 (without 了) wrong?",
+     "options": [
+      "After 把 the verb needs something after it, like 了 or 完",
+      "把 must come at the end",
+      "饭 can't come after 把",
+      "吃 is never used with 把"
+     ],
+     "answer": 0,
+     "why": "A 把 sentence says what happened to the object, so the verb can't stand alone: 吃了, 吃完."
+    },
+    {
+     "ko": "小王把门打开了。",
+     "q": "What happened to the door?",
+     "options": ["It was opened.", "It was closed.", "It was bought.", "Nothing; Xiao Wang is waiting at it."],
+     "answer": 0,
+     "why": "把门 puts the door before the verb, and 打开了 says it got opened."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "我___书放在桌子上了。",
+     "en": "I put the book on the table.",
+     "options": ["把", "被", "比", "吗"],
+     "answer": 0,
+     "why": "把 brings the object (书) before the verb 放. 被 would mean the book did something to me."
+    },
+    {
+     "kind": "choose",
+     "ko": "我把作业做___了。",
+     "en": "I've finished my homework.",
+     "options": ["完", "把", "被", "吗"],
+     "answer": 0,
+     "why": "After 把 the verb needs a result: 做完 = finish doing."
+    },
+    {
+     "kind": "choose",
+     "ko": "我___把手机带来。",
+     "en": "I didn't bring my phone.",
+     "options": ["没", "了", "很", "被"],
+     "answer": 0,
+     "why": "没 goes before 把, not before the verb."
+    },
+    {
+     "kind": "build",
+     "en": "Please put the phone on the table.",
+     "answer": ["请", "把", "手机", "放在", "桌子上。"],
+     "extra": ["被"],
+     "why": "请 + 把 + object (手机) + 放在 + place (桌子上)."
+    },
+    {
+     "kind": "build",
+     "en": "I closed the door.",
+     "answer": ["我", "把", "门", "关上了。"],
+     "extra": ["被"],
+     "why": "我 + 把 + object (门) + verb with a result (关上了)."
+    }
+   ]
+  },
+  {
+   "id": "bei",
+   "title": "被 (passive)",
+   "pattern": "Thing + 被 (+ person) + verb + 了",
+   "meaning": "被 says something was done to the subject, usually something bad: 我的手机被偷了 = \"My phone was stolen.\"",
+   "explain": [
+    "被 puts the thing something happened to first: 我的手机被偷了 (my phone was stolen). It's like English \"was … by\".",
+    "The person who did it goes right after 被: 我的蛋糕被弟弟吃了 (my cake was eaten by my little brother). If it's unknown or not important, leave it out: 被偷了.",
+    "Like 把, the verb needs something after it, usually 了. 被 is mostly used when something went wrong; 没 goes before 被: 他没被老师看见."
+   ],
+   "forms": [
+    { "when": "Who did it is said", "add": "Thing + 被 + person + verb + 了", "eg": "我的蛋糕被弟弟吃了。" },
+    { "when": "Who did it is left out", "add": "Thing + 被 + verb + 了", "eg": "我的手机被偷了。" },
+    { "when": "Not", "add": "没 + 被 + …", "eg": "他没被老师看见。" }
+   ],
+   "examples": [
+    { "ko": "我的手机被偷了。", "en": "My phone was stolen." },
+    { "ko": "我的蛋糕被弟弟吃了。", "en": "My cake was eaten by my little brother." },
+    { "ko": "他的自行车被朋友借走了。", "en": "His bike was borrowed by a friend." },
+    { "ko": "门被风吹开了。", "en": "The door was blown open by the wind." }
+   ],
+   "tags": [{ "f": "被", "id": "z1768" }],
+   "understand": [
+    {
+     "ko": "我的自行车被偷了。",
+     "q": "What does it mean?",
+     "options": ["My bike was stolen.", "I stole a bike.", "I bought a bike.", "My bike is new."],
+     "answer": 0,
+     "why": "被 says something was done to the bike: it was stolen."
+    },
+    {
+     "ko": "蛋糕被小王吃了。",
+     "q": "Who ate the cake?",
+     "options": ["小王 (Xiao Wang)", "The cake", "The speaker", "Nobody"],
+     "answer": 0,
+     "why": "The person after 被 is the one who did it: Xiao Wang ate the cake."
+    },
+    {
+     "ko": "我的书被他拿走了。",
+     "q": "What does 被 show?",
+     "options": [
+      "Something was done to the book: he took it",
+      "The book took something",
+      "He gave me a book",
+      "It's a question"
+     ],
+     "answer": 0,
+     "why": "被 + 他 + 拿走了: my book was taken (away) by him."
+    },
+    {
+     "ko": "他没被老师看见。",
+     "q": "What does it mean?",
+     "options": ["The teacher didn't see him.", "He didn't see the teacher.", "The teacher saw him.", "He isn't a teacher."],
+     "answer": 0,
+     "why": "没 before 被 makes it negative: he wasn't seen by the teacher."
+    },
+    {
+     "ko": "苹果被我吃完了。",
+     "q": "What does it mean?",
+     "options": ["I ate all the apples.", "The apples ate me.", "I bought some apples.", "I didn't eat the apples."],
+     "answer": 0,
+     "why": "被我 = by me: the apples were all eaten by me."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "我的手机___偷了。",
+     "en": "My phone was stolen.",
+     "options": ["被", "把", "很", "吗"],
+     "answer": 0,
+     "why": "The phone had something done to it, so it takes 被. 把 would need someone to do the stealing first."
+    },
+    {
+     "kind": "choose",
+     "ko": "我的蛋糕被弟弟吃___。",
+     "en": "My cake was eaten by my little brother.",
+     "options": ["了", "吗", "被", "把"],
+     "answer": 0,
+     "why": "The verb after 被 needs something after it, here 了."
+    },
+    {
+     "kind": "choose",
+     "ko": "他的自行车___朋友借走了。",
+     "en": "His bike was borrowed by a friend.",
+     "options": ["被", "把", "比", "也"],
+     "answer": 0,
+     "why": "被 + person (朋友) + verb: the bike was borrowed by a friend."
+    },
+    {
+     "kind": "build",
+     "en": "My phone was stolen.",
+     "answer": ["我的", "手机", "被", "偷了。"],
+     "extra": ["把"],
+     "why": "The thing first (我的手机), then 被 + verb + 了."
+    },
+    {
+     "kind": "build",
+     "en": "My bike was borrowed by Xiao Li.",
+     "answer": ["我的", "自行车", "被", "小李", "借走了。"],
+     "extra": ["把"],
+     "why": "Thing + 被 + person (小李) + verb (借走了)."
+    }
+   ]
+  },
+  {
+   "id": "chule",
+   "title": "除了…以外 (except / besides)",
+   "pattern": "除了 A (以外)，… 都 / 还 / 也 …",
+   "meaning": "除了…以外 sets A apart from the rest: with 都 it means \"except A\"; with 还 or 也 it means \"besides A, also …\".",
+   "explain": [
+    "With 都, 除了 means \"except\": 除了小王以外，我们都去了 (we all went except Xiao Wang). A is left out.",
+    "With 还 or 也, it means \"besides\" or \"as well as\": 除了汉语以外，我还学英语 (besides Chinese, I also study English). A is included, and there's more.",
+    "以外 can be dropped: 除了小王，我们都去了. Look at the second half: 都 means \"except\", 还 or 也 means \"besides\"."
+   ],
+   "forms": [
+    { "when": "Except", "add": "除了 A 以外，… 都 …", "eg": "除了他以外，我们都去了。" },
+    { "when": "Besides, also", "add": "除了 A 以外，… 还/也 …", "eg": "除了汉语以外，我还学英语。" },
+    { "when": "Without 以外", "add": "除了 A，…", "eg": "除了星期天，他每天都工作。" }
+   ],
+   "examples": [
+    { "ko": "除了小王以外，我们都去了。", "en": "We all went except Xiao Wang." },
+    { "ko": "除了游泳以外，我还喜欢跑步。", "en": "Besides swimming, I also like running." },
+    { "ko": "除了星期天，他每天都工作。", "en": "He works every day except Sunday." },
+    { "ko": "除了北京以外，我也去过上海。", "en": "Besides Beijing, I've also been to Shanghai." }
+   ],
+   "tags": [{ "f": "除了", "id": "z1313" }],
+   "understand": [
+    {
+     "ko": "除了我以外，大家都喜欢吃鱼。",
+     "q": "What does it mean?",
+     "options": ["Everyone likes fish except me.", "I like fish, and so does everyone.", "Only I like fish.", "Nobody likes fish."],
+     "answer": 0,
+     "why": "除了 with 都 means \"except\": everyone but me likes fish."
+    },
+    {
+     "ko": "除了汉语以外，她还会说英语。",
+     "q": "What does it mean?",
+     "options": ["Besides Chinese, she can also speak English.", "She can only speak Chinese.", "She speaks English but not Chinese.", "She can't speak Chinese."],
+     "answer": 0,
+     "why": "除了 with 还 means \"besides\": Chinese, and English as well."
+    },
+    {
+     "ko": "除了星期六，我每天都上班。",
+     "q": "Which day doesn't the speaker work?",
+     "options": ["Saturday", "Sunday", "Every day", "Monday"],
+     "answer": 0,
+     "why": "With 都, 除了 leaves Saturday out: every day except Saturday."
+    },
+    {
+     "ko": "除了咖啡，我也喜欢喝茶。",
+     "q": "Does the speaker like coffee?",
+     "options": ["Yes, and tea as well", "No, only tea", "No, neither", "Only coffee, not tea"],
+     "answer": 0,
+     "why": "With 也, 除了 means \"besides\": coffee is included, and tea too."
+    },
+    {
+     "ko": "除了小李，大家都来了。",
+     "q": "Did Xiao Li come?",
+     "options": ["No, everyone else came", "Yes, with everyone", "Only Xiao Li came", "Nobody came"],
+     "answer": 0,
+     "why": "除了 with 都 means \"except\": everyone came except Xiao Li."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "___小王以外，我们都去了。",
+     "en": "We all went except Xiao Wang.",
+     "options": ["除了", "因为", "虽然", "被"],
+     "answer": 0,
+     "why": "除了 … 以外 sets Xiao Wang apart, and 都 makes it \"except\"."
+    },
+    {
+     "kind": "choose",
+     "ko": "除了游泳以外，我___喜欢跑步。",
+     "en": "Besides swimming, I also like running.",
+     "options": ["还", "都", "才", "被"],
+     "answer": 0,
+     "why": "\"Besides … also\" takes 还 (or 也) in the second half."
+    },
+    {
+     "kind": "choose",
+     "ko": "除了星期天以外，他每天___工作。",
+     "en": "He works every day except Sunday.",
+     "options": ["都", "被", "把", "吗"],
+     "answer": 0,
+     "why": "\"Except\" takes 都: every day except Sunday."
+    },
+    {
+     "kind": "build",
+     "en": "Besides Chinese, I also study English.",
+     "answer": ["除了", "汉语", "以外，", "我", "还", "学", "英语。"],
+     "extra": ["都"],
+     "why": "除了 A 以外 + 还 = besides A, also. 都 would make it \"except\"."
+    },
+    {
+     "kind": "build",
+     "en": "Everyone came except him.",
+     "answer": ["除了", "他", "以外，", "大家", "都", "来了。"],
+     "extra": ["还"],
+     "why": "除了 A 以外 + 都 = everyone except A."
+    }
+   ]
+  },
+  {
+   "id": "yuelaiyue",
+   "title": "越来越 and 越…越 (more and more)",
+   "pattern": "越来越 + describing word · 越 A 越 B",
+   "meaning": "越来越 says something keeps getting more so: 天气越来越冷 = \"It's getting colder and colder.\" 越 A 越 B means \"the more A, the more B\".",
+   "explain": [
+    "越来越 + describing word shows change over time: 他的汉语越来越好 (his Chinese is getting better and better). 了 is often added at the end.",
+    "Don't put 很 or 非常 after 越来越: say 越来越冷, not 越来越很冷. 越来越 already does that job.",
+    "越 A 越 B links two things: 雨越下越大 (the rain is getting heavier and heavier), 你越说，我越不明白 (the more you talk, the less I understand)."
+   ],
+   "forms": [
+    { "when": "More and more", "add": "越来越 + describing word", "eg": "天气越来越热了。" },
+    { "when": "The more A, the more B", "add": "越 + verb + 越 + describing word", "eg": "他越说越快。" },
+    { "when": "Two people", "add": "A 越 …，B 越 …", "eg": "你越说，我越不明白。" }
+   ],
+   "examples": [
+    { "ko": "天气越来越冷了。", "en": "It's getting colder and colder." },
+    { "ko": "他的汉语越来越好。", "en": "His Chinese is getting better and better." },
+    { "ko": "雨越下越大。", "en": "The rain is getting heavier and heavier." },
+    { "ko": "这个歌我越听越喜欢。", "en": "The more I listen to this song, the more I like it." }
+   ],
+   "tags": [{ "f": "越来越", "id": "z629" }, { "f": "越", "id": "z628" }],
+   "understand": [
+    {
+     "ko": "东西越来越贵了。",
+     "q": "What does it mean?",
+     "options": ["Things are getting more and more expensive.", "Things are too expensive.", "Things are getting cheaper.", "Things were expensive before."],
+     "answer": 0,
+     "why": "越来越 + 贵: more and more expensive."
+    },
+    {
+     "ko": "他越走越快。",
+     "q": "What does it mean?",
+     "options": ["He's walking faster and faster.", "He walks slowly.", "He walked fast before.", "He wants to walk fast."],
+     "answer": 0,
+     "why": "越 + verb (走) + 越 + 快: the more he walks, the faster he goes."
+    },
+    {
+     "ko": "我的汉语越来越好。",
+     "q": "Why isn't it 越来越很好?",
+     "options": [
+      "越来越 already means \"more and more\", so 很 isn't added",
+      "好 can't be used with 越来越",
+      "越来越 must come at the end",
+      "很 only goes in questions"
+     ],
+     "answer": 0,
+     "why": "越来越 does the job of 很 here, so the describing word follows it directly."
+    },
+    {
+     "ko": "你越说，我越不明白。",
+     "q": "What does it mean?",
+     "options": ["The more you talk, the less I understand.", "You talk a lot, and I understand.", "I didn't hear what you said.", "Talk more so I understand."],
+     "answer": 0,
+     "why": "A 越 …，B 越 …: the more you talk, the more I don't understand."
+    },
+    {
+     "ko": "天越来越黑了。",
+     "q": "What does it mean?",
+     "options": ["It's getting darker and darker.", "It's very dark.", "It's getting lighter.", "It was dark yesterday."],
+     "answer": 0,
+     "why": "越来越 + 黑 shows change: darker and darker."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "天气___冷了。",
+     "en": "It's getting colder and colder.",
+     "options": ["越来越", "一边", "被", "把"],
+     "answer": 0,
+     "why": "\"More and more\" is 越来越 + describing word."
+    },
+    {
+     "kind": "choose",
+     "ko": "雨越下___大。",
+     "en": "The rain is getting heavier and heavier.",
+     "options": ["越", "很", "都", "被"],
+     "answer": 0,
+     "why": "越 A 越 B: 越下越大."
+    },
+    {
+     "kind": "choose",
+     "ko": "他的汉语越来越___。",
+     "en": "His Chinese is getting better and better.",
+     "options": ["好", "很好", "非常好", "好吗"],
+     "answer": 0,
+     "why": "No 很 or 非常 after 越来越: just 越来越好."
+    },
+    {
+     "kind": "build",
+     "en": "The more I listen, the more I like it.",
+     "answer": ["我", "越", "听", "越", "喜欢。"],
+     "extra": ["很"],
+     "why": "越 + verb (听) + 越 + feeling (喜欢)."
+    },
+    {
+     "kind": "build",
+     "en": "Things are getting more and more expensive.",
+     "answer": ["东西", "越来越", "贵", "了。"],
+     "extra": ["很"],
+     "why": "越来越 + 贵, with no 很 in between."
+    }
+   ]
+  },
+  {
+   "id": "budan-erqie",
+   "title": "不但…而且 (not only … but also)",
+   "pattern": "不但 / 不仅 A，而且 B",
+   "meaning": "不但 A，而且 B adds a second point to the first: 这个饭馆不但便宜，而且很好吃 = \"This restaurant is not only cheap but also delicious.\" 不仅 means the same as 不但.",
+   "explain": [
+    "不但 gives the first point and 而且 adds another, often a stronger one: 他不但会说汉语，而且会写汉字.",
+    "With one subject, put it before 不但: 他不但 …. If the two halves have different subjects, 不但 comes first and 也 often follows the second subject: 不但我喜欢，而且我妈妈也喜欢.",
+    "不仅 means the same as 不但 and is common in writing. 而且 can also add a point on its own: 他很忙，而且很累."
+   ],
+   "forms": [
+    { "when": "Same subject", "add": "Subject + 不但 A，而且 B", "eg": "他不但会唱歌，而且会跳舞。" },
+    { "when": "Different subjects", "add": "不但 A …，而且 B 也 …", "eg": "不但我去，而且他也去。" },
+    { "when": "More formal", "add": "不仅 A，而且 B", "eg": "这里不仅安静，而且很干净。" }
+   ],
+   "examples": [
+    { "ko": "这个饭馆不但便宜，而且很好吃。", "en": "This restaurant is not only cheap but also delicious." },
+    { "ko": "他不但会说汉语，而且会写汉字。", "en": "He can not only speak Chinese but also write characters." },
+    { "ko": "不但我喜欢，而且我妈妈也喜欢。", "en": "Not only do I like it, my mom likes it too." },
+    { "ko": "这里不仅安静，而且很干净。", "en": "It's not only quiet here but also very clean." }
+   ],
+   "tags": [{ "f": "不但", "id": "z530" }, { "f": "而且", "id": "z529" }, { "f": "不仅", "id": "z1312" }],
+   "understand": [
+    {
+     "ko": "这本书不但有意思，而且很便宜。",
+     "q": "What does it mean?",
+     "options": ["This book is interesting, and cheap too.", "This book is interesting but expensive.", "This book is neither interesting nor cheap.", "This book is cheap but not interesting."],
+     "answer": 0,
+     "why": "不但 A，而且 B: not only interesting, but also cheap."
+    },
+    {
+     "ko": "他不但会做饭，而且做得很好。",
+     "q": "What does 而且 add?",
+     "options": ["A second point: he cooks well, too", "A reason", "A contrast, like \"but\"", "A choice, like \"or\""],
+     "answer": 0,
+     "why": "而且 adds a further point: he can cook, and he cooks well."
+    },
+    {
+     "ko": "不仅老师来了，而且学生也来了。",
+     "q": "Who came?",
+     "options": ["Both the teacher and the students", "Only the teacher", "Only the students", "Nobody"],
+     "answer": 0,
+     "why": "不仅 A，而且 B 也: not only the teacher, the students came too."
+    },
+    {
+     "ko": "这件衣服不但贵，而且不好看。",
+     "q": "What does the speaker think of the clothes?",
+     "options": ["Expensive, and they don't look good either", "Expensive, but they look good", "Cheap, and they look good", "Not expensive at all"],
+     "answer": 0,
+     "why": "Both points are bad: not only expensive, but also not nice-looking."
+    },
+    {
+     "ko": "她不仅会游泳，而且游得很快。",
+     "q": "What does 不仅 mean?",
+     "options": ["not only", "although", "because", "if"],
+     "answer": 0,
+     "why": "不仅 is the same as 不但: \"not only\"."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "这个饭馆___便宜，而且很好吃。",
+     "en": "This restaurant is not only cheap but also delicious.",
+     "options": ["不但", "虽然", "除了", "被"],
+     "answer": 0,
+     "why": "\"Not only … but also\" is 不但 … 而且."
+    },
+    {
+     "kind": "choose",
+     "ko": "他不但会说汉语，___会写汉字。",
+     "en": "He can not only speak Chinese but also write characters.",
+     "options": ["而且", "但是", "所以", "还是"],
+     "answer": 0,
+     "why": "不但 is answered by 而且 (but also). 但是 would make it a contrast."
+    },
+    {
+     "kind": "choose",
+     "ko": "这里___安静，而且很干净。",
+     "en": "It's not only quiet here but also very clean.",
+     "options": ["不仅", "虽然", "如果", "被"],
+     "answer": 0,
+     "why": "不仅 = not only, and pairs with 而且."
+    },
+    {
+     "kind": "build",
+     "en": "This book is not only interesting but also cheap.",
+     "answer": ["这本书", "不但", "有意思，", "而且", "很便宜。"],
+     "extra": ["但是"],
+     "why": "One subject (这本书) before 不但, then 而且 + the second point."
+    },
+    {
+     "kind": "build",
+     "en": "Not only do I like it, my mom likes it too.",
+     "answer": ["不但", "我", "喜欢，", "而且", "我妈妈", "也", "喜欢。"],
+     "extra": ["虽然"],
+     "why": "Two different subjects, so 不但 comes first, and 也 follows 我妈妈."
+    }
+   ]
+  },
+  {
+   "id": "ruguo-jiu",
+   "title": "如果…就 and 要是 (if … then)",
+   "pattern": "如果 / 要是 + condition，subject + 就 + result",
+   "meaning": "如果 sets up a condition and 就 gives what happens then: 如果明天下雨，我就不去了 = \"If it rains tomorrow, I won't go.\" 要是 means the same and is more spoken.",
+   "explain": [
+    "The condition comes first with 如果, then the result with 就: 如果你有时间，就来我家吧. 就 goes after the subject of the second half: 我就不去, not 就我不去.",
+    "要是 means the same as 如果 and is common in speech: 要是你不舒服，就回家休息. 的话 can be added after the condition: 如果下雨的话 ….",
+    "就 can be left out: 如果你累了，休息一下吧. Unlike English \"if\", the 如果 part normally comes before the result."
+   ],
+   "forms": [
+    { "when": "If … then", "add": "如果 …，(subject) 就 …", "eg": "如果下雨，我就不去了。" },
+    { "when": "Spoken", "add": "要是 …，就 …", "eg": "要是你忙，就别来了。" },
+    { "when": "With 的话", "add": "如果 … 的话，…", "eg": "如果你不想去的话，就别去了。" }
+   ],
+   "examples": [
+    { "ko": "如果明天下雨，我就不去了。", "en": "If it rains tomorrow, I won't go." },
+    { "ko": "要是你有问题，就问老师。", "en": "If you have a question, ask the teacher." },
+    { "ko": "如果你累了，就休息一下吧。", "en": "If you're tired, have a rest." },
+    { "ko": "要是我有钱的话，就去旅游。", "en": "If I had money, I'd go traveling." }
+   ],
+   "tags": [{ "f": "如果", "id": "z533" }, { "f": "要是", "id": "z1324" }],
+   "understand": [
+    {
+     "ko": "如果你饿了，就先吃吧。",
+     "q": "What does it mean?",
+     "options": ["If you're hungry, go ahead and eat.", "You were hungry, so you ate.", "You're not hungry, so don't eat.", "Are you hungry?"],
+     "answer": 0,
+     "why": "如果 gives the condition (you're hungry) and 就 the result (eat first)."
+    },
+    {
+     "ko": "要是明天不下雨，我们就去爬山。",
+     "q": "When will they go hiking?",
+     "options": ["Tomorrow, if it doesn't rain", "Tomorrow, even if it rains", "Today", "Never"],
+     "answer": 0,
+     "why": "要是 sets the condition: if it doesn't rain tomorrow, they'll go."
+    },
+    {
+     "ko": "要是你不舒服，就回家吧。",
+     "q": "What does 要是 mean?",
+     "options": ["if", "because", "although", "so"],
+     "answer": 0,
+     "why": "要是 is a spoken 如果: \"If you don't feel well, go home.\""
+    },
+    {
+     "ko": "如果你去，我就去。",
+     "q": "Where does 就 go?",
+     "options": ["After the subject of the second half (我就去)", "At the very start", "At the very end", "Before 如果"],
+     "answer": 0,
+     "why": "就 follows the subject and comes before the verb: 我就去."
+    },
+    {
+     "ko": "如果你不想去的话，就别去了。",
+     "q": "What does it mean?",
+     "options": ["If you don't want to go, then don't.", "You must go.", "You didn't want to go, so you didn't.", "Why don't you want to go?"],
+     "answer": 0,
+     "why": "如果 … 的话 is the condition, and 就别去了 the result."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "___明天下雨，我就不去了。",
+     "en": "If it rains tomorrow, I won't go.",
+     "options": ["如果", "所以", "被", "越"],
+     "answer": 0,
+     "why": "The condition starts with 如果, and 就 gives the result."
+    },
+    {
+     "kind": "choose",
+     "ko": "如果你累了，___休息一下吧。",
+     "en": "If you're tired, have a rest.",
+     "options": ["就", "把", "被", "比"],
+     "answer": 0,
+     "why": "After a 如果 condition, the result takes 就."
+    },
+    {
+     "kind": "choose",
+     "ko": "___你有问题，就问老师。",
+     "en": "If you have a question, ask the teacher.",
+     "options": ["要是", "但是", "所以", "而且"],
+     "answer": 0,
+     "why": "要是 means \"if\", like 如果."
+    },
+    {
+     "kind": "build",
+     "en": "If it rains tomorrow, I won't go.",
+     "answer": ["如果", "明天", "下雨，", "我", "就", "不去了。"],
+     "alt": [["明天", "如果", "下雨，", "我", "就", "不去了。"]],
+     "extra": ["因为"],
+     "why": "如果 + condition, then subject + 就 + result."
+    },
+    {
+     "kind": "build",
+     "en": "If you're busy, don't come.",
+     "answer": ["要是", "你", "忙，", "就", "别", "来了。"],
+     "alt": [["你", "要是", "忙，", "就", "别", "来了。"]],
+     "extra": ["所以"],
+     "why": "要是 + condition (你忙), then 就 + result (别来了)."
+    }
+   ]
+  },
+  {
+   "id": "zhiyao-zhiyou",
+   "title": "只要…就 and 只有…才 (as long as / only if)",
+   "pattern": "只要 A，就 B · 只有 A，才 B",
+   "meaning": "只要 A，就 B says A is enough for B: \"as long as A, B\". 只有 A，才 B says A is the only way to B: \"only if A, B\".",
+   "explain": [
+    "只要 + condition，就 + result: the condition is enough. 只要你努力，就能学好 (as long as you work hard, you can learn it well).",
+    "只有 + condition，才 + result: nothing else will do. 只有多练习，才能说得好 (only with lots of practice can you speak well). 只要 goes with 就, and 只有 with 才.",
+    "So 只要 makes something sound easy, and 只有 makes it sound hard. 只有 before a noun just means \"only have\": 我只有十块钱 (I only have ten yuan)."
+   ],
+   "forms": [
+    { "when": "As long as", "add": "只要 …，就 …", "eg": "只要有时间，我就去。" },
+    { "when": "Only if", "add": "只有 …，才 …", "eg": "只有你去，他才去。" },
+    { "when": "Only have", "add": "只有 + noun", "eg": "我只有一个妹妹。" }
+   ],
+   "examples": [
+    { "ko": "只要你努力，就能学好汉语。", "en": "As long as you work hard, you can learn Chinese well." },
+    { "ko": "只要不下雨，我们就去公园。", "en": "As long as it doesn't rain, we'll go to the park." },
+    { "ko": "只有多练习，才能说得好。", "en": "Only with lots of practice can you speak well." },
+    { "ko": "只有周末，他才有时间。", "en": "He only has time on weekends." }
+   ],
+   "tags": [{ "f": "只要", "id": "z535" }, { "f": "只有", "id": "z1329" }],
+   "understand": [
+    {
+     "ko": "只要你来，我就很高兴。",
+     "q": "What does it mean?",
+     "options": ["As long as you come, I'll be happy.", "You came, so I'm happy.", "If you don't come, I'll be happy.", "I'm happy you didn't come."],
+     "answer": 0,
+     "why": "只要 … 就: your coming is enough to make me happy."
+    },
+    {
+     "ko": "只有考得好，才能上这个大学。",
+     "q": "What does 只有 … 才 say?",
+     "options": [
+      "Doing well on the exam is the only way in",
+      "Getting in is easy",
+      "You can get in without the exam",
+      "The exam isn't important"
+     ],
+     "answer": 0,
+     "why": "只有 … 才 = only if: there's no other way to get into this university."
+    },
+    {
+     "ko": "只有你去，他才去。",
+     "q": "Which word goes with 只有?",
+     "options": ["才", "就", "都", "被"],
+     "answer": 0,
+     "why": "只有 pairs with 才; 只要 pairs with 就."
+    },
+    {
+     "ko": "我只有一个哥哥。",
+     "q": "What does 只有 mean here?",
+     "options": ["only have", "only if", "as long as", "also have"],
+     "answer": 0,
+     "why": "Before a noun with no 才, 只有 just means \"only have\": I only have one older brother."
+    },
+    {
+     "ko": "只要有手机，我就能找到你。",
+     "q": "What does it mean?",
+     "options": ["As long as I have my phone, I can find you.", "I found your phone.", "Do you have a phone?", "I lost my phone, so I can't find you."],
+     "answer": 0,
+     "why": "只要 … 就: having a phone is enough to find you."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "只要你努力，___能学好。",
+     "en": "As long as you work hard, you can learn it well.",
+     "options": ["就", "才", "被", "把"],
+     "answer": 0,
+     "why": "只要 goes with 就. 才 goes with 只有."
+    },
+    {
+     "kind": "choose",
+     "ko": "只有多练习，___能说得好。",
+     "en": "Only with lots of practice can you speak well.",
+     "options": ["才", "就", "被", "把"],
+     "answer": 0,
+     "why": "只有 goes with 才. 就 goes with 只要."
+    },
+    {
+     "kind": "choose",
+     "ko": "___不下雨，我们就去公园。",
+     "en": "As long as it doesn't rain, we'll go to the park.",
+     "options": ["只要", "只有", "虽然", "被"],
+     "answer": 0,
+     "why": "\"As long as\" with 就 is 只要. 只有 would need 才."
+    },
+    {
+     "kind": "build",
+     "en": "As long as I have time, I'll go.",
+     "answer": ["只要", "有", "时间，", "我", "就", "去。"],
+     "alt": [["我", "只要", "有", "时间，", "就", "去。"]],
+     "extra": ["才"],
+     "why": "只要 + condition (有时间), then 就 + result."
+    },
+    {
+     "kind": "build",
+     "en": "He only has time on weekends.",
+     "answer": ["只有", "周末，", "他", "才", "有", "时间。"],
+     "extra": ["就"],
+     "why": "只有 + the only case (周末), then subject + 才 + result."
+    }
+   ]
+  },
+  {
+   "id": "lian-dou",
+   "title": "连…都/也 (even)",
+   "pattern": "连 + something + 都/也 + verb",
+   "meaning": "连 … 都 or 连 … 也 stresses something surprising: 他连早饭都没吃 = \"He didn't even eat breakfast.\"",
+   "explain": [
+    "连 marks the surprising part, and 都 or 也 comes after it, right before the verb: 他连一个字都不认识 (he doesn't even know one character).",
+    "It's often negative: 我忙得连水都没喝 (I've been so busy I haven't even had any water). The thing after 连 is the last thing you'd expect.",
+    "连 can mark a person too: 连小孩都知道 (even children know). 都 and 也 mean the same here."
+   ],
+   "forms": [
+    { "when": "Even (not) …", "add": "连 + thing + 都/也 + 不/没 + verb", "eg": "他连饭都没吃。" },
+    { "when": "Even a person", "add": "连 + person + 都 + verb", "eg": "连老师都不知道。" },
+    { "when": "Not even one", "add": "连 + 一 + measure word + noun + 都/也 + 没", "eg": "我连一块钱也没有。" }
+   ],
+   "examples": [
+    { "ko": "他连早饭都没吃就走了。", "en": "He left without even eating breakfast." },
+    { "ko": "这个问题连老师都不知道。", "en": "Even the teacher doesn't know the answer to this." },
+    { "ko": "我连一个字也不认识。", "en": "I don't know a single character." },
+    { "ko": "连小孩都会说这句话。", "en": "Even children can say this." }
+   ],
+   "tags": [{ "f": "连", "id": "z1317" }],
+   "understand": [
+    {
+     "ko": "他忙得连饭都没吃。",
+     "q": "What does it mean?",
+     "options": ["He was so busy he didn't even eat.", "He was busy, so he ate a lot.", "He ate, then got busy.", "He isn't busy."],
+     "answer": 0,
+     "why": "连饭都没吃 = didn't even eat: he was that busy."
+    },
+    {
+     "ko": "连我妈妈都知道这件事。",
+     "q": "What does 连 stress?",
+     "options": ["Even my mom knows, which is surprising", "Only my mom knows", "My mom doesn't know", "My mom told me"],
+     "answer": 0,
+     "why": "连 marks the surprising part: even my mom knows about it."
+    },
+    {
+     "ko": "我连一块钱也没有。",
+     "q": "What does it mean?",
+     "options": ["I don't have even one yuan.", "I only have one yuan.", "I have lots of money.", "I lost one yuan."],
+     "answer": 0,
+     "why": "连一块钱也没有 = not even one yuan."
+    },
+    {
+     "ko": "他连水都不喝。",
+     "q": "Where does 都 go?",
+     "options": ["After the part marked by 连, before the verb", "At the end", "Before 连", "After the verb"],
+     "answer": 0,
+     "why": "连 + 水 + 都 + 不喝: 都 sits between the marked part and the verb."
+    },
+    {
+     "ko": "这么简单的问题，连小孩都会。",
+     "q": "What does it mean?",
+     "options": ["Even a child could do such an easy question.", "Only children can do it.", "Children can't do it.", "Is the question easy?"],
+     "answer": 0,
+     "why": "连小孩都会 = even children can do it."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "他___早饭都没吃。",
+     "en": "He didn't even eat breakfast.",
+     "options": ["连", "把", "被", "比"],
+     "answer": 0,
+     "why": "\"Even\" is 连 … 都."
+    },
+    {
+     "kind": "choose",
+     "ko": "我连一个字___不认识。",
+     "en": "I don't know a single character.",
+     "options": ["也", "就", "才", "把"],
+     "answer": 0,
+     "why": "连 is followed by 也 or 都 before the verb."
+    },
+    {
+     "kind": "choose",
+     "ko": "这个问题连老师___不知道。",
+     "en": "Even the teacher doesn't know the answer to this.",
+     "options": ["都", "就", "才", "被"],
+     "answer": 0,
+     "why": "连 + person + 都 + verb: even the teacher."
+    },
+    {
+     "kind": "build",
+     "en": "He didn't even drink any water.",
+     "answer": ["他", "连", "水", "都", "没", "喝。"],
+     "extra": ["就"],
+     "why": "连 + thing (水) + 都 + 没 + verb."
+    },
+    {
+     "kind": "build",
+     "en": "Even children know.",
+     "answer": ["连", "小孩", "都", "知道。"],
+     "extra": ["被"],
+     "why": "连 + person (小孩) + 都 + verb."
+    }
+   ]
+  },
+  {
+   "id": "jile",
+   "title": "…极了 (extremely)",
+   "pattern": "Describing word + 极了",
+   "meaning": "极了 after a describing word means \"extremely\": 好吃极了 = \"really delicious\", 累极了 = \"exhausted\".",
+   "explain": [
+    "Put 极了 straight after a describing word or a feeling: 高兴极了 (really happy), 好吃极了 (really delicious). It's stronger than 很 or 非常.",
+    "Don't add 很 or 非常 as well: say 好极了, not 很好极了. 极了 always comes after the describing word, at the end.",
+    "It's common in speech for strong feelings. 好极了！ on its own means \"Great!\""
+   ],
+   "forms": [
+    { "when": "Describing word", "add": "Describing word + 极了", "eg": "今天热极了。" },
+    { "when": "Feeling", "add": "高兴 / 喜欢 + 极了", "eg": "我高兴极了。" },
+    { "when": "On its own", "add": "好极了！", "eg": "好极了！我们走吧。" }
+   ],
+   "examples": [
+    { "ko": "今天热极了。", "en": "It's extremely hot today." },
+    { "ko": "这个菜好吃极了。", "en": "This dish is really delicious." },
+    { "ko": "听说你要来，我高兴极了。", "en": "I was so happy to hear you're coming." },
+    { "ko": "爬了一天山，大家都累极了。", "en": "After a day of hiking, everyone was exhausted." }
+   ],
+   "tags": [{ "f": "极了", "id": "z1491" }],
+   "understand": [
+    {
+     "ko": "这个电影有意思极了。",
+     "q": "What does it mean?",
+     "options": ["This movie is extremely interesting.", "This movie isn't interesting.", "This movie is a little interesting.", "Is this movie interesting?"],
+     "answer": 0,
+     "why": "有意思 + 极了 = extremely interesting."
+    },
+    {
+     "ko": "我饿极了。",
+     "q": "What does 极了 mean?",
+     "options": ["extremely", "a little", "not", "already"],
+     "answer": 0,
+     "why": "饿极了 = extremely hungry."
+    },
+    {
+     "ko": "好极了！",
+     "q": "Why isn't it 很好极了?",
+     "options": [
+      "极了 already means \"extremely\", so 很 isn't added",
+      "极了 must come first",
+      "好 can't take 极了",
+      "It needs 吗"
+     ],
+     "answer": 0,
+     "why": "极了 does the job of 很, so only one is used: 好极了."
+    },
+    {
+     "ko": "她的房间干净极了。",
+     "q": "What does it mean?",
+     "options": ["Her room is extremely clean.", "Her room is a bit dirty.", "Her room isn't clean.", "Is her room clean?"],
+     "answer": 0,
+     "why": "干净 + 极了 = extremely clean."
+    },
+    {
+     "ko": "我们明天去公园吧。——好极了！",
+     "q": "What does the answer mean?",
+     "options": ["Great!", "No way.", "Maybe.", "Not tomorrow."],
+     "answer": 0,
+     "why": "好极了 on its own is a happy \"Great!\""
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "今天热___。",
+     "en": "It's extremely hot today.",
+     "options": ["极了", "很", "非常", "越"],
+     "answer": 0,
+     "why": "极了 goes after the describing word. 很 and 非常 would go before it."
+    },
+    {
+     "kind": "choose",
+     "ko": "这个菜好吃___。",
+     "en": "This dish is really delicious.",
+     "options": ["极了", "把", "被", "比"],
+     "answer": 0,
+     "why": "Describing word (好吃) + 极了 = really delicious."
+    },
+    {
+     "kind": "choose",
+     "ko": "听说你要来，我___极了。",
+     "en": "I was so happy to hear you're coming.",
+     "options": ["高兴", "很高兴", "非常高兴", "越高兴"],
+     "answer": 0,
+     "why": "No 很 or 非常 with 极了: just 高兴极了."
+    },
+    {
+     "kind": "build",
+     "en": "I'm extremely tired.",
+     "answer": ["我", "累", "极了。"],
+     "extra": ["很"],
+     "why": "Describing word (累) + 极了, with no 很."
+    },
+    {
+     "kind": "build",
+     "en": "This movie is really interesting.",
+     "answer": ["这个", "电影", "有意思", "极了。"],
+     "extra": ["很"],
+     "why": "有意思 + 极了 at the end."
+    }
+   ]
+  },
+  {
+   "id": "weile",
+   "title": "为了 (in order to) and 因此 (therefore)",
+   "pattern": "为了 + goal，action · …，因此 + result",
+   "meaning": "为了 gives the goal of an action: 为了学汉语，他来了中国 = \"He came to China to learn Chinese.\" 因此 gives a result, like a more formal 所以.",
+   "explain": [
+    "为了 + goal usually comes first, then what you do for it: 为了身体健康，我每天跑步 (I run every day to stay healthy).",
+    "Don't mix up 为了 and 因为: 为了 is the goal (what you want to happen), 因为 is the reason (what is already true). 为了不迟到，我坐出租车 vs 因为迟到了，我坐出租车.",
+    "因此 means \"therefore\" and starts the result, like 所以 but more formal: 他很努力，因此成绩很好."
+   ],
+   "forms": [
+    { "when": "Goal first", "add": "为了 + goal，+ action", "eg": "为了学汉语，他来了中国。" },
+    { "when": "So as not to", "add": "为了 + 不 + verb，…", "eg": "为了不迟到，他六点就起床了。" },
+    { "when": "Therefore", "add": "…，因此 + result", "eg": "他生病了，因此没来上课。" }
+   ],
+   "examples": [
+    { "ko": "为了学汉语，他来了中国。", "en": "He came to China to learn Chinese." },
+    { "ko": "为了身体健康，我每天都跑步。", "en": "I run every day to stay healthy." },
+    { "ko": "为了不迟到，他六点就起床了。", "en": "He got up at six so he wouldn't be late." },
+    { "ko": "他很努力，因此成绩很好。", "en": "He works hard, so his grades are very good." }
+   ],
+   "tags": [{ "f": "为了", "id": "z1327" }, { "f": "因此", "id": "z1325" }],
+   "understand": [
+    {
+     "ko": "为了买房子，他们每天努力工作。",
+     "q": "What does it mean?",
+     "options": ["They work hard every day to buy a house.", "They bought a house, so they work.", "They work because they have a house.", "They don't want a house."],
+     "answer": 0,
+     "why": "为了 gives the goal: buying a house."
+    },
+    {
+     "ko": "为了看比赛，我很早就到了。",
+     "q": "What does 为了 give?",
+     "options": ["The goal: to watch the match", "A reason that is already true", "A result", "A time"],
+     "answer": 0,
+     "why": "为了 + 看比赛: I came early in order to watch the match."
+    },
+    {
+     "ko": "今天下大雨，因此我们没去爬山。",
+     "q": "What does 因此 mean?",
+     "options": ["therefore", "although", "if", "in order to"],
+     "answer": 0,
+     "why": "因此 starts the result, like 所以: it rained hard, therefore we didn't go."
+    },
+    {
+     "ko": "为了不迟到，我坐出租车去了。",
+     "q": "What does it mean?",
+     "options": ["I took a taxi so I wouldn't be late.", "I was late because of the taxi.", "I was late, so I took a taxi.", "I didn't take a taxi."],
+     "answer": 0,
+     "why": "为了不迟到 = so as not to be late: that's the goal of taking the taxi."
+    },
+    {
+     "ko": "为了健康，他不喝酒了。",
+     "q": "Why did he stop drinking?",
+     "options": ["To stay healthy", "Because he's sick", "Because he doesn't like it", "He didn't stop"],
+     "answer": 0,
+     "why": "为了 gives the goal: for his health."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "___学汉语，他来了中国。",
+     "en": "He came to China to learn Chinese.",
+     "options": ["为了", "因此", "所以", "虽然"],
+     "answer": 0,
+     "why": "The goal (学汉语) starts with 为了."
+    },
+    {
+     "kind": "choose",
+     "ko": "他很努力，___成绩很好。",
+     "en": "He works hard, so his grades are very good.",
+     "options": ["因此", "为了", "虽然", "除了"],
+     "answer": 0,
+     "why": "The result starts with 因此 (therefore)."
+    },
+    {
+     "kind": "choose",
+     "ko": "___身体健康，我每天跑步。",
+     "en": "I run every day to stay healthy.",
+     "options": ["为了", "因此", "所以", "而且"],
+     "answer": 0,
+     "why": "Health is the goal of running, so it takes 为了."
+    },
+    {
+     "kind": "build",
+     "en": "He got up early so he wouldn't be late.",
+     "answer": ["为了", "不", "迟到，", "他", "很早", "就", "起床了。"],
+     "alt": [["他", "为了", "不", "迟到，", "很早", "就", "起床了。"]],
+     "extra": ["因此"],
+     "why": "为了 + goal (不迟到), then what he did for it."
+    },
+    {
+     "kind": "build",
+     "en": "He was sick, so he didn't come to class.",
+     "answer": ["他", "生病了，", "因此", "没", "来", "上课。"],
+     "extra": ["为了"],
+     "why": "The cause first, then 因此 + the result."
     }
    ]
   }

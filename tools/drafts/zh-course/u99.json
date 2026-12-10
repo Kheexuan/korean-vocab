@@ -1,0 +1,167 @@
+{
+  "tier": "hsk3",
+  "units": [{ "id": 99, "title": "Clothes and shopping", "goal": "Describe clothes, bags, haircuts and how things look and fit." }],
+  "entries": [
+    { "unit": 99, "lemma": "布", "pos": "noun", "rom": "bù",
+      "senses": [{ "gloss": ["cloth", "fabric"],
+        "examples": [
+          { "ko": "这块布可以做一条裙子。", "rom": "Zhè kuài bù kěyǐ zuò yī tiáo qúnzi.", "en": "This piece of fabric is enough for a skirt.", "form": "布" },
+          { "ko": "我喜欢穿布鞋，又软又舒服。", "rom": "Wǒ xǐhuan chuān bù xié, yòu ruǎn yòu shūfu.", "en": "I like wearing cloth shoes. They're soft and comfortable.", "form": "布" }],
+        "dialogues": [{ "form": "布", "lines": [
+          { "s": "A", "ko": "你这个包是什么做的？", "rom": "Nǐ zhège bāo shì shénme zuò de?", "en": "What's your bag made of?" },
+          { "s": "B", "ko": "布做的，又轻又便宜。", "rom": "Bù zuò de, yòu qīng yòu piányi.", "en": "Cloth. It's light and cheap." }] }] }] },
+
+    { "unit": 99, "lemma": "衬衫", "pos": "noun", "rom": "chènshān", "note": "衬衫 and 衬衣 mean the same; 衬衫 is more common.",
+      "senses": [{ "gloss": ["shirt", "blouse"],
+        "examples": [
+          { "ko": "他今天穿了一件白衬衫。", "rom": "Tā jīntiān chuān le yī jiàn bái chènshān.", "en": "He's wearing a white shirt today.", "form": "衬衫" },
+          { "ko": "这件衬衫最好用手洗。", "rom": "Zhè jiàn chènshān zuìhǎo yòng shǒu xǐ.", "en": "This shirt is best washed by hand.", "form": "衬衫" }],
+        "dialogues": [{ "form": "衬衫", "lines": [
+          { "s": "A", "ko": "明天面试，我穿什么好？", "rom": "Míngtiān miànshì, wǒ chuān shénme hǎo?", "en": "I've got an interview tomorrow. What should I wear?" },
+          { "s": "B", "ko": "穿衬衫吧，看起来比较正式。", "rom": "Chuān chènshān ba, kàn qǐlai bǐjiào zhèngshì.", "en": "Wear a shirt. It looks more formal." }] }] }] },
+
+    { "unit": 99, "lemma": "衬衣", "pos": "noun", "rom": "chènyī",
+      "senses": [{ "gloss": ["shirt", "blouse"],
+        "examples": [
+          { "ko": "这件衬衣我穿有点儿小了。", "rom": "Zhè jiàn chènyī wǒ chuān yǒudiǎnr xiǎo le.", "en": "This shirt is a bit small on me now.", "form": "衬衣" },
+          { "ko": "爸爸的衬衣都是妈妈买的。", "rom": "Bàba de chènyī dōu shì māma mǎi de.", "en": "Mum buys all of Dad's shirts.", "form": "衬衣" }],
+        "dialogues": [{ "form": "衬衣", "lines": [
+          { "s": "A", "ko": "你看这件蓝衬衣怎么样？", "rom": "Nǐ kàn zhè jiàn lán chènyī zěnmeyàng?", "en": "What do you think of this blue shirt?" },
+          { "s": "B", "ko": "颜色不错，就是袖子有点儿长。", "rom": "Yánsè bùcuò, jiù shì xiùzi yǒudiǎnr cháng.", "en": "Nice colour, but the sleeves are a bit long." }] }] }] },
+
+    { "unit": 99, "lemma": "短裤", "pos": "noun", "rom": "duǎnkù",
+      "senses": [{ "gloss": ["shorts"],
+        "examples": [
+          { "ko": "夏天我天天穿短裤。", "rom": "Xiàtiān wǒ tiāntiān chuān duǎnkù.", "en": "I wear shorts every day in summer.", "form": "短裤" },
+          { "ko": "我们公司不让穿短裤上班。", "rom": "Wǒmen gōngsī bù ràng chuān duǎnkù shàngbān.", "en": "Our company doesn't allow shorts at work.", "form": "短裤" }],
+        "dialogues": [{ "form": "短裤", "lines": [
+          { "s": "A", "ko": "今天三十五度，你怎么还穿长裤？", "rom": "Jīntiān sānshíwǔ dù, nǐ zěnme hái chuān cháng kù?", "en": "It's thirty-five degrees. Why are you in trousers?" },
+          { "s": "B", "ko": "我的短裤都洗了，还没干。", "rom": "Wǒ de duǎnkù dōu xǐ le, hái méi gān.", "en": "All my shorts are in the wash and still wet." }] }] }] },
+
+    { "unit": 99, "lemma": "服装", "pos": "noun", "rom": "fúzhuāng",
+      "senses": [{ "gloss": ["clothing", "clothes", "costume"],
+        "examples": [
+          { "ko": "这家商场三楼是女士服装。", "rom": "Zhè jiā shāngchǎng sān lóu shì nǚshì fúzhuāng.", "en": "Women's clothing is on the third floor of this shopping centre.", "form": "服装" },
+          { "ko": "她在一家服装公司上班。", "rom": "Tā zài yī jiā fúzhuāng gōngsī shàngbān.", "en": "She works for a clothing company.", "form": "服装" }],
+        "dialogues": [{ "form": "服装", "lines": [
+          { "s": "A", "ko": "晚会对服装有要求吗？", "rom": "Wǎnhuì duì fúzhuāng yǒu yāoqiú ma?", "en": "Is there a dress code for the party?" },
+          { "s": "B", "ko": "没有，穿得正式一点儿就行。", "rom": "Méiyǒu, chuān de zhèngshì yīdiǎnr jiù xíng.", "en": "No, just dress a bit smart." }] }] }] },
+
+    { "unit": 99, "lemma": "裤子", "pos": "noun", "rom": "kùzi",
+      "senses": [{ "gloss": ["trousers", "pants"],
+        "examples": [
+          { "ko": "这条裤子太长了，得改短一点儿。", "rom": "Zhè tiáo kùzi tài cháng le, děi gǎi duǎn yīdiǎnr.", "en": "These trousers are too long. They need taking up.", "form": "裤子" },
+          { "ko": "我想买一条黑色的裤子上班穿。", "rom": "Wǒ xiǎng mǎi yī tiáo hēisè de kùzi shàngbān chuān.", "en": "I want to buy a pair of black trousers for work.", "form": "裤子" }],
+        "dialogues": [{ "form": "裤子", "lines": [
+          { "s": "A", "ko": "这条裤子可以试一下吗？", "rom": "Zhè tiáo kùzi kěyǐ shì yīxià ma?", "en": "Can I try these trousers on?" },
+          { "s": "B", "ko": "可以，试衣间在那边。", "rom": "Kěyǐ, shìyījiān zài nàbian.", "en": "Sure, the fitting room is over there." }] }] }] },
+
+    { "unit": 99, "lemma": "理发", "pos": "verb", "rom": "lǐfà",
+      "senses": [{ "gloss": ["to get a haircut", "to cut hair"],
+        "examples": [
+          { "ko": "你该去理发了，头发太长了。", "rom": "Nǐ gāi qù lǐfà le, tóufa tài cháng le.", "en": "You need a haircut. Your hair's too long.", "form": "理发" },
+          { "ko": "楼下新开了一家理发店。", "rom": "Lóu xià xīn kāi le yī jiā lǐfàdiàn.", "en": "A new hairdresser's has opened downstairs.", "form": "理发" }],
+        "dialogues": [{ "form": "理发", "lines": [
+          { "s": "A", "ko": "你理发了？挺好看的。", "rom": "Nǐ lǐfà le? Tǐng hǎokàn de.", "en": "Have you had your hair cut? It looks nice." },
+          { "s": "B", "ko": "谢谢，昨天刚理的。", "rom": "Xièxie, zuótiān gāng lǐ de.", "en": "Thanks, I just had it done yesterday." }] }] }] },
+
+    { "unit": 99, "lemma": "牌子", "pos": "noun", "rom": "páizi",
+      "senses": [{ "gloss": ["brand", "sign", "plate"],
+        "examples": [
+          { "ko": "你的运动鞋是什么牌子的？", "rom": "Nǐ de yùndòngxié shì shénme páizi de?", "en": "What brand are your trainers?", "form": "牌子" },
+          { "ko": "我买衣服不太看牌子，舒服就行。", "rom": "Wǒ mǎi yīfu bù tài kàn páizi, shūfu jiù xíng.", "en": "I don't care much about brands when I buy clothes. Comfortable is enough.", "form": "牌子" }],
+        "dialogues": [{ "form": "牌子", "lines": [
+          { "s": "A", "ko": "前面那个牌子上写的什么？", "rom": "Qiánmian nàge páizi shàng xiě de shénme?", "en": "What does that sign up ahead say?" },
+          { "s": "B", "ko": "写的是“前面修路，请慢行”。", "rom": "Xiě de shì \"qiánmian xiū lù, qǐng màn xíng\".", "en": "It says \"Roadworks ahead, slow down\"." }] }] }] },
+
+    { "unit": 99, "lemma": "皮包", "pos": "noun", "rom": "píbāo",
+      "senses": [{ "gloss": ["leather bag", "handbag"],
+        "examples": [
+          { "ko": "她买了一个黑色的皮包。", "rom": "Tā mǎi le yī gè hēisè de píbāo.", "en": "She bought a black leather bag.", "form": "皮包" },
+          { "ko": "这个皮包是我妈妈年轻时候用的。", "rom": "Zhège píbāo shì wǒ māma niánqīng shíhou yòng de.", "en": "This handbag is from my mum's younger days.", "form": "皮包" }],
+        "dialogues": [{ "form": "皮包", "lines": [
+          { "s": "A", "ko": "这个皮包多少钱？", "rom": "Zhège píbāo duōshao qián?", "en": "How much is this leather bag?" },
+          { "s": "B", "ko": "八百九，今天打八折。", "rom": "Bābǎi jiǔ, jīntiān dǎ bā zhé.", "en": "Eight hundred and ninety, and it's 20% off today." }] }] }] },
+
+    { "unit": 99, "lemma": "裙子", "pos": "noun", "rom": "qúnzi",
+      "senses": [{ "gloss": ["skirt", "dress"],
+        "examples": [
+          { "ko": "你穿这条裙子真好看。", "rom": "Nǐ chuān zhè tiáo qúnzi zhēn hǎokàn.", "en": "You look lovely in that dress.", "form": "裙子" },
+          { "ko": "天冷了，穿裙子有点儿冷。", "rom": "Tiān lěng le, chuān qúnzi yǒudiǎnr lěng.", "en": "It's got cold. A skirt's a bit chilly now.", "form": "裙子" }],
+        "dialogues": [{ "form": "裙子", "lines": [
+          { "s": "A", "ko": "这条裙子有大一号的吗？", "rom": "Zhè tiáo qúnzi yǒu dà yī hào de ma?", "en": "Do you have this skirt one size up?" },
+          { "s": "B", "ko": "有，我给您拿一条。", "rom": "Yǒu, wǒ gěi nín ná yī tiáo.", "en": "Yes, I'll get you one." }] }] }] },
+
+    { "unit": 99, "lemma": "上衣", "pos": "noun", "rom": "shàngyī",
+      "senses": [{ "gloss": ["top", "jacket", "upper garment"],
+        "examples": [
+          { "ko": "这件上衣跟你的裤子很配。", "rom": "Zhè jiàn shàngyī gēn nǐ de kùzi hěn pèi.", "en": "This top goes well with your trousers.", "form": "上衣" },
+          { "ko": "他把上衣脱了，放在椅子上。", "rom": "Tā bǎ shàngyī tuō le, fàng zài yǐzi shàng.", "en": "He took off his jacket and put it on the chair.", "form": "上衣" }],
+        "dialogues": [{ "form": "上衣", "lines": [
+          { "s": "A", "ko": "我在找一件薄一点儿的上衣。", "rom": "Wǒ zài zhǎo yī jiàn báo yīdiǎnr de shàngyī.", "en": "I'm looking for a lighter top." },
+          { "s": "B", "ko": "这边都是春天穿的，您看看。", "rom": "Zhè biān dōu shì chūntiān chuān de, nín kànkan.", "en": "These are all for spring. Have a look." }] }] }] },
+
+    { "unit": 99, "lemma": "衣架", "pos": "noun", "rom": "yījià",
+      "senses": [{ "gloss": ["coat hanger", "clothes rack"],
+        "examples": [
+          { "ko": "把衣服挂在衣架上吧。", "rom": "Bǎ yīfu guà zài yījià shàng ba.", "en": "Hang your clothes on a hanger.", "form": "衣架" },
+          { "ko": "家里的衣架不够用了。", "rom": "Jiā lǐ de yījià bù gòu yòng le.", "en": "We don't have enough hangers at home.", "form": "衣架" }],
+        "dialogues": [{ "form": "衣架", "lines": [
+          { "s": "A", "ko": "还有衣架吗？我这儿还有两件衬衫。", "rom": "Hái yǒu yījià ma? Wǒ zhèr hái yǒu liǎng jiàn chènshān.", "en": "Are there any more hangers? I've still got two shirts." },
+          { "s": "B", "ko": "在阳台上，你自己拿吧。", "rom": "Zài yángtái shàng, nǐ zìjǐ ná ba.", "en": "They're on the balcony. Help yourself." }] }] }] },
+
+    { "unit": 99, "lemma": "挂", "pos": "verb", "rom": "guà", "note": "挂 also means to hang up the phone: 我先挂了 'I'll hang up now'.",
+      "senses": [{ "gloss": ["to hang", "to hang up (the phone)"],
+        "examples": [
+          { "ko": "墙上挂着一张全家福。", "rom": "Qiáng shàng guàzhe yī zhāng quánjiāfú.", "en": "There's a family photo hanging on the wall.", "form": "挂" },
+          { "ko": "我先挂了，一会儿再给你打。", "rom": "Wǒ xiān guà le, yīhuìr zài gěi nǐ dǎ.", "en": "I'll hang up now and call you back in a bit.", "form": "挂" }],
+        "dialogues": [{ "form": "挂", "lines": [
+          { "s": "A", "ko": "这张画挂在哪儿好？", "rom": "Zhè zhāng huà guà zài nǎr hǎo?", "en": "Where should we hang this painting?" },
+          { "s": "B", "ko": "挂在沙发上面吧。", "rom": "Guà zài shāfā shàngmian ba.", "en": "Above the sofa." }] }] }] },
+
+    { "unit": 99, "lemma": "旧", "pos": "adjective", "rom": "jiù",
+      "senses": [{ "gloss": ["old", "used", "worn"],
+        "examples": [
+          { "ko": "这辆车虽然旧了，但是还很好开。", "rom": "Zhè liàng chē suīrán jiù le, dànshì hái hěn hǎo kāi.", "en": "This car may be old, but it still drives well.", "form": "旧" },
+          { "ko": "我把旧衣服都送人了。", "rom": "Wǒ bǎ jiù yīfu dōu sòng rén le.", "en": "I gave all my old clothes away.", "form": "旧" }],
+        "dialogues": [{ "form": "旧", "lines": [
+          { "s": "A", "ko": "你的手机太旧了，换个新的吧。", "rom": "Nǐ de shǒujī tài jiù le, huàn ge xīn de ba.", "en": "Your phone is so old. Get a new one." },
+          { "s": "B", "ko": "还能用，等坏了再说。", "rom": "Hái néng yòng, děng huài le zài shuō.", "en": "It still works. I'll wait till it breaks." }] }] }] },
+
+    { "unit": 99, "lemma": "破", "pos": "adjective", "rom": "pò",
+      "senses": [{ "gloss": ["broken", "torn", "to break"],
+        "examples": [
+          { "ko": "他的裤子破了，得换一条。", "rom": "Tā de kùzi pò le, děi huàn yī tiáo.", "en": "His trousers are torn. He needs to change.", "form": "破" },
+          { "ko": "小心，别把杯子打破了。", "rom": "Xiǎoxīn, bié bǎ bēizi dǎ pò le.", "en": "Careful, don't break the glass.", "form": "破" }],
+        "dialogues": [{ "form": "破", "lines": [
+          { "s": "A", "ko": "你的手怎么破了？", "rom": "Nǐ de shǒu zěnme pò le?", "en": "How did you cut your hand?" },
+          { "s": "B", "ko": "切菜的时候不小心弄的。", "rom": "Qiē cài de shíhou bù xiǎoxīn nòng de.", "en": "I did it by accident while chopping vegetables." }] }] }] },
+
+    { "unit": 99, "lemma": "美", "pos": "adjective", "rom": "měi",
+      "senses": [{ "gloss": ["beautiful", "pretty"],
+        "examples": [
+          { "ko": "这里的风景真美！", "rom": "Zhèlǐ de fēngjǐng zhēn měi!", "en": "The scenery here is so beautiful!", "form": "美" },
+          { "ko": "她长得很美，人也很聪明。", "rom": "Tā zhǎng de hěn měi, rén yě hěn cōngming.", "en": "She's beautiful, and clever too.", "form": "美" }],
+        "dialogues": [{ "form": "美", "lines": [
+          { "s": "A", "ko": "你看，今天的月亮多美啊！", "rom": "Nǐ kàn, jīntiān de yuèliang duō měi a!", "en": "Look how beautiful the moon is tonight!" },
+          { "s": "B", "ko": "是啊，又大又圆。", "rom": "Shì a, yòu dà yòu yuán.", "en": "Yes, so big and round." }] }] }] },
+
+    { "unit": 99, "lemma": "美丽", "pos": "adjective", "rom": "měilì", "note": "美丽 sounds more formal than 美 or 漂亮; it is common in writing.",
+      "senses": [{ "gloss": ["beautiful", "lovely"],
+        "examples": [
+          { "ko": "杭州是一个美丽的城市。", "rom": "Hángzhōu shì yī gè měilì de chéngshì.", "en": "Hangzhou is a beautiful city.", "form": "美丽" },
+          { "ko": "她有一双美丽的大眼睛。", "rom": "Tā yǒu yī shuāng měilì de dà yǎnjing.", "en": "She has beautiful big eyes.", "form": "美丽" }],
+        "dialogues": [{ "form": "美丽", "lines": [
+          { "s": "A", "ko": "你觉得云南怎么样？", "rom": "Nǐ juéde Yúnnán zěnmeyàng?", "en": "What did you think of Yunnan?" },
+          { "s": "B", "ko": "那儿的山水非常美丽，我还想再去。", "rom": "Nàr de shānshuǐ fēicháng měilì, wǒ hái xiǎng zài qù.", "en": "The landscape there is gorgeous. I'd love to go back." }] }] }] },
+
+    { "unit": 99, "lemma": "紧", "pos": "adjective", "rom": "jǐn",
+      "senses": [{ "gloss": ["tight", "tense", "pressed (for time)"],
+        "examples": [
+          { "ko": "这双鞋有点儿紧，有大一点儿的吗？", "rom": "Zhè shuāng xié yǒudiǎnr jǐn, yǒu dà yīdiǎnr de ma?", "en": "These shoes are a bit tight. Do you have a bigger size?", "form": "紧" },
+          { "ko": "时间很紧，我们快走吧。", "rom": "Shíjiān hěn jǐn, wǒmen kuài zǒu ba.", "en": "We're short on time. Let's hurry.", "form": "紧" }],
+        "dialogues": [{ "form": "紧", "lines": [
+          { "s": "A", "ko": "这条裤子是不是太紧了？", "rom": "Zhè tiáo kùzi shì bù shì tài jǐn le?", "en": "Are these trousers too tight?" },
+          { "s": "B", "ko": "有点儿，换大一号试试吧。", "rom": "Yǒudiǎnr, huàn dà yī hào shìshi ba.", "en": "A bit. Try the next size up." }] }] }] }
+  ]
+}

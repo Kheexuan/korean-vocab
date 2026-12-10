@@ -1,0 +1,167 @@
+{
+  "tier": "hsk3",
+  "units": [{ "id": 69, "title": "Business and the economy", "goal": "Talk about markets, trade, prices and the economy." }],
+  "entries": [
+    { "unit": 69, "lemma": "发达", "pos": "adjective", "rom": "fādá",
+      "senses": [{ "gloss": ["developed", "advanced", "well developed"],
+        "examples": [
+          { "ko": "这个地区交通很发达。", "rom": "Zhège dìqū jiāotōng hěn fādá.", "en": "This area has very good transport links.", "form": "发达" },
+          { "ko": "深圳现在是一个很发达的城市。", "rom": "Shēnzhèn xiànzài shì yī ge hěn fādá de chéngshì.", "en": "Shenzhen is now a highly developed city.", "form": "发达" }],
+        "dialogues": [{ "form": "发达", "lines": [
+          { "s": "A", "ko": "你家乡的经济怎么样？", "rom": "Nǐ jiāxiāng de jīngjì zěnmeyàng?", "en": "What's the economy like in your hometown?" },
+          { "s": "B", "ko": "不太发达，很多年轻人都去外地打工了。", "rom": "Bù tài fādá, hěn duō niánqīng rén dōu qù wàidì dǎgōng le.", "en": "Not very developed. Lots of young people have gone elsewhere for work." }] }] }] },
+
+    { "unit": 69, "lemma": "价格", "pos": "noun", "rom": "jiàgé",
+      "senses": [{ "gloss": ["price"],
+        "examples": [
+          { "ko": "最近菜的价格又高了不少。", "rom": "Zuìjìn cài de jiàgé yòu gāo le bù shǎo.", "en": "Vegetable prices have gone up a lot again recently.", "form": "价格" },
+          { "ko": "这两家店的价格差不多。", "rom": "Zhè liǎng jiā diàn de jiàgé chàbuduō.", "en": "Prices at these two shops are about the same.", "form": "价格" }],
+        "dialogues": [{ "form": "价格", "lines": [
+          { "s": "A", "ko": "这台电脑的价格能再低一点儿吗？", "rom": "Zhè tái diànnǎo de jiàgé néng zài dī yīdiǎnr ma?", "en": "Could you go any lower on the price of this computer?" },
+          { "s": "B", "ko": "这已经是最低价格了。", "rom": "Zhè yǐjīng shì zuì dī jiàgé le.", "en": "That's already the lowest price." }] }] }] },
+
+    { "unit": 69, "lemma": "价钱", "pos": "noun", "rom": "jiàqián", "note": "More colloquial than 价格; used when shopping and bargaining.",
+      "senses": [{ "gloss": ["price", "cost"],
+        "examples": [
+          { "ko": "这件衣服价钱不贵，质量也好。", "rom": "Zhè jiàn yīfu jiàqián bù guì, zhìliàng yě hǎo.", "en": "This top isn't expensive, and the quality is good.", "form": "价钱" },
+          { "ko": "我们先问问价钱再决定吧。", "rom": "Wǒmen xiān wènwen jiàqián zài juédìng ba.", "en": "Let's ask the price before we decide.", "form": "价钱" }],
+        "dialogues": [{ "form": "价钱", "lines": [
+          { "s": "A", "ko": "师傅，到火车站大概什么价钱？", "rom": "Shīfu, dào huǒchēzhàn dàgài shénme jiàqián?", "en": "Roughly how much is it to the railway station?" },
+          { "s": "B", "ko": "打表走，三十块左右吧。", "rom": "Dǎbiǎo zǒu, sānshí kuài zuǒyòu ba.", "en": "We'll go by the meter. About thirty yuan." }] }] }] },
+
+    { "unit": 69, "lemma": "价值", "pos": "noun", "rom": "jiàzhí",
+      "senses": [{ "gloss": ["value", "worth"],
+        "examples": [
+          { "ko": "这幅画有很高的价值。", "rom": "Zhè fú huà yǒu hěn gāo de jiàzhí.", "en": "This painting is very valuable.", "form": "价值" },
+          { "ko": "这本书很有参考价值。", "rom": "Zhè běn shū hěn yǒu cānkǎo jiàzhí.", "en": "This book is very useful for reference.", "form": "价值" }],
+        "dialogues": [{ "form": "价值", "lines": [
+          { "s": "A", "ko": "这块旧手表值钱吗？", "rom": "Zhè kuài jiù shǒubiǎo zhíqián ma?", "en": "Is this old watch worth anything?" },
+          { "s": "B", "ko": "不值多少钱，但对我来说很有价值。", "rom": "Bù zhí duōshao qián, dàn duì wǒ lái shuō hěn yǒu jiàzhí.", "en": "Not much money, but it means a lot to me." }] }] }] },
+
+    { "unit": 69, "lemma": "交易", "pos": "noun", "rom": "jiāoyì",
+      "senses": [{ "gloss": ["deal", "transaction", "to trade"],
+        "examples": [
+          { "ko": "这笔交易让公司赚了不少钱。", "rom": "Zhè bǐ jiāoyì ràng gōngsī zhuàn le bù shǎo qián.", "en": "The company made a lot of money from this deal.", "form": "交易" },
+          { "ko": "现在大部分交易都在网上完成。", "rom": "Xiànzài dà bùfen jiāoyì dōu zài wǎngshàng wánchéng.", "en": "These days most transactions are done online.", "form": "交易" }],
+        "dialogues": [{ "form": "交易", "lines": [
+          { "s": "A", "ko": "我想在网上买辆二手车，安全吗？", "rom": "Wǒ xiǎng zài wǎngshàng mǎi liàng èrshǒu chē, ānquán ma?", "en": "I want to buy a second-hand car online. Is it safe?" },
+          { "s": "B", "ko": "最好见面交易，先看看车再给钱。", "rom": "Zuìhǎo jiànmiàn jiāoyì, xiān kànkan chē zài gěi qián.", "en": "Better to do the deal in person. See the car before you pay." }] }] }] },
+
+    { "unit": 69, "lemma": "经济", "pos": "noun", "rom": "jīngjì",
+      "senses": [{ "gloss": ["economy", "economics", "economical"],
+        "examples": [
+          { "ko": "这几年中国经济发展得很快。", "rom": "Zhè jǐ nián Zhōngguó jīngjì fāzhǎn de hěn kuài.", "en": "China's economy has grown fast in recent years.", "form": "经济" },
+          { "ko": "他在大学学的是经济。", "rom": "Tā zài dàxué xué de shì jīngjì.", "en": "He studied economics at university.", "form": "经济" }],
+        "dialogues": [{ "form": "经济", "lines": [
+          { "s": "A", "ko": "你觉得明年经济会好起来吗？", "rom": "Nǐ juéde míngnián jīngjì huì hǎo qǐlai ma?", "en": "Do you think the economy will pick up next year?" },
+          { "s": "B", "ko": "很难说，不过我们公司的订单在增加。", "rom": "Hěn nán shuō, bùguò wǒmen gōngsī de dìngdān zài zēngjiā.", "en": "Hard to say, but our company is getting more orders." }] }] }] },
+
+    { "unit": 69, "lemma": "经营", "pos": "verb", "rom": "jīngyíng",
+      "senses": [{ "gloss": ["to run (a business)", "to operate", "to manage"],
+        "examples": [
+          { "ko": "这家饭馆是一对夫妻经营的。", "rom": "Zhè jiā fànguǎn shì yī duì fūqī jīngyíng de.", "en": "This restaurant is run by a married couple.", "form": "经营" },
+          { "ko": "由于经营不好，那家店关门了。", "rom": "Yóuyú jīngyíng bù hǎo, nà jiā diàn guānmén le.", "en": "That shop closed because it was badly run.", "form": "经营" }],
+        "dialogues": [{ "form": "经营", "lines": [
+          { "s": "A", "ko": "你的书店经营得怎么样？", "rom": "Nǐ de shūdiàn jīngyíng de zěnmeyàng?", "en": "How's your bookshop doing?" },
+          { "s": "B", "ko": "还行，周末客人比较多。", "rom": "Hái xíng, zhōumò kèrén bǐjiào duō.", "en": "Not bad. There are quite a lot of customers at weekends." }] }] }] },
+
+    { "unit": 69, "lemma": "开业", "pos": "verb", "rom": "kāiyè",
+      "senses": [{ "gloss": ["to open (for business)", "to start trading"],
+        "examples": [
+          { "ko": "楼下新开业了一家面包店。", "rom": "Lóu xià xīn kāiyè le yī jiā miànbāo diàn.", "en": "A new bakery has just opened downstairs.", "form": "开业" },
+          { "ko": "商场开业第一天，人特别多。", "rom": "Shāngchǎng kāiyè dì yī tiān, rén tèbié duō.", "en": "The shopping centre was packed on its first day.", "form": "开业" }],
+        "dialogues": [{ "form": "开业", "lines": [
+          { "s": "A", "ko": "你的咖啡馆什么时候开业？", "rom": "Nǐ de kāfēiguǎn shénme shíhou kāiyè?", "en": "When does your café open?" },
+          { "s": "B", "ko": "下个月一号，到时候一定来啊！", "rom": "Xià ge yuè yī hào, dào shíhou yīdìng lái a!", "en": "On the first of next month. You must come!" }] }] }] },
+
+    { "unit": 69, "lemma": "商品", "pos": "noun", "rom": "shāngpǐn",
+      "senses": [{ "gloss": ["goods", "product", "item"],
+        "examples": [
+          { "ko": "超市里的商品种类很多。", "rom": "Chāoshì lǐ de shāngpǐn zhǒnglèi hěn duō.", "en": "The supermarket has a wide range of goods.", "form": "商品" },
+          { "ko": "这些商品今天打八折。", "rom": "Zhèxiē shāngpǐn jīntiān dǎ bā zhé.", "en": "These items are 20% off today.", "form": "商品" }],
+        "dialogues": [{ "form": "商品", "lines": [
+          { "s": "A", "ko": "这个商品可以退吗？", "rom": "Zhège shāngpǐn kěyǐ tuì ma?", "en": "Can this item be returned?" },
+          { "s": "B", "ko": "可以，七天内带着小票来就行。", "rom": "Kěyǐ, qī tiān nèi dàizhe xiǎopiào lái jiù xíng.", "en": "Yes, just bring the receipt within seven days." }] }] }] },
+
+    { "unit": 69, "lemma": "商业", "pos": "noun", "rom": "shāngyè",
+      "senses": [{ "gloss": ["commerce", "business", "commercial"],
+        "examples": [
+          { "ko": "这条街是城里最热闹的商业街。", "rom": "Zhè tiáo jiē shì chéng lǐ zuì rènao de shāngyè jiē.", "en": "This is the busiest shopping street in town.", "form": "商业" },
+          { "ko": "他打算以后从事商业方面的工作。", "rom": "Tā dǎsuan yǐhòu cóngshì shāngyè fāngmiàn de gōngzuò.", "en": "He plans to go into business later on.", "form": "商业" }],
+        "dialogues": [{ "form": "商业", "lines": [
+          { "s": "A", "ko": "这个地方以前是工厂吧？", "rom": "Zhège dìfang yǐqián shì gōngchǎng ba?", "en": "This place used to be a factory, didn't it?" },
+          { "s": "B", "ko": "对，现在变成商业中心了。", "rom": "Duì, xiànzài biànchéng shāngyè zhōngxīn le.", "en": "Yes, now it's a shopping centre." }] }] }] },
+
+    { "unit": 69, "lemma": "生意", "pos": "noun", "rom": "shēngyi", "note": "做生意 'do business'; 生意好 means a shop or company is doing well.",
+      "senses": [{ "gloss": ["business", "trade"],
+        "examples": [
+          { "ko": "这家店的生意特别好。", "rom": "Zhè jiā diàn de shēngyi tèbié hǎo.", "en": "This shop does really good business.", "form": "生意" },
+          { "ko": "他爸爸在广州做服装生意。", "rom": "Tā bàba zài Guǎngzhōu zuò fúzhuāng shēngyi.", "en": "His dad is in the clothing business in Guangzhou.", "form": "生意" }],
+        "dialogues": [{ "form": "生意", "lines": [
+          { "s": "A", "ko": "最近生意怎么样？", "rom": "Zuìjìn shēngyi zěnmeyàng?", "en": "How's business lately?" },
+          { "s": "B", "ko": "不太好，客人比去年少多了。", "rom": "Bù tài hǎo, kèrén bǐ qùnián shǎo duō le.", "en": "Not great. There are far fewer customers than last year." }] }] }] },
+
+    { "unit": 69, "lemma": "市场", "pos": "noun", "rom": "shìchǎng",
+      "senses": [{ "gloss": ["market", "marketplace"],
+        "examples": [
+          { "ko": "我妈每天早上去市场买菜。", "rom": "Wǒ mā měi tiān zǎoshang qù shìchǎng mǎi cài.", "en": "My mum goes to the market for groceries every morning.", "form": "市场" },
+          { "ko": "这种产品在国内市场很受欢迎。", "rom": "Zhè zhǒng chǎnpǐn zài guónèi shìchǎng hěn shòu huānyíng.", "en": "This kind of product is very popular in the domestic market.", "form": "市场" }],
+        "dialogues": [{ "form": "市场", "lines": [
+          { "s": "A", "ko": "我们的新产品什么时候进入市场？", "rom": "Wǒmen de xīn chǎnpǐn shénme shíhou jìnrù shìchǎng?", "en": "When does our new product go on the market?" },
+          { "s": "B", "ko": "计划是明年春天。", "rom": "Jìhuà shì míngnián chūntiān.", "en": "The plan is next spring." }] }] }] },
+
+    { "unit": 69, "lemma": "收费", "pos": "verb", "rom": "shōufèi",
+      "senses": [{ "gloss": ["to charge (a fee)", "charge", "fee"],
+        "examples": [
+          { "ko": "这个停车场怎么收费？", "rom": "Zhège tíngchēchǎng zěnme shōufèi?", "en": "How much does this car park charge?", "form": "收费" },
+          { "ko": "博物馆周一不开门，其他时间不收费。", "rom": "Bówùguǎn zhōuyī bù kāimén, qítā shíjiān bù shōufèi.", "en": "The museum is closed on Mondays and free the rest of the week.", "form": "收费" }],
+        "dialogues": [{ "form": "收费", "lines": [
+          { "s": "A", "ko": "在这儿上网收费吗？", "rom": "Zài zhèr shàngwǎng shōufèi ma?", "en": "Do you charge for the internet here?" },
+          { "s": "B", "ko": "不收费，密码在桌子上。", "rom": "Bù shōufèi, mìmǎ zài zhuōzi shang.", "en": "No, it's free. The password is on the table." }] }] }] },
+
+    { "unit": 69, "lemma": "谈判", "pos": "verb", "rom": "tánpàn",
+      "senses": [{ "gloss": ["to negotiate", "negotiation", "talks"],
+        "examples": [
+          { "ko": "两家公司正在谈判合作的事。", "rom": "Liǎng jiā gōngsī zhèngzài tánpàn hézuò de shì.", "en": "The two companies are negotiating a partnership.", "form": "谈判" },
+          { "ko": "这次谈判进行了整整三天。", "rom": "Zhè cì tánpàn jìnxíng le zhěngzhěng sān tiān.", "en": "These talks went on for three full days.", "form": "谈判" }],
+        "dialogues": [{ "form": "谈判", "lines": [
+          { "s": "A", "ko": "价格谈得怎么样了？", "rom": "Jiàgé tán de zěnmeyàng le?", "en": "How are the price talks going?" },
+          { "s": "B", "ko": "还在谈判，对方要求再便宜百分之五。", "rom": "Hái zài tánpàn, duìfāng yāoqiú zài piányi bǎi fēn zhī wǔ.", "en": "Still negotiating. The other side wants another five percent off." }] }] }] },
+
+    { "unit": 69, "lemma": "推广", "pos": "verb", "rom": "tuīguǎng",
+      "senses": [{ "gloss": ["to promote", "to spread", "to popularise"],
+        "examples": [
+          { "ko": "公司正在推广一款新产品。", "rom": "Gōngsī zhèngzài tuīguǎng yī kuǎn xīn chǎnpǐn.", "en": "The company is promoting a new product.", "form": "推广" },
+          { "ko": "这个好办法值得推广。", "rom": "Zhège hǎo bànfǎ zhídé tuīguǎng.", "en": "This good idea deserves to be used more widely.", "form": "推广" }],
+        "dialogues": [{ "form": "推广", "lines": [
+          { "s": "A", "ko": "我们的新菜怎么推广？", "rom": "Wǒmen de xīn cài zěnme tuīguǎng?", "en": "How should we promote our new dishes?" },
+          { "s": "B", "ko": "先在网上做点儿活动，请大家来试试。", "rom": "Xiān zài wǎngshàng zuò diǎnr huódòng, qǐng dàjiā lái shìshi.", "en": "Let's run something online first and invite people to try them." }] }] }] },
+
+    { "unit": 69, "lemma": "消费", "pos": "verb", "rom": "xiāofèi",
+      "senses": [{ "gloss": ["to spend (money)", "to consume", "spending"],
+        "examples": [
+          { "ko": "年轻人越来越喜欢在网上消费。", "rom": "Niánqīng rén yuè lái yuè xǐhuan zài wǎngshàng xiāofèi.", "en": "Young people are spending more and more of their money online.", "form": "消费" },
+          { "ko": "这家饭馆人均消费一百块左右。", "rom": "Zhè jiā fànguǎn rénjūn xiāofèi yībǎi kuài zuǒyòu.", "en": "This restaurant costs about 100 yuan a head.", "form": "消费" }],
+        "dialogues": [{ "form": "消费", "lines": [
+          { "s": "A", "ko": "在上海生活，消费高不高？", "rom": "Zài Shànghǎi shēnghuó, xiāofèi gāo bù gāo?", "en": "Is it expensive living in Shanghai?" },
+          { "s": "B", "ko": "挺高的，房租就花掉一半工资。", "rom": "Tǐng gāo de, fángzū jiù huā diào yībàn gōngzī.", "en": "Pretty expensive. Rent alone takes half my pay." }] }] }] },
+
+    { "unit": 69, "lemma": "需求", "pos": "noun", "rom": "xūqiú",
+      "senses": [{ "gloss": ["demand", "needs", "requirements"],
+        "examples": [
+          { "ko": "我们要先了解客户的需求。", "rom": "Wǒmen yào xiān liǎojiě kèhù de xūqiú.", "en": "First we need to understand what the client needs.", "form": "需求" },
+          { "ko": "现在市场对这种人才的需求很大。", "rom": "Xiànzài shìchǎng duì zhè zhǒng réncái de xūqiú hěn dà.", "en": "There's strong demand for people with these skills right now.", "form": "需求" }],
+        "dialogues": [{ "form": "需求", "lines": [
+          { "s": "A", "ko": "您对房子有什么需求？", "rom": "Nín duì fángzi yǒu shénme xūqiú?", "en": "What are you looking for in a flat?" },
+          { "s": "B", "ko": "离学校近一点儿，最好有两个房间。", "rom": "Lí xuéxiào jìn yīdiǎnr, zuìhǎo yǒu liǎng ge fángjiān.", "en": "Close to a school, ideally with two bedrooms." }] }] }] },
+
+    { "unit": 69, "lemma": "合作", "pos": "verb", "rom": "hézuò",
+      "senses": [{ "gloss": ["to cooperate", "to work together", "cooperation"],
+        "examples": [
+          { "ko": "我们两家公司已经合作十年了。", "rom": "Wǒmen liǎng jiā gōngsī yǐjīng hézuò shí nián le.", "en": "Our two companies have worked together for ten years.", "form": "合作" },
+          { "ko": "这个项目需要大家一起合作。", "rom": "Zhège xiàngmù xūyào dàjiā yīqǐ hézuò.", "en": "This project needs everyone to work together.", "form": "合作" }],
+        "dialogues": [{ "form": "合作", "lines": [
+          { "s": "A", "ko": "希望我们合作愉快！", "rom": "Xīwàng wǒmen hézuò yúkuài!", "en": "I look forward to working with you!" },
+          { "s": "B", "ko": "一定会的，以后还请多多指教。", "rom": "Yīdìng huì de, yǐhòu hái qǐng duōduō zhǐjiào.", "en": "I'm sure we will. I'm counting on your advice." }] }] }] }
+  ]
+}

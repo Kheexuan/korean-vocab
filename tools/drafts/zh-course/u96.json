@@ -1,0 +1,175 @@
+{
+  "tier": "hsk3",
+  "units": [{ "id": 96, "title": "Documents and post", "goal": "Deal with ID, forms, official procedures, customs and the post." }],
+  "entries": [
+    { "unit": 96, "lemma": "办理", "pos": "verb", "rom": "bànlǐ",
+      "senses": [{ "gloss": ["to handle", "to apply for", "to go through (formalities)"],
+        "examples": [
+          { "ko": "我想办理一张银行卡。", "rom": "Wǒ xiǎng bànlǐ yī zhāng yínhángkǎ.", "en": "I'd like to open a bank card.", "form": "办理" },
+          { "ko": "请到三号窗口办理。", "rom": "Qǐng dào sān hào chuāngkǒu bànlǐ.", "en": "Please go to window three.", "form": "办理" }],
+        "dialogues": [{ "form": "办理", "lines": [
+          { "s": "A", "ko": "您好，请问您要办理什么？", "rom": "Nín hǎo, qǐngwèn nín yào bànlǐ shénme?", "en": "Hello, what can I help you with?" },
+          { "s": "B", "ko": "我的卡坏了，想换一张新的。", "rom": "Wǒ de kǎ huài le, xiǎng huàn yī zhāng xīn de.", "en": "My card is broken. I'd like a new one." }] }] }] },
+
+    { "unit": 96, "lemma": "表格", "pos": "noun", "rom": "biǎogé",
+      "senses": [{ "gloss": ["form", "table", "chart"],
+        "examples": [
+          { "ko": "请先填一下这张表格。", "rom": "Qǐng xiān tián yīxià zhè zhāng biǎogé.", "en": "Please fill in this form first.", "form": "表格" },
+          { "ko": "表格上的名字写错了。", "rom": "Biǎogé shàng de míngzi xiě cuò le.", "en": "The name on the form is wrong.", "form": "表格" }],
+        "dialogues": [{ "form": "表格", "lines": [
+          { "s": "A", "ko": "这张表格要交给谁？", "rom": "Zhè zhāng biǎogé yào jiāo gěi shéi?", "en": "Who do I hand this form to?" },
+          { "s": "B", "ko": "填好以后交给前面的工作人员。", "rom": "Tián hǎo yǐhòu jiāo gěi qiánmian de gōngzuò rényuán.", "en": "When you've filled it in, give it to the staff at the front." }] }] }] },
+
+    { "unit": 96, "lemma": "身份证", "pos": "noun", "rom": "shēnfènzhèng",
+      "senses": [{ "gloss": ["ID card", "identity card"],
+        "examples": [
+          { "ko": "在中国坐火车要带身份证。", "rom": "Zài Zhōngguó zuò huǒchē yào dài shēnfènzhèng.", "en": "In China you need your ID card to take the train.", "form": "身份证" },
+          { "ko": "我的身份证丢了，得去重新办一张。", "rom": "Wǒ de shēnfènzhèng diū le, děi qù chóngxīn bàn yī zhāng.", "en": "I've lost my ID card and need to get a new one.", "form": "身份证" }],
+        "dialogues": [{ "form": "身份证", "lines": [
+          { "s": "A", "ko": "您好，请给我看一下您的身份证。", "rom": "Nín hǎo, qǐng gěi wǒ kàn yīxià nín de shēnfènzhèng.", "en": "Hello, could I see your ID card, please?" },
+          { "s": "B", "ko": "好的，给您。", "rom": "Hǎo de, gěi nín.", "en": "Sure, here you are." }] }] }] },
+
+    { "unit": 96, "lemma": "手续", "pos": "noun", "rom": "shǒuxù",
+      "senses": [{ "gloss": ["procedures", "formalities", "paperwork"],
+        "examples": [
+          { "ko": "出国的手续都办好了吗？", "rom": "Chūguó de shǒuxù dōu bàn hǎo le ma?", "en": "Is all the paperwork for going abroad done?", "form": "手续" },
+          { "ko": "在这儿换护照，手续很简单。", "rom": "Zài zhèr huàn hùzhào, shǒuxù hěn jiǎndān.", "en": "Renewing your passport here is very simple.", "form": "手续" }],
+        "dialogues": [{ "form": "手续", "lines": [
+          { "s": "A", "ko": "请问在哪儿办入住手续？", "rom": "Qǐngwèn zài nǎr bàn rùzhù shǒuxù?", "en": "Excuse me, where do I check in?" },
+          { "s": "B", "ko": "在一楼前台，带上身份证就行。", "rom": "Zài yī lóu qiántái, dàishang shēnfènzhèng jiù xíng.", "en": "At the front desk on the ground floor. Just bring your ID card." }] }] }] },
+
+    { "unit": 96, "lemma": "证", "pos": "noun", "rom": "zhèng", "note": "Usually at the end of a longer word: 身份证 'ID card', 学生证 'student card', 结婚证 'marriage certificate'.",
+      "senses": [{ "gloss": ["certificate", "card", "licence"],
+        "examples": [
+          { "ko": "没有学生证不能进图书馆。", "rom": "Méiyǒu xuéshēng zhèng bù néng jìn túshūguǎn.", "en": "You can't get into the library without a student card.", "form": "证" },
+          { "ko": "他们昨天去领了结婚证。", "rom": "Tāmen zuótiān qù lǐng le jiéhūn zhèng.", "en": "They got their marriage certificate yesterday.", "form": "证" }],
+        "dialogues": [{ "form": "证", "lines": [
+          { "s": "A", "ko": "请问考试那天要带什么证？", "rom": "Qǐngwèn kǎoshì nà tiān yào dài shénme zhèng?", "en": "Excuse me, what ID do I need to bring on the day of the exam?" },
+          { "s": "B", "ko": "身份证和学生证都要带。", "rom": "Shēnfènzhèng hé xuéshēng zhèng dōu yào dài.", "en": "Bring both your ID card and your student card." }] }] }] },
+
+    { "unit": 96, "lemma": "证件", "pos": "noun", "rom": "zhèngjiàn",
+      "senses": [{ "gloss": ["ID", "papers", "documents"],
+        "examples": [
+          { "ko": "请拿好您的证件。", "rom": "Qǐng ná hǎo nín de zhèngjiàn.", "en": "Please keep your documents with you.", "form": "证件" },
+          { "ko": "护照是出国最重要的证件。", "rom": "Hùzhào shì chūguó zuì zhòngyào de zhèngjiàn.", "en": "Your passport is the most important document for going abroad.", "form": "证件" }],
+        "dialogues": [{ "form": "证件", "lines": [
+          { "s": "A", "ko": "我没带身份证，能用别的证件吗？", "rom": "Wǒ méi dài shēnfènzhèng, néng yòng bié de zhèngjiàn ma?", "en": "I didn't bring my ID card. Can I use other ID?" },
+          { "s": "B", "ko": "可以，护照或者驾照都行。", "rom": "Kěyǐ, hùzhào huòzhě jiàzhào dōu xíng.", "en": "Yes, a passport or a driving licence is fine." }] }] }] },
+
+    { "unit": 96, "lemma": "证明", "pos": "verb", "rom": "zhèngmíng",
+      "senses": [
+        { "gloss": ["to prove", "to show"],
+          "examples": [
+            { "ko": "事实证明他是对的。", "rom": "Shìshí zhèngmíng tā shì duì de.", "en": "The facts showed he was right.", "form": "证明" },
+            { "ko": "你怎么证明这是你的包？", "rom": "Nǐ zěnme zhèngmíng zhè shì nǐ de bāo?", "en": "How can you prove this is your bag?", "form": "证明" }],
+          "dialogues": [{ "form": "证明", "lines": [
+            { "s": "A", "ko": "他说钱不是他拿的。", "rom": "Tā shuō qián bù shì tā ná de.", "en": "He says he didn't take the money." },
+            { "s": "B", "ko": "可是谁能证明呢？", "rom": "Kěshì shéi néng zhèngmíng ne?", "en": "But who can prove it?" }] }] },
+        { "gloss": ["certificate", "proof", "letter (confirming something)"],
+          "examples": [
+            { "ko": "请病假要有医院的证明。", "rom": "Qǐng bìngjià yào yǒu yīyuàn de zhèngmíng.", "en": "For sick leave you need a note from the hospital.", "form": "证明" },
+            { "ko": "公司给我开了一个工作证明。", "rom": "Gōngsī gěi wǒ kāi le yī gè gōngzuò zhèngmíng.", "en": "My company wrote me a letter confirming my job.", "form": "证明" }],
+          "dialogues": [{ "form": "证明", "lines": [
+            { "s": "A", "ko": "租这套房子还要什么证明？", "rom": "Zū zhè tào fángzi hái yào shénme zhèngmíng?", "en": "What other documents do I need to rent this flat?" },
+            { "s": "B", "ko": "还要一个收入证明。", "rom": "Hái yào yī gè shōurù zhèngmíng.", "en": "You also need proof of income." }] }] }] },
+
+    { "unit": 96, "lemma": "海关", "pos": "noun", "rom": "hǎiguān",
+      "senses": [{ "gloss": ["customs"],
+        "examples": [
+          { "ko": "过海关的时候排了很长的队。", "rom": "Guò hǎiguān de shíhou pái le hěn cháng de duì.", "en": "There was a long queue at customs.", "form": "海关" },
+          { "ko": "这些东西不能带过海关。", "rom": "Zhèxiē dōngxi bù néng dài guò hǎiguān.", "en": "You can't take these things through customs.", "form": "海关" }],
+        "dialogues": [{ "form": "海关", "lines": [
+          { "s": "A", "ko": "你怎么这么晚才出来？", "rom": "Nǐ zěnme zhème wǎn cái chūlai?", "en": "Why did it take you so long to come out?" },
+          { "s": "B", "ko": "海关检查行李，等了半个多小时。", "rom": "Hǎiguān jiǎnchá xíngli, děng le bàn gè duō xiǎoshí.", "en": "Customs checked the bags. I waited over half an hour." }] }] }] },
+
+    { "unit": 96, "lemma": "大使馆", "pos": "noun", "rom": "dàshǐguǎn",
+      "senses": [{ "gloss": ["embassy"],
+        "examples": [
+          { "ko": "我得去大使馆办签证。", "rom": "Wǒ děi qù dàshǐguǎn bàn qiānzhèng.", "en": "I need to go to the embassy to get a visa.", "form": "大使馆" },
+          { "ko": "法国大使馆离这儿不远。", "rom": "Fǎguó dàshǐguǎn lí zhèr bù yuǎn.", "en": "The French embassy isn't far from here.", "form": "大使馆" }],
+        "dialogues": [{ "form": "大使馆", "lines": [
+          { "s": "A", "ko": "在国外护照丢了怎么办？", "rom": "Zài guówài hùzhào diū le zěnme bàn?", "en": "What do you do if you lose your passport abroad?" },
+          { "s": "B", "ko": "先报警，然后马上联系中国大使馆。", "rom": "Xiān bàojǐng, ránhòu mǎshàng liánxì Zhōngguó dàshǐguǎn.", "en": "Report it to the police, then contact the Chinese embassy right away." }] }] }] },
+
+    { "unit": 96, "lemma": "电子邮件", "pos": "noun", "rom": "diànzǐ yóujiàn", "note": "In speech people usually just say 邮件.",
+      "senses": [{ "gloss": ["email"],
+        "examples": [
+          { "ko": "我给你发了一封电子邮件。", "rom": "Wǒ gěi nǐ fā le yī fēng diànzǐ yóujiàn.", "en": "I've sent you an email.", "form": "电子邮件" },
+          { "ko": "有问题可以写电子邮件问我。", "rom": "Yǒu wèntí kěyǐ xiě diànzǐ yóujiàn wèn wǒ.", "en": "If you have questions, you can email me.", "form": "电子邮件" }],
+        "dialogues": [{ "form": "电子邮件", "lines": [
+          { "s": "A", "ko": "开会的时间改了吗？", "rom": "Kāihuì de shíjiān gǎi le ma?", "en": "Has the meeting time changed?" },
+          { "s": "B", "ko": "改了，我已经用电子邮件通知大家了。", "rom": "Gǎi le, wǒ yǐjīng yòng diànzǐ yóujiàn tōngzhī dàjiā le.", "en": "Yes, I've already let everyone know by email." }] }] }] },
+
+    { "unit": 96, "lemma": "发送", "pos": "verb", "rom": "fāsòng",
+      "senses": [{ "gloss": ["to send", "to transmit"],
+        "examples": [
+          { "ko": "写好以后，点这里就可以发送了。", "rom": "Xiě hǎo yǐhòu, diǎn zhèlǐ jiù kěyǐ fāsòng le.", "en": "When you've finished writing, tap here to send it.", "form": "发送" },
+          { "ko": "消息发送失败，请再试一次。", "rom": "Xiāoxi fāsòng shībài, qǐng zài shì yī cì.", "en": "Message failed to send. Please try again.", "form": "发送" }],
+        "dialogues": [{ "form": "发送", "lines": [
+          { "s": "A", "ko": "我的邮件你收到了吗？", "rom": "Wǒ de yóujiàn nǐ shōudào le ma?", "en": "Did you get my email?" },
+          { "s": "B", "ko": "没有啊，你发送成功了吗？", "rom": "Méiyǒu a, nǐ fāsòng chénggōng le ma?", "en": "No. Did it actually send?" }] }] }] },
+
+    { "unit": 96, "lemma": "通信", "pos": "verb", "rom": "tōngxìn",
+      "senses": [{ "gloss": ["to correspond", "to communicate", "communications"],
+        "examples": [
+          { "ko": "我们俩已经通信十年了。", "rom": "Wǒmen liǎ yǐjīng tōngxìn shí nián le.", "en": "The two of us have been writing to each other for ten years.", "form": "通信" },
+          { "ko": "山里的通信条件不太好。", "rom": "Shān lǐ de tōngxìn tiáojiàn bù tài hǎo.", "en": "Communications in the mountains aren't very good.", "form": "通信" }],
+        "dialogues": [{ "form": "通信", "lines": [
+          { "s": "A", "ko": "你和大学同学还有联系吗？", "rom": "Nǐ hé dàxué tóngxué hái yǒu liánxì ma?", "en": "Are you still in touch with your university classmates?" },
+          { "s": "B", "ko": "有，我们一直用邮件通信。", "rom": "Yǒu, wǒmen yīzhí yòng yóujiàn tōngxìn.", "en": "Yes, we've always kept in touch by email." }] }] }] },
+
+    { "unit": 96, "lemma": "信封", "pos": "noun", "rom": "xìnfēng",
+      "senses": [{ "gloss": ["envelope"],
+        "examples": [
+          { "ko": "他把钱放进了信封里。", "rom": "Tā bǎ qián fàng jìn le xìnfēng lǐ.", "en": "He put the money in the envelope.", "form": "信封" },
+          { "ko": "信封上要写清楚地址。", "rom": "Xìnfēng shàng yào xiě qīngchu dìzhǐ.", "en": "Write the address clearly on the envelope.", "form": "信封" }],
+        "dialogues": [{ "form": "信封", "lines": [
+          { "s": "A", "ko": "桌上这个信封里是什么？", "rom": "Zhuō shàng zhège xìnfēng lǐ shì shénme?", "en": "What's in this envelope on the table?" },
+          { "s": "B", "ko": "是银行寄来的，你打开看看吧。", "rom": "Shì yínháng jì lái de, nǐ dǎkāi kànkan ba.", "en": "The bank sent it. Open it and have a look." }] }] }] },
+
+    { "unit": 96, "lemma": "邮件", "pos": "noun", "rom": "yóujiàn",
+      "senses": [{ "gloss": ["email", "mail", "post"],
+        "examples": [
+          { "ko": "我每天早上先看邮件。", "rom": "Wǒ měitiān zǎoshang xiān kàn yóujiàn.", "en": "Every morning I check my email first.", "form": "邮件" },
+          { "ko": "你的邮件我已经回了。", "rom": "Nǐ de yóujiàn wǒ yǐjīng huí le.", "en": "I've already replied to your email.", "form": "邮件" }],
+        "dialogues": [{ "form": "邮件", "lines": [
+          { "s": "A", "ko": "王经理，我刚给您发了一封邮件。", "rom": "Wáng jīnglǐ, wǒ gāng gěi nín fā le yī fēng yóujiàn.", "en": "Mr Wang, I've just sent you an email." },
+          { "s": "B", "ko": "好，我一会儿看。", "rom": "Hǎo, wǒ yīhuìr kàn.", "en": "OK, I'll look at it in a moment." }] }] }] },
+
+    { "unit": 96, "lemma": "邮票", "pos": "noun", "rom": "yóupiào",
+      "senses": [{ "gloss": ["stamp", "postage stamp"],
+        "examples": [
+          { "ko": "寄信要贴邮票。", "rom": "Jì xìn yào tiē yóupiào.", "en": "You need to put a stamp on a letter.", "form": "邮票" },
+          { "ko": "爷爷有很多老邮票。", "rom": "Yéye yǒu hěn duō lǎo yóupiào.", "en": "Grandpa has lots of old stamps.", "form": "邮票" }],
+        "dialogues": [{ "form": "邮票", "lines": [
+          { "s": "A", "ko": "一张邮票多少钱？", "rom": "Yī zhāng yóupiào duōshao qián?", "en": "How much is a stamp?" },
+          { "s": "B", "ko": "寄到外地的话，一块二。", "rom": "Jì dào wàidì de huà, yī kuài èr.", "en": "To another city, one twenty." }] }] }] },
+
+    { "unit": 96, "lemma": "邮箱", "pos": "noun", "rom": "yóuxiāng",
+      "senses": [{ "gloss": ["mailbox", "postbox", "email address"],
+        "examples": [
+          { "ko": "楼下有个邮箱，可以寄信。", "rom": "Lóu xià yǒu gè yóuxiāng, kěyǐ jì xìn.", "en": "There's a postbox downstairs where you can post letters.", "form": "邮箱" },
+          { "ko": "你的邮箱地址是什么？", "rom": "Nǐ de yóuxiāng dìzhǐ shì shénme?", "en": "What's your email address?", "form": "邮箱" }],
+        "dialogues": [{ "form": "邮箱", "lines": [
+          { "s": "A", "ko": "我怎么没收到你的邮件？", "rom": "Wǒ zěnme méi shōudào nǐ de yóujiàn?", "en": "How come I haven't got your email?" },
+          { "s": "B", "ko": "你看看邮箱里的垃圾邮件。", "rom": "Nǐ kànkan yóuxiāng lǐ de lājī yóujiàn.", "en": "Check the spam folder in your inbox." }] }] }] },
+
+    { "unit": 96, "lemma": "交费", "pos": "verb", "rom": "jiāofèi",
+      "senses": [{ "gloss": ["to pay (a fee or bill)"],
+        "examples": [
+          { "ko": "看病以前先去一楼交费。", "rom": "Kàn bìng yǐqián xiān qù yī lóu jiāofèi.", "en": "Pay on the ground floor before seeing the doctor.", "form": "交费" },
+          { "ko": "现在用手机就可以交费。", "rom": "Xiànzài yòng shǒujī jiù kěyǐ jiāofèi.", "en": "Now you can pay bills on your phone.", "form": "交费" }],
+        "dialogues": [{ "form": "交费", "lines": [
+          { "s": "A", "ko": "这个月的电费该交了吧？", "rom": "Zhège yuè de diànfèi gāi jiāo le ba?", "en": "This month's electricity bill must be due, right?" },
+          { "s": "B", "ko": "我昨天已经在网上交费了。", "rom": "Wǒ zuótiān yǐjīng zài wǎng shàng jiāofèi le.", "en": "I already paid it online yesterday." }] }] }] },
+
+    { "unit": 96, "lemma": "复印", "pos": "verb", "rom": "fùyìn",
+      "senses": [{ "gloss": ["to photocopy", "to copy"],
+        "examples": [
+          { "ko": "请把身份证复印一份。", "rom": "Qǐng bǎ shēnfènzhèng fùyìn yī fèn.", "en": "Please make a copy of your ID card.", "form": "复印" },
+          { "ko": "这些表格要复印三份。", "rom": "Zhèxiē biǎogé yào fùyìn sān fèn.", "en": "These forms need three copies each.", "form": "复印" }],
+        "dialogues": [{ "form": "复印", "lines": [
+          { "s": "A", "ko": "附近有能复印的地方吗？", "rom": "Fùjìn yǒu néng fùyìn de dìfang ma?", "en": "Is there anywhere nearby to make copies?" },
+          { "s": "B", "ko": "学校门口那家店就可以。", "rom": "Xuéxiào ménkǒu nà jiā diàn jiù kěyǐ.", "en": "The shop by the school gate does it." }] }] }] }
+  ]
+}

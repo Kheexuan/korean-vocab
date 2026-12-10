@@ -1,0 +1,183 @@
+{
+  "tier": "hsk3",
+  "units": [{ "id": 90, "title": "History and tradition", "goal": "Talk about ancient times, eras, legends and Chinese civilisation." }],
+  "entries": [
+    { "unit": 90, "lemma": "长城", "pos": "noun", "rom": "Chángchéng",
+      "senses": [{ "gloss": ["the Great Wall"],
+        "examples": [
+          { "ko": "我们打算下个月去爬长城。", "rom": "Wǒmen dǎsuàn xià ge yuè qù pá Chángchéng.", "en": "We're planning to climb the Great Wall next month.", "form": "长城" },
+          { "ko": "长城有两千多年的历史了。", "rom": "Chángchéng yǒu liǎngqiān duō nián de lìshǐ le.", "en": "The Great Wall is over two thousand years old.", "form": "长城" }],
+        "dialogues": [{ "form": "长城", "lines": [
+          { "s": "A", "ko": "你去过长城吗？", "rom": "Nǐ qù guo Chángchéng ma?", "en": "Have you been to the Great Wall?" },
+          { "s": "B", "ko": "去过一次，人特别多，走得很累。", "rom": "Qù guo yī cì, rén tèbié duō, zǒu de hěn lèi.", "en": "Once. It was really crowded, and the walk wore me out." }] }] }] },
+
+    { "unit": 90, "lemma": "传说", "pos": "noun", "rom": "chuánshuō",
+      "senses": [{ "gloss": ["legend", "folk tale", "it is said"],
+        "examples": [
+          { "ko": "这个地方有很多美丽的传说。", "rom": "Zhège dìfang yǒu hěn duō měilì de chuánshuō.", "en": "This place has lots of beautiful legends.", "form": "传说" },
+          { "ko": "传说这座桥是一夜之间建好的。", "rom": "Chuánshuō zhè zuò qiáo shì yī yè zhījiān jiàn hǎo de.", "en": "Legend has it this bridge was built in a single night.", "form": "传说" }],
+        "dialogues": [{ "form": "传说", "lines": [
+          { "s": "A", "ko": "这个故事是真的吗？", "rom": "Zhège gùshi shì zhēn de ma?", "en": "Is this story true?" },
+          { "s": "B", "ko": "不是，只是一个民间传说。", "rom": "Bù shì, zhǐ shì yī ge mínjiān chuánshuō.", "en": "No, it's just a folk legend." }] }] }] },
+
+    { "unit": 90, "lemma": "代", "pos": "noun", "rom": "dài", "note": "Also a verb: 代我… 'on my behalf'.",
+      "senses": [
+        { "gloss": ["generation", "dynasty", "era"],
+        "examples": [
+          { "ko": "我们家三代人都住在北京。", "rom": "Wǒmen jiā sān dài rén dōu zhù zài Běijīng.", "en": "Three generations of our family live in Beijing.", "form": "代" },
+          { "ko": "这种茶从唐代就有了。", "rom": "Zhè zhǒng chá cóng Tángdài jiù yǒu le.", "en": "This kind of tea goes back to the Tang dynasty.", "form": "代", "compound": true }],
+        "dialogues": [{ "form": "代", "lines": [
+          { "s": "A", "ko": "这家饭馆开了多久了？", "rom": "Zhè jiā fànguǎn kāi le duō jiǔ le?", "en": "How long has this restaurant been open?" },
+          { "s": "B", "ko": "一百多年了，现在是第四代在管。", "rom": "Yībǎi duō nián le, xiànzài shì dìsì dài zài guǎn.", "en": "Over a hundred years. The fourth generation runs it now." }] }] },
+        { "gloss": ["on behalf of", "to stand in for"],
+        "examples": [
+          { "ko": "请代我向你父母问好。", "rom": "Qǐng dài wǒ xiàng nǐ fùmǔ wènhǎo.", "en": "Please say hello to your parents for me.", "form": "代" },
+          { "ko": "王老师病了，今天由李老师代课。", "rom": "Wáng lǎoshī bìng le, jīntiān yóu Lǐ lǎoshī dàikè.", "en": "Teacher Wang is ill, so Teacher Li is covering the class today.", "form": "代" }],
+        "dialogues": [{ "form": "代", "lines": [
+          { "s": "A", "ko": "我明天要出差，你能代我去开会吗？", "rom": "Wǒ míngtiān yào chūchāi, nǐ néng dài wǒ qù kāihuì ma?", "en": "I'm away on business tomorrow. Could you go to the meeting for me?" },
+          { "s": "B", "ko": "没问题，你把材料发给我吧。", "rom": "Méi wèntí, nǐ bǎ cáiliào fā gěi wǒ ba.", "en": "No problem. Send me the documents." }] }] }] },
+
+    { "unit": 90, "lemma": "古", "pos": "adjective", "rom": "gǔ", "note": "Mostly used before a noun: 古城 'old town', 古书 'old books'.",
+      "senses": [{ "gloss": ["ancient", "old"],
+        "examples": [
+          { "ko": "这座古城已经有八百年了。", "rom": "Zhè zuò gǔchéng yǐjīng yǒu bābǎi nián le.", "en": "This old town is already eight hundred years old.", "form": "古" },
+          { "ko": "他爷爷家里有很多古书。", "rom": "Tā yéye jiā lǐ yǒu hěn duō gǔ shū.", "en": "His grandpa has lots of old books at home.", "form": "古" }],
+        "dialogues": [{ "form": "古", "lines": [
+          { "s": "A", "ko": "这个周末去哪儿玩？", "rom": "Zhège zhōumò qù nǎr wánr?", "en": "Where shall we go this weekend?" },
+          { "s": "B", "ko": "去苏州吧，那儿的古镇很有特色。", "rom": "Qù Sūzhōu ba, nàr de gǔzhèn hěn yǒu tèsè.", "en": "Let's go to Suzhou. The old towns there are really special." }] }] }] },
+
+    { "unit": 90, "lemma": "古代", "pos": "noun", "rom": "gǔdài",
+      "senses": [{ "gloss": ["ancient times", "antiquity"],
+        "examples": [
+          { "ko": "古代的人怎么过冬天？", "rom": "Gǔdài de rén zěnme guò dōngtiān?", "en": "How did people in ancient times get through the winter?", "form": "古代" },
+          { "ko": "我对中国古代历史很感兴趣。", "rom": "Wǒ duì Zhōngguó gǔdài lìshǐ hěn gǎn xìngqù.", "en": "I'm very interested in ancient Chinese history.", "form": "古代" }],
+        "dialogues": [{ "form": "古代", "lines": [
+          { "s": "A", "ko": "这本书讲的是什么？", "rom": "Zhè běn shū jiǎng de shì shénme?", "en": "What's this book about?" },
+          { "s": "B", "ko": "讲古代一个女医生的故事。", "rom": "Jiǎng gǔdài yī ge nǚ yīshēng de gùshi.", "en": "It's the story of a woman doctor in ancient times." }] }] }] },
+
+    { "unit": 90, "lemma": "龙", "pos": "noun", "rom": "lóng", "note": "In China the dragon is a lucky, powerful animal, not an evil one.",
+      "senses": [{ "gloss": ["dragon"],
+        "examples": [
+          { "ko": "我是龙年出生的，属龙。", "rom": "Wǒ shì lóngnián chūshēng de, shǔ lóng.", "en": "I was born in a Year of the Dragon, so my sign is the dragon.", "form": "龙" },
+          { "ko": "端午节很多地方都有龙舟比赛。", "rom": "Duānwǔjié hěn duō dìfang dōu yǒu lóngzhōu bǐsài.", "en": "Lots of places hold dragon boat races at the Dragon Boat Festival.", "form": "龙", "compound": true }],
+        "dialogues": [{ "form": "龙", "lines": [
+          { "s": "A", "ko": "快看，那边在舞龙！", "rom": "Kuài kàn, nàbiān zài wǔ lóng!", "en": "Look, there's a dragon dance over there!" },
+          { "s": "B", "ko": "真热闹，我们过去拍几张照片吧。", "rom": "Zhēn rènao, wǒmen guòqu pāi jǐ zhāng zhàopiàn ba.", "en": "How lively! Let's go over and take some photos." }] }] }] },
+
+    { "unit": 90, "lemma": "民间", "pos": "noun", "rom": "mínjiān",
+      "senses": [{ "gloss": ["folk", "among the people", "popular"],
+        "examples": [
+          { "ko": "剪纸是一种民间艺术。", "rom": "Jiǎnzhǐ shì yī zhǒng mínjiān yìshù.", "en": "Paper-cutting is a folk art.", "form": "民间" },
+          { "ko": "这首歌原来是一首民间歌曲。", "rom": "Zhè shǒu gē yuánlái shì yī shǒu mínjiān gēqǔ.", "en": "This song was originally a folk song.", "form": "民间" }],
+        "dialogues": [{ "form": "民间", "lines": [
+          { "s": "A", "ko": "这些小玩具是在哪儿买的？", "rom": "Zhèxiē xiǎo wánjù shì zài nǎr mǎi de?", "en": "Where did you buy these little toys?" },
+          { "s": "B", "ko": "在一个民间艺术节上买的，都是手工做的。", "rom": "Zài yī ge mínjiān yìshùjié shang mǎi de, dōu shì shǒugōng zuò de.", "en": "At a folk art festival. They're all handmade." }] }] }] },
+
+    { "unit": 90, "lemma": "时代", "pos": "noun", "rom": "shídài",
+      "senses": [{ "gloss": ["era", "age", "times"],
+        "examples": [
+          { "ko": "现在是网络时代，什么都能在网上买。", "rom": "Xiànzài shì wǎngluò shídài, shénme dōu néng zài wǎngshang mǎi.", "en": "This is the internet age. You can buy anything online.", "form": "时代" },
+          { "ko": "他学生时代特别喜欢打篮球。", "rom": "Tā xuésheng shídài tèbié xǐhuan dǎ lánqiú.", "en": "He loved playing basketball in his student days.", "form": "时代" }],
+        "dialogues": [{ "form": "时代", "lines": [
+          { "s": "A", "ko": "你爸爸会用手机付钱吗？", "rom": "Nǐ bàba huì yòng shǒujī fù qián ma?", "en": "Can your dad pay by phone?" },
+          { "s": "B", "ko": "会，他说人得跟上时代。", "rom": "Huì, tā shuō rén děi gēnshàng shídài.", "en": "Yes. He says you have to keep up with the times." }] }] }] },
+
+    { "unit": 90, "lemma": "世纪", "pos": "noun", "rom": "shìjì",
+      "senses": [{ "gloss": ["century"],
+        "examples": [
+          { "ko": "这座楼是上个世纪建的。", "rom": "Zhè zuò lóu shì shàng ge shìjì jiàn de.", "en": "This building was built last century.", "form": "世纪" },
+          { "ko": "二十一世纪，人们的生活变化很快。", "rom": "Èrshíyī shìjì, rénmen de shēnghuó biànhuà hěn kuài.", "en": "In the twenty-first century, people's lives are changing fast.", "form": "世纪" }],
+        "dialogues": [{ "form": "世纪", "lines": [
+          { "s": "A", "ko": "你奶奶是哪年出生的？", "rom": "Nǐ nǎinai shì nǎ nián chūshēng de?", "en": "What year was your grandma born?" },
+          { "s": "B", "ko": "上世纪三十年代，她今年九十多了。", "rom": "Shàng shìjì sānshí niándài, tā jīnnián jiǔshí duō le.", "en": "In the 1930s. She's over ninety now." }] }] }] },
+
+    { "unit": 90, "lemma": "文明", "pos": "noun", "rom": "wénmíng",
+      "senses": [
+        { "gloss": ["civilisation", "culture"],
+        "examples": [
+          { "ko": "中国是世界上最古老的文明之一。", "rom": "Zhōngguó shì shìjiè shang zuì gǔlǎo de wénmíng zhīyī.", "en": "China is one of the oldest civilisations in the world.", "form": "文明" },
+          { "ko": "黄河被叫做中华文明的母亲河。", "rom": "Huánghé bèi jiàozuò Zhōnghuá wénmíng de mǔqīn hé.", "en": "The Yellow River is called the mother river of Chinese civilisation.", "form": "文明" }],
+        "dialogues": [{ "form": "文明", "lines": [
+          { "s": "A", "ko": "这个博物馆主要介绍什么？", "rom": "Zhège bówùguǎn zhǔyào jièshào shénme?", "en": "What is this museum mainly about?" },
+          { "s": "B", "ko": "几千年前的古代文明，挺有意思的。", "rom": "Jǐ qiān nián qián de gǔdài wénmíng, tǐng yǒu yìsi de.", "en": "Ancient civilisations from thousands of years ago. It's pretty interesting." }] }] },
+        { "gloss": ["civilised", "polite", "well-mannered"],
+        "examples": [
+          { "ko": "在地铁上大声打电话不太文明。", "rom": "Zài dìtiě shang dàshēng dǎ diànhuà bù tài wénmíng.", "en": "Talking loudly on the phone on the subway isn't very polite.", "form": "文明" },
+          { "ko": "请大家文明旅游，不要乱扔垃圾。", "rom": "Qǐng dàjiā wénmíng lǚyóu, bù yào luàn rēng lājī.", "en": "Please travel responsibly and don't drop litter.", "form": "文明" }],
+        "dialogues": [{ "form": "文明", "lines": [
+          { "s": "A", "ko": "前面那个人怎么插队？", "rom": "Qiánmiàn nàge rén zěnme chāduì?", "en": "Why is that person up front cutting in line?" },
+          { "s": "B", "ko": "是啊，太不文明了。", "rom": "Shì a, tài bù wénmíng le.", "en": "I know, so rude." }] }] }] },
+
+    { "unit": 90, "lemma": "武器", "pos": "noun", "rom": "wǔqì",
+      "senses": [{ "gloss": ["weapon", "arms"],
+        "examples": [
+          { "ko": "博物馆里有很多古代的武器。", "rom": "Bówùguǎn lǐ yǒu hěn duō gǔdài de wǔqì.", "en": "The museum has lots of ancient weapons.", "form": "武器" },
+          { "ko": "坐飞机不能带任何武器。", "rom": "Zuò fēijī bù néng dài rènhé wǔqì.", "en": "You can't take any kind of weapon on a plane.", "form": "武器" }],
+        "dialogues": [{ "form": "武器", "lines": [
+          { "s": "A", "ko": "这把刀是真的吗？", "rom": "Zhè bǎ dāo shì zhēn de ma?", "en": "Is this sword real?" },
+          { "s": "B", "ko": "是真的，这是古代士兵用的武器。", "rom": "Shì zhēn de, zhè shì gǔdài shìbīng yòng de wǔqì.", "en": "Yes. It's a weapon soldiers used in ancient times." }] }] }] },
+
+    { "unit": 90, "lemma": "现代", "pos": "noun", "rom": "xiàndài",
+      "senses": [{ "gloss": ["modern", "modern times"],
+        "examples": [
+          { "ko": "上海是一个很现代的城市。", "rom": "Shànghǎi shì yī ge hěn xiàndài de chéngshì.", "en": "Shanghai is a very modern city.", "form": "现代" },
+          { "ko": "现代人的生活离不开手机。", "rom": "Xiàndài rén de shēnghuó lí bù kāi shǒujī.", "en": "People today can't live without their phones.", "form": "现代" }],
+        "dialogues": [{ "form": "现代", "lines": [
+          { "s": "A", "ko": "新家你想买什么样的家具？", "rom": "Xīn jiā nǐ xiǎng mǎi shénmeyàng de jiājù?", "en": "What kind of furniture do you want for the new flat?" },
+          { "s": "B", "ko": "我喜欢简单一点儿的现代风格。", "rom": "Wǒ xǐhuan jiǎndān yīdiǎnr de xiàndài fēnggé.", "en": "I like a simple, modern style." }] }] }] },
+
+    { "unit": 90, "lemma": "中华民族", "pos": "noun", "rom": "Zhōnghuá mínzú",
+      "senses": [{ "gloss": ["the Chinese nation", "the Chinese people"],
+        "examples": [
+          { "ko": "春节是中华民族最重要的节日。", "rom": "Chūnjié shì Zhōnghuá mínzú zuì zhòngyào de jiérì.", "en": "Spring Festival is the most important holiday for the Chinese people.", "form": "中华民族" },
+          { "ko": "长城是中华民族的骄傲。", "rom": "Chángchéng shì Zhōnghuá mínzú de jiāo'ào.", "en": "The Great Wall is the pride of the Chinese nation.", "form": "中华民族" }],
+        "dialogues": [{ "form": "中华民族", "lines": [
+          { "s": "A", "ko": "中华民族一共有多少个民族？", "rom": "Zhōnghuá mínzú yīgòng yǒu duōshao ge mínzú?", "en": "How many ethnic groups make up the Chinese nation?" },
+          { "s": "B", "ko": "五十六个，汉族人最多。", "rom": "Wǔshíliù ge, Hànzú rén zuì duō.", "en": "Fifty-six. The Han are by far the largest." }] }] }] },
+
+    { "unit": 90, "lemma": "年代", "pos": "noun", "rom": "niándài", "note": "With a number it means a decade: 八十年代 'the eighties'.",
+      "senses": [{ "gloss": ["decade", "era", "years"],
+        "examples": [
+          { "ko": "这首歌在八十年代特别流行。", "rom": "Zhè shǒu gē zài bāshí niándài tèbié liúxíng.", "en": "This song was really popular in the eighties.", "form": "年代" },
+          { "ko": "那个年代，很多人家里没有电视。", "rom": "Nàge niándài, hěn duō rén jiā lǐ méiyǒu diànshì.", "en": "Back then, lots of homes didn't have a TV.", "form": "年代" }],
+        "dialogues": [{ "form": "年代", "lines": [
+          { "s": "A", "ko": "你爸妈是什么年代结婚的？", "rom": "Nǐ bà mā shì shénme niándài jiéhūn de?", "en": "When did your parents get married?" },
+          { "s": "B", "ko": "九十年代初，那时候他们才二十出头。", "rom": "Jiǔshí niándài chū, nà shíhou tāmen cái èrshí chūtóu.", "en": "In the early nineties. They were only just over twenty." }] }] }] },
+
+    { "unit": 90, "lemma": "从前", "pos": "noun", "rom": "cóngqián",
+      "senses": [{ "gloss": ["in the past", "before", "once upon a time"],
+        "examples": [
+          { "ko": "从前这里是一片农田。", "rom": "Cóngqián zhèlǐ shì yī piàn nóngtián.", "en": "This used to be farmland.", "form": "从前" },
+          { "ko": "从前有一个人，特别喜欢喝酒。", "rom": "Cóngqián yǒu yī ge rén, tèbié xǐhuan hē jiǔ.", "en": "Once upon a time there was someone who loved to drink.", "form": "从前" }],
+        "dialogues": [{ "form": "从前", "lines": [
+          { "s": "A", "ko": "你现在每天都跑步吗？", "rom": "Nǐ xiànzài měi tiān dōu pǎobù ma?", "en": "Do you go running every day now?" },
+          { "s": "B", "ko": "对，从前我可懒了，现在完全不一样。", "rom": "Duì, cóngqián wǒ kě lǎn le, xiànzài wánquán bù yīyàng.", "en": "Yes. I used to be really lazy, but I'm a different person now." }] }] }] },
+
+    { "unit": 90, "lemma": "民族", "pos": "noun", "rom": "mínzú",
+      "senses": [{ "gloss": ["ethnic group", "nationality", "nation"],
+        "examples": [
+          { "ko": "中国有五十六个民族。", "rom": "Zhōngguó yǒu wǔshíliù ge mínzú.", "en": "China has fifty-six ethnic groups.", "form": "民族" },
+          { "ko": "云南有很多少数民族。", "rom": "Yúnnán yǒu hěn duō shǎoshù mínzú.", "en": "Yunnan has many ethnic minorities.", "form": "民族" }],
+        "dialogues": [{ "form": "民族", "lines": [
+          { "s": "A", "ko": "她穿的衣服真漂亮！", "rom": "Tā chuān de yīfu zhēn piàoliang!", "en": "Her clothes are beautiful!" },
+          { "s": "B", "ko": "那是她们民族的传统服装。", "rom": "Nà shì tāmen mínzú de chuántǒng fúzhuāng.", "en": "That's the traditional dress of her ethnic group." }] }] }] },
+
+    { "unit": 90, "lemma": "华人", "pos": "noun", "rom": "huárén", "note": "Used for people of Chinese origin, especially those living outside China.",
+      "senses": [{ "gloss": ["ethnic Chinese", "Chinese person"],
+        "examples": [
+          { "ko": "很多海外华人回国过春节。", "rom": "Hěn duō hǎiwài huárén huí guó guò Chūnjié.", "en": "Many overseas Chinese come back for Spring Festival.", "form": "华人" },
+          { "ko": "这条街上住着很多华人。", "rom": "Zhè tiáo jiē shang zhù zhe hěn duō huárén.", "en": "Lots of ethnic Chinese live on this street.", "form": "华人" }],
+        "dialogues": [{ "form": "华人", "lines": [
+          { "s": "A", "ko": "你在国外的时候，常吃中餐吗？", "rom": "Nǐ zài guówài de shíhou, cháng chī zhōngcān ma?", "en": "When you were abroad, did you eat Chinese food often?" },
+          { "s": "B", "ko": "常吃，那边华人多，中国饭馆也多。", "rom": "Cháng chī, nàbiān huárén duō, Zhōngguó fànguǎn yě duō.", "en": "All the time. There are lots of Chinese people there, and lots of Chinese restaurants." }] }] }] },
+
+    { "unit": 90, "lemma": "文化", "pos": "noun", "rom": "wénhuà",
+      "senses": [{ "gloss": ["culture"],
+        "examples": [
+          { "ko": "我想多了解一点儿中国文化。", "rom": "Wǒ xiǎng duō liǎojiě yīdiǎnr Zhōngguó wénhuà.", "en": "I'd like to learn more about Chinese culture.", "form": "文化" },
+          { "ko": "每个地方都有自己的饮食文化。", "rom": "Měi ge dìfang dōu yǒu zìjǐ de yǐnshí wénhuà.", "en": "Every place has its own food culture.", "form": "文化" }],
+        "dialogues": [{ "form": "文化", "lines": [
+          { "s": "A", "ko": "你为什么选择来西安留学？", "rom": "Nǐ wèishénme xuǎnzé lái Xī'ān liúxué?", "en": "Why did you choose to study in Xi'an?" },
+          { "s": "B", "ko": "因为西安历史长，文化特别丰富。", "rom": "Yīnwèi Xī'ān lìshǐ cháng, wénhuà tèbié fēngfù.", "en": "Because Xi'an has a long history and a really rich culture." }] }] }] }
+  ]
+}

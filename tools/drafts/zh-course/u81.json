@@ -1,0 +1,190 @@
+{
+  "tier": "hsk3",
+  "units": [{ "id": 81, "title": "Winning and losing", "goal": "Talk about matches, scores, records, medals and rankings." }],
+  "entries": [
+    { "unit": 81, "lemma": "比赛", "pos": "noun", "rom": "bǐsài",
+      "senses": [{ "gloss": ["match", "competition", "to compete"],
+        "examples": [
+          { "ko": "这场比赛太精彩了！", "rom": "Zhè chǎng bǐsài tài jīngcǎi le!", "en": "What a great match!", "form": "比赛" },
+          { "ko": "因为下大雨，比赛推到了明天。", "rom": "Yīnwèi xià dà yǔ, bǐsài tuī dào le míngtiān.", "en": "Because of the heavy rain, the match was put off until tomorrow.", "form": "比赛" }],
+        "dialogues": [{ "form": "比赛", "lines": [
+          { "s": "A", "ko": "你报名参加唱歌比赛了吗？", "rom": "Nǐ bàomíng cānjiā chànggē bǐsài le ma?", "en": "Have you signed up for the singing contest?" },
+          { "s": "B", "ko": "报了，下个星期六比。", "rom": "Bào le, xià ge xīngqīliù bǐ.", "en": "Yes, it's next Saturday." }]}]}]},
+    { "unit": 81, "lemma": "打破", "pos": "verb", "rom": "dǎpò",
+      "senses": [
+        { "gloss": ["to break", "to smash"],
+          "examples": [
+            { "ko": "孩子不小心打破了一个碗。", "rom": "Háizi bù xiǎoxīn dǎpò le yī ge wǎn.", "en": "The child accidentally broke a bowl.", "form": "打破" },
+            { "ko": "窗户被球打破了。", "rom": "Chuānghu bèi qiú dǎpò le.", "en": "The window was broken by a ball.", "form": "打破" }],
+          "dialogues": [{ "form": "打破", "lines": [
+            { "s": "A", "ko": "谁把杯子打破了？", "rom": "Shéi bǎ bēizi dǎpò le?", "en": "Who broke the glass?" },
+            { "s": "B", "ko": "是我，对不起，我来收拾。", "rom": "Shì wǒ, duìbuqǐ, wǒ lái shōushi.", "en": "It was me, sorry. I'll clear it up." }]}]},
+        { "gloss": ["to break (a record)", "to break with"],
+          "examples": [
+            { "ko": "他打破了自己去年的纪录。", "rom": "Tā dǎpò le zìjǐ qùnián de jìlù.", "en": "He broke his own record from last year.", "form": "打破" },
+            { "ko": "这家公司想打破传统的工作方式。", "rom": "Zhè jiā gōngsī xiǎng dǎpò chuántǒng de gōngzuò fāngshì.", "en": "This company wants to break with the traditional way of working.", "form": "打破" }],
+          "dialogues": [{ "form": "打破", "lines": [
+            { "s": "A", "ko": "她这次跑得怎么样？", "rom": "Tā zhè cì pǎo de zěnmeyàng?", "en": "How did she do in the race this time?" },
+            { "s": "B", "ko": "跑了第一，还打破了全国纪录。", "rom": "Pǎo le dì yī, hái dǎpò le quánguó jìlù.", "en": "First place, and a new national record." }]}]}]},
+    { "unit": 81, "lemma": "得分", "pos": "verb", "rom": "défēn",
+      "senses": [{ "gloss": ["to score", "score", "points"],
+        "examples": [
+          { "ko": "这场比赛他得分最多。", "rom": "Zhè chǎng bǐsài tā défēn zuì duō.", "en": "He scored the most points in this game.", "form": "得分" },
+          { "ko": "考试的时候，先做容易得分的题。", "rom": "Kǎoshì de shíhou, xiān zuò róngyì défēn de tí.", "en": "In an exam, do the easy points first.", "form": "得分" }],
+        "dialogues": [{ "form": "得分", "lines": [
+          { "s": "A", "ko": "怎么样，还能追上吗？", "rom": "Zěnmeyàng, hái néng zhuī shang ma?", "en": "Well? Can we still catch up?" },
+          { "s": "B", "ko": "难，还有一分钟，我们必须马上得分。", "rom": "Nán, hái yǒu yī fēnzhōng, wǒmen bìxū mǎshàng défēn.", "en": "It'll be hard. There's one minute left; we have to score right away." }]}]}]},
+    { "unit": 81, "lemma": "对手", "pos": "noun", "rom": "duìshǒu",
+      "senses": [{ "gloss": ["opponent", "rival", "match"],
+        "examples": [
+          { "ko": "我们下一场的对手很强。", "rom": "Wǒmen xià yī chǎng de duìshǒu hěn qiáng.", "en": "Our opponents in the next game are very strong.", "form": "对手" },
+          { "ko": "两家公司是多年的老对手了。", "rom": "Liǎng jiā gōngsī shì duō nián de lǎo duìshǒu le.", "en": "The two companies have been rivals for years.", "form": "对手" }],
+        "dialogues": [{ "form": "对手", "lines": [
+          { "s": "A", "ko": "下棋你赢得了他吗？", "rom": "Xià qí nǐ yíng de liǎo tā ma?", "en": "Can you beat him at chess?" },
+          { "s": "B", "ko": "赢不了，我根本不是他的对手。", "rom": "Yíng bu liǎo, wǒ gēnběn bù shì tā de duìshǒu.", "en": "No, I'm no match for him at all." }]}]}]},
+    { "unit": 81, "lemma": "记录", "pos": "verb", "rom": "jìlù", "note": "记录 is writing things down or the notes themselves; a best result (world record) is 纪录.",
+      "senses": [
+        { "gloss": ["to record", "to take notes", "to write down"],
+          "examples": [
+            { "ko": "开会的时候，小李负责记录。", "rom": "Kāihuì de shíhou, Xiǎo Lǐ fùzé jìlù.", "en": "Xiao Li takes the notes at meetings.", "form": "记录" },
+            { "ko": "我把每天花的钱都记录下来。", "rom": "Wǒ bǎ měi tiān huā de qián dōu jìlù xiàlái.", "en": "I write down all the money I spend each day.", "form": "记录" }],
+          "dialogues": [{ "form": "记录", "lines": [
+            { "s": "A", "ko": "这些数字要记录吗？", "rom": "Zhèxiē shùzì yào jìlù ma?", "en": "Do these figures need recording?" },
+            { "s": "B", "ko": "要，每两个小时记录一次。", "rom": "Yào, měi liǎng ge xiǎoshí jìlù yī cì.", "en": "Yes, record them every two hours." }]}]},
+        { "gloss": ["notes", "minutes", "history (of chats, payments)"],
+          "examples": [
+            { "ko": "请把上次会议的记录发给我。", "rom": "Qǐng bǎ shàng cì huìyì de jìlù fā gěi wǒ.", "en": "Please send me the minutes of the last meeting.", "form": "记录" },
+            { "ko": "我们的聊天记录都在手机里。", "rom": "Wǒmen de liáotiān jìlù dōu zài shǒujī li.", "en": "Our whole chat history is on my phone.", "form": "记录" }],
+          "dialogues": [{ "form": "记录", "lines": [
+            { "s": "A", "ko": "银行卡上的记录能查到吗？", "rom": "Yínháng kǎ shang de jìlù néng chá dào ma?", "en": "Can I look up the transactions on my bank card?" },
+            { "s": "B", "ko": "能，在手机上就能看到最近一年的。", "rom": "Néng, zài shǒujī shang jiù néng kàndào zuìjìn yī nián de.", "en": "Yes, you can see the last year's on your phone." }]}]}]},
+    { "unit": 81, "lemma": "纪录", "pos": "noun", "rom": "jìlù", "note": "A best result, as in 世界纪录 'world record'. Notes you write down are 记录.",
+      "senses": [{ "gloss": ["record (best result)"],
+        "examples": [
+          { "ko": "这个世界纪录已经保持了十年。", "rom": "Zhège shìjiè jìlù yǐjīng bǎochí le shí nián.", "en": "This world record has stood for ten years.", "form": "纪录" },
+          { "ko": "他想在比赛中跑出新纪录。", "rom": "Tā xiǎng zài bǐsài zhōng pǎo chū xīn jìlù.", "en": "He wants to run a new record in the race.", "form": "纪录" }],
+        "dialogues": [{ "form": "纪录", "lines": [
+          { "s": "A", "ko": "跳高的全国纪录是多少？", "rom": "Tiàogāo de quánguó jìlù shì duōshao?", "en": "What's the national record for the high jump?" },
+          { "s": "B", "ko": "我不记得了，反正好多年没人打破了。", "rom": "Wǒ bù jìde le, fǎnzhèng hǎo duō nián méi rén dǎpò le.", "en": "I don't remember, but nobody has broken it for years anyway." }]}]}]},
+    { "unit": 81, "lemma": "金牌", "pos": "noun", "rom": "jīnpái",
+      "senses": [{ "gloss": ["gold medal"],
+        "examples": [
+          { "ko": "她在这次运动会上拿了两块金牌。", "rom": "Tā zài zhè cì yùndònghuì shang ná le liǎng kuài jīnpái.", "en": "She won two gold medals at these games.", "form": "金牌" },
+          { "ko": "中国队又得了一块金牌！", "rom": "Zhōngguó duì yòu dé le yī kuài jīnpái!", "en": "China has won another gold!", "form": "金牌" }],
+        "dialogues": [{ "form": "金牌", "lines": [
+          { "s": "A", "ko": "这次比赛你的目标是什么？", "rom": "Zhè cì bǐsài nǐ de mùbiāo shì shénme?", "en": "What's your goal in this competition?" },
+          { "s": "B", "ko": "当然是金牌，银牌我已经有了。", "rom": "Dāngrán shì jīnpái, yínpái wǒ yǐjīng yǒu le.", "en": "Gold, of course. I've already got a silver." }]}]}]},
+    { "unit": 81, "lemma": "银牌", "pos": "noun", "rom": "yínpái",
+      "senses": [{ "gloss": ["silver medal"],
+        "examples": [
+          { "ko": "他只差零点一秒，拿了银牌。", "rom": "Tā zhǐ chà líng diǎn yī miǎo, ná le yínpái.", "en": "He was just a tenth of a second behind and took silver.", "form": "银牌" },
+          { "ko": "能拿到银牌，我已经很满意了。", "rom": "Néng nádào yínpái, wǒ yǐjīng hěn mǎnyì le.", "en": "I'm very happy just to have won silver.", "form": "银牌" }],
+        "dialogues": [{ "form": "银牌", "lines": [
+          { "s": "A", "ko": "拿了银牌，你难过吗？", "rom": "Ná le yínpái, nǐ nánguò ma?", "en": "Are you disappointed with silver?" },
+          { "s": "B", "ko": "有一点儿，不过对手确实比我强。", "rom": "Yǒu yīdiǎnr, bùguò duìshǒu quèshí bǐ wǒ qiáng.", "en": "A bit, but my opponent really was better than me." }]}]}]},
+    { "unit": 81, "lemma": "决赛", "pos": "noun", "rom": "juésài",
+      "senses": [{ "gloss": ["final", "finals"],
+        "examples": [
+          { "ko": "我们班进决赛了！", "rom": "Wǒmen bān jìn juésài le!", "en": "Our class is in the final!", "form": "决赛" },
+          { "ko": "决赛的票早就卖完了。", "rom": "Juésài de piào zǎo jiù mài wán le.", "en": "Tickets for the final sold out long ago.", "form": "决赛" }],
+        "dialogues": [{ "form": "决赛", "lines": [
+          { "s": "A", "ko": "决赛是哪天？", "rom": "Juésài shì nǎ tiān?", "en": "What day is the final?" },
+          { "s": "B", "ko": "这个星期天晚上，咱们一起去看吧。", "rom": "Zhège xīngqītiān wǎnshang, zánmen yīqǐ qù kàn ba.", "en": "This Sunday evening. Let's go and watch it together." }]}]}]},
+    { "unit": 81, "lemma": "领先", "pos": "verb", "rom": "lǐngxiān",
+      "senses": [{ "gloss": ["to lead", "to be ahead"],
+        "examples": [
+          { "ko": "上半场我们领先两个球。", "rom": "Shàng bàn chǎng wǒmen lǐngxiān liǎng ge qiú.", "en": "We were two goals up at half-time.", "form": "领先" },
+          { "ko": "这家公司的技术在国内一直领先。", "rom": "Zhè jiā gōngsī de jìshù zài guónèi yīzhí lǐngxiān.", "en": "This company has always led the country in technology.", "form": "领先" }],
+        "dialogues": [{ "form": "领先", "lines": [
+          { "s": "A", "ko": "现在谁领先？", "rom": "Xiànzài shéi lǐngxiān?", "en": "Who's ahead now?" },
+          { "s": "B", "ko": "红队，不过只多一分。", "rom": "Hóng duì, bùguò zhǐ duō yī fēn.", "en": "The red team, but only by one point." }]}]}]},
+    { "unit": 81, "lemma": "排名", "pos": "noun", "rom": "páimíng",
+      "senses": [{ "gloss": ["ranking", "to rank"],
+        "examples": [
+          { "ko": "这所大学的排名每年都在上升。", "rom": "Zhè suǒ dàxué de páimíng měi nián dōu zài shàngshēng.", "en": "This university's ranking goes up every year.", "form": "排名" },
+          { "ko": "他在全国排名第五。", "rom": "Tā zài quánguó páimíng dì wǔ.", "en": "He's ranked fifth in the country.", "form": "排名" }],
+        "dialogues": [{ "form": "排名", "lines": [
+          { "s": "A", "ko": "这次考试你排名第几？", "rom": "Zhè cì kǎoshì nǐ páimíng dì jǐ?", "en": "Where did you rank in this exam?" },
+          { "s": "B", "ko": "第十，比上次前进了五名。", "rom": "Dì shí, bǐ shàng cì qiánjìn le wǔ míng.", "en": "Tenth, up five places on last time." }]}]}]},
+    { "unit": 81, "lemma": "球迷", "pos": "noun", "rom": "qiúmí",
+      "senses": [{ "gloss": ["(sports) fan", "football fan"],
+        "examples": [
+          { "ko": "我爸是个老球迷，每场比赛都看。", "rom": "Wǒ bà shì ge lǎo qiúmí, měi chǎng bǐsài dōu kàn.", "en": "My dad's a lifelong fan and watches every match.", "form": "球迷" },
+          { "ko": "比赛结束后，球迷们在街上庆祝。", "rom": "Bǐsài jiéshù hòu, qiúmímen zài jiē shang qìngzhù.", "en": "After the match, the fans celebrated in the streets.", "form": "球迷" }],
+        "dialogues": [{ "form": "球迷", "lines": [
+          { "s": "A", "ko": "你也是球迷吗？", "rom": "Nǐ yě shì qiúmí ma?", "en": "Are you a fan too?" },
+          { "s": "B", "ko": "算是吧，大比赛我都会看。", "rom": "Suànshì ba, dà bǐsài wǒ dōu huì kàn.", "en": "Sort of. I watch the big matches." }]}]}]},
+    { "unit": 81, "lemma": "全场", "pos": "noun", "rom": "quánchǎng",
+      "senses": [{ "gloss": ["the whole audience", "the whole match", "everything in the shop"],
+        "examples": [
+          { "ko": "他唱完以后，全场都站了起来。", "rom": "Tā chàng wán yǐhòu, quánchǎng dōu zhàn le qǐlái.", "en": "When he finished singing, the whole audience stood up.", "form": "全场" },
+          { "ko": "全场比赛他一个人得了三十分。", "rom": "Quánchǎng bǐsài tā yī ge rén dé le sānshí fēn.", "en": "He scored thirty points on his own over the whole game.", "form": "全场" }],
+        "dialogues": [{ "form": "全场", "lines": [
+          { "s": "A", "ko": "这家店今天全场打八折吗？", "rom": "Zhè jiā diàn jīntiān quánchǎng dǎ bā zhé ma?", "en": "Is everything in this shop 20% off today?" },
+          { "s": "B", "ko": "对，新年活动，只有三天。", "rom": "Duì, xīnnián huódòng, zhǐ yǒu sān tiān.", "en": "Yes, it's a New Year offer, just for three days." }]}]}]},
+    { "unit": 81, "lemma": "胜", "pos": "verb", "rom": "shèng",
+      "senses": [{ "gloss": ["to win", "to beat"],
+        "examples": [
+          { "ko": "我们队三比一胜了对手。", "rom": "Wǒmen duì sān bǐ yī shèng le duìshǒu.", "en": "Our team beat the other side three to one.", "form": "胜" },
+          { "ko": "这次比赛，我们五场胜了四场。", "rom": "Zhè cì bǐsài, wǒmen wǔ chǎng shèng le sì chǎng.", "en": "In this tournament we won four of our five games.", "form": "胜" }],
+        "dialogues": [{ "form": "胜", "lines": [
+          { "s": "A", "ko": "昨天那场谁胜了？", "rom": "Zuótiān nà chǎng shéi shèng le?", "en": "Who won yesterday's game?" },
+          { "s": "B", "ko": "北京队，最后一分钟进的球。", "rom": "Běijīng duì, zuìhòu yī fēnzhōng jìn de qiú.", "en": "Beijing, with a goal in the last minute." }]}]}]},
+    { "unit": 81, "lemma": "胜利", "pos": "noun", "rom": "shènglì",
+      "senses": [{ "gloss": ["victory", "to win"],
+        "examples": [
+          { "ko": "大家为这次胜利干杯！", "rom": "Dàjiā wèi zhè cì shènglì gānbēi!", "en": "Let's all drink to this victory!", "form": "胜利" },
+          { "ko": "只要坚持下去，就一定能胜利。", "rom": "Zhǐyào jiānchí xiàqù, jiù yīdìng néng shènglì.", "en": "As long as we keep going, we're sure to win.", "form": "胜利" }],
+        "dialogues": [{ "form": "胜利", "lines": [
+          { "s": "A", "ko": "比赛怎么样？", "rom": "Bǐsài zěnmeyàng?", "en": "How did the match go?" },
+          { "s": "B", "ko": "胜利了！大家都高兴坏了。", "rom": "Shènglì le! Dàjiā dōu gāoxìng huài le.", "en": "We won! Everyone was over the moon." }]}]}]},
+    { "unit": 81, "lemma": "实力", "pos": "noun", "rom": "shílì",
+      "senses": [{ "gloss": ["strength", "ability", "capability"],
+        "examples": [
+          { "ko": "这两个队的实力差不多。", "rom": "Zhè liǎng ge duì de shílì chàbuduō.", "en": "These two teams are about equally strong.", "form": "实力" },
+          { "ko": "小公司也有实力做大项目。", "rom": "Xiǎo gōngsī yě yǒu shílì zuò dà xiàngmù.", "en": "Small companies can handle big projects too.", "form": "实力" }],
+        "dialogues": [{ "form": "实力", "lines": [
+          { "s": "A", "ko": "你觉得我们能赢吗？", "rom": "Nǐ juéde wǒmen néng yíng ma?", "en": "Do you think we can win?" },
+          { "s": "B", "ko": "能，论实力我们比他们强。", "rom": "Néng, lùn shílì wǒmen bǐ tāmen qiáng.", "en": "Yes. On ability we're better than them." }]}]}]},
+    { "unit": 81, "lemma": "世界杯", "pos": "noun", "rom": "Shìjièbēi",
+      "senses": [{ "gloss": ["World Cup"],
+        "examples": [
+          { "ko": "四年一次的世界杯又要开始了。", "rom": "Sì nián yī cì de Shìjièbēi yòu yào kāishǐ le.", "en": "The World Cup, held every four years, is about to start again.", "form": "世界杯" },
+          { "ko": "世界杯期间，很多人熬夜看球。", "rom": "Shìjièbēi qījiān, hěn duō rén áoyè kàn qiú.", "en": "During the World Cup lots of people stay up late watching football.", "form": "世界杯" }],
+        "dialogues": [{ "form": "世界杯", "lines": [
+          { "s": "A", "ko": "中国队什么时候能进世界杯？", "rom": "Zhōngguó duì shénme shíhou néng jìn Shìjièbēi?", "en": "When will China make it to the World Cup?" },
+          { "s": "B", "ko": "这个问题，球迷问了很多年了。", "rom": "Zhège wèntí, qiúmí wèn le hěn duō nián le.", "en": "Fans have been asking that for years." }]}]}]},
+    { "unit": 81, "lemma": "输", "pos": "verb", "rom": "shū",
+      "senses": [{ "gloss": ["to lose"],
+        "examples": [
+          { "ko": "我们队又输了，真没意思。", "rom": "Wǒmen duì yòu shū le, zhēn méi yìsi.", "en": "Our team lost again. How depressing.", "form": "输" },
+          { "ko": "输了也没关系，下次再努力。", "rom": "Shū le yě méi guānxi, xià cì zài nǔlì.", "en": "It doesn't matter if you lose. Try harder next time.", "form": "输" }],
+        "dialogues": [{ "form": "输", "lines": [
+          { "s": "A", "ko": "跟他下棋，你输过吗？", "rom": "Gēn tā xià qí, nǐ shū guo ma?", "en": "Have you ever lost to him at chess?" },
+          { "s": "B", "ko": "输过很多次，他太厉害了。", "rom": "Shū guo hěn duō cì, tā tài lìhai le.", "en": "Lots of times. He's really good." }]}]}]},
+    { "unit": 81, "lemma": "赢", "pos": "verb", "rom": "yíng",
+      "senses": [{ "gloss": ["to win", "to beat"],
+        "examples": [
+          { "ko": "这场比赛我们一定要赢。", "rom": "Zhè chǎng bǐsài wǒmen yīdìng yào yíng.", "en": "We have to win this match.", "form": "赢" },
+          { "ko": "他打牌从来没赢过我。", "rom": "Tā dǎpái cónglái méi yíng guo wǒ.", "en": "He has never beaten me at cards.", "form": "赢" }],
+        "dialogues": [{ "form": "赢", "lines": [
+          { "s": "A", "ko": "我们赢了！三比零！", "rom": "Wǒmen yíng le! Sān bǐ líng!", "en": "We won! Three-nil!" },
+          { "s": "B", "ko": "太好了，晚上我请大家吃饭！", "rom": "Tài hǎo le, wǎnshang wǒ qǐng dàjiā chīfàn!", "en": "Brilliant! Dinner's on me tonight!" }]}]}]},
+    { "unit": 81, "lemma": "争", "pos": "verb", "rom": "zhēng",
+      "senses": [
+        { "gloss": ["to compete for", "to fight over"],
+          "examples": [
+            { "ko": "两个孩子在争一个玩具。", "rom": "Liǎng ge háizi zài zhēng yī ge wánjù.", "en": "The two children are fighting over a toy.", "form": "争" },
+            { "ko": "这次比赛，大家都在争第一名。", "rom": "Zhè cì bǐsài, dàjiā dōu zài zhēng dì yī míng.", "en": "In this competition everyone is going for first place.", "form": "争" }],
+          "dialogues": [{ "form": "争", "lines": [
+            { "s": "A", "ko": "最后一块蛋糕是我的！", "rom": "Zuìhòu yī kuài dàngāo shì wǒ de!", "en": "The last piece of cake is mine!" },
+            { "s": "B", "ko": "别争了，一人一半吧。", "rom": "Bié zhēng le, yī rén yībàn ba.", "en": "Don't fight over it. Half each." }]}]},
+        { "gloss": ["to argue", "to dispute"],
+          "examples": [
+            { "ko": "为了这件小事，他们争了半天。", "rom": "Wèile zhè jiàn xiǎo shì, tāmen zhēng le bàntiān.", "en": "They argued for ages over this little thing.", "form": "争" },
+            { "ko": "有话好好说，别争来争去的。", "rom": "Yǒu huà hǎohǎo shuō, bié zhēng lái zhēng qù de.", "en": "Talk it over calmly, don't keep arguing.", "form": "争" }],
+          "dialogues": [{ "form": "争", "lines": [
+            { "s": "A", "ko": "你们俩在争什么呢？", "rom": "Nǐmen liǎ zài zhēng shénme ne?", "en": "What are you two arguing about?" },
+            { "s": "B", "ko": "争谁去洗碗。", "rom": "Zhēng shéi qù xǐ wǎn.", "en": "Who's going to do the dishes." }]}]}]}
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "tier": "hsk3",
+  "units": [{ "id": 71, "title": "Factories and building", "goal": "Describe making things, machines, materials and construction." }],
+  "entries": [
+    { "unit": 71, "lemma": "厂", "pos": "noun", "rom": "chǎng", "note": "Usually after what the factory makes: 汽车厂 'car factory', 药厂 'drug factory'.",
+      "senses": [{ "gloss": ["factory", "plant", "works"],
+        "examples": [
+          { "ko": "我爸爸在一家汽车厂工作。", "rom": "Wǒ bàba zài yī jiā qìchē chǎng gōngzuò.", "en": "My dad works at a car factory.", "form": "厂" },
+          { "ko": "厂里最近订单很多，大家都在加班。", "rom": "Chǎng lǐ zuìjìn dìngdān hěn duō, dàjiā dōu zài jiābān.", "en": "The factory has lots of orders lately, so everyone is working overtime.", "form": "厂" }],
+        "dialogues": [{ "form": "厂", "lines": [
+          { "s": "A", "ko": "你们厂有多少工人？", "rom": "Nǐmen chǎng yǒu duōshao gōngrén?", "en": "How many workers does your factory have?" },
+          { "s": "B", "ko": "五百多个，大部分是年轻人。", "rom": "Wǔbǎi duō gè, dàbùfen shì niánqīngrén.", "en": "Over five hundred, mostly young people." }] }] }] },
+
+    { "unit": 71, "lemma": "工厂", "pos": "noun", "rom": "gōngchǎng",
+      "senses": [{ "gloss": ["factory"],
+        "examples": [
+          { "ko": "这家工厂专门生产自行车。", "rom": "Zhè jiā gōngchǎng zhuānmén shēngchǎn zìxíngchē.", "en": "This factory makes bicycles.", "form": "工厂" },
+          { "ko": "城里的工厂都搬到郊区去了。", "rom": "Chéng lǐ de gōngchǎng dōu bān dào jiāoqū qù le.", "en": "The factories in the city have all moved out to the suburbs.", "form": "工厂" }],
+        "dialogues": [{ "form": "工厂", "lines": [
+          { "s": "A", "ko": "毕业以后你想去哪儿工作？", "rom": "Bìyè yǐhòu nǐ xiǎng qù nǎr gōngzuò?", "en": "Where do you want to work after you graduate?" },
+          { "s": "B", "ko": "我是学机械的，可能先去工厂干几年。", "rom": "Wǒ shì xué jīxiè de, kěnéng xiān qù gōngchǎng gàn jǐ nián.", "en": "I studied mechanical engineering, so I'll probably work in a factory for a few years first." }] }] }] },
+
+    { "unit": 71, "lemma": "工具", "pos": "noun", "rom": "gōngjù",
+      "senses": [{ "gloss": ["tool", "means"],
+        "examples": [
+          { "ko": "修车的工具都在后面的箱子里。", "rom": "Xiū chē de gōngjù dōu zài hòumiàn de xiāngzi lǐ.", "en": "The tools for fixing the car are all in the box at the back.", "form": "工具" },
+          { "ko": "手机已经成了生活中最重要的工具。", "rom": "Shǒujī yǐjīng chéng le shēnghuó zhōng zuì zhòngyào de gōngjù.", "en": "The phone has become the most important tool in daily life.", "form": "工具" }],
+        "dialogues": [{ "form": "工具", "lines": [
+          { "s": "A", "ko": "门锁坏了，家里有工具吗？", "rom": "Ménsuǒ huài le, jiā lǐ yǒu gōngjù ma?", "en": "The door lock is broken. Do we have any tools?" },
+          { "s": "B", "ko": "有，在床下面，我去拿。", "rom": "Yǒu, zài chuáng xiàmiàn, wǒ qù ná.", "en": "Yes, under the bed. I'll get them." }] }] }] },
+
+    { "unit": 71, "lemma": "工业", "pos": "noun", "rom": "gōngyè",
+      "senses": [{ "gloss": ["industry"],
+        "examples": [
+          { "ko": "这个城市的工业很发达。", "rom": "Zhège chéngshì de gōngyè hěn fādá.", "en": "This city has a lot of industry.", "form": "工业" },
+          { "ko": "汽车工业给很多人带来了工作。", "rom": "Qìchē gōngyè gěi hěn duō rén dài lái le gōngzuò.", "en": "The car industry has brought jobs to a lot of people.", "form": "工业" }],
+        "dialogues": [{ "form": "工业", "lines": [
+          { "s": "A", "ko": "你老家那边的人主要做什么？", "rom": "Nǐ lǎojiā nàbiān de rén zhǔyào zuò shénme?", "en": "What do people mostly do back in your hometown?" },
+          { "s": "B", "ko": "以前种地，现在工业越来越多了。", "rom": "Yǐqián zhòng dì, xiànzài gōngyè yuè lái yuè duō le.", "en": "They used to farm, but now there's more and more industry." }] }] }] },
+
+    { "unit": 71, "lemma": "机器", "pos": "noun", "rom": "jīqì",
+      "senses": [{ "gloss": ["machine", "machinery"],
+        "examples": [
+          { "ko": "这台机器一个小时能做一千个杯子。", "rom": "Zhè tái jīqì yī gè xiǎoshí néng zuò yīqiān gè bēizi.", "en": "This machine can make a thousand cups an hour.", "form": "机器" },
+          { "ko": "以后很多工作可能会被机器代替。", "rom": "Yǐhòu hěn duō gōngzuò kěnéng huì bèi jīqì dàitì.", "en": "In the future a lot of jobs may be replaced by machines.", "form": "机器" }],
+        "dialogues": [{ "form": "机器", "lines": [
+          { "s": "A", "ko": "机器怎么突然停了？", "rom": "Jīqì zěnme tūrán tíng le?", "en": "Why has the machine suddenly stopped?" },
+          { "s": "B", "ko": "好像出了点儿问题，我叫师傅来看看。", "rom": "Hǎoxiàng chū le diǎnr wèntí, wǒ jiào shīfu lái kànkan.", "en": "Looks like something's wrong. I'll get the technician to take a look." }] }] }] },
+
+    { "unit": 71, "lemma": "加工", "pos": "verb", "rom": "jiāgōng",
+      "senses": [{ "gloss": ["to process", "to work (materials)"],
+        "examples": [
+          { "ko": "这些水果要加工成果汁。", "rom": "Zhèxiē shuǐguǒ yào jiāgōng chéng guǒzhī.", "en": "This fruit is going to be made into juice.", "form": "加工" },
+          { "ko": "加工过的食品最好少吃。", "rom": "Jiāgōng guo de shípǐn zuìhǎo shǎo chī.", "en": "It's best not to eat too much processed food.", "form": "加工" }],
+        "dialogues": [{ "form": "加工", "lines": [
+          { "s": "A", "ko": "这些木头要运到哪儿去？", "rom": "Zhèxiē mùtou yào yùn dào nǎr qù?", "en": "Where is this wood going?" },
+          { "s": "B", "ko": "先运到工厂加工，再做成桌子。", "rom": "Xiān yùn dào gōngchǎng jiāgōng, zài zuò chéng zhuōzi.", "en": "First to the factory to be processed, then it'll be made into tables." }] }] }] },
+
+    { "unit": 71, "lemma": "建", "pos": "verb", "rom": "jiàn",
+      "senses": [{ "gloss": ["to build", "to set up"],
+        "examples": [
+          { "ko": "我们小区旁边要建一个新公园。", "rom": "Wǒmen xiǎoqū pángbiān yào jiàn yī gè xīn gōngyuán.", "en": "They're going to build a new park next to our housing estate.", "form": "建" },
+          { "ko": "这座桥是一百多年前建的。", "rom": "Zhè zuò qiáo shì yībǎi duō nián qián jiàn de.", "en": "This bridge was built over a hundred years ago.", "form": "建" }],
+        "dialogues": [{ "form": "建", "lines": [
+          { "s": "A", "ko": "那边在建什么？", "rom": "Nàbiān zài jiàn shénme?", "en": "What are they building over there?" },
+          { "s": "B", "ko": "听说是一家大医院，明年就能用了。", "rom": "Tīngshuō shì yī jiā dà yīyuàn, míngnián jiù néng yòng le.", "en": "I hear it's a big hospital. It should open next year." }] }] }] },
+
+    { "unit": 71, "lemma": "建成", "pos": "verb", "rom": "jiànchéng",
+      "senses": [{ "gloss": ["to finish building", "to complete (a building or project)"],
+        "examples": [
+          { "ko": "新机场明年年底建成。", "rom": "Xīn jīchǎng míngnián niándǐ jiànchéng.", "en": "The new airport will be finished at the end of next year.", "form": "建成" },
+          { "ko": "地铁五号线建成以后，上班方便多了。", "rom": "Dìtiě wǔ hào xiàn jiànchéng yǐhòu, shàngbān fāngbiàn duō le.", "en": "Since Metro Line 5 opened, getting to work is much easier.", "form": "建成" }],
+        "dialogues": [{ "form": "建成", "lines": [
+          { "s": "A", "ko": "这个体育馆是什么时候建成的？", "rom": "Zhège tǐyùguǎn shì shénme shíhou jiànchéng de?", "en": "When was this stadium completed?" },
+          { "s": "B", "ko": "十几年前，那时候是城里最大的。", "rom": "Shí jǐ nián qián, nà shíhou shì chéng lǐ zuì dà de.", "en": "Over ten years ago. Back then it was the biggest in the city." }] }] }] },
+
+    { "unit": 71, "lemma": "建设", "pos": "verb", "rom": "jiànshè", "note": "Used for big projects: cities, roads, the country. For one building, use 建.",
+      "senses": [{ "gloss": ["to build", "to develop", "construction"],
+        "examples": [
+          { "ko": "国家花了很多钱建设农村的路。", "rom": "Guójiā huā le hěn duō qián jiànshè nóngcūn de lù.", "en": "The country has spent a lot of money building roads in the countryside.", "form": "建设" },
+          { "ko": "城市建设需要很长时间。", "rom": "Chéngshì jiànshè xūyào hěn cháng shíjiān.", "en": "Developing a city takes a long time.", "form": "建设" }],
+        "dialogues": [{ "form": "建设", "lines": [
+          { "s": "A", "ko": "你好久没回老家了吧？", "rom": "Nǐ hǎo jiǔ méi huí lǎojiā le ba?", "en": "You haven't been back to your hometown for ages, have you?" },
+          { "s": "B", "ko": "是啊，听说那边建设得很快，高楼越来越多。", "rom": "Shì a, tīngshuō nàbiān jiànshè de hěn kuài, gāolóu yuè lái yuè duō.", "en": "No. I hear it's developing fast, with more and more tall buildings." }] }] }] },
+
+    { "unit": 71, "lemma": "木头", "pos": "noun", "rom": "mùtou",
+      "senses": [{ "gloss": ["wood", "timber"],
+        "examples": [
+          { "ko": "这张桌子是木头做的。", "rom": "Zhè zhāng zhuōzi shì mùtou zuò de.", "en": "This table is made of wood.", "form": "木头" },
+          { "ko": "这座老房子是木头的，已经有一百年了。", "rom": "Zhè zuò lǎo fángzi shì mùtou de, yǐjīng yǒu yībǎi nián le.", "en": "This old house is made of wood. It's already a hundred years old.", "form": "木头" }],
+        "dialogues": [{ "form": "木头", "lines": [
+          { "s": "A", "ko": "这只小马是你自己做的？", "rom": "Zhè zhī xiǎo mǎ shì nǐ zìjǐ zuò de?", "en": "Did you make this little horse yourself?" },
+          { "s": "B", "ko": "对，用一块旧木头做的，做了一个星期。", "rom": "Duì, yòng yī kuài jiù mùtou zuò de, zuò le yī gè xīngqī.", "en": "Yes, out of an old piece of wood. It took me a week." }] }] }] },
+
+    { "unit": 71, "lemma": "设备", "pos": "noun", "rom": "shèbèi",
+      "senses": [{ "gloss": ["equipment", "facilities"],
+        "examples": [
+          { "ko": "这家医院的设备都是新的。", "rom": "Zhè jiā yīyuàn de shèbèi dōu shì xīn de.", "en": "All the equipment in this hospital is new.", "form": "设备" },
+          { "ko": "开会用的设备我已经检查过了。", "rom": "Kāi huì yòng de shèbèi wǒ yǐjīng jiǎnchá guo le.", "en": "I've already checked the equipment for the meeting.", "form": "设备" }],
+        "dialogues": [{ "form": "设备", "lines": [
+          { "s": "A", "ko": "这个健身房怎么样？", "rom": "Zhège jiànshēnfáng zěnmeyàng?", "en": "What's this gym like?" },
+          { "s": "B", "ko": "设备不错，就是人太多了。", "rom": "Shèbèi bùcuò, jiùshì rén tài duō le.", "en": "The equipment's good, but it's too crowded." }] }] }] },
+
+    { "unit": 71, "lemma": "生产", "pos": "verb", "rom": "shēngchǎn",
+      "senses": [{ "gloss": ["to produce", "to manufacture", "production"],
+        "examples": [
+          { "ko": "我们厂一天能生产五千台手机。", "rom": "Wǒmen chǎng yī tiān néng shēngchǎn wǔqiān tái shǒujī.", "en": "Our factory can make five thousand phones a day.", "form": "生产" },
+          { "ko": "这种药是哪个国家生产的？", "rom": "Zhè zhǒng yào shì nǎge guójiā shēngchǎn de?", "en": "Which country makes this medicine?", "form": "生产" }],
+        "dialogues": [{ "form": "生产", "lines": [
+          { "s": "A", "ko": "你们的衣服都在哪儿生产？", "rom": "Nǐmen de yīfu dōu zài nǎr shēngchǎn?", "en": "Where are your clothes made?" },
+          { "s": "B", "ko": "大部分在广东，少数在浙江。", "rom": "Dàbùfen zài Guǎngdōng, shǎoshù zài Zhèjiāng.", "en": "Mostly in Guangdong, a few in Zhejiang." }] }] }] },
+
+    { "unit": 71, "lemma": "石头", "pos": "noun", "rom": "shítou",
+      "senses": [{ "gloss": ["stone", "rock"],
+        "examples": [
+          { "ko": "河边有很多漂亮的石头。", "rom": "Hé biān yǒu hěn duō piàoliang de shítou.", "en": "There are lots of pretty stones by the river.", "form": "石头" },
+          { "ko": "小心，路中间有块大石头。", "rom": "Xiǎoxīn, lù zhōngjiān yǒu kuài dà shítou.", "en": "Careful, there's a big rock in the middle of the road.", "form": "石头" }],
+        "dialogues": [{ "form": "石头", "lines": [
+          { "s": "A", "ko": "你的包里怎么这么重？", "rom": "Nǐ de bāo lǐ zěnme zhème zhòng?", "en": "Why is your bag so heavy?" },
+          { "s": "B", "ko": "我在海边捡了几块石头，想带回家。", "rom": "Wǒ zài hǎibiān jiǎn le jǐ kuài shítou, xiǎng dài huí jiā.", "en": "I picked up a few stones on the beach. I want to take them home." }] }] }] },
+
+    { "unit": 71, "lemma": "石油", "pos": "noun", "rom": "shíyóu",
+      "senses": [{ "gloss": ["oil", "petroleum"],
+        "examples": [
+          { "ko": "这个地方地下有很多石油。", "rom": "Zhège dìfang dìxià yǒu hěn duō shíyóu.", "en": "There's a lot of oil under the ground here.", "form": "石油" },
+          { "ko": "石油价格一涨，机票也跟着贵了。", "rom": "Shíyóu jiàgé yī zhǎng, jīpiào yě gēn zhe guì le.", "en": "As soon as oil prices go up, plane tickets get more expensive too.", "form": "石油" }],
+        "dialogues": [{ "form": "石油", "lines": [
+          { "s": "A", "ko": "你哥哥在哪儿工作？", "rom": "Nǐ gēge zài nǎr gōngzuò?", "en": "Where does your brother work?" },
+          { "s": "B", "ko": "在一家石油公司，常常要去新疆。", "rom": "Zài yī jiā shíyóu gōngsī, chángcháng yào qù Xīnjiāng.", "en": "At an oil company, with lots of trips to Xinjiang." }] }] }] },
+
+    { "unit": 71, "lemma": "铁", "pos": "noun", "rom": "tiě",
+      "senses": [{ "gloss": ["iron"],
+        "examples": [
+          { "ko": "这个门是铁的，很结实。", "rom": "Zhège mén shì tiě de, hěn jiēshi.", "en": "This door is iron. It's very solid.", "form": "铁" },
+          { "ko": "这口铁锅我已经用了十年了。", "rom": "Zhè kǒu tiě guō wǒ yǐjīng yòng le shí nián le.", "en": "I've been using this iron wok for ten years.", "form": "铁" }],
+        "dialogues": [{ "form": "铁", "lines": [
+          { "s": "A", "ko": "这把椅子是什么做的？好重啊。", "rom": "Zhè bǎ yǐzi shì shénme zuò de? Hǎo zhòng a.", "en": "What's this chair made of? It's so heavy." },
+          { "s": "B", "ko": "是铁的，用多少年都不会坏。", "rom": "Shì tiě de, yòng duōshao nián dōu bù huì huài.", "en": "Iron. It'll never break, however many years you use it." }] }] }] },
+
+    { "unit": 71, "lemma": "造", "pos": "verb", "rom": "zào",
+      "senses": [{ "gloss": ["to make", "to build"],
+        "examples": [
+          { "ko": "这条船是在上海造的。", "rom": "Zhè tiáo chuán shì zài Shànghǎi zào de.", "en": "This ship was built in Shanghai.", "form": "造" },
+          { "ko": "老师让我们用这个词造句。", "rom": "Lǎoshī ràng wǒmen yòng zhège cí zào jù.", "en": "The teacher had us make sentences with this word.", "form": "造" }],
+        "dialogues": [{ "form": "造", "lines": [
+          { "s": "A", "ko": "这家公司是做什么的？", "rom": "Zhè jiā gōngsī shì zuò shénme de?", "en": "What does this company do?" },
+          { "s": "B", "ko": "造汽车的，在全国都很有名。", "rom": "Zào qìchē de, zài quán guó dōu hěn yǒumíng.", "en": "It makes cars. It's well known all over the country." }] }] }] },
+
+    { "unit": 71, "lemma": "制造", "pos": "verb", "rom": "zhìzào",
+      "senses": [{ "gloss": ["to manufacture", "to make", "to create"],
+        "examples": [
+          { "ko": "这些零件都是中国制造的。", "rom": "Zhèxiē língjiàn dōu shì Zhōngguó zhìzào de.", "en": "These parts were all made in China.", "form": "制造" },
+          { "ko": "别再给大家制造麻烦了。", "rom": "Bié zài gěi dàjiā zhìzào máfan le.", "en": "Stop causing trouble for everyone.", "form": "制造" }],
+        "dialogues": [{ "form": "制造", "lines": [
+          { "s": "A", "ko": "这个电视是哪儿制造的？", "rom": "Zhège diànshì shì nǎr zhìzào de?", "en": "Where was this TV made?" },
+          { "s": "B", "ko": "你看后面，上面写着“中国制造”。", "rom": "Nǐ kàn hòumiàn, shàngmiàn xiě zhe \"Zhōngguó zhìzào\".", "en": "Look at the back. It says \"Made in China\"." }] }] }] },
+
+    { "unit": 71, "lemma": "制作", "pos": "verb", "rom": "zhìzuò", "note": "Used for making food, crafts, videos and programmes; 制造 is for factories and machines.",
+      "senses": [{ "gloss": ["to make", "to produce"],
+        "examples": [
+          { "ko": "这个视频是我自己制作的。", "rom": "Zhège shìpín shì wǒ zìjǐ zhìzuò de.", "en": "I made this video myself.", "form": "制作" },
+          { "ko": "这家店的面包都是手工制作的。", "rom": "Zhè jiā diàn de miànbāo dōu shì shǒugōng zhìzuò de.", "en": "All the bread in this shop is handmade.", "form": "制作" }],
+        "dialogues": [{ "form": "制作", "lines": [
+          { "s": "A", "ko": "这个节目制作得真好！", "rom": "Zhège jiémù zhìzuò de zhēn hǎo!", "en": "This programme is really well made!" },
+          { "s": "B", "ko": "是啊，听说做了两年才完成。", "rom": "Shì a, tīngshuō zuò le liǎng nián cái wánchéng.", "en": "Yes, I heard it took two years to finish." }] }] }] }
+  ]
+}

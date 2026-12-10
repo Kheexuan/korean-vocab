@@ -1,0 +1,183 @@
+{
+  "tier": "hsk3",
+  "units": [{ "id": 101, "title": "Family and generations", "goal": "Talk about parents, children, relatives, ages and men and women." }],
+  "entries": [
+    { "unit": 101, "lemma": "父母", "pos": "noun", "rom": "fùmǔ",
+      "senses": [{ "gloss": ["parents", "father and mother"],
+        "examples": [
+          { "ko": "我父母都退休了，住在老家。", "rom": "Wǒ fùmǔ dōu tuìxiū le, zhù zài lǎojiā.", "en": "My parents are both retired and live in my hometown.", "form": "父母" },
+          { "ko": "工作再忙，也要常给父母打电话。", "rom": "Gōngzuò zài máng, yě yào cháng gěi fùmǔ dǎ diànhuà.", "en": "However busy work gets, you should call your parents often.", "form": "父母" }],
+        "dialogues": [{ "form": "父母", "lines": [
+          { "s": "A", "ko": "你父母同意你去外地工作吗？", "rom": "Nǐ fùmǔ tóngyì nǐ qù wàidì gōngzuò ma?", "en": "Are your parents OK with you working in another city?" },
+          { "s": "B", "ko": "一开始不同意，后来我说服他们了。", "rom": "Yī kāishǐ bù tóngyì, hòulái wǒ shuōfú tāmen le.", "en": "Not at first, but I talked them round in the end." }] }] }] },
+
+    { "unit": 101, "lemma": "父亲", "pos": "noun", "rom": "fùqīn", "note": "More formal than 爸爸: used in writing and when talking about someone's father politely.",
+      "senses": [{ "gloss": ["father"],
+        "examples": [
+          { "ko": "我父亲年轻的时候当过老师。", "rom": "Wǒ fùqīn niánqīng de shíhou dāng guo lǎoshī.", "en": "My father worked as a teacher as a young man.", "form": "父亲" },
+          { "ko": "他把第一个月的工资都给了父亲。", "rom": "Tā bǎ dì yī ge yuè de gōngzī dōu gěi le fùqīn.", "en": "He gave his whole first month's pay to his father.", "form": "父亲" }],
+        "dialogues": [{ "form": "父亲", "lines": [
+          { "s": "A", "ko": "您父亲身体还好吗？", "rom": "Nín fùqīn shēntǐ hái hǎo ma?", "en": "How is your father's health?" },
+          { "s": "B", "ko": "挺好的，他每天早上还去公园打太极拳。", "rom": "Tǐng hǎo de, tā měi tiān zǎoshang hái qù gōngyuán dǎ tàijíquán.", "en": "Pretty good. He still does tai chi in the park every morning." }] }] }] },
+
+    { "unit": 101, "lemma": "母亲", "pos": "noun", "rom": "mǔqīn", "note": "More formal than 妈妈. 母亲节 is Mother's Day.",
+      "senses": [{ "gloss": ["mother"],
+        "examples": [
+          { "ko": "母亲节那天，我给妈妈买了一束花。", "rom": "Mǔqīn Jié nà tiān, wǒ gěi māma mǎi le yī shù huā.", "en": "On Mother's Day I bought Mum a bunch of flowers.", "form": "母亲" },
+          { "ko": "她的母亲是一名医生。", "rom": "Tā de mǔqīn shì yī míng yīshēng.", "en": "Her mother is a doctor.", "form": "母亲" }],
+        "dialogues": [{ "form": "母亲", "lines": [
+          { "s": "A", "ko": "表格上要写母亲的名字和工作单位。", "rom": "Biǎogé shang yào xiě mǔqīn de míngzi hé gōngzuò dānwèi.", "en": "The form asks for your mother's name and workplace." },
+          { "s": "B", "ko": "好的，我妈退休了，单位写什么？", "rom": "Hǎo de, wǒ mā tuìxiū le, dānwèi xiě shénme?", "en": "OK. My mum's retired, so what do I put for workplace?" }] }] }] },
+
+    { "unit": 101, "lemma": "子女", "pos": "noun", "rom": "zǐnǚ", "note": "A formal word for someone's children (sons and daughters), common on forms and in the news.",
+      "senses": [{ "gloss": ["children", "sons and daughters"],
+        "examples": [
+          { "ko": "很多老人的子女都在外地工作。", "rom": "Hěn duō lǎorén de zǐnǚ dōu zài wàidì gōngzuò.", "en": "Many old people's children work in other cities.", "form": "子女" },
+          { "ko": "父母都希望子女过得好。", "rom": "Fùmǔ dōu xīwàng zǐnǚ guò de hǎo.", "en": "All parents want their children to have a good life.", "form": "子女" }],
+        "dialogues": [{ "form": "子女", "lines": [
+          { "s": "A", "ko": "这个房子子女可以一起住吗？", "rom": "Zhège fángzi zǐnǚ kěyǐ yīqǐ zhù ma?", "en": "Can children live in this flat too?" },
+          { "s": "B", "ko": "可以，但是要先去社区登记。", "rom": "Kěyǐ, dànshì yào xiān qù shèqū dēngjì.", "en": "Yes, but you need to register with the community office first." }] }] }] },
+
+    { "unit": 101, "lemma": "亲", "pos": "adjective", "rom": "qīn",
+      "senses": [
+        { "gloss": ["related by blood", "one's own", "close"], "note": "亲哥哥 is your own brother, not a cousin.",
+          "examples": [
+            { "ko": "他们俩是亲兄弟，长得很像。", "rom": "Tāmen liǎ shì qīn xiōngdì, zhǎng de hěn xiàng.", "en": "The two of them are real brothers, and they look very alike.", "form": "亲" },
+            { "ko": "奶奶对我们比对亲孙子还好。", "rom": "Nǎinai duì wǒmen bǐ duì qīn sūnzi hái hǎo.", "en": "Grandma treats us even better than real grandchildren.", "form": "亲" }],
+          "dialogues": [{ "form": "亲", "lines": [
+            { "s": "A", "ko": "小李是你亲妹妹吗？", "rom": "Xiǎo Lǐ shì nǐ qīn mèimei ma?", "en": "Is Xiao Li your actual sister?" },
+            { "s": "B", "ko": "不是，是我表妹，不过我们从小一起长大。", "rom": "Bù shì, shì wǒ biǎomèi, bùguò wǒmen cóngxiǎo yīqǐ zhǎngdà.", "en": "No, my cousin. But we grew up together." }] }] },
+        { "gloss": ["to kiss"],
+          "examples": [
+            { "ko": "妈妈亲了亲孩子的脸。", "rom": "Māma qīn le qīn háizi de liǎn.", "en": "The mother kissed the child's cheek.", "form": "亲" },
+            { "ko": "宝宝，来，亲奶奶一下。", "rom": "Bǎobao, lái, qīn nǎinai yīxià.", "en": "Come on, sweetie, give Grandma a kiss.", "form": "亲" }],
+          "dialogues": [{ "form": "亲", "lines": [
+            { "s": "A", "ko": "你女儿真可爱，见谁都要亲一下。", "rom": "Nǐ nǚ'ér zhēn kě'ài, jiàn shéi dōu yào qīn yīxià.", "en": "Your daughter is so sweet. Always wanting to kiss everyone." },
+            { "s": "B", "ko": "是啊，在家里也是这样。", "rom": "Shì a, zài jiāli yě shì zhèyàng.", "en": "Yes, it's the same at home." }] }] }] },
+
+    { "unit": 101, "lemma": "亲人", "pos": "noun", "rom": "qīnrén",
+      "senses": [{ "gloss": ["family", "relatives", "loved ones"],
+        "examples": [
+          { "ko": "春节是和亲人团聚的日子。", "rom": "Chūnjié shì hé qīnrén tuánjù de rìzi.", "en": "Spring Festival is a time to be together with family.", "form": "亲人" },
+          { "ko": "在外地工作，最想的就是亲人。", "rom": "Zài wàidì gōngzuò, zuì xiǎng de jiù shì qīnrén.", "en": "Working far from home, what you miss most is your family.", "form": "亲人" }],
+        "dialogues": [{ "form": "亲人", "lines": [
+          { "s": "A", "ko": "你在北京有亲人吗？", "rom": "Nǐ zài Běijīng yǒu qīnrén ma?", "en": "Do you have any relatives in Beijing?" },
+          { "s": "B", "ko": "有个舅舅，不过我们很少见面。", "rom": "Yǒu ge jiùjiu, bùguò wǒmen hěn shǎo jiànmiàn.", "en": "An uncle, but we rarely see each other." }] }] }] },
+
+    { "unit": 101, "lemma": "家属", "pos": "noun", "rom": "jiāshǔ", "note": "A formal word for a person's family members, used in hospitals, at work and in official notices.",
+      "senses": [{ "gloss": ["family members", "relatives", "dependants"],
+        "examples": [
+          { "ko": "手术前，医生要和病人家属谈话。", "rom": "Shǒushù qián, yīshēng yào hé bìngrén jiāshǔ tánhuà.", "en": "Before the operation, the doctor needs to talk with the patient's family.", "form": "家属" },
+          { "ko": "公司年会可以带家属参加。", "rom": "Gōngsī niánhuì kěyǐ dài jiāshǔ cānjiā.", "en": "You can bring family members to the company's annual party.", "form": "家属" }],
+        "dialogues": [{ "form": "家属", "lines": [
+          { "s": "A", "ko": "请问您是三号床的家属吗？", "rom": "Qǐngwèn nín shì sān hào chuáng de jiāshǔ ma?", "en": "Excuse me, are you family of the patient in bed 3?" },
+          { "s": "B", "ko": "对，我是他儿子。有什么事吗？", "rom": "Duì, wǒ shì tā érzi. Yǒu shénme shì ma?", "en": "Yes, I'm his son. Is something wrong?" }] }] }] },
+
+    { "unit": 101, "lemma": "老太太", "pos": "noun", "rom": "lǎotàitai", "note": "Polite and friendly when talking about an old woman. To address her directly, 阿姨 or 奶奶 is more usual.",
+      "senses": [{ "gloss": ["old lady", "elderly woman"],
+        "examples": [
+          { "ko": "楼下的老太太每天早上都去跳舞。", "rom": "Lóu xià de lǎotàitai měi tiān zǎoshang dōu qù tiàowǔ.", "en": "The old lady downstairs goes dancing every morning.", "form": "老太太" },
+          { "ko": "地铁上，一个小伙子给老太太让了座。", "rom": "Dìtiě shang, yī ge xiǎohuǒzi gěi lǎotàitai ràng le zuò.", "en": "On the subway, a young man offered an old lady a seat.", "form": "老太太" }],
+        "dialogues": [{ "form": "老太太", "lines": [
+          { "s": "A", "ko": "刚才那位老太太是谁啊？", "rom": "Gāngcái nà wèi lǎotàitai shì shéi a?", "en": "Who was that old lady just now?" },
+          { "s": "B", "ko": "是我们小区的，她八十多了，身体还特别好。", "rom": "Shì wǒmen xiǎoqū de, tā bāshí duō le, shēntǐ hái tèbié hǎo.", "en": "She lives on our estate. She's over eighty and still really healthy." }] }] }] },
+
+    { "unit": 101, "lemma": "老头儿", "pos": "noun", "rom": "lǎotóur", "note": "Casual, and can sound rude to someone's face. To address an old man, say 大爷 or 爷爷.",
+      "senses": [{ "gloss": ["old man", "old guy"],
+        "examples": [
+          { "ko": "公园里有几个老头儿在下棋。", "rom": "Gōngyuán li yǒu jǐ ge lǎotóur zài xià qí.", "en": "A few old men are playing chess in the park.", "form": "老头儿" },
+          { "ko": "那个老头儿脾气很好，大家都喜欢他。", "rom": "Nàge lǎotóur píqi hěn hǎo, dàjiā dōu xǐhuan tā.", "en": "That old man is very good-natured. Everyone likes him.", "form": "老头儿" }],
+        "dialogues": [{ "form": "老头儿", "lines": [
+          { "s": "A", "ko": "你爸退休以后在家干什么？", "rom": "Nǐ bà tuìxiū yǐhòu zài jiā gàn shénme?", "en": "What's your dad up to these days, since retiring?" },
+          { "s": "B", "ko": "他天天跟几个老头儿钓鱼，比上班还忙。", "rom": "Tā tiāntiān gēn jǐ ge lǎotóur diàoyú, bǐ shàngbān hái máng.", "en": "He goes fishing with some old guys every day. He's busier than when he was working." }] }] }] },
+
+    { "unit": 101, "lemma": "年纪", "pos": "noun", "rom": "niánjì", "note": "您多大年纪了？ is the polite way to ask an older person's age.",
+      "senses": [{ "gloss": ["age (of a person)"],
+        "examples": [
+          { "ko": "爷爷年纪大了，耳朵不太好。", "rom": "Yéye niánjì dà le, ěrduo bù tài hǎo.", "en": "Grandpa is getting on and can't hear very well.", "form": "年纪" },
+          { "ko": "她年纪不大，可是经验很丰富。", "rom": "Tā niánjì bù dà, kěshì jīngyàn hěn fēngfù.", "en": "She isn't old, but she has a lot of experience.", "form": "年纪" }],
+        "dialogues": [{ "form": "年纪", "lines": [
+          { "s": "A", "ko": "大爷，您今年多大年纪了？", "rom": "Dàye, nín jīnnián duō dà niánjì le?", "en": "Sir, how old are you this year?" },
+          { "s": "B", "ko": "七十五了，还能骑自行车呢！", "rom": "Qīshíwǔ le, hái néng qí zìxíngchē ne!", "en": "Seventy-five, and I can still ride a bike!" }] }] }] },
+
+    { "unit": 101, "lemma": "姑娘", "pos": "noun", "rom": "gūniang",
+      "senses": [{ "gloss": ["girl", "young woman", "daughter"],
+        "examples": [
+          { "ko": "那个穿红衣服的姑娘是新来的同事。", "rom": "Nàge chuān hóng yīfu de gūniang shì xīn lái de tóngshì.", "en": "The young woman in red is a new colleague.", "form": "姑娘" },
+          { "ko": "老王家的姑娘今年考上大学了。", "rom": "Lǎo Wáng jiā de gūniang jīnnián kǎo shàng dàxué le.", "en": "Lao Wang's daughter got into university this year.", "form": "姑娘" }],
+        "dialogues": [{ "form": "姑娘", "lines": [
+          { "s": "A", "ko": "姑娘，去火车站怎么走？", "rom": "Gūniang, qù huǒchēzhàn zěnme zǒu?", "en": "Excuse me, miss, how do I get to the train station?" },
+          { "s": "B", "ko": "您往前走，到路口右转就是。", "rom": "Nín wǎng qián zǒu, dào lùkǒu yòu zhuǎn jiù shì.", "en": "Go straight on and turn right at the junction. It's right there." }] }] }] },
+
+    { "unit": 101, "lemma": "男子", "pos": "noun", "rom": "nánzǐ", "note": "Formal: used in sport (男子100米), the news and notices. In conversation say 男的 or 男人.",
+      "senses": [{ "gloss": ["man", "male", "men's (in sport)"],
+        "examples": [
+          { "ko": "他拿了男子一百米的第一名。", "rom": "Tā ná le nánzǐ yībǎi mǐ de dì yī míng.", "en": "He won the men's 100 metres.", "form": "男子" },
+          { "ko": "警察说，一名男子在路边捡到了钱包。", "rom": "Jǐngchá shuō, yī míng nánzǐ zài lù biān jiǎn dào le qiánbāo.", "en": "The police said a man found the wallet by the road.", "form": "男子" }],
+        "dialogues": [{ "form": "男子", "lines": [
+          { "s": "A", "ko": "今天晚上有什么比赛？", "rom": "Jīntiān wǎnshang yǒu shénme bǐsài?", "en": "What's on tonight?" },
+          { "s": "B", "ko": "男子篮球决赛，咱们一起看吧。", "rom": "Nánzǐ lánqiú juésài, zánmen yīqǐ kàn ba.", "en": "The men's basketball final. Let's watch it together." }] }] }] },
+
+    { "unit": 101, "lemma": "女子", "pos": "noun", "rom": "nǚzǐ", "note": "Formal: used in sport, the news and notices. In conversation say 女的 or 女人.",
+      "senses": [{ "gloss": ["woman", "female", "women's (in sport)"],
+        "examples": [
+          { "ko": "中国女子排球队又赢了。", "rom": "Zhōngguó nǚzǐ páiqiú duì yòu yíng le.", "en": "The Chinese women's volleyball team won again.", "form": "女子" },
+          { "ko": "一名年轻女子把孩子送到了医院。", "rom": "Yī míng niánqīng nǚzǐ bǎ háizi sòng dào le yīyuàn.", "en": "A young woman took the child to hospital.", "form": "女子" }],
+        "dialogues": [{ "form": "女子", "lines": [
+          { "s": "A", "ko": "你报名参加马拉松了吗？", "rom": "Nǐ bàomíng cānjiā mǎlāsōng le ma?", "en": "Did you sign up for the marathon?" },
+          { "s": "B", "ko": "报了，我跑女子半程。", "rom": "Bào le, wǒ pǎo nǚzǐ bànchéng.", "en": "Yes, I'm running the women's half." }] }] }] },
+
+    { "unit": 101, "lemma": "性", "pos": "noun", "rom": "xìng",
+      "senses": [
+        { "gloss": ["sex", "gender"], "note": "Mostly in words like 男性 'male', 女性 'female' and 性别 'gender'.",
+          "examples": [
+            { "ko": "这个职位男性女性都可以申请。", "rom": "Zhège zhíwèi nánxìng nǚxìng dōu kěyǐ shēnqǐng.", "en": "Both men and women can apply for this job.", "form": "性" },
+            { "ko": "我们公司女性员工比较多。", "rom": "Wǒmen gōngsī nǚxìng yuángōng bǐjiào duō.", "en": "Our company has quite a lot of female staff.", "form": "性" }],
+          "dialogues": [{ "form": "性", "lines": [
+            { "s": "A", "ko": "这款手表是男性用的吗？", "rom": "Zhè kuǎn shǒubiǎo shì nánxìng yòng de ma?", "en": "Is this watch for men?" },
+            { "s": "B", "ko": "男女都可以戴，很多女性也喜欢。", "rom": "Nán nǚ dōu kěyǐ dài, hěn duō nǚxìng yě xǐhuan.", "en": "Anyone can wear it. Lots of women like it too." }] }] },
+        { "gloss": ["nature", "character", "-ness"], "note": "After another word it makes a noun of quality: 重要性 'importance', 可能性 'possibility'.",
+          "examples": [
+            { "ko": "大家都明白这件事的重要性。", "rom": "Dàjiā dōu míngbai zhè jiàn shì de zhòngyàoxìng.", "en": "Everyone understands how important this is.", "form": "性", "compound": true },
+            { "ko": "明天下雨的可能性不大。", "rom": "Míngtiān xià yǔ de kěnéngxìng bù dà.", "en": "Rain tomorrow isn't very likely.", "form": "性", "compound": true }],
+          "dialogues": [{ "form": "性", "lines": [
+            { "s": "A", "ko": "这个办法有没有可能性？", "rom": "Zhège bànfǎ yǒu méi yǒu kěnéngxìng?", "en": "Is this idea actually possible?" },
+            { "s": "B", "ko": "有，但是要多花点儿时间。", "rom": "Yǒu, dànshì yào duō huā diǎnr shíjiān.", "en": "Yes, but it'll take more time." }] }] }] },
+
+    { "unit": 101, "lemma": "性别", "pos": "noun", "rom": "xìngbié",
+      "senses": [{ "gloss": ["sex", "gender"],
+        "examples": [
+          { "ko": "请在表格上填写姓名、性别和年龄。", "rom": "Qǐng zài biǎogé shang tiánxiě xìngmíng, xìngbié hé niánlíng.", "en": "Please fill in your name, sex and age on the form.", "form": "性别" },
+          { "ko": "招聘的时候不应该看性别。", "rom": "Zhāopìn de shíhou bù yīnggāi kàn xìngbié.", "en": "Gender shouldn't matter when hiring.", "form": "性别" }],
+        "dialogues": [{ "form": "性别", "lines": [
+          { "s": "A", "ko": "宝宝的性别知道了吗？", "rom": "Bǎobao de xìngbié zhīdào le ma?", "en": "Do you know if the baby's a boy or a girl yet?" },
+          { "s": "B", "ko": "还不知道，我们想等生了再说。", "rom": "Hái bù zhīdào, wǒmen xiǎng děng shēng le zài shuō.", "en": "Not yet. We'd rather wait until the birth." }] }] }] },
+
+    { "unit": 101, "lemma": "故乡", "pos": "noun", "rom": "gùxiāng", "note": "More literary than 家乡 or 老家, often with a feeling of missing home.",
+      "senses": [{ "gloss": ["hometown", "native place", "homeland"],
+        "examples": [
+          { "ko": "离开故乡二十年了，他还记得那条小河。", "rom": "Líkāi gùxiāng èrshí nián le, tā hái jìde nà tiáo xiǎo hé.", "en": "Twenty years after leaving his hometown, he still remembers that little river.", "form": "故乡" },
+          { "ko": "这首歌让我想起了故乡。", "rom": "Zhè shǒu gē ràng wǒ xiǎngqǐ le gùxiāng.", "en": "This song reminds me of home.", "form": "故乡" }],
+        "dialogues": [{ "form": "故乡", "lines": [
+          { "s": "A", "ko": "您的故乡在哪儿？", "rom": "Nín de gùxiāng zài nǎr?", "en": "Where are you from originally?" },
+          { "s": "B", "ko": "在湖南的一个小山村，现在变化可大了。", "rom": "Zài Húnán de yī ge xiǎo shāncūn, xiànzài biànhuà kě dà le.", "en": "A little mountain village in Hunan. It's changed a lot now." }] }] }] },
+
+    { "unit": 101, "lemma": "家乡", "pos": "noun", "rom": "jiāxiāng",
+      "senses": [{ "gloss": ["hometown", "home town", "native place"],
+        "examples": [
+          { "ko": "我家乡的面条特别有名。", "rom": "Wǒ jiāxiāng de miàntiáo tèbié yǒumíng.", "en": "The noodles from my hometown are really famous.", "form": "家乡" },
+          { "ko": "大学毕业后，她回家乡当了老师。", "rom": "Dàxué bìyè hòu, tā huí jiāxiāng dāng le lǎoshī.", "en": "After university she went back to her hometown to teach.", "form": "家乡" }],
+        "dialogues": [{ "form": "家乡", "lines": [
+          { "s": "A", "ko": "你家乡冬天冷不冷？", "rom": "Nǐ jiāxiāng dōngtiān lěng bù lěng?", "en": "Is it cold in your hometown in winter?" },
+          { "s": "B", "ko": "很冷，哈尔滨经常零下二十多度。", "rom": "Hěn lěng, Hā'ěrbīn jīngcháng líng xià èrshí duō dù.", "en": "Very. In Harbin it's often below minus twenty." }] }] }] },
+
+    { "unit": 101, "lemma": "玩具", "pos": "noun", "rom": "wánjù",
+      "senses": [{ "gloss": ["toy"],
+        "examples": [
+          { "ko": "儿子的房间里到处都是玩具。", "rom": "Érzi de fángjiān li dàochù dōu shì wánjù.", "en": "There are toys all over my son's room.", "form": "玩具" },
+          { "ko": "玩完以后，要把玩具放回去。", "rom": "Wán wán yǐhòu, yào bǎ wánjù fàng huíqu.", "en": "When you've finished playing, put the toys back.", "form": "玩具" }],
+        "dialogues": [{ "form": "玩具", "lines": [
+          { "s": "A", "ko": "给朋友的孩子买什么礼物好呢？", "rom": "Gěi péngyou de háizi mǎi shénme lǐwù hǎo ne?", "en": "What should I get my friend's child as a present?" },
+          { "s": "B", "ko": "买个玩具吧，小孩子都喜欢。", "rom": "Mǎi ge wánjù ba, xiǎo háizi dōu xǐhuan.", "en": "Get a toy. Little kids all love them." }] }] }] }
+  ]
+}

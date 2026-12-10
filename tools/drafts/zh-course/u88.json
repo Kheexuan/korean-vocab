@@ -1,0 +1,167 @@
+{
+  "tier": "hsk3",
+  "units": [{ "id": 88, "title": "TV and radio", "goal": "Talk about programmes, broadcasting and listening and watching." }],
+  "entries": [
+    { "unit": 88, "lemma": "播出", "pos": "verb", "rom": "bōchū",
+      "senses": [{ "gloss": ["to broadcast", "to air", "to be shown"],
+        "examples": [
+          { "ko": "这个节目每天晚上八点播出。", "rom": "Zhège jiémù měi tiān wǎnshang bā diǎn bōchū.", "en": "This programme is on at eight every evening.", "form": "播出" },
+          { "ko": "新的电视剧下个月开始播出。", "rom": "Xīn de diànshìjù xià gè yuè kāishǐ bōchū.", "en": "The new TV series starts next month.", "form": "播出" }],
+        "dialogues": [{ "form": "播出", "lines": [
+          { "s": "A", "ko": "那场比赛什么时候播出？", "rom": "Nà chǎng bǐsài shénme shíhou bōchū?", "en": "When is that match being shown?" },
+          { "s": "B", "ko": "明天下午三点，体育台会播。", "rom": "Míngtiān xiàwǔ sān diǎn, tǐyù tái huì bō.", "en": "Three tomorrow afternoon, on the sports channel." }] }] }] },
+
+    { "unit": 88, "lemma": "播放", "pos": "verb", "rom": "bōfàng",
+      "senses": [{ "gloss": ["to play (audio or video)", "to broadcast"],
+        "examples": [
+          { "ko": "地铁里正在播放下一站的名字。", "rom": "Dìtiě li zhèngzài bōfàng xià yī zhàn de míngzi.", "en": "The subway is announcing the name of the next stop.", "form": "播放" },
+          { "ko": "商店里一直在播放这首歌。", "rom": "Shāngdiàn li yīzhí zài bōfàng zhè shǒu gē.", "en": "The shop keeps playing this song.", "form": "播放" }],
+        "dialogues": [{ "form": "播放", "lines": [
+          { "s": "A", "ko": "电视怎么不播放了？", "rom": "Diànshì zěnme bù bōfàng le?", "en": "Why has the TV stopped playing?" },
+          { "s": "B", "ko": "可能是网断了，我看看。", "rom": "Kěnéng shì wǎng duàn le, wǒ kànkan.", "en": "Maybe the internet's down. Let me check." }] }] }] },
+
+    { "unit": 88, "lemma": "电视剧", "pos": "noun", "rom": "diànshìjù", "note": "The measure word is 部: 一部电视剧.",
+      "senses": [{ "gloss": ["TV series", "TV drama"],
+        "examples": [
+          { "ko": "我妈妈每天晚上都看电视剧。", "rom": "Wǒ māma měi tiān wǎnshang dōu kàn diànshìjù.", "en": "My mum watches TV dramas every evening.", "form": "电视剧" },
+          { "ko": "这部电视剧一共有四十集。", "rom": "Zhè bù diànshìjù yīgòng yǒu sìshí jí.", "en": "This series has forty episodes in all.", "form": "电视剧" }],
+        "dialogues": [{ "form": "电视剧", "lines": [
+          { "s": "A", "ko": "最近有什么好看的电视剧吗？", "rom": "Zuìjìn yǒu shénme hǎokàn de diànshìjù ma?", "en": "Are there any good TV series on at the moment?" },
+          { "s": "B", "ko": "有一部讲医生的，挺不错的。", "rom": "Yǒu yī bù jiǎng yīshēng de, tǐng bùcuò de.", "en": "There's one about doctors. It's pretty good." }] }] }] },
+
+    { "unit": 88, "lemma": "电视台", "pos": "noun", "rom": "diànshìtái",
+      "senses": [{ "gloss": ["TV station", "TV channel"],
+        "examples": [
+          { "ko": "我表姐在电视台工作。", "rom": "Wǒ biǎojiě zài diànshìtái gōngzuò.", "en": "My cousin works at a TV station.", "form": "电视台" },
+          { "ko": "电视台的记者来我们学校了。", "rom": "Diànshìtái de jìzhě lái wǒmen xuéxiào le.", "en": "Reporters from the TV station came to our school.", "form": "电视台" }],
+        "dialogues": [{ "form": "电视台", "lines": [
+          { "s": "A", "ko": "这个节目是哪个电视台的？", "rom": "Zhège jiémù shì nǎge diànshìtái de?", "en": "Which channel is this programme on?" },
+          { "s": "B", "ko": "好像是湖南的，很多年轻人爱看。", "rom": "Hǎoxiàng shì Húnán de, hěn duō niánqīngrén ài kàn.", "en": "Hunan TV, I think. Lots of young people love it." }] }] }] },
+
+    { "unit": 88, "lemma": "电台", "pos": "noun", "rom": "diàntái",
+      "senses": [{ "gloss": ["radio station"],
+        "examples": [
+          { "ko": "开车的时候我喜欢听电台。", "rom": "Kāichē de shíhou wǒ xǐhuan tīng diàntái.", "en": "I like listening to the radio when I drive.", "form": "电台" },
+          { "ko": "这个电台每天早上播新闻。", "rom": "Zhège diàntái měi tiān zǎoshang bō xīnwén.", "en": "This station has the news every morning.", "form": "电台" }],
+        "dialogues": [{ "form": "电台", "lines": [
+          { "s": "A", "ko": "你在听哪个电台？", "rom": "Nǐ zài tīng nǎge diàntái?", "en": "Which station are you listening to?" },
+          { "s": "B", "ko": "交通台，看看哪儿堵车。", "rom": "Jiāotōng tái, kànkan nǎr dǔchē.", "en": "The traffic station, to see where the jams are." }] }] }] },
+
+    { "unit": 88, "lemma": "广播", "pos": "noun", "rom": "guǎngbō",
+      "senses": [{ "gloss": ["radio", "broadcast", "announcement"],
+        "examples": [
+          { "ko": "请注意听机场的广播。", "rom": "Qǐng zhùyì tīng jīchǎng de guǎngbō.", "en": "Please listen out for airport announcements.", "form": "广播" },
+          { "ko": "我爷爷每天早上听广播。", "rom": "Wǒ yéye měi tiān zǎoshang tīng guǎngbō.", "en": "My grandpa listens to the radio every morning.", "form": "广播" }],
+        "dialogues": [{ "form": "广播", "lines": [
+          { "s": "A", "ko": "刚才广播说什么？", "rom": "Gāngcái guǎngbō shuō shénme?", "en": "What did that announcement just say?" },
+          { "s": "B", "ko": "说我们的火车晚点了半个小时。", "rom": "Shuō wǒmen de huǒchē wǎndiǎn le bàn gè xiǎoshí.", "en": "That our train is half an hour late." }] }] }] },
+
+    { "unit": 88, "lemma": "连续剧", "pos": "noun", "rom": "liánxùjù",
+      "senses": [{ "gloss": ["TV series", "serial"],
+        "examples": [
+          { "ko": "这部连续剧我已经看了三遍。", "rom": "Zhè bù liánxùjù wǒ yǐjīng kàn le sān biàn.", "en": "I've already watched this series three times.", "form": "连续剧" },
+          { "ko": "晚饭后，奶奶准时看连续剧。", "rom": "Wǎnfàn hòu, nǎinai zhǔnshí kàn liánxùjù.", "en": "After dinner, Grandma never misses the series.", "form": "连续剧" }],
+        "dialogues": [{ "form": "连续剧", "lines": [
+          { "s": "A", "ko": "你昨天怎么睡得那么晚？", "rom": "Nǐ zuótiān zěnme shuì de nàme wǎn?", "en": "Why did you go to bed so late last night?" },
+          { "s": "B", "ko": "看连续剧，一集接一集，停不下来。", "rom": "Kàn liánxùjù, yī jí jiē yī jí, tíng bù xiàlai.", "en": "I was watching a series. One episode after another. I couldn't stop." }] }] }] },
+
+    { "unit": 88, "lemma": "录", "pos": "verb", "rom": "lù",
+      "senses": [{ "gloss": ["to record", "to film"],
+        "examples": [
+          { "ko": "老师上课讲的我都录下来了。", "rom": "Lǎoshī shàngkè jiǎng de wǒ dōu lù xiàlai le.", "en": "I recorded everything the teacher said in class.", "form": "录" },
+          { "ko": "这个视频是用手机录的。", "rom": "Zhège shìpín shì yòng shǒujī lù de.", "en": "This video was recorded on a phone.", "form": "录" }],
+        "dialogues": [{ "form": "录", "lines": [
+          { "s": "A", "ko": "你能帮我把这个节目录下来吗？", "rom": "Nǐ néng bāng wǒ bǎ zhège jiémù lù xiàlai ma?", "en": "Could you record this programme for me?" },
+          { "s": "B", "ko": "可以，我回家就录。", "rom": "Kěyǐ, wǒ huí jiā jiù lù.", "en": "Sure, I'll do it as soon as I get home." }] }] }] },
+
+    { "unit": 88, "lemma": "录音", "pos": "verb", "rom": "lùyīn", "note": "Also a noun: 听录音 'listen to the recording'.",
+      "senses": [{ "gloss": ["to record (sound)", "recording"],
+        "examples": [
+          { "ko": "开会的时候可以录音吗？", "rom": "Kāihuì de shíhou kěyǐ lùyīn ma?", "en": "Can we record the meeting?", "form": "录音" },
+          { "ko": "请听录音，然后回答问题。", "rom": "Qǐng tīng lùyīn, ránhòu huídá wèntí.", "en": "Listen to the recording, then answer the questions.", "form": "录音" }],
+        "dialogues": [{ "form": "录音", "lines": [
+          { "s": "A", "ko": "你的声音在录音里很不一样。", "rom": "Nǐ de shēngyīn zài lùyīn li hěn bù yīyàng.", "en": "Your voice sounds really different on the recording." },
+          { "s": "B", "ko": "是吗？我自己听不出来。", "rom": "Shì ma? Wǒ zìjǐ tīng bù chūlai.", "en": "Really? I can't tell myself." }] }] }] },
+
+    { "unit": 88, "lemma": "收看", "pos": "verb", "rom": "shōukàn",
+      "senses": [{ "gloss": ["to watch (TV)", "to tune in"],
+        "examples": [
+          { "ko": "欢迎收看今天的新闻。", "rom": "Huānyíng shōukàn jīntiān de xīnwén.", "en": "Welcome to today's news.", "form": "收看" },
+          { "ko": "很多人在家收看了这场比赛。", "rom": "Hěn duō rén zài jiā shōukàn le zhè chǎng bǐsài.", "en": "Lots of people watched the match at home.", "form": "收看" }],
+        "dialogues": [{ "form": "收看", "lines": [
+          { "s": "A", "ko": "这个节目在哪儿可以收看？", "rom": "Zhège jiémù zài nǎr kěyǐ shōukàn?", "en": "Where can I watch this programme?" },
+          { "s": "B", "ko": "电视上和网上都能看。", "rom": "Diànshì shang hé wǎng shang dōu néng kàn.", "en": "On TV or online." }] }] }] },
+
+    { "unit": 88, "lemma": "收听", "pos": "verb", "rom": "shōutīng",
+      "senses": [{ "gloss": ["to listen to (the radio)", "to tune in"],
+        "examples": [
+          { "ko": "谢谢大家收听我们的节目。", "rom": "Xièxie dàjiā shōutīng wǒmen de jiémù.", "en": "Thank you all for listening to our programme.", "form": "收听" },
+          { "ko": "现在很多人用手机收听广播。", "rom": "Xiànzài hěn duō rén yòng shǒujī shōutīng guǎngbō.", "en": "Lots of people listen to the radio on their phones now.", "form": "收听" }],
+        "dialogues": [{ "form": "收听", "lines": [
+          { "s": "A", "ko": "在车里能收听北京的电台吗？", "rom": "Zài chē li néng shōutīng Běijīng de diàntái ma?", "en": "Can you get Beijing radio stations in the car?" },
+          { "s": "B", "ko": "出了北京就听不清楚了。", "rom": "Chū le Běijīng jiù tīng bù qīngchu le.", "en": "Once you leave Beijing, you can't hear them clearly." }] }] }] },
+
+    { "unit": 88, "lemma": "收音机", "pos": "noun", "rom": "shōuyīnjī",
+      "senses": [{ "gloss": ["radio (set)"],
+        "examples": [
+          { "ko": "我爷爷有一台很老的收音机。", "rom": "Wǒ yéye yǒu yī tái hěn lǎo de shōuyīnjī.", "en": "My grandpa has a very old radio.", "form": "收音机" },
+          { "ko": "收音机里正在放京剧。", "rom": "Shōuyīnjī li zhèngzài fàng jīngjù.", "en": "There's Peking opera on the radio.", "form": "收音机" }],
+        "dialogues": [{ "form": "收音机", "lines": [
+          { "s": "A", "ko": "现在还有人用收音机吗？", "rom": "Xiànzài hái yǒu rén yòng shōuyīnjī ma?", "en": "Does anyone still use a radio these days?" },
+          { "s": "B", "ko": "有啊，我妈做饭的时候总开着。", "rom": "Yǒu a, wǒ mā zuòfàn de shíhou zǒng kāizhe.", "en": "Sure. My mum always has it on while cooking." }] }] }] },
+
+    { "unit": 88, "lemma": "听众", "pos": "noun", "rom": "tīngzhòng",
+      "senses": [{ "gloss": ["listener", "audience"],
+        "examples": [
+          { "ko": "这个节目有很多年轻的听众。", "rom": "Zhège jiémù yǒu hěn duō niánqīng de tīngzhòng.", "en": "This programme has lots of young listeners.", "form": "听众" },
+          { "ko": "听众朋友们，大家晚上好！", "rom": "Tīngzhòng péngyoumen, dàjiā wǎnshang hǎo!", "en": "Good evening, dear listeners!", "form": "听众" }],
+        "dialogues": [{ "form": "听众", "lines": [
+          { "s": "A", "ko": "今天有听众打电话进来吗？", "rom": "Jīntiān yǒu tīngzhòng dǎ diànhuà jìnlai ma?", "en": "Did any listeners call in today?" },
+          { "s": "B", "ko": "有好几个，都在问考试的事。", "rom": "Yǒu hǎo jǐ gè, dōu zài wèn kǎoshì de shì.", "en": "Quite a few. They were all asking about exams." }] }] }] },
+
+    { "unit": 88, "lemma": "影视", "pos": "noun", "rom": "yǐngshì",
+      "senses": [{ "gloss": ["film and television"],
+        "examples": [
+          { "ko": "她在一家影视公司工作。", "rom": "Tā zài yī jiā yǐngshì gōngsī gōngzuò.", "en": "She works for a film and TV company.", "form": "影视" },
+          { "ko": "很多电视剧都是在这个影视城拍的。", "rom": "Hěn duō diànshìjù dōu shì zài zhège yǐngshì chéng pāi de.", "en": "Lots of TV series are filmed at this studio town.", "form": "影视" }],
+        "dialogues": [{ "form": "影视", "lines": [
+          { "s": "A", "ko": "你大学想学什么？", "rom": "Nǐ dàxué xiǎng xué shénme?", "en": "What do you want to study at university?" },
+          { "s": "B", "ko": "影视，我以后想当导演。", "rom": "Yǐngshì, wǒ yǐhòu xiǎng dāng dǎoyǎn.", "en": "Film and TV. I want to be a director one day." }] }] }] },
+
+    { "unit": 88, "lemma": "直播", "pos": "verb", "rom": "zhíbō",
+      "senses": [{ "gloss": ["to broadcast live", "to livestream", "live broadcast"],
+        "examples": [
+          { "ko": "今晚的比赛会在电视上直播。", "rom": "Jīnwǎn de bǐsài huì zài diànshì shang zhíbō.", "en": "Tonight's match will be shown live on TV.", "form": "直播" },
+          { "ko": "现在很多人在网上直播卖东西。", "rom": "Xiànzài hěn duō rén zài wǎng shang zhíbō mài dōngxi.", "en": "Lots of people sell things on livestreams now.", "form": "直播" }],
+        "dialogues": [{ "form": "直播", "lines": [
+          { "s": "A", "ko": "春节晚会是直播的吗？", "rom": "Chūnjié wǎnhuì shì zhíbō de ma?", "en": "Is the Spring Festival Gala live?" },
+          { "s": "B", "ko": "对，全国的人同时在看。", "rom": "Duì, quánguó de rén tóngshí zài kàn.", "en": "Yes, the whole country watches it at the same time." }] }] }] },
+
+    { "unit": 88, "lemma": "主持", "pos": "verb", "rom": "zhǔchí", "note": "主持人 is a TV or radio host.",
+      "senses": [{ "gloss": ["to host", "to chair", "to run (a meeting or show)"],
+        "examples": [
+          { "ko": "今天的会由张经理主持。", "rom": "Jīntiān de huì yóu Zhāng jīnglǐ zhǔchí.", "en": "Today's meeting will be chaired by Manager Zhang.", "form": "主持" },
+          { "ko": "她主持这个节目已经十年了。", "rom": "Tā zhǔchí zhège jiémù yǐjīng shí nián le.", "en": "She has hosted this programme for ten years.", "form": "主持" }],
+        "dialogues": [{ "form": "主持", "lines": [
+          { "s": "A", "ko": "公司年会谁来主持？", "rom": "Gōngsī niánhuì shéi lái zhǔchí?", "en": "Who's hosting the company's annual party?" },
+          { "s": "B", "ko": "小李和小王，他们俩都很会说话。", "rom": "Xiǎo Lǐ hé Xiǎo Wáng, tāmen liǎ dōu hěn huì shuōhuà.", "en": "Xiao Li and Xiao Wang. They're both great talkers." }] }] }] },
+
+    { "unit": 88, "lemma": "现场", "pos": "noun", "rom": "xiànchǎng",
+      "senses": [{ "gloss": ["scene", "site", "on the spot", "live"],
+        "examples": [
+          { "ko": "很多人在现场看比赛。", "rom": "Hěn duō rén zài xiànchǎng kàn bǐsài.", "en": "Lots of people watched the game live at the venue.", "form": "现场" },
+          { "ko": "现场的观众都站了起来。", "rom": "Xiànchǎng de guānzhòng dōu zhàn le qǐlai.", "en": "Everyone in the audience stood up.", "form": "现场" }],
+        "dialogues": [{ "form": "现场", "lines": [
+          { "s": "A", "ko": "那场演唱会你是在电视上看的吗？", "rom": "Nà chǎng yǎnchànghuì nǐ shì zài diànshì shang kàn de ma?", "en": "Did you watch that concert on TV?" },
+          { "s": "B", "ko": "不是，我在现场看的，比电视上精彩多了。", "rom": "Bù shì, wǒ zài xiànchǎng kàn de, bǐ diànshì shang jīngcǎi duō le.", "en": "No, I was there. It was much better than on TV." }] }] }] },
+
+    { "unit": 88, "lemma": "专题", "pos": "noun", "rom": "zhuāntí",
+      "senses": [{ "gloss": ["special topic", "feature"],
+        "examples": [
+          { "ko": "电视台做了一个关于春节的专题。", "rom": "Diànshìtái zuò le yī gè guānyú Chūnjié de zhuāntí.", "en": "The TV station did a special feature on the Spring Festival.", "form": "专题" },
+          { "ko": "这本杂志每期都有一个专题。", "rom": "Zhè běn zázhì měi qī dōu yǒu yī gè zhuāntí.", "en": "Every issue of this magazine has a special topic.", "form": "专题" }],
+        "dialogues": [{ "form": "专题", "lines": [
+          { "s": "A", "ko": "这期节目的专题是什么？", "rom": "Zhè qī jiémù de zhuāntí shì shénme?", "en": "What's the special topic of this episode?" },
+          { "s": "B", "ko": "讲的是老年人怎么用手机。", "rom": "Jiǎng de shì lǎoniánrén zěnme yòng shǒujī.", "en": "How older people use smartphones." }] }] }] }
+  ]
+}

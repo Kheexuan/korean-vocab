@@ -1,0 +1,178 @@
+{
+  "tier": "hsk3",
+  "units": [{ "id": 100, "title": "Food and drink", "goal": "Talk about drinks, fruit, sweet things and good food." }],
+  "entries": [
+    { "unit": 100, "lemma": "白菜", "pos": "noun", "rom": "báicài", "note": "In the north, people buy lots of 白菜 in winter for soups, stir-fries and dumplings.",
+      "senses": [{ "gloss": ["Chinese cabbage", "napa cabbage"],
+        "examples": [
+          { "ko": "冬天的白菜又便宜又好吃。", "rom": "Dōngtiān de báicài yòu piányi yòu hǎochī.", "en": "Chinese cabbage in winter is cheap and tasty.", "form": "白菜" },
+          { "ko": "妈妈买了两棵白菜，准备包饺子。", "rom": "Māma mǎi le liǎng kē báicài, zhǔnbèi bāo jiǎozi.", "en": "Mum bought two cabbages to make dumplings.", "form": "白菜" }],
+        "dialogues": [{ "form": "白菜", "lines": [
+          { "s": "A", "ko": "师傅，白菜怎么卖？", "rom": "Shīfu, báicài zěnme mài?", "en": "Excuse me, how much is the cabbage?" },
+          { "s": "B", "ko": "一块五一斤，今天早上刚到的，很新鲜。", "rom": "Yī kuài wǔ yī jīn, jīntiān zǎoshang gāng dào de, hěn xīnxiān.", "en": "1.5 yuan a jin. It just came in this morning, very fresh." }] }] }] },
+
+    { "unit": 100, "lemma": "刀", "pos": "noun", "rom": "dāo",
+      "senses": [{ "gloss": ["knife"],
+        "examples": [
+          { "ko": "这把刀很快，切菜的时候小心点儿。", "rom": "Zhè bǎ dāo hěn kuài, qiē cài de shíhou xiǎoxīn diǎnr.", "en": "This knife is very sharp, so be careful when you chop vegetables.", "form": "刀" },
+          { "ko": "坐飞机不能带刀。", "rom": "Zuò fēijī bù néng dài dāo.", "en": "You can't take a knife on a plane.", "form": "刀" }],
+        "dialogues": [{ "form": "刀", "lines": [
+          { "s": "A", "ko": "家里的刀不太好用了，切肉很费劲。", "rom": "Jiāli de dāo bù tài hǎo yòng le, qiē ròu hěn fèijìn.", "en": "The knife at home isn't much good any more. Cutting meat is hard work." },
+          { "s": "B", "ko": "那周末去超市买一把新的吧。", "rom": "Nà zhōumò qù chāoshì mǎi yī bǎ xīn de ba.", "en": "Then let's buy a new one at the supermarket this weekend." }] }] }] },
+
+    { "unit": 100, "lemma": "果汁", "pos": "noun", "rom": "guǒzhī",
+      "senses": [{ "gloss": ["fruit juice", "juice"],
+        "examples": [
+          { "ko": "孩子不能喝酒，给他来杯果汁吧。", "rom": "Háizi bù néng hē jiǔ, gěi tā lái bēi guǒzhī ba.", "en": "The child can't drink alcohol, so get him a glass of juice.", "form": "果汁" },
+          { "ko": "这家店的果汁都是现做的。", "rom": "Zhè jiā diàn de guǒzhī dōu shì xiàn zuò de.", "en": "All the juice in this shop is freshly made.", "form": "果汁" }],
+        "dialogues": [{ "form": "果汁", "lines": [
+          { "s": "A", "ko": "您好，想喝点儿什么？", "rom": "Nín hǎo, xiǎng hē diǎnr shénme?", "en": "Hello, what would you like to drink?" },
+          { "s": "B", "ko": "有什么果汁？", "rom": "Yǒu shénme guǒzhī?", "en": "What juices do you have?" },
+          { "s": "A", "ko": "有橙汁和西瓜汁，西瓜汁卖得最好。", "rom": "Yǒu chéngzhī hé xīguāzhī, xīguāzhī mài de zuì hǎo.", "en": "Orange and watermelon. The watermelon juice sells best." }] }] }] },
+
+    { "unit": 100, "lemma": "红茶", "pos": "noun", "rom": "hóngchá", "note": "Literally 'red tea': what English calls black tea.",
+      "senses": [{ "gloss": ["black tea"],
+        "examples": [
+          { "ko": "冬天我喜欢喝一杯热红茶。", "rom": "Dōngtiān wǒ xǐhuan hē yī bēi rè hóngchá.", "en": "In winter I like a cup of hot black tea.", "form": "红茶" },
+          { "ko": "这种红茶加点儿牛奶更好喝。", "rom": "Zhè zhǒng hóngchá jiā diǎnr niúnǎi gèng hǎohē.", "en": "This black tea tastes even better with a little milk.", "form": "红茶" }],
+        "dialogues": [{ "form": "红茶", "lines": [
+          { "s": "A", "ko": "这是朋友从云南带回来的红茶，你尝尝。", "rom": "Zhè shì péngyou cóng Yúnnán dài huílai de hóngchá, nǐ chángchang.", "en": "This is black tea a friend brought back from Yunnan. Have a taste." },
+          { "s": "B", "ko": "颜色真好看，味道也很香。", "rom": "Yánsè zhēn hǎokàn, wèidao yě hěn xiāng.", "en": "Lovely colour, and it smells great too." }] }] }] },
+
+    { "unit": 100, "lemma": "红酒", "pos": "noun", "rom": "hóngjiǔ",
+      "senses": [{ "gloss": ["red wine", "wine"],
+        "examples": [
+          { "ko": "他送了我们一瓶法国红酒。", "rom": "Tā sòng le wǒmen yī píng Fǎguó hóngjiǔ.", "en": "He gave us a bottle of French red wine.", "form": "红酒" },
+          { "ko": "吃牛肉的时候，配一杯红酒不错。", "rom": "Chī niúròu de shíhou, pèi yī bēi hóngjiǔ bùcuò.", "en": "A glass of red wine goes well with beef.", "form": "红酒" }],
+        "dialogues": [{ "form": "红酒", "lines": [
+          { "s": "A", "ko": "晚上的饭局要不要带点儿红酒？", "rom": "Wǎnshang de fànjú yào bù yào dài diǎnr hóngjiǔ?", "en": "Should we bring some wine to dinner tonight?" },
+          { "s": "B", "ko": "带两瓶吧，王总平时爱喝红酒。", "rom": "Dài liǎng píng ba, Wáng zǒng píngshí ài hē hóngjiǔ.", "en": "Bring two bottles. Mr Wang usually likes red wine." }] }] }] },
+
+    { "unit": 100, "lemma": "咖啡", "pos": "noun", "rom": "kāfēi",
+      "senses": [{ "gloss": ["coffee"],
+        "examples": [
+          { "ko": "我每天上班前都要喝一杯咖啡。", "rom": "Wǒ měi tiān shàngbān qián dōu yào hē yī bēi kāfēi.", "en": "I have a cup of coffee every day before work.", "form": "咖啡" },
+          { "ko": "下午喝咖啡的话，晚上会睡不着。", "rom": "Xiàwǔ hē kāfēi dehuà, wǎnshang huì shuì bù zháo.", "en": "If I drink coffee in the afternoon, I can't sleep at night.", "form": "咖啡" }],
+        "dialogues": [{ "form": "咖啡", "lines": [
+          { "s": "A", "ko": "楼下新开了一家咖啡店，去试试吗？", "rom": "Lóu xià xīn kāi le yī jiā kāfēidiàn, qù shìshi ma?", "en": "A new coffee shop opened downstairs. Want to try it?" },
+          { "s": "B", "ko": "好啊，开完会我请你。", "rom": "Hǎo a, kāi wán huì wǒ qǐng nǐ.", "en": "Sure, it's on me after the meeting." }] }] }] },
+
+    { "unit": 100, "lemma": "可乐", "pos": "noun", "rom": "kělè",
+      "senses": [{ "gloss": ["cola", "Coke"],
+        "examples": [
+          { "ko": "夏天的时候，冰可乐最受欢迎。", "rom": "Xiàtiān de shíhou, bīng kělè zuì shòu huānyíng.", "en": "In summer, iced cola is the most popular.", "form": "可乐" },
+          { "ko": "医生让我少喝可乐，多喝水。", "rom": "Yīshēng ràng wǒ shǎo hē kělè, duō hē shuǐ.", "en": "The doctor told me to drink less cola and more water.", "form": "可乐" }],
+        "dialogues": [{ "form": "可乐", "lines": [
+          { "s": "A", "ko": "一个汉堡，一杯可乐。", "rom": "Yī ge hànbǎo, yī bēi kělè.", "en": "One burger and a cola, please." },
+          { "s": "B", "ko": "可乐要加冰吗？", "rom": "Kělè yào jiā bīng ma?", "en": "Would you like ice in the cola?" },
+          { "s": "A", "ko": "少放点儿冰，谢谢。", "rom": "Shǎo fàng diǎnr bīng, xièxie.", "en": "Just a little ice, thanks." }] }] }] },
+
+    { "unit": 100, "lemma": "凉水", "pos": "noun", "rom": "liángshuǐ", "note": "Many people in China avoid drinking cold water and prefer hot or warm water (热水).",
+      "senses": [{ "gloss": ["cold water", "unboiled water"],
+        "examples": [
+          { "ko": "刚运动完，别马上喝凉水。", "rom": "Gāng yùndòng wán, bié mǎshàng hē liángshuǐ.", "en": "Don't drink cold water straight after exercise.", "form": "凉水" },
+          { "ko": "天太热了，我用凉水洗了洗脸。", "rom": "Tiān tài rè le, wǒ yòng liángshuǐ xǐ le xǐ liǎn.", "en": "It was so hot that I washed my face with cold water.", "form": "凉水" }],
+        "dialogues": [{ "form": "凉水", "lines": [
+          { "s": "A", "ko": "服务员，能给我一杯凉水吗？", "rom": "Fúwùyuán, néng gěi wǒ yī bēi liángshuǐ ma?", "en": "Excuse me, could I have a glass of cold water?" },
+          { "s": "B", "ko": "我们这儿只有热水和温水，可以吗？", "rom": "Wǒmen zhèr zhǐ yǒu rèshuǐ hé wēnshuǐ, kěyǐ ma?", "en": "We only have hot and warm water here. Is that OK?" }] }] }] },
+
+    { "unit": 100, "lemma": "绿茶", "pos": "noun", "rom": "lǜchá",
+      "senses": [{ "gloss": ["green tea"],
+        "examples": [
+          { "ko": "杭州的绿茶在全国都很有名。", "rom": "Hángzhōu de lǜchá zài quánguó dōu hěn yǒumíng.", "en": "Hangzhou's green tea is famous all over the country.", "form": "绿茶" },
+          { "ko": "泡绿茶的水不要太热。", "rom": "Pào lǜchá de shuǐ bù yào tài rè.", "en": "The water for green tea shouldn't be too hot.", "form": "绿茶" }],
+        "dialogues": [{ "form": "绿茶", "lines": [
+          { "s": "A", "ko": "你喝红茶还是绿茶？", "rom": "Nǐ hē hóngchá háishi lǜchá?", "en": "Would you like black tea or green tea?" },
+          { "s": "B", "ko": "绿茶吧，天热，喝着舒服。", "rom": "Lǜchá ba, tiān rè, hē zhe shūfu.", "en": "Green tea, please. It's nicer when it's hot out." }] }] }] },
+
+    { "unit": 100, "lemma": "美食", "pos": "noun", "rom": "měishí",
+      "senses": [{ "gloss": ["good food", "delicious food", "local specialities"],
+        "examples": [
+          { "ko": "成都有很多好吃的美食。", "rom": "Chéngdū yǒu hěn duō hǎochī de měishí.", "en": "Chengdu has lots of delicious food.", "form": "美食" },
+          { "ko": "她每次去旅行都会找当地的美食。", "rom": "Tā měi cì qù lǚxíng dōu huì zhǎo dāngdì de měishí.", "en": "Every time she travels, she looks for the local food.", "form": "美食" }],
+        "dialogues": [{ "form": "美食", "lines": [
+          { "s": "A", "ko": "去西安玩儿，有什么美食推荐吗？", "rom": "Qù Xī'ān wánr, yǒu shénme měishí tuījiàn ma?", "en": "I'm visiting Xi'an. Any food you'd recommend?" },
+          { "s": "B", "ko": "一定要吃肉夹馍和羊肉泡馍。", "rom": "Yīdìng yào chī ròujiāmó hé yángròu pàomó.", "en": "You have to try roujiamo and mutton bread soup." }] }] }] },
+
+    { "unit": 100, "lemma": "奶茶", "pos": "noun", "rom": "nǎichá",
+      "senses": [{ "gloss": ["milk tea", "bubble tea"],
+        "examples": [
+          { "ko": "年轻人都喜欢排队买奶茶。", "rom": "Niánqīngrén dōu xǐhuan páiduì mǎi nǎichá.", "en": "Young people all love queuing for milk tea.", "form": "奶茶" },
+          { "ko": "这杯奶茶太甜了，下次要少糖的。", "rom": "Zhè bēi nǎichá tài tián le, xià cì yào shǎo táng de.", "en": "This milk tea is too sweet. Next time I'll get less sugar.", "form": "奶茶" }],
+        "dialogues": [{ "form": "奶茶", "lines": [
+          { "s": "A", "ko": "下午有点儿累，点杯奶茶吧？", "rom": "Xiàwǔ yǒudiǎnr lèi, diǎn bēi nǎichá ba?", "en": "I'm a bit tired this afternoon. Shall we order some milk tea?" },
+          { "s": "B", "ko": "好，我要一杯热的，不加冰。", "rom": "Hǎo, wǒ yào yī bēi rè de, bù jiā bīng.", "en": "OK, I'll have a hot one, no ice." }] }] }] },
+
+    { "unit": 100, "lemma": "啤酒", "pos": "noun", "rom": "píjiǔ",
+      "senses": [{ "gloss": ["beer"],
+        "examples": [
+          { "ko": "青岛的啤酒很有名。", "rom": "Qīngdǎo de píjiǔ hěn yǒumíng.", "en": "Qingdao's beer is very famous.", "form": "啤酒" },
+          { "ko": "看球的时候，他总是要喝几瓶啤酒。", "rom": "Kàn qiú de shíhou, tā zǒngshì yào hē jǐ píng píjiǔ.", "en": "He always has a few beers while watching football.", "form": "啤酒" }],
+        "dialogues": [{ "form": "啤酒", "lines": [
+          { "s": "A", "ko": "老板，再来两瓶啤酒，要冰的。", "rom": "Lǎobǎn, zài lái liǎng píng píjiǔ, yào bīng de.", "en": "Boss, two more beers, cold ones." },
+          { "s": "B", "ko": "好，马上就来！", "rom": "Hǎo, mǎshàng jiù lái!", "en": "Sure, coming right up!" }] }] }] },
+
+    { "unit": 100, "lemma": "苹果", "pos": "noun", "rom": "píngguǒ",
+      "senses": [{ "gloss": ["apple"],
+        "examples": [
+          { "ko": "这些苹果是从山东运来的。", "rom": "Zhèxiē píngguǒ shì cóng Shāndōng yùn lái de.", "en": "These apples were shipped from Shandong.", "form": "苹果" },
+          { "ko": "我早饭一般吃一个苹果和一个鸡蛋。", "rom": "Wǒ zǎofàn yībān chī yī ge píngguǒ hé yī ge jīdàn.", "en": "For breakfast I usually have an apple and an egg.", "form": "苹果" }],
+        "dialogues": [{ "form": "苹果", "lines": [
+          { "s": "A", "ko": "苹果洗好了，你要不要削皮？", "rom": "Píngguǒ xǐ hǎo le, nǐ yào bù yào xiāo pí?", "en": "The apples are washed. Do you want yours peeled?" },
+          { "s": "B", "ko": "不用，带皮吃更有营养。", "rom": "Bù yòng, dài pí chī gèng yǒu yíngyǎng.", "en": "No need. It's healthier with the skin on." }] }] }] },
+
+    { "unit": 100, "lemma": "食品", "pos": "noun", "rom": "shípǐn", "note": "A more formal word than 吃的 or 食物: used on packets, in shops and in the news.",
+      "senses": [{ "gloss": ["food", "foodstuffs", "food products"],
+        "examples": [
+          { "ko": "买食品的时候，要看一下日期。", "rom": "Mǎi shípǐn de shíhou, yào kàn yīxià rìqī.", "en": "When you buy food, check the date.", "form": "食品" },
+          { "ko": "超市二楼卖进口食品。", "rom": "Chāoshì èr lóu mài jìnkǒu shípǐn.", "en": "The second floor of the supermarket sells imported food.", "form": "食品" }],
+        "dialogues": [{ "form": "食品", "lines": [
+          { "s": "A", "ko": "这种饼干怎么这么便宜？", "rom": "Zhè zhǒng bǐnggān zěnme zhème piányi?", "en": "Why are these biscuits so cheap?" },
+          { "s": "B", "ko": "快过期了。这类食品还是少买点儿吧。", "rom": "Kuài guòqī le. Zhè lèi shípǐn háishi shǎo mǎi diǎnr ba.", "en": "They're about to expire. Better not buy too much of that kind of food." }] }] }] },
+
+    { "unit": 100, "lemma": "汤", "pos": "noun", "rom": "tāng",
+      "senses": [{ "gloss": ["soup", "broth"],
+        "examples": [
+          { "ko": "广东人吃饭前喜欢先喝汤。", "rom": "Guǎngdōng rén chīfàn qián xǐhuan xiān hē tāng.", "en": "People in Guangdong like to have soup before the meal.", "form": "汤" },
+          { "ko": "这碗鸡汤炖了三个小时。", "rom": "Zhè wǎn jītāng dùn le sān ge xiǎoshí.", "en": "This chicken soup was simmered for three hours.", "form": "汤" }],
+        "dialogues": [{ "form": "汤", "lines": [
+          { "s": "A", "ko": "你感冒了，我给你做了碗汤。", "rom": "Nǐ gǎnmào le, wǒ gěi nǐ zuò le wǎn tāng.", "en": "You've got a cold, so I made you a bowl of soup." },
+          { "s": "B", "ko": "太好了，喝完肯定舒服多了。", "rom": "Tài hǎo le, hē wán kěndìng shūfu duō le.", "en": "Great, I'm sure I'll feel much better after that." }] }] }] },
+
+    { "unit": 100, "lemma": "糖", "pos": "noun", "rom": "táng",
+      "senses": [{ "gloss": ["sugar", "sweets", "candy"],
+        "examples": [
+          { "ko": "我的咖啡不要加糖。", "rom": "Wǒ de kāfēi bù yào jiā táng.", "en": "No sugar in my coffee, please.", "form": "糖" },
+          { "ko": "过年的时候，家里总有很多糖。", "rom": "Guònián de shíhou, jiāli zǒng yǒu hěn duō táng.", "en": "At Chinese New Year there are always lots of sweets at home.", "form": "糖" }],
+        "dialogues": [{ "form": "糖", "lines": [
+          { "s": "A", "ko": "阿姨，我能吃一块糖吗？", "rom": "Āyí, wǒ néng chī yī kuài táng ma?", "en": "Auntie, can I have a sweet?" },
+          { "s": "B", "ko": "吃一块可以，吃完要刷牙。", "rom": "Chī yī kuài kěyǐ, chī wán yào shuāyá.", "en": "One is fine, but brush your teeth afterwards." }] }] }] },
+
+    { "unit": 100, "lemma": "甜", "pos": "adjective", "rom": "tián",
+      "senses": [{ "gloss": ["sweet"],
+        "examples": [
+          { "ko": "这个西瓜又大又甜。", "rom": "Zhège xīguā yòu dà yòu tián.", "en": "This watermelon is big and sweet.", "form": "甜" },
+          { "ko": "上海菜有点儿甜，我很喜欢。", "rom": "Shànghǎi cài yǒudiǎnr tián, wǒ hěn xǐhuan.", "en": "Shanghai food is a bit sweet. I really like it.", "form": "甜" }],
+        "dialogues": [{ "form": "甜", "lines": [
+          { "s": "A", "ko": "蛋糕味道怎么样？", "rom": "Dàngāo wèidao zěnmeyàng?", "en": "How does the cake taste?" },
+          { "s": "B", "ko": "好吃，就是太甜了，我吃一小块就够了。", "rom": "Hǎochī, jiùshì tài tián le, wǒ chī yī xiǎo kuài jiù gòu le.", "en": "It's good, just too sweet. A small piece is enough for me." }] }] }] },
+
+    { "unit": 100, "lemma": "香", "pos": "adjective", "rom": "xiāng", "note": "Used for good smells and also for food that tastes good. 睡得香 means 'to sleep soundly'.",
+      "senses": [{ "gloss": ["fragrant", "smells good", "tasty"],
+        "examples": [
+          { "ko": "花园里的花真香啊！", "rom": "Huāyuán li de huā zhēn xiāng a!", "en": "The flowers in the garden smell wonderful!", "form": "香" },
+          { "ko": "昨天太累了，晚上睡得特别香。", "rom": "Zuótiān tài lèi le, wǎnshang shuì de tèbié xiāng.", "en": "I was so tired yesterday that I slept really soundly.", "form": "香" }],
+        "dialogues": [{ "form": "香", "lines": [
+          { "s": "A", "ko": "好香啊！你在做什么好吃的？", "rom": "Hǎo xiāng a! Nǐ zài zuò shénme hǎochī de?", "en": "That smells great! What are you cooking?" },
+          { "s": "B", "ko": "红烧肉，马上就好，快去洗手。", "rom": "Hóngshāoròu, mǎshàng jiù hǎo, kuài qù xǐ shǒu.", "en": "Braised pork. It's almost ready, go and wash your hands." }] }] }] },
+
+    { "unit": 100, "lemma": "香蕉", "pos": "noun", "rom": "xiāngjiāo",
+      "senses": [{ "gloss": ["banana"],
+        "examples": [
+          { "ko": "海南的香蕉又便宜又新鲜。", "rom": "Hǎinán de xiāngjiāo yòu piányi yòu xīnxiān.", "en": "Bananas in Hainan are cheap and fresh.", "form": "香蕉" },
+          { "ko": "跑步以前，我会吃一根香蕉。", "rom": "Pǎobù yǐqián, wǒ huì chī yī gēn xiāngjiāo.", "en": "Before a run I eat a banana.", "form": "香蕉" }],
+        "dialogues": [{ "form": "香蕉", "lines": [
+          { "s": "A", "ko": "这些香蕉怎么都黑了？", "rom": "Zhèxiē xiāngjiāo zěnme dōu hēi le?", "en": "Why have these bananas all gone black?" },
+          { "s": "B", "ko": "放冰箱里了，香蕉不能放冰箱。", "rom": "Fàng bīngxiāng li le, xiāngjiāo bù néng fàng bīngxiāng.", "en": "They were in the fridge. Bananas shouldn't go in the fridge." }] }] }] }
+  ]
+}

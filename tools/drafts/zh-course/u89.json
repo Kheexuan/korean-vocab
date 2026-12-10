@@ -1,0 +1,176 @@
+{
+  "tier": "hsk3",
+  "units": [{ "id": 89, "title": "In the news", "goal": "Talk about news reports, journalists, events and announcements." }],
+  "entries": [
+    { "unit": 89, "lemma": "报", "pos": "noun", "rom": "bào",
+      "senses": [
+        { "gloss": ["newspaper", "paper"], "note": "看报 'read the paper'; 报纸 is the fuller word.",
+          "examples": [
+            { "ko": "我爸爸每天早上都看报。", "rom": "Wǒ bàba měi tiān zǎoshang dōu kàn bào.", "en": "My dad reads the paper every morning.", "form": "报" },
+            { "ko": "这件事今天上了报。", "rom": "Zhè jiàn shì jīntiān shàng le bào.", "en": "This was in the paper today.", "form": "报" }],
+          "dialogues": [{ "form": "报", "lines": [
+            { "s": "A", "ko": "今天的报来了吗？", "rom": "Jīntiān de bào lái le ma?", "en": "Has today's paper come?" },
+            { "s": "B", "ko": "来了，在门口的桌子上。", "rom": "Lái le, zài ménkǒu de zhuōzi shang.", "en": "Yes, it's on the table by the door." }] }] },
+        { "gloss": ["to report", "to sign up for"], "note": "报警 'call the police'; 报名 or 报 + class 'sign up'.",
+          "examples": [
+            { "ko": "钱包丢了，快去报警。", "rom": "Qiánbāo diū le, kuài qù bàojǐng.", "en": "Your wallet's gone? Go and report it to the police.", "form": "报", "compound": true },
+            { "ko": "电视上报了明天的天气。", "rom": "Diànshì shang bào le míngtiān de tiānqì.", "en": "The TV gave tomorrow's weather forecast.", "form": "报" }],
+          "dialogues": [{ "form": "报", "lines": [
+            { "s": "A", "ko": "我想报一个周末的汉语班。", "rom": "Wǒ xiǎng bào yī gè zhōumò de Hànyǔ bān.", "en": "I want to sign up for a weekend Chinese class." },
+            { "s": "B", "ko": "好啊，现在网上就能报。", "rom": "Hǎo a, xiànzài wǎng shang jiù néng bào.", "en": "Good idea. You can sign up online now." }] }] }] },
+
+    { "unit": 89, "lemma": "报道", "pos": "verb", "rom": "bàodào", "note": "Also a noun: 一篇报道 'a news report'.",
+      "senses": [{ "gloss": ["to report (news)", "news report"],
+        "examples": [
+          { "ko": "很多报纸都报道了这件事。", "rom": "Hěn duō bàozhǐ dōu bàodào le zhè jiàn shì.", "en": "Lots of newspapers reported on this.", "form": "报道" },
+          { "ko": "我在网上看到一篇关于这家饭馆的报道。", "rom": "Wǒ zài wǎng shang kàn dào yī piān guānyú zhè jiā fànguǎn de bàodào.", "en": "I read a report about this restaurant online.", "form": "报道" }],
+        "dialogues": [{ "form": "报道", "lines": [
+          { "s": "A", "ko": "电视上报道了昨天的大雪。", "rom": "Diànshì shang bàodào le zuótiān de dàxuě.", "en": "Yesterday's heavy snow was on the TV news." },
+          { "s": "B", "ko": "我看了，好多航班都取消了。", "rom": "Wǒ kàn le, hǎo duō hángbān dōu qǔxiāo le.", "en": "I saw. Lots of flights were cancelled." }] }] }] },
+
+    { "unit": 89, "lemma": "传", "pos": "verb", "rom": "chuán",
+      "senses": [{ "gloss": ["to pass (on)", "to spread", "to send"],
+        "examples": [
+          { "ko": "请把这本书传给后面的同学。", "rom": "Qǐng bǎ zhè běn shū chuán gěi hòumiàn de tóngxué.", "en": "Please pass this book back to the people behind you.", "form": "传" },
+          { "ko": "这个消息很快就传开了。", "rom": "Zhège xiāoxi hěn kuài jiù chuán kāi le.", "en": "The news spread quickly.", "form": "传" }],
+        "dialogues": [{ "form": "传", "lines": [
+          { "s": "A", "ko": "昨天的照片你传给我了吗？", "rom": "Zuótiān de zhàopiàn nǐ chuán gěi wǒ le ma?", "en": "Did you send me yesterday's photos?" },
+          { "s": "B", "ko": "传了，你看看微信。", "rom": "Chuán le, nǐ kànkan Wēixìn.", "en": "Yes, check your WeChat." }] }] }] },
+
+    { "unit": 89, "lemma": "传播", "pos": "verb", "rom": "chuánbō",
+      "senses": [{ "gloss": ["to spread", "to pass on"],
+        "examples": [
+          { "ko": "感冒很容易在学校里传播。", "rom": "Gǎnmào hěn róngyì zài xuéxiào li chuánbō.", "en": "Colds spread easily in schools.", "form": "传播" },
+          { "ko": "网络让消息传播得更快了。", "rom": "Wǎngluò ràng xiāoxi chuánbō de gèng kuài le.", "en": "The internet makes news spread faster.", "form": "传播" }],
+        "dialogues": [{ "form": "传播", "lines": [
+          { "s": "A", "ko": "这个消息是真的吗？", "rom": "Zhège xiāoxi shì zhēn de ma?", "en": "Is this news true?" },
+          { "s": "B", "ko": "不清楚，没确定以前别随便传播。", "rom": "Bù qīngchu, méi quèdìng yǐqián bié suíbiàn chuánbō.", "en": "No idea. Don't pass it on until it's confirmed." }] }] }] },
+
+    { "unit": 89, "lemma": "传来", "pos": "verb", "rom": "chuánlái",
+      "senses": [{ "gloss": ["to come (of a sound or news)", "to be heard"],
+        "examples": [
+          { "ko": "隔壁传来了孩子的哭声。", "rom": "Gébì chuánlái le háizi de kūshēng.", "en": "A child could be heard crying next door.", "form": "传来" },
+          { "ko": "从医院传来了好消息。", "rom": "Cóng yīyuàn chuánlái le hǎo xiāoxi.", "en": "Good news came from the hospital.", "form": "传来" }],
+        "dialogues": [{ "form": "传来", "lines": [
+          { "s": "A", "ko": "你听，楼下传来音乐声。", "rom": "Nǐ tīng, lóu xià chuánlái yīnyuè shēng.", "en": "Listen, there's music coming from downstairs." },
+          { "s": "B", "ko": "楼下的饭馆今天开业。", "rom": "Lóu xià de fànguǎn jīntiān kāiyè.", "en": "The restaurant downstairs opens today." }] }] }] },
+
+    { "unit": 89, "lemma": "调查", "pos": "verb", "rom": "diàochá", "note": "Also a noun: 做调查 'do a survey'.",
+      "senses": [{ "gloss": ["to investigate", "to survey", "survey"],
+        "examples": [
+          { "ko": "警察正在调查这件事。", "rom": "Jǐngchá zhèngzài diàochá zhè jiàn shì.", "en": "The police are investigating this.", "form": "调查" },
+          { "ko": "调查发现，年轻人睡得越来越晚。", "rom": "Diàochá fāxiàn, niánqīngrén shuì de yuè lái yuè wǎn.", "en": "A survey found that young people are going to bed later and later.", "form": "调查" }],
+        "dialogues": [{ "form": "调查", "lines": [
+          { "s": "A", "ko": "您好，能帮我们做个调查吗？", "rom": "Nín hǎo, néng bāng wǒmen zuò gè diàochá ma?", "en": "Hello, could you help us with a survey?" },
+          { "s": "B", "ko": "要多长时间？", "rom": "Yào duō cháng shíjiān?", "en": "How long will it take?" },
+          { "s": "A", "ko": "五分钟就好。", "rom": "Wǔ fēnzhōng jiù hǎo.", "en": "Just five minutes." }] }] }] },
+
+    { "unit": 89, "lemma": "发表", "pos": "verb", "rom": "fābiǎo",
+      "senses": [{ "gloss": ["to publish", "to express (an opinion)"],
+        "examples": [
+          { "ko": "他在杂志上发表了一篇文章。", "rom": "Tā zài zázhì shang fābiǎo le yī piān wénzhāng.", "en": "He published an article in a magazine.", "form": "发表" },
+          { "ko": "大家可以发表自己的看法。", "rom": "Dàjiā kěyǐ fābiǎo zìjǐ de kànfǎ.", "en": "Everyone is welcome to share their views.", "form": "发表" }],
+        "dialogues": [{ "form": "发表", "lines": [
+          { "s": "A", "ko": "你的小说发表了吗？", "rom": "Nǐ de xiǎoshuō fābiǎo le ma?", "en": "Has your novel been published?" },
+          { "s": "B", "ko": "还没，我还在改。", "rom": "Hái méi, wǒ hái zài gǎi.", "en": "Not yet. I'm still revising it." }] }] }] },
+
+    { "unit": 89, "lemma": "公布", "pos": "verb", "rom": "gōngbù",
+      "senses": [{ "gloss": ["to announce", "to make public", "to publish (results)"],
+        "examples": [
+          { "ko": "考试成绩明天公布。", "rom": "Kǎoshì chéngjì míngtiān gōngbù.", "en": "The exam results come out tomorrow.", "form": "公布" },
+          { "ko": "公司公布了新的放假时间。", "rom": "Gōngsī gōngbù le xīn de fàngjià shíjiān.", "en": "The company announced the new holiday dates.", "form": "公布" }],
+        "dialogues": [{ "form": "公布", "lines": [
+          { "s": "A", "ko": "比赛结果公布了吗？", "rom": "Bǐsài jiéguǒ gōngbù le ma?", "en": "Have the competition results been announced?" },
+          { "s": "B", "ko": "公布了，我们班得了第二名！", "rom": "Gōngbù le, wǒmen bān dé le dì èr míng!", "en": "Yes! Our class came second!" }] }] }] },
+
+    { "unit": 89, "lemma": "关注", "pos": "verb", "rom": "guānzhù", "note": "Also used for following someone on social media.",
+      "senses": [{ "gloss": ["to pay attention to", "to follow"],
+        "examples": [
+          { "ko": "大家都很关注这次考试。", "rom": "Dàjiā dōu hěn guānzhù zhè cì kǎoshì.", "en": "Everyone is paying close attention to this exam.", "form": "关注" },
+          { "ko": "我在网上关注了这个作者。", "rom": "Wǒ zài wǎng shang guānzhù le zhège zuòzhě.", "en": "I followed this author online.", "form": "关注" }],
+        "dialogues": [{ "form": "关注", "lines": [
+          { "s": "A", "ko": "你最近关注什么新闻？", "rom": "Nǐ zuìjìn guānzhù shénme xīnwén?", "en": "What news have you been following lately?" },
+          { "s": "B", "ko": "房子的新闻，我想买房。", "rom": "Fángzi de xīnwén, wǒ xiǎng mǎi fáng.", "en": "Housing news. I want to buy a flat." }] }] }] },
+
+    { "unit": 89, "lemma": "记者", "pos": "noun", "rom": "jìzhě",
+      "senses": [{ "gloss": ["journalist", "reporter"],
+        "examples": [
+          { "ko": "我姐姐是一名报社记者。", "rom": "Wǒ jiějie shì yī míng bàoshè jìzhě.", "en": "My older sister is a newspaper reporter.", "form": "记者" },
+          { "ko": "记者问了他很多问题。", "rom": "Jìzhě wèn le tā hěn duō wèntí.", "en": "The reporters asked him lots of questions.", "form": "记者" }],
+        "dialogues": [{ "form": "记者", "lines": [
+          { "s": "A", "ko": "当记者辛苦吗？", "rom": "Dāng jìzhě xīnkǔ ma?", "en": "Is being a journalist hard work?" },
+          { "s": "B", "ko": "挺辛苦的，常常要出差。", "rom": "Tǐng xīnkǔ de, chángcháng yào chūchāi.", "en": "Pretty hard. I often have to travel for work." }] }] }] },
+
+    { "unit": 89, "lemma": "据说", "pos": "expression", "rom": "jùshuō",
+      "senses": [{ "gloss": ["it is said", "reportedly", "apparently"],
+        "examples": [
+          { "ko": "据说明天会降温。", "rom": "Jùshuō míngtiān huì jiàngwēn.", "en": "Apparently it's going to get colder tomorrow.", "form": "据说" },
+          { "ko": "据说这家店的面条是全城最好吃的。", "rom": "Jùshuō zhè jiā diàn de miàntiáo shì quán chéng zuì hǎochī de.", "en": "They say this place has the best noodles in town.", "form": "据说" }],
+        "dialogues": [{ "form": "据说", "lines": [
+          { "s": "A", "ko": "据说小张下个月要结婚了？", "rom": "Jùshuō Xiǎo Zhāng xià gè yuè yào jiéhūn le?", "en": "I hear Xiao Zhang is getting married next month?" },
+          { "s": "B", "ko": "真的吗？我怎么不知道？", "rom": "Zhēn de ma? Wǒ zěnme bù zhīdào?", "en": "Really? How come I didn't know?" }] }] }] },
+
+    { "unit": 89, "lemma": "媒体", "pos": "noun", "rom": "méitǐ",
+      "senses": [{ "gloss": ["media", "the press"],
+        "examples": [
+          { "ko": "很多媒体都来报道了这次比赛。", "rom": "Hěn duō méitǐ dōu lái bàodào le zhè cì bǐsài.", "en": "Lots of media came to cover the competition.", "form": "媒体" },
+          { "ko": "网络媒体发展得很快。", "rom": "Wǎngluò méitǐ fāzhǎn de hěn kuài.", "en": "Online media is growing fast.", "form": "媒体" }],
+        "dialogues": [{ "form": "媒体", "lines": [
+          { "s": "A", "ko": "门口那些人是干什么的？", "rom": "Ménkǒu nàxiē rén shì gàn shénme de?", "en": "Who are those people at the entrance?" },
+          { "s": "B", "ko": "是媒体的记者，在等那个歌手。", "rom": "Shì méitǐ de jìzhě, zài děng nàge gēshǒu.", "en": "Reporters from the media, waiting for that singer." }] }] }] },
+
+    { "unit": 89, "lemma": "内容", "pos": "noun", "rom": "nèiróng",
+      "senses": [{ "gloss": ["content", "what something is about"],
+        "examples": [
+          { "ko": "这本书的内容很丰富。", "rom": "Zhè běn shū de nèiróng hěn fēngfù.", "en": "This book covers a lot.", "form": "内容" },
+          { "ko": "会议的内容我已经写在本子上了。", "rom": "Huìyì de nèiróng wǒ yǐjīng xiě zài běnzi shang le.", "en": "I've already written down what was said in the meeting.", "form": "内容" }],
+        "dialogues": [{ "form": "内容", "lines": [
+          { "s": "A", "ko": "这次考试考什么内容？", "rom": "Zhè cì kǎoshì kǎo shénme nèiróng?", "en": "What does this exam cover?" },
+          { "s": "B", "ko": "第一课到第十课。", "rom": "Dì yī kè dào dì shí kè.", "en": "Lessons one to ten." }] }] }] },
+
+    { "unit": 89, "lemma": "声明", "pos": "noun", "rom": "shēngmíng", "note": "Also a verb: 'to state, to declare'.",
+      "senses": [{ "gloss": ["statement", "to declare"],
+        "examples": [
+          { "ko": "公司昨天发了一个声明。", "rom": "Gōngsī zuótiān fā le yī gè shēngmíng.", "en": "The company issued a statement yesterday.", "form": "声明" },
+          { "ko": "他声明这件事跟自己没关系。", "rom": "Tā shēngmíng zhè jiàn shì gēn zìjǐ méi guānxi.", "en": "He stated that he had nothing to do with it.", "form": "声明" }],
+        "dialogues": [{ "form": "声明", "lines": [
+          { "s": "A", "ko": "那个歌手说什么了？", "rom": "Nàge gēshǒu shuō shénme le?", "en": "What did that singer say?" },
+          { "s": "B", "ko": "他在网上发了个声明，说消息不是真的。", "rom": "Tā zài wǎng shang fā le gè shēngmíng, shuō xiāoxi bù shì zhēn de.", "en": "He put out a statement online saying the story isn't true." }] }] }] },
+
+    { "unit": 89, "lemma": "事件", "pos": "noun", "rom": "shìjiàn",
+      "senses": [{ "gloss": ["event", "incident"],
+        "examples": [
+          { "ko": "这次事件引起了大家的关注。", "rom": "Zhè cì shìjiàn yǐnqǐ le dàjiā de guānzhù.", "en": "This incident caught everyone's attention.", "form": "事件" },
+          { "ko": "记者正在调查这个事件。", "rom": "Jìzhě zhèngzài diàochá zhège shìjiàn.", "en": "Reporters are looking into the incident.", "form": "事件" }],
+        "dialogues": [{ "form": "事件", "lines": [
+          { "s": "A", "ko": "你听说昨天地铁站那个事件了吗？", "rom": "Nǐ tīngshuō zuótiān dìtiězhàn nàge shìjiàn le ma?", "en": "Did you hear about that incident at the subway station yesterday?" },
+          { "s": "B", "ko": "听说了，还好没有人受伤。", "rom": "Tīngshuō le, hái hǎo méiyǒu rén shòushāng.", "en": "Yes. Luckily nobody was hurt." }] }] }] },
+
+    { "unit": 89, "lemma": "消息", "pos": "noun", "rom": "xiāoxi",
+      "senses": [{ "gloss": ["news", "information", "word (from someone)"],
+        "examples": [
+          { "ko": "我有一个好消息要告诉大家。", "rom": "Wǒ yǒu yī gè hǎo xiāoxi yào gàosu dàjiā.", "en": "I've got some good news for everyone.", "form": "消息" },
+          { "ko": "他走了以后，一直没有消息。", "rom": "Tā zǒu le yǐhòu, yīzhí méiyǒu xiāoxi.", "en": "We haven't heard from him since he left.", "form": "消息" }],
+        "dialogues": [{ "form": "消息", "lines": [
+          { "s": "A", "ko": "上次的面试有消息了吗？", "rom": "Shàng cì de miànshì yǒu xiāoxi le ma?", "en": "Any news from that interview?" },
+          { "s": "B", "ko": "还没有，说下周通知。", "rom": "Hái méiyǒu, shuō xià zhōu tōngzhī.", "en": "Not yet. They said they'd let me know next week." }] }] }] },
+
+    { "unit": 89, "lemma": "宣布", "pos": "verb", "rom": "xuānbù",
+      "senses": [{ "gloss": ["to announce", "to declare"],
+        "examples": [
+          { "ko": "经理在会上宣布了一个好消息。", "rom": "Jīnglǐ zài huì shang xuānbù le yī gè hǎo xiāoxi.", "en": "The manager announced some good news at the meeting.", "form": "宣布" },
+          { "ko": "他们宣布下个月结婚。", "rom": "Tāmen xuānbù xià gè yuè jiéhūn.", "en": "They announced they're getting married next month.", "form": "宣布" }],
+        "dialogues": [{ "form": "宣布", "lines": [
+          { "s": "A", "ko": "校长刚才宣布了什么？", "rom": "Xiàozhǎng gāngcái xuānbù le shénme?", "en": "What did the head teacher just announce?" },
+          { "s": "B", "ko": "下周一开始放寒假。", "rom": "Xià zhōuyī kāishǐ fàng hánjià.", "en": "Winter holidays start next Monday." }] }] }] },
+
+    { "unit": 89, "lemma": "宣传", "pos": "verb", "rom": "xuānchuán",
+      "senses": [{ "gloss": ["to promote", "to publicise", "publicity"],
+        "examples": [
+          { "ko": "我们要多宣传一下这个活动。", "rom": "Wǒmen yào duō xuānchuán yīxià zhège huódòng.", "en": "We need to promote this event more.", "form": "宣传" },
+          { "ko": "他在公司负责宣传工作。", "rom": "Tā zài gōngsī fùzé xuānchuán gōngzuò.", "en": "He's in charge of publicity at the company.", "form": "宣传" }],
+        "dialogues": [{ "form": "宣传", "lines": [
+          { "s": "A", "ko": "新店开业，怎么宣传比较好？", "rom": "Xīn diàn kāiyè, zěnme xuānchuán bǐjiào hǎo?", "en": "We're opening a new shop. What's the best way to promote it?" },
+          { "s": "B", "ko": "在网上发一些照片和视频吧。", "rom": "Zài wǎng shang fā yīxiē zhàopiàn hé shìpín ba.", "en": "Post some photos and videos online." }] }] }] }
+  ]
+}

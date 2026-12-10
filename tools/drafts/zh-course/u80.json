@@ -1,0 +1,166 @@
+{
+  "tier": "hsk3",
+  "units": [{ "id": 80, "title": "Sports and exercise", "goal": "Name sports and talk about training and keeping fit." }],
+  "entries": [
+    { "unit": 80, "lemma": "跑步", "pos": "verb", "rom": "pǎobù",
+      "senses": [{ "gloss": ["to run", "to jog"],
+        "examples": [
+          { "ko": "我每天早上在公园跑步。", "rom": "Wǒ měi tiān zǎoshang zài gōngyuán pǎobù.", "en": "I go running in the park every morning.", "form": "跑步" },
+          { "ko": "跑步以后别马上喝冰水。", "rom": "Pǎobù yǐhòu bié mǎshàng hē bīng shuǐ.", "en": "Don't drink ice water right after a run.", "form": "跑步" }],
+        "dialogues": [{ "form": "跑步", "lines": [
+          { "s": "A", "ko": "明天早上一起去跑步吧？", "rom": "Míngtiān zǎoshang yīqǐ qù pǎobù ba?", "en": "Shall we go for a run together tomorrow morning?" },
+          { "s": "B", "ko": "好啊，六点半在小区门口见。", "rom": "Hǎo a, liù diǎn bàn zài xiǎoqū ménkǒu jiàn.", "en": "Sure, see you at the gate of the estate at six thirty." }]}]}]},
+    { "unit": 80, "lemma": "散步", "pos": "verb", "rom": "sànbù",
+      "senses": [{ "gloss": ["to take a walk", "to go for a stroll"],
+        "examples": [
+          { "ko": "吃完晚饭，我们常常出去散步。", "rom": "Chī wán wǎnfàn, wǒmen chángcháng chūqù sànbù.", "en": "After dinner we often go out for a walk.", "form": "散步" },
+          { "ko": "爷爷每天都去河边散步。", "rom": "Yéye měi tiān dōu qù hé biān sànbù.", "en": "Grandpa goes for a walk by the river every day.", "form": "散步" }],
+        "dialogues": [{ "form": "散步", "lines": [
+          { "s": "A", "ko": "外面天气真好，我们去散步吧。", "rom": "Wàimiàn tiānqì zhēn hǎo, wǒmen qù sànbù ba.", "en": "The weather's lovely outside. Let's go for a walk." },
+          { "s": "B", "ko": "好，我换双鞋就走。", "rom": "Hǎo, wǒ huàn shuāng xié jiù zǒu.", "en": "OK, I'll just change my shoes." }]}]}]},
+    { "unit": 80, "lemma": "游", "pos": "verb", "rom": "yóu",
+      "senses": [
+        { "gloss": ["to swim"],
+          "examples": [
+            { "ko": "他游得比我快多了。", "rom": "Tā yóu de bǐ wǒ kuài duō le.", "en": "He swims much faster than me.", "form": "游" },
+            { "ko": "我只能游五十米。", "rom": "Wǒ zhǐ néng yóu wǔshí mǐ.", "en": "I can only swim fifty metres.", "form": "游" }],
+          "dialogues": [{ "form": "游", "lines": [
+            { "s": "A", "ko": "你能游到对面吗？", "rom": "Nǐ néng yóu dào duìmiàn ma?", "en": "Can you swim to the other side?" },
+            { "s": "B", "ko": "能，不过得休息一下。", "rom": "Néng, bùguò děi xiūxi yīxià.", "en": "Yes, but I'd need a short rest." }]}]},
+        { "gloss": ["to tour", "to visit (a sight)"],
+          "examples": [
+            { "ko": "这次去杭州，我们游了西湖。", "rom": "Zhè cì qù Hángzhōu, wǒmen yóu le Xīhú.", "en": "On this trip to Hangzhou we toured West Lake.", "form": "游" },
+            { "ko": "坐船游黄浦江，可以看到上海的夜景。", "rom": "Zuò chuán yóu Huángpǔ Jiāng, kěyǐ kàndào Shànghǎi de yèjǐng.", "en": "On a boat trip along the Huangpu River you can see Shanghai at night.", "form": "游" }],
+          "dialogues": [{ "form": "游", "lines": [
+            { "s": "A", "ko": "你去过苏州吗？", "rom": "Nǐ qù guo Sūzhōu ma?", "en": "Have you been to Suzhou?" },
+            { "s": "B", "ko": "去过，上次一天就游了三个园子。", "rom": "Qù guo, shàng cì yī tiān jiù yóu le sān ge yuánzi.", "en": "Yes. Last time I saw three gardens in one day." }]}]}]},
+    { "unit": 80, "lemma": "游泳", "pos": "verb", "rom": "yóuyǒng",
+      "senses": [{ "gloss": ["to swim", "swimming"],
+        "examples": [
+          { "ko": "夏天我最喜欢去游泳。", "rom": "Xiàtiān wǒ zuì xǐhuan qù yóuyǒng.", "en": "In summer I love going swimming most of all.", "form": "游泳" },
+          { "ko": "我儿子八岁才学会游泳。", "rom": "Wǒ érzi bā suì cái xuéhuì yóuyǒng.", "en": "My son only learned to swim at eight.", "form": "游泳" }],
+        "dialogues": [{ "form": "游泳", "lines": [
+          { "s": "A", "ko": "你游泳游得怎么样？", "rom": "Nǐ yóuyǒng yóu de zěnmeyàng?", "en": "How good a swimmer are you?" },
+          { "s": "B", "ko": "一般，只会一种。", "rom": "Yībān, zhǐ huì yī zhǒng.", "en": "So-so. I only know one stroke." }]}]}]},
+    { "unit": 80, "lemma": "跳", "pos": "verb", "rom": "tiào",
+      "senses": [{ "gloss": ["to jump", "to leap"],
+        "examples": [
+          { "ko": "小猫从桌子上跳了下来。", "rom": "Xiǎo māo cóng zhuōzi shang tiào le xiàlái.", "en": "The kitten jumped down from the table.", "form": "跳" },
+          { "ko": "听到这个好消息，她高兴得跳了起来。", "rom": "Tīngdào zhège hǎo xiāoxi, tā gāoxìng de tiào le qǐlái.", "en": "When she heard the good news, she jumped for joy.", "form": "跳" }],
+        "dialogues": [{ "form": "跳", "lines": [
+          { "s": "A", "ko": "这条小河不宽，跳过去吧。", "rom": "Zhè tiáo xiǎo hé bù kuān, tiào guòqù ba.", "en": "This stream isn't wide. Let's jump across." },
+          { "s": "B", "ko": "我可不敢，还是走桥吧。", "rom": "Wǒ kě bù gǎn, háishi zǒu qiáo ba.", "en": "I don't dare. Let's take the bridge." }]}]}]},
+    { "unit": 80, "lemma": "跳高", "pos": "noun", "rom": "tiàogāo",
+      "senses": [{ "gloss": ["high jump"],
+        "examples": [
+          { "ko": "他在学校运动会上拿了跳高第一。", "rom": "Tā zài xuéxiào yùndònghuì shang ná le tiàogāo dì yī.", "en": "He came first in the high jump at the school sports day.", "form": "跳高" },
+          { "ko": "跳高要跑得快，也要跳得高。", "rom": "Tiàogāo yào pǎo de kuài, yě yào tiào de gāo.", "en": "In the high jump you need to run fast and jump high.", "form": "跳高" }],
+        "dialogues": [{ "form": "跳高", "lines": [
+          { "s": "A", "ko": "运动会你报了什么项目？", "rom": "Yùndònghuì nǐ bào le shénme xiàngmù?", "en": "What events did you sign up for at the sports meet?" },
+          { "s": "B", "ko": "跳高和一百米。", "rom": "Tiàogāo hé yībǎi mǐ.", "en": "The high jump and the hundred metres." }]}]}]},
+    { "unit": 80, "lemma": "跳舞", "pos": "verb", "rom": "tiàowǔ",
+      "senses": [{ "gloss": ["to dance"],
+        "examples": [
+          { "ko": "很多阿姨晚上在广场上跳舞。", "rom": "Hěn duō āyí wǎnshang zài guǎngchǎng shang tiàowǔ.", "en": "Lots of older women dance in the square in the evening.", "form": "跳舞" },
+          { "ko": "我不会跳舞，就在旁边看吧。", "rom": "Wǒ bù huì tiàowǔ, jiù zài pángbiān kàn ba.", "en": "I can't dance, so I'll just watch from the side.", "form": "跳舞" }],
+        "dialogues": [{ "form": "跳舞", "lines": [
+          { "s": "A", "ko": "你女儿周末在学什么？", "rom": "Nǐ nǚ'ér zhōumò zài xué shénme?", "en": "What's your daughter learning at the weekends?" },
+          { "s": "B", "ko": "学跳舞，已经学了两年了。", "rom": "Xué tiàowǔ, yǐjīng xué le liǎng nián le.", "en": "Dance. It's been two years already." }]}]}]},
+    { "unit": 80, "lemma": "跳远", "pos": "noun", "rom": "tiàoyuǎn",
+      "senses": [{ "gloss": ["long jump"],
+        "examples": [
+          { "ko": "他跳远跳了五米多。", "rom": "Tā tiàoyuǎn tiào le wǔ mǐ duō.", "en": "He did over five metres in the long jump.", "form": "跳远" },
+          { "ko": "女子跳远比赛下午三点开始。", "rom": "Nǚzǐ tiàoyuǎn bǐsài xiàwǔ sān diǎn kāishǐ.", "en": "The women's long jump starts at three in the afternoon.", "form": "跳远" }],
+        "dialogues": [{ "form": "跳远", "lines": [
+          { "s": "A", "ko": "今天跳远你第几名？", "rom": "Jīntiān tiàoyuǎn nǐ dì jǐ míng?", "en": "Where did you finish in the long jump today?" },
+          { "s": "B", "ko": "第二，就差两厘米。", "rom": "Dì èr, jiù chà liǎng límǐ.", "en": "Second, just two centimetres short." }]}]}]},
+    { "unit": 80, "lemma": "划船", "pos": "verb", "rom": "huáchuán",
+      "senses": [{ "gloss": ["to row a boat", "to go boating"],
+        "examples": [
+          { "ko": "周末我们去公园划船吧。", "rom": "Zhōumò wǒmen qù gōngyuán huáchuán ba.", "en": "Let's go boating in the park at the weekend.", "form": "划船" },
+          { "ko": "划船划了一个小时，手都累了。", "rom": "Huáchuán huá le yī ge xiǎoshí, shǒu dōu lèi le.", "en": "After rowing for an hour, my arms are worn out.", "form": "划船" }],
+        "dialogues": [{ "form": "划船", "lines": [
+          { "s": "A", "ko": "湖上可以划船吗？", "rom": "Hú shang kěyǐ huáchuán ma?", "en": "Can you go boating on the lake?" },
+          { "s": "B", "ko": "可以，五十块一个小时。", "rom": "Kěyǐ, wǔshí kuài yī ge xiǎoshí.", "en": "Yes, it's fifty yuan an hour." }]}]}]},
+    { "unit": 80, "lemma": "足球", "pos": "noun", "rom": "zúqiú", "note": "You 'kick' a football: 踢足球 'play football'.",
+      "senses": [{ "gloss": ["football", "soccer"],
+        "examples": [
+          { "ko": "他从小就喜欢踢足球。", "rom": "Tā cóngxiǎo jiù xǐhuan tī zúqiú.", "en": "He's loved playing football since he was little.", "form": "足球" },
+          { "ko": "今晚有一场足球比赛，我得看。", "rom": "Jīnwǎn yǒu yī chǎng zúqiú bǐsài, wǒ děi kàn.", "en": "There's a football match tonight. I have to watch it.", "form": "足球" }],
+        "dialogues": [{ "form": "足球", "lines": [
+          { "s": "A", "ko": "下班后去踢足球吗？", "rom": "Xiàbān hòu qù tī zúqiú ma?", "en": "Going to play football after work?" },
+          { "s": "B", "ko": "去，还差一个人，你叫上小王。", "rom": "Qù, hái chà yī ge rén, nǐ jiàoshang Xiǎo Wáng.", "en": "Yes. We're one short, so bring Xiao Wang along." }]}]}]},
+    { "unit": 80, "lemma": "武术", "pos": "noun", "rom": "wǔshù",
+      "senses": [{ "gloss": ["martial arts", "wushu"],
+        "examples": [
+          { "ko": "他练了十年武术，身体特别好。", "rom": "Tā liàn le shí nián wǔshù, shēntǐ tèbié hǎo.", "en": "He's practised martial arts for ten years and is very fit.", "form": "武术" },
+          { "ko": "很多外国人来中国学武术。", "rom": "Hěn duō wàiguó rén lái Zhōngguó xué wǔshù.", "en": "Lots of foreigners come to China to learn martial arts.", "form": "武术" }],
+        "dialogues": [{ "form": "武术", "lines": [
+          { "s": "A", "ko": "你孩子周末上什么班？", "rom": "Nǐ háizi zhōumò shàng shénme bān?", "en": "What class does your child go to at the weekend?" },
+          { "s": "B", "ko": "武术班，他自己要去的。", "rom": "Wǔshù bān, tā zìjǐ yào qù de.", "en": "Martial arts. He asked to go himself." }]}]}]},
+    { "unit": 80, "lemma": "功夫", "pos": "noun", "rom": "gōngfu",
+      "senses": [
+        { "gloss": ["kung fu", "martial arts"],
+          "examples": [
+            { "ko": "他从小跟爷爷学功夫。", "rom": "Tā cóngxiǎo gēn yéye xué gōngfu.", "en": "He's learned kung fu from his grandpa since he was small.", "form": "功夫" },
+            { "ko": "很多人是看了功夫电影才喜欢上中国的。", "rom": "Hěn duō rén shì kàn le gōngfu diànyǐng cái xǐhuan shang Zhōngguó de.", "en": "Lots of people came to love China through kung fu films.", "form": "功夫" }],
+          "dialogues": [{ "form": "功夫", "lines": [
+            { "s": "A", "ko": "你会功夫吗？", "rom": "Nǐ huì gōngfu ma?", "en": "Do you know kung fu?" },
+            { "s": "B", "ko": "不会，我只会打太极拳。", "rom": "Bù huì, wǒ zhǐ huì dǎ tàijíquán.", "en": "No, I can only do tai chi." }]}]},
+        { "gloss": ["time and effort", "effort"],
+          "examples": [
+            { "ko": "这道菜很花功夫。", "rom": "Zhè dào cài hěn huā gōngfu.", "en": "This dish takes a lot of time and effort.", "form": "功夫" },
+            { "ko": "他下了很大功夫，汉语才说得这么好。", "rom": "Tā xià le hěn dà gōngfu, Hànyǔ cái shuō de zhème hǎo.", "en": "He put in a lot of effort to speak Chinese this well.", "form": "功夫" }],
+          "dialogues": [{ "form": "功夫", "lines": [
+            { "s": "A", "ko": "这个报告你写了多久？", "rom": "Zhège bàogào nǐ xiě le duō jiǔ?", "en": "How long did this report take you?" },
+            { "s": "B", "ko": "花了我整整一周的功夫。", "rom": "Huā le wǒ zhěngzhěng yī zhōu de gōngfu.", "en": "It took me a whole week." }]}]}]},
+    { "unit": 80, "lemma": "训练", "pos": "verb", "rom": "xùnliàn",
+      "senses": [{ "gloss": ["to train", "training"],
+        "examples": [
+          { "ko": "运动员每天要训练六个小时。", "rom": "Yùndòngyuán měi tiān yào xùnliàn liù ge xiǎoshí.", "en": "The athletes train six hours a day.", "form": "训练" },
+          { "ko": "新员工要先参加一周的训练。", "rom": "Xīn yuángōng yào xiān cānjiā yī zhōu de xùnliàn.", "en": "New staff first do a week of training.", "form": "训练" }],
+        "dialogues": [{ "form": "训练", "lines": [
+          { "s": "A", "ko": "今天的训练怎么这么累？", "rom": "Jīntiān de xùnliàn zěnme zhème lèi?", "en": "Why was training so tiring today?" },
+          { "s": "B", "ko": "下个月就比赛了，教练着急。", "rom": "Xià ge yuè jiù bǐsài le, jiàoliàn zháojí.", "en": "The competition is next month, so the coach is anxious." }]}]}]},
+    { "unit": 80, "lemma": "教练", "pos": "noun", "rom": "jiàoliàn",
+      "senses": [{ "gloss": ["coach", "instructor"],
+        "examples": [
+          { "ko": "我的游泳教练以前是运动员。", "rom": "Wǒ de yóuyǒng jiàoliàn yǐqián shì yùndòngyuán.", "en": "My swimming coach used to be an athlete.", "form": "教练" },
+          { "ko": "学开车的时候，教练对我很耐心。", "rom": "Xué kāichē de shíhou, jiàoliàn duì wǒ hěn nàixīn.", "en": "When I was learning to drive, my instructor was very patient with me.", "form": "教练" }],
+        "dialogues": [{ "form": "教练", "lines": [
+          { "s": "A", "ko": "教练，我今天能早点儿走吗？", "rom": "Jiàoliàn, wǒ jīntiān néng zǎo diǎnr zǒu ma?", "en": "Coach, can I leave a bit early today?" },
+          { "s": "B", "ko": "可以，不过明天要多练半小时。", "rom": "Kěyǐ, bùguò míngtiān yào duō liàn bàn xiǎoshí.", "en": "Yes, but tomorrow you'll practise an extra half hour." }]}]}]},
+    { "unit": 80, "lemma": "力", "pos": "noun", "rom": "lì", "note": "Mostly in set phrases: 用力 'use force, hard', 出力 'put in effort'.",
+      "senses": [{ "gloss": ["strength", "force", "effort"],
+        "examples": [
+          { "ko": "他用力一推，门就开了。", "rom": "Tā yònglì yī tuī, mén jiù kāi le.", "en": "He gave it a hard push and the door opened.", "form": "力" },
+          { "ko": "这么重的箱子，得两个人一起出力。", "rom": "Zhème zhòng de xiāngzi, děi liǎng ge rén yīqǐ chū lì.", "en": "A box this heavy needs two people to lift it together.", "form": "力" }],
+        "dialogues": [{ "form": "力", "lines": [
+          { "s": "A", "ko": "这个瓶子我怎么也打不开。", "rom": "Zhège píngzi wǒ zěnme yě dǎ bu kāi.", "en": "I just can't get this bottle open." },
+          { "s": "B", "ko": "给我，往这边用力转一下就开了。", "rom": "Gěi wǒ, wǎng zhè biān yònglì zhuǎn yīxià jiù kāi le.", "en": "Give it here. Turn it hard this way and it'll open." }]}]}]},
+    { "unit": 80, "lemma": "力量", "pos": "noun", "rom": "lìliang",
+      "senses": [{ "gloss": ["strength", "power", "force"],
+        "examples": [
+          { "ko": "他每周去健身房练两次力量。", "rom": "Tā měi zhōu qù jiànshēnfáng liàn liǎng cì lìliang.", "en": "He does strength training at the gym twice a week.", "form": "力量" },
+          { "ko": "大家一起努力，力量就大了。", "rom": "Dàjiā yīqǐ nǔlì, lìliang jiù dà le.", "en": "When everyone works together, we're much stronger.", "form": "力量" }],
+        "dialogues": [{ "form": "力量", "lines": [
+          { "s": "A", "ko": "你觉得他们队怎么样？", "rom": "Nǐ juéde tāmen duì zěnmeyàng?", "en": "What do you think of their team?" },
+          { "s": "B", "ko": "速度很快，但是力量差一点儿。", "rom": "Sùdù hěn kuài, dànshì lìliang chà yīdiǎnr.", "en": "They're fast, but a bit short on strength." }]}]}]},
+    { "unit": 80, "lemma": "队员", "pos": "noun", "rom": "duìyuán",
+      "senses": [{ "gloss": ["team member", "player"],
+        "examples": [
+          { "ko": "我们队一共有十五名队员。", "rom": "Wǒmen duì yīgòng yǒu shíwǔ míng duìyuán.", "en": "Our team has fifteen players in all.", "form": "队员" },
+          { "ko": "教练让每个队员都上场踢了一会儿。", "rom": "Jiàoliàn ràng měi ge duìyuán dōu shàngchǎng tī le yīhuìr.", "en": "The coach let every player go on for a while.", "form": "队员" }],
+        "dialogues": [{ "form": "队员", "lines": [
+          { "s": "A", "ko": "你们篮球队还要新队员吗？", "rom": "Nǐmen lánqiú duì hái yào xīn duìyuán ma?", "en": "Is your basketball team still taking new players?" },
+          { "s": "B", "ko": "要，你明天下午来试试吧。", "rom": "Yào, nǐ míngtiān xiàwǔ lái shìshi ba.", "en": "Yes. Come and try out tomorrow afternoon." }]}]}]},
+    { "unit": 80, "lemma": "选手", "pos": "noun", "rom": "xuǎnshǒu",
+      "senses": [{ "gloss": ["competitor", "contestant", "player"],
+        "examples": [
+          { "ko": "这次比赛有两百多名选手参加。", "rom": "Zhè cì bǐsài yǒu liǎngbǎi duō míng xuǎnshǒu cānjiā.", "en": "Over two hundred competitors are taking part this time.", "form": "选手" },
+          { "ko": "那位选手是第一次参加国际比赛。", "rom": "Nà wèi xuǎnshǒu shì dì yī cì cānjiā guójì bǐsài.", "en": "That competitor is in an international event for the first time.", "form": "选手" }],
+        "dialogues": [{ "form": "选手", "lines": [
+          { "s": "A", "ko": "你觉得哪个选手会赢？", "rom": "Nǐ juéde nǎge xuǎnshǒu huì yíng?", "en": "Which contestant do you think will win?" },
+          { "s": "B", "ko": "三号吧，她唱得最好。", "rom": "Sān hào ba, tā chàng de zuì hǎo.", "en": "Number three, I think. She sang the best." }]}]}]}
+  ]
+}

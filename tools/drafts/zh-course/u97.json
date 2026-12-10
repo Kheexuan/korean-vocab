@@ -1,0 +1,167 @@
+{
+  "tier": "hsk3",
+  "units": [{ "id": 97, "title": "Travel and transport", "goal": "Plan trips, book hotels and talk about routes, roads and railways." }],
+  "entries": [
+    { "unit": 97, "lemma": "到达", "pos": "verb", "rom": "dàodá",
+      "senses": [{ "gloss": ["to arrive", "to reach"],
+        "examples": [
+          { "ko": "火车下午三点到达北京。", "rom": "Huǒchē xiàwǔ sān diǎn dàodá Běijīng.", "en": "The train arrives in Beijing at three in the afternoon.", "form": "到达" },
+          { "ko": "我们到达的时候，天已经黑了。", "rom": "Wǒmen dàodá de shíhou, tiān yǐjīng hēi le.", "en": "By the time we arrived, it was already dark.", "form": "到达" }],
+        "dialogues": [{ "form": "到达", "lines": [
+          { "s": "A", "ko": "你的飞机几点到达？", "rom": "Nǐ de fēijī jǐ diǎn dàodá?", "en": "What time does your flight get in?" },
+          { "s": "B", "ko": "晚上八点，你能来机场接我吗？", "rom": "Wǎnshang bā diǎn, nǐ néng lái jīchǎng jiē wǒ ma?", "en": "Eight in the evening. Can you pick me up at the airport?" }] }] }] },
+
+    { "unit": 97, "lemma": "订", "pos": "verb", "rom": "dìng",
+      "senses": [{ "gloss": ["to book", "to order", "to reserve"],
+        "examples": [
+          { "ko": "我已经订好酒店了。", "rom": "Wǒ yǐjīng dìng hǎo jiǔdiàn le.", "en": "I've already booked the hotel.", "form": "订" },
+          { "ko": "中午不想出去了，我们订外卖吧。", "rom": "Zhōngwǔ bù xiǎng chūqu le, wǒmen dìng wàimài ba.", "en": "I don't feel like going out for lunch. Let's order a takeaway.", "form": "订" }],
+        "dialogues": [{ "form": "订", "lines": [
+          { "s": "A", "ko": "去西安的票订了吗？", "rom": "Qù Xī'ān de piào dìng le ma?", "en": "Have you booked the tickets to Xi'an?" },
+          { "s": "B", "ko": "订了，明天早上七点的高铁。", "rom": "Dìng le, míngtiān zǎoshang qī diǎn de gāotiě.", "en": "Yes, the seven o'clock high-speed train tomorrow morning." }] }] }] },
+
+    { "unit": 97, "lemma": "访问", "pos": "verb", "rom": "fǎngwèn",
+      "senses": [{ "gloss": ["to visit (officially)", "to interview", "to access (a website)"],
+        "examples": [
+          { "ko": "校长下个月要去美国访问。", "rom": "Xiàozhǎng xià gè yuè yào qù Měiguó fǎngwèn.", "en": "The head of the school is making a visit to the US next month.", "form": "访问" },
+          { "ko": "这个网站现在不能访问。", "rom": "Zhège wǎngzhàn xiànzài bù néng fǎngwèn.", "en": "This website can't be accessed right now.", "form": "访问" }],
+        "dialogues": [{ "form": "访问", "lines": [
+          { "s": "A", "ko": "那位教授来我们学校做什么？", "rom": "Nà wèi jiàoshòu lái wǒmen xuéxiào zuò shénme?", "en": "What's that professor doing at our university?" },
+          { "s": "B", "ko": "来访问一个星期，还要给我们上两次课。", "rom": "Lái fǎngwèn yī gè xīngqī, hái yào gěi wǒmen shàng liǎng cì kè.", "en": "A week-long visit. They're also giving us two classes." }] }] }] },
+
+    { "unit": 97, "lemma": "飞行", "pos": "verb", "rom": "fēixíng",
+      "senses": [{ "gloss": ["to fly", "flight", "flying"],
+        "examples": [
+          { "ko": "从北京到上海要飞行两个小时。", "rom": "Cóng Běijīng dào Shànghǎi yào fēixíng liǎng gè xiǎoshí.", "en": "The flight from Beijing to Shanghai takes two hours.", "form": "飞行" },
+          { "ko": "飞行中请不要使用手机。", "rom": "Fēixíng zhōng qǐng bù yào shǐyòng shǒujī.", "en": "Please don't use your phone during the flight.", "form": "飞行" }],
+        "dialogues": [{ "form": "飞行", "lines": [
+          { "s": "A", "ko": "第一次坐飞机紧张吗？", "rom": "Dì yī cì zuò fēijī jǐnzhāng ma?", "en": "Were you nervous flying for the first time?" },
+          { "s": "B", "ko": "有点儿，不过飞行的时候我一直在睡觉。", "rom": "Yǒudiǎnr, bùguò fēixíng de shíhou wǒ yīzhí zài shuìjiào.", "en": "A bit, but I slept the whole flight." }] }] }] },
+
+    { "unit": 97, "lemma": "高速", "pos": "adjective", "rom": "gāosù", "note": "In speech 高速 often means the expressway (short for 高速公路).",
+      "senses": [{ "gloss": ["high-speed", "fast", "expressway"],
+        "examples": [
+          { "ko": "这些年中国的经济高速发展。", "rom": "Zhèxiē nián Zhōngguó de jīngjì gāosù fāzhǎn.", "en": "China's economy has grown fast in recent years.", "form": "高速" },
+          { "ko": "我们走高速，一个小时就到。", "rom": "Wǒmen zǒu gāosù, yī gè xiǎoshí jiù dào.", "en": "If we take the expressway, we'll be there in an hour.", "form": "高速" }],
+        "dialogues": [{ "form": "高速", "lines": [
+          { "s": "A", "ko": "过节的时候高速免费吗？", "rom": "Guòjié de shíhou gāosù miǎnfèi ma?", "en": "Are the expressways free during the holidays?" },
+          { "s": "B", "ko": "免费，但是车特别多，很堵。", "rom": "Miǎnfèi, dànshì chē tèbié duō, hěn dǔ.", "en": "Yes, but there are loads of cars, so the traffic's bad." }] }] }] },
+
+    { "unit": 97, "lemma": "高速公路", "pos": "noun", "rom": "gāosù gōnglù",
+      "senses": [{ "gloss": ["expressway", "motorway", "highway"],
+        "examples": [
+          { "ko": "高速公路上不能随便停车。", "rom": "Gāosù gōnglù shàng bù néng suíbiàn tíng chē.", "en": "You can't just stop on the expressway.", "form": "高速公路" },
+          { "ko": "这条高速公路去年才修好。", "rom": "Zhè tiáo gāosù gōnglù qùnián cái xiū hǎo.", "en": "This expressway was only finished last year.", "form": "高速公路" }],
+        "dialogues": [{ "form": "高速公路", "lines": [
+          { "s": "A", "ko": "开车去杭州要多长时间？", "rom": "Kāichē qù Hángzhōu yào duō cháng shíjiān?", "en": "How long does it take to drive to Hangzhou?" },
+          { "s": "B", "ko": "走高速公路的话，两个多小时。", "rom": "Zǒu gāosù gōnglù de huà, liǎng gè duō xiǎoshí.", "en": "On the expressway, a bit over two hours." }] }] }] },
+
+    { "unit": 97, "lemma": "景色", "pos": "noun", "rom": "jǐngsè",
+      "senses": [{ "gloss": ["scenery", "view", "landscape"],
+        "examples": [
+          { "ko": "山上的景色美极了。", "rom": "Shān shàng de jǐngsè měi jí le.", "en": "The view from the mountain is stunning.", "form": "景色" },
+          { "ko": "秋天的时候，这里的景色最好看。", "rom": "Qiūtiān de shíhou, zhèlǐ de jǐngsè zuì hǎokàn.", "en": "The scenery here is best in autumn.", "form": "景色" }],
+        "dialogues": [{ "form": "景色", "lines": [
+          { "s": "A", "ko": "桂林怎么样？", "rom": "Guìlín zěnmeyàng?", "en": "How was Guilin?" },
+          { "s": "B", "ko": "景色很美，就是人太多了。", "rom": "Jǐngsè hěn měi, jiù shì rén tài duō le.", "en": "The scenery was beautiful, but there were too many people." }] }] }] },
+
+    { "unit": 97, "lemma": "路线", "pos": "noun", "rom": "lùxiàn",
+      "senses": [{ "gloss": ["route", "itinerary"],
+        "examples": [
+          { "ko": "我们先把旅行路线定下来吧。", "rom": "Wǒmen xiān bǎ lǚxíng lùxiàn dìng xiàlai ba.", "en": "Let's settle the route for the trip first.", "form": "路线" },
+          { "ko": "这条公交路线经过火车站。", "rom": "Zhè tiáo gōngjiāo lùxiàn jīngguò huǒchēzhàn.", "en": "This bus route goes past the railway station.", "form": "路线" }],
+        "dialogues": [{ "form": "路线", "lines": [
+          { "s": "A", "ko": "去机场走哪条路线最快？", "rom": "Qù jīchǎng zǒu nǎ tiáo lùxiàn zuì kuài?", "en": "What's the quickest route to the airport?" },
+          { "s": "B", "ko": "坐地铁二号线，不会堵车。", "rom": "Zuò dìtiě èr hào xiàn, bù huì dǔchē.", "en": "Take Metro Line 2. No traffic jams." }] }] }] },
+
+    { "unit": 97, "lemma": "旅馆", "pos": "noun", "rom": "lǚguǎn",
+      "senses": [{ "gloss": ["hotel", "guesthouse", "inn"],
+        "examples": [
+          { "ko": "我们在火车站附近找了一家小旅馆。", "rom": "Wǒmen zài huǒchēzhàn fùjìn zhǎo le yī jiā xiǎo lǚguǎn.", "en": "We found a small hotel near the station.", "form": "旅馆" },
+          { "ko": "这家旅馆又干净又便宜。", "rom": "Zhè jiā lǚguǎn yòu gānjìng yòu piányi.", "en": "This guesthouse is clean and cheap.", "form": "旅馆" }],
+        "dialogues": [{ "form": "旅馆", "lines": [
+          { "s": "A", "ko": "天快黑了，今晚住哪儿？", "rom": "Tiān kuài hēi le, jīn wǎn zhù nǎr?", "en": "It's getting dark. Where are we staying tonight?" },
+          { "s": "B", "ko": "前面有家旅馆，我们去问问还有没有房间。", "rom": "Qiánmian yǒu jiā lǚguǎn, wǒmen qù wènwen hái yǒu méiyǒu fángjiān.", "en": "There's a hotel up ahead. Let's ask if they have rooms." }] }] }] },
+
+    { "unit": 97, "lemma": "旅行社", "pos": "noun", "rom": "lǚxíngshè",
+      "senses": [{ "gloss": ["travel agency", "tour company"],
+        "examples": [
+          { "ko": "我父母跟旅行社去了云南。", "rom": "Wǒ fùmǔ gēn lǚxíngshè qù le Yúnnán.", "en": "My parents went to Yunnan on a tour.", "form": "旅行社" },
+          { "ko": "她在一家旅行社当导游。", "rom": "Tā zài yī jiā lǚxíngshè dāng dǎoyóu.", "en": "She's a tour guide at a travel agency.", "form": "旅行社" }],
+        "dialogues": [{ "form": "旅行社", "lines": [
+          { "s": "A", "ko": "你们是自己去还是跟旅行社？", "rom": "Nǐmen shì zìjǐ qù háishi gēn lǚxíngshè?", "en": "Are you going on your own or on a tour?" },
+          { "s": "B", "ko": "自己去，旅行社的时间安排得太紧了。", "rom": "Zìjǐ qù, lǚxíngshè de shíjiān ānpái de tài jǐn le.", "en": "On our own. Tours are too tightly scheduled." }] }] }] },
+
+    { "unit": 97, "lemma": "票价", "pos": "noun", "rom": "piàojià",
+      "senses": [{ "gloss": ["ticket price", "fare"],
+        "examples": [
+          { "ko": "节假日的票价比平时贵。", "rom": "Jiéjiàrì de piàojià bǐ píngshí guì.", "en": "Fares are higher on public holidays.", "form": "票价" },
+          { "ko": "儿童的票价只有一半。", "rom": "Értóng de piàojià zhǐ yǒu yībàn.", "en": "Children pay half price.", "form": "票价" }],
+        "dialogues": [{ "form": "票价", "lines": [
+          { "s": "A", "ko": "从这儿到天津的票价是多少？", "rom": "Cóng zhèr dào Tiānjīn de piàojià shì duōshao?", "en": "How much is the fare from here to Tianjin?" },
+          { "s": "B", "ko": "二等座五十多块。", "rom": "Èr děng zuò wǔshí duō kuài.", "en": "Just over fifty yuan in second class." }] }] }] },
+
+    { "unit": 97, "lemma": "前往", "pos": "verb", "rom": "qiánwǎng", "note": "More formal than 去; common in announcements and the news.",
+      "senses": [{ "gloss": ["to go to", "to leave for", "bound for"],
+        "examples": [
+          { "ko": "他们明天前往上海开会。", "rom": "Tāmen míngtiān qiánwǎng Shànghǎi kāihuì.", "en": "They leave for a meeting in Shanghai tomorrow.", "form": "前往" },
+          { "ko": "前往广州的旅客请到五号口上车。", "rom": "Qiánwǎng Guǎngzhōu de lǚkè qǐng dào wǔ hào kǒu shàng chē.", "en": "Passengers for Guangzhou, please board at gate five.", "form": "前往" }],
+        "dialogues": [{ "form": "前往", "lines": [
+          { "s": "A", "ko": "请问前往成都的飞机在哪儿登机？", "rom": "Qǐngwèn qiánwǎng Chéngdū de fēijī zài nǎr dēngjī?", "en": "Excuse me, where do I board the flight to Chengdu?" },
+          { "s": "B", "ko": "在十二号门，往右走。", "rom": "Zài shí'èr hào mén, wǎng yòu zǒu.", "en": "Gate twelve, to the right." }] }] }] },
+
+    { "unit": 97, "lemma": "桥", "pos": "noun", "rom": "qiáo",
+      "senses": [{ "gloss": ["bridge"],
+        "examples": [
+          { "ko": "过了这座桥就是我家。", "rom": "Guò le zhè zuò qiáo jiù shì wǒ jiā.", "en": "My home is just over this bridge.", "form": "桥" },
+          { "ko": "南京长江大桥很有名。", "rom": "Nánjīng Chángjiāng Dàqiáo hěn yǒumíng.", "en": "The Nanjing Yangtze River Bridge is very famous.", "form": "桥" }],
+        "dialogues": [{ "form": "桥", "lines": [
+          { "s": "A", "ko": "河上为什么修了这么多桥？", "rom": "Hé shàng wèishénme xiū le zhème duō qiáo?", "en": "Why have they built so many bridges over the river?" },
+          { "s": "B", "ko": "因为两边住的人越来越多了。", "rom": "Yīnwèi liǎng biān zhù de rén yuè lái yuè duō le.", "en": "Because more and more people live on both sides." }] }] }] },
+
+    { "unit": 97, "lemma": "铁路", "pos": "noun", "rom": "tiělù",
+      "senses": [{ "gloss": ["railway", "railroad"],
+        "examples": [
+          { "ko": "这条铁路连着北京和上海。", "rom": "Zhè tiáo tiělù liánzhe Běijīng hé Shànghǎi.", "en": "This railway links Beijing and Shanghai.", "form": "铁路" },
+          { "ko": "我爸爸在铁路上工作了三十年。", "rom": "Wǒ bàba zài tiělù shàng gōngzuò le sānshí nián.", "en": "My dad worked on the railways for thirty years.", "form": "铁路" }],
+        "dialogues": [{ "form": "铁路", "lines": [
+          { "s": "A", "ko": "你们老家通铁路了吗？", "rom": "Nǐmen lǎojiā tōng tiělù le ma?", "en": "Does the railway go to your home town now?" },
+          { "s": "B", "ko": "去年通了，现在坐高铁回家只要三个小时。", "rom": "Qùnián tōng le, xiànzài zuò gāotiě huí jiā zhǐ yào sān gè xiǎoshí.", "en": "Since last year. Now it's only three hours home by high-speed train." }] }] }] },
+
+    { "unit": 97, "lemma": "行李", "pos": "noun", "rom": "xíngli",
+      "senses": [{ "gloss": ["luggage", "baggage"],
+        "examples": [
+          { "ko": "你的行李太多了，我帮你拿吧。", "rom": "Nǐ de xíngli tài duō le, wǒ bāng nǐ ná ba.", "en": "You've got so much luggage. Let me help you carry it.", "form": "行李" },
+          { "ko": "他把行李放在门口就出去了。", "rom": "Tā bǎ xíngli fàng zài ménkǒu jiù chūqu le.", "en": "He left his bags by the door and went out.", "form": "行李" }],
+        "dialogues": [{ "form": "行李", "lines": [
+          { "s": "A", "ko": "明天就走了，行李都收拾好了吗？", "rom": "Míngtiān jiù zǒu le, xíngli dōu shōushi hǎo le ma?", "en": "We leave tomorrow. Have you packed?" },
+          { "s": "B", "ko": "差不多了，就差几件衣服。", "rom": "Chàbuduō le, jiù chà jǐ jiàn yīfu.", "en": "Nearly. Just a few clothes left." }] }] }] },
+
+    { "unit": 97, "lemma": "运输", "pos": "verb", "rom": "yùnshū",
+      "senses": [{ "gloss": ["to transport", "to ship", "transport"],
+        "examples": [
+          { "ko": "这些水果要用飞机运输。", "rom": "Zhèxiē shuǐguǒ yào yòng fēijī yùnshū.", "en": "This fruit has to be sent by air.", "form": "运输" },
+          { "ko": "他在一家运输公司当司机。", "rom": "Tā zài yī jiā yùnshū gōngsī dāng sījī.", "en": "He's a driver for a transport company.", "form": "运输" }],
+        "dialogues": [{ "form": "运输", "lines": [
+          { "s": "A", "ko": "东西这么大，怎么运输？", "rom": "Dōngxi zhème dà, zěnme yùnshū?", "en": "It's so big. How will we transport it?" },
+          { "s": "B", "ko": "找个大车，一次就能拉走。", "rom": "Zhǎo gè dà chē, yī cì jiù néng lā zǒu.", "en": "Get a big van and take it all in one go." }] }] }] },
+
+    { "unit": 97, "lemma": "世界", "pos": "noun", "rom": "shìjiè",
+      "senses": [{ "gloss": ["world"],
+        "examples": [
+          { "ko": "我的梦想是去世界各地旅行。", "rom": "Wǒ de mèngxiǎng shì qù shìjiè gèdì lǚxíng.", "en": "My dream is to travel all over the world.", "form": "世界" },
+          { "ko": "珠穆朗玛峰是世界上最高的山。", "rom": "Zhūmùlǎngmǎ Fēng shì shìjiè shàng zuì gāo de shān.", "en": "Everest is the highest mountain in the world.", "form": "世界" }],
+        "dialogues": [{ "form": "世界", "lines": [
+          { "s": "A", "ko": "你去过世界上哪些国家？", "rom": "Nǐ qù guo shìjiè shàng nǎxiē guójiā?", "en": "Which countries have you been to?" },
+          { "s": "B", "ko": "不多，只去过泰国和新加坡。", "rom": "Bù duō, zhǐ qù guo Tàiguó hé Xīnjiāpō.", "en": "Not many. Just Thailand and Singapore." }] }] }] },
+
+    { "unit": 97, "lemma": "首都", "pos": "noun", "rom": "shǒudū",
+      "senses": [{ "gloss": ["capital (city)"],
+        "examples": [
+          { "ko": "北京是中国的首都。", "rom": "Běijīng shì Zhōngguó de shǒudū.", "en": "Beijing is the capital of China.", "form": "首都" },
+          { "ko": "很多国家的首都不是最大的城市。", "rom": "Hěn duō guójiā de shǒudū bù shì zuì dà de chéngshì.", "en": "In many countries the capital isn't the biggest city.", "form": "首都" }],
+        "dialogues": [{ "form": "首都", "lines": [
+          { "s": "A", "ko": "澳大利亚的首都是悉尼吗？", "rom": "Àodàlìyà de shǒudū shì Xīní ma?", "en": "Is Sydney the capital of Australia?" },
+          { "s": "B", "ko": "不是，是堪培拉，很多人都会弄错。", "rom": "Bù shì, shì Kānpéilā, hěn duō rén dōu huì nòng cuò.", "en": "No, it's Canberra. Lots of people get that wrong." }] }] }] }
+  ]
+}

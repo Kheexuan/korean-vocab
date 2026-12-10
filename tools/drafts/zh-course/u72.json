@@ -1,0 +1,202 @@
+{
+  "tier": "hsk3",
+  "units": [{ "id": 72, "title": "Health and the body", "goal": "Talk about illness, injury, pain and staying healthy." }],
+  "entries": [
+    { "unit": 72, "lemma": "大夫", "pos": "noun", "rom": "dàifu", "note": "A spoken word for a doctor, often used to address one: 王大夫. Read dàifu.",
+      "senses": [{ "gloss": ["doctor"],
+        "examples": [
+          { "ko": "王大夫在这家医院工作了二十年。", "rom": "Wáng dàifu zài zhè jiā yīyuàn gōngzuò le èrshí nián.", "en": "Dr Wang has worked at this hospital for twenty years.", "form": "大夫" },
+          { "ko": "大夫说我只是太累了，多休息就好。", "rom": "Dàifu shuō wǒ zhǐshì tài lèi le, duō xiūxi jiù hǎo.", "en": "The doctor said I'm just overtired and should rest more.", "form": "大夫" }],
+        "dialogues": [{ "form": "大夫", "lines": [
+          { "s": "A", "ko": "大夫，我这个病严重吗？", "rom": "Dàifu, wǒ zhège bìng yánzhòng ma?", "en": "Doctor, is it serious?" },
+          { "s": "B", "ko": "不严重，吃几天药就好了。", "rom": "Bù yánzhòng, chī jǐ tiān yào jiù hǎo le.", "en": "No. A few days of medicine and you'll be fine." }] }] }] },
+
+    { "unit": 72, "lemma": "感冒", "pos": "verb", "rom": "gǎnmào",
+      "senses": [{ "gloss": ["to catch a cold", "cold", "flu"],
+        "examples": [
+          { "ko": "天气变冷了，小心别感冒。", "rom": "Tiānqì biàn lěng le, xiǎoxīn bié gǎnmào.", "en": "It's getting colder. Be careful not to catch a cold.", "form": "感冒" },
+          { "ko": "我感冒了，今天在家休息一天。", "rom": "Wǒ gǎnmào le, jīntiān zài jiā xiūxi yī tiān.", "en": "I've got a cold, so I'm resting at home today.", "form": "感冒" }],
+        "dialogues": [{ "form": "感冒", "lines": [
+          { "s": "A", "ko": "你的声音怎么了？", "rom": "Nǐ de shēngyīn zěnme le?", "en": "What's wrong with your voice?" },
+          { "s": "B", "ko": "有点儿感冒，嗓子不舒服。", "rom": "Yǒudiǎnr gǎnmào, sǎngzi bù shūfu.", "en": "I've got a bit of a cold. My throat's sore." }] }] }] },
+
+    { "unit": 72, "lemma": "活", "pos": "verb", "rom": "huó",
+      "senses": [
+        { "gloss": ["to live", "to be alive", "alive"],
+          "examples": [
+            { "ko": "我奶奶活到了九十八岁。", "rom": "Wǒ nǎinai huó dào le jiǔshíbā suì.", "en": "My grandmother lived to ninety-eight.", "form": "活" },
+            { "ko": "这条鱼还活着呢。", "rom": "Zhè tiáo yú hái huó zhe ne.", "en": "This fish is still alive.", "form": "活" }],
+          "dialogues": [{ "form": "活", "lines": [
+            { "s": "A", "ko": "你去年种的那些花怎么样了？", "rom": "Nǐ qùnián zhòng de nàxiē huā zěnmeyàng le?", "en": "How are the flowers you planted last year?" },
+            { "s": "B", "ko": "别提了，只活了两盆。", "rom": "Bié tí le, zhǐ huó le liǎng pén.", "en": "Don't ask. Only two pots survived." }] }] },
+        { "gloss": ["work", "job", "task"], "note": "Spoken, often physical work or chores: 干活 'to work, to do the work'.",
+          "examples": [
+            { "ko": "今天的活太多了，晚上要加班。", "rom": "Jīntiān de huó tài duō le, wǎnshang yào jiābān.", "en": "There's too much work today. I'll have to stay late.", "form": "活" },
+            { "ko": "他在家里从来不干活。", "rom": "Tā zài jiā lǐ cónglái bù gàn huó.", "en": "He never does any chores at home.", "form": "活" }],
+          "dialogues": [{ "form": "活", "lines": [
+            { "s": "A", "ko": "周末一起去爬山吧？", "rom": "Zhōumò yīqǐ qù pá shān ba?", "en": "Shall we go hiking this weekend?" },
+            { "s": "B", "ko": "不行，家里还有一堆活要干。", "rom": "Bù xíng, jiā lǐ hái yǒu yī duī huó yào gàn.", "en": "I can't. I've got a pile of jobs to do at home." }] }] }] },
+
+    { "unit": 72, "lemma": "困", "pos": "adjective", "rom": "kùn",
+      "senses": [{ "gloss": ["sleepy", "drowsy"],
+        "examples": [
+          { "ko": "昨天睡得太晚，现在特别困。", "rom": "Zuótiān shuì de tài wǎn, xiànzài tèbié kùn.", "en": "I went to bed too late last night, and now I'm really sleepy.", "form": "困" },
+          { "ko": "开车的时候困了一定要停下来休息。", "rom": "Kāi chē de shíhou kùn le yīdìng yào tíng xiàlai xiūxi.", "en": "If you get sleepy while driving, you must stop and rest.", "form": "困" }],
+        "dialogues": [{ "form": "困", "lines": [
+          { "s": "A", "ko": "你困了就先去睡吧。", "rom": "Nǐ kùn le jiù xiān qù shuì ba.", "en": "If you're sleepy, go to bed first." },
+          { "s": "B", "ko": "没事，我看完这集再睡。", "rom": "Méishì, wǒ kàn wán zhè jí zài shuì.", "en": "It's fine. I'll go to bed after this episode." }] }] }] },
+
+    { "unit": 72, "lemma": "毛病", "pos": "noun", "rom": "máobìng",
+      "senses": [{ "gloss": ["problem", "fault", "bad habit"],
+        "examples": [
+          { "ko": "我的电脑又出毛病了。", "rom": "Wǒ de diànnǎo yòu chū máobìng le.", "en": "My computer's playing up again.", "form": "毛病" },
+          { "ko": "睡得太晚是我最大的毛病。", "rom": "Shuì de tài wǎn shì wǒ zuì dà de máobìng.", "en": "Going to bed too late is my worst habit.", "form": "毛病" }],
+        "dialogues": [{ "form": "毛病", "lines": [
+          { "s": "A", "ko": "你的胃好点儿了吗？", "rom": "Nǐ de wèi hǎo diǎnr le ma?", "en": "Is your stomach any better?" },
+          { "s": "B", "ko": "老毛病了，一吃辣的就疼。", "rom": "Lǎo máobìng le, yī chī là de jiù téng.", "en": "It's an old problem. It hurts whenever I eat spicy food." }] }] }] },
+
+    { "unit": 72, "lemma": "皮", "pos": "noun", "rom": "pí",
+      "senses": [{ "gloss": ["skin", "peel", "leather"],
+        "examples": [
+          { "ko": "苹果洗干净以后，皮也可以吃。", "rom": "Píngguǒ xǐ gānjìng yǐhòu, pí yě kěyǐ chī.", "en": "Once an apple is washed, you can eat the skin too.", "form": "皮" },
+          { "ko": "这双皮鞋我穿了很多年了。", "rom": "Zhè shuāng píxié wǒ chuān le hěn duō nián le.", "en": "I've worn these leather shoes for years.", "form": "皮" }],
+        "dialogues": [{ "form": "皮", "lines": [
+          { "s": "A", "ko": "在海边玩儿了一天，背上的皮都晒破了。", "rom": "Zài hǎibiān wánr le yī tiān, bèi shang de pí dōu shài pò le.", "en": "I spent the whole day at the beach, and the skin on my back is burnt raw." },
+          { "s": "B", "ko": "下次记得多擦点儿防晒霜。", "rom": "Xià cì jìde duō cā diǎnr fángshàishuāng.", "en": "Next time remember to put on more sunscreen." }] }] }] },
+
+    { "unit": 72, "lemma": "去世", "pos": "verb", "rom": "qùshì", "note": "The polite way to say someone has died. 死 is blunt for people.",
+      "senses": [{ "gloss": ["to pass away", "to die"],
+        "examples": [
+          { "ko": "我爷爷去年去世了。", "rom": "Wǒ yéye qùnián qùshì le.", "en": "My grandfather passed away last year.", "form": "去世" },
+          { "ko": "听说那位老演员昨天去世了。", "rom": "Tīngshuō nà wèi lǎo yǎnyuán zuótiān qùshì le.", "en": "I heard that old actor passed away yesterday.", "form": "去世" }],
+        "dialogues": [{ "form": "去世", "lines": [
+          { "s": "A", "ko": "你最近怎么不太高兴？", "rom": "Nǐ zuìjìn zěnme bù tài gāoxìng?", "en": "Why have you been so down lately?" },
+          { "s": "B", "ko": "我外婆上个月去世了，我一直很难过。", "rom": "Wǒ wàipó shàng gè yuè qùshì le, wǒ yīzhí hěn nánguò.", "en": "My grandmother passed away last month. I've been very sad." },
+          { "s": "A", "ko": "别太难过了，要照顾好自己。", "rom": "Bié tài nánguò le, yào zhàogù hǎo zìjǐ.", "en": "Try not to be too sad. Take care of yourself." }] }] }] },
+
+    { "unit": 72, "lemma": "伤", "pos": "noun", "rom": "shāng",
+      "senses": [{ "gloss": ["injury", "wound", "to hurt"],
+        "examples": [
+          { "ko": "他腿上的伤还没好。", "rom": "Tā tuǐ shang de shāng hái méi hǎo.", "en": "The injury on his leg hasn't healed yet.", "form": "伤" },
+          { "ko": "你这句话伤了她的心。", "rom": "Nǐ zhè jù huà shāng le tā de xīn.", "en": "What you said hurt her feelings.", "form": "伤" }],
+        "dialogues": [{ "form": "伤", "lines": [
+          { "s": "A", "ko": "你手上的伤是怎么回事？", "rom": "Nǐ shǒu shang de shāng shì zěnme huí shì?", "en": "What happened to your hand?" },
+          { "s": "B", "ko": "打球的时候摔的，过几天就好了。", "rom": "Dǎ qiú de shíhou shuāi de, guò jǐ tiān jiù hǎo le.", "en": "I fell playing ball. It'll be better in a few days." }] }] }] },
+
+    { "unit": 72, "lemma": "生存", "pos": "verb", "rom": "shēngcún",
+      "senses": [{ "gloss": ["to survive", "survival"],
+        "examples": [
+          { "ko": "没有水，人就不能生存。", "rom": "Méiyǒu shuǐ, rén jiù bù néng shēngcún.", "en": "Without water, people can't survive.", "form": "生存" },
+          { "ko": "小公司要生存下去很不容易。", "rom": "Xiǎo gōngsī yào shēngcún xiàqu hěn bù róngyì.", "en": "It's hard for small companies to survive.", "form": "生存" }],
+        "dialogues": [{ "form": "生存", "lines": [
+          { "s": "A", "ko": "这种鱼能在很冷的水里生存吗？", "rom": "Zhè zhǒng yú néng zài hěn lěng de shuǐ lǐ shēngcún ma?", "en": "Can this kind of fish survive in very cold water?" },
+          { "s": "B", "ko": "能，它们一般生活在北方的河里。", "rom": "Néng, tāmen yībān shēnghuó zài běifāng de hé lǐ.", "en": "Yes. They usually live in rivers in the north." }] }] }] },
+
+    { "unit": 72, "lemma": "生命", "pos": "noun", "rom": "shēngmìng",
+      "senses": [{ "gloss": ["life"],
+        "examples": [
+          { "ko": "生命只有一次，要好好珍惜。", "rom": "Shēngmìng zhǐ yǒu yī cì, yào hǎohǎo zhēnxī.", "en": "You only live once, so make the most of it.", "form": "生命" },
+          { "ko": "是这位医生救了他的生命。", "rom": "Shì zhè wèi yīshēng jiù le tā de shēngmìng.", "en": "It was this doctor who saved his life.", "form": "生命" }],
+        "dialogues": [{ "form": "生命", "lines": [
+          { "s": "A", "ko": "开车的时候别看手机，太危险了。", "rom": "Kāi chē de shíhou bié kàn shǒujī, tài wēixiǎn le.", "en": "Don't look at your phone while driving. It's too dangerous." },
+          { "s": "B", "ko": "你说得对，生命比什么都重要。", "rom": "Nǐ shuō de duì, shēngmìng bǐ shénme dōu zhòngyào.", "en": "You're right. Life is more important than anything." }] }] }] },
+
+    { "unit": 72, "lemma": "手指", "pos": "noun", "rom": "shǒuzhǐ",
+      "senses": [{ "gloss": ["finger"],
+        "examples": [
+          { "ko": "我的手指被门夹了一下。", "rom": "Wǒ de shǒuzhǐ bèi mén jiā le yīxià.", "en": "I caught my finger in the door.", "form": "手指" },
+          { "ko": "她的手指又细又长，很适合弹钢琴。", "rom": "Tā de shǒuzhǐ yòu xì yòu cháng, hěn shìhé tán gāngqín.", "en": "Her fingers are long and slender, perfect for the piano.", "form": "手指" }],
+        "dialogues": [{ "form": "手指", "lines": [
+          { "s": "A", "ko": "你的手指怎么包起来了？", "rom": "Nǐ de shǒuzhǐ zěnme bāo qǐlai le?", "en": "Why is your finger bandaged?" },
+          { "s": "B", "ko": "切菜的时候不小心切到了，没事。", "rom": "Qiē cài de shíhou bù xiǎoxīn qiē dào le, méishì.", "en": "I cut it by accident while chopping vegetables. It's nothing." }] }] }] },
+
+    { "unit": 72, "lemma": "受伤", "pos": "verb", "rom": "shòushāng",
+      "senses": [{ "gloss": ["to be injured", "to get hurt"],
+        "examples": [
+          { "ko": "他踢球的时候受伤了。", "rom": "Tā tī qiú de shíhou shòushāng le.", "en": "He got hurt playing football.", "form": "受伤" },
+          { "ko": "这次事故有三个人受伤。", "rom": "Zhè cì shìgù yǒu sān gè rén shòushāng.", "en": "Three people were injured in the accident.", "form": "受伤" }],
+        "dialogues": [{ "form": "受伤", "lines": [
+          { "s": "A", "ko": "听说你昨天骑车摔倒了，受伤了吗？", "rom": "Tīngshuō nǐ zuótiān qí chē shuāi dǎo le, shòushāng le ma?", "en": "I heard you fell off your bike yesterday. Were you hurt?" },
+          { "s": "B", "ko": "只是腿上破了点儿皮，不要紧。", "rom": "Zhǐshì tuǐ shang pò le diǎnr pí, bù yàojǐn.", "en": "Just a scrape on my leg. It's nothing serious." }] }] }] },
+
+    { "unit": 72, "lemma": "死", "pos": "verb", "rom": "sǐ",
+      "senses": [
+        { "gloss": ["to die", "dead"], "note": "Fine for animals and plants; for people, 去世 is more polite.",
+          "examples": [
+            { "ko": "我养的鱼死了两条。", "rom": "Wǒ yǎng de yú sǐ le liǎng tiáo.", "en": "Two of my fish have died.", "form": "死" },
+            { "ko": "太久没浇水，花都死了。", "rom": "Tài jiǔ méi jiāo shuǐ, huā dōu sǐ le.", "en": "Nobody watered them for too long, and the flowers all died.", "form": "死" }],
+          "dialogues": [{ "form": "死", "lines": [
+            { "s": "A", "ko": "这棵树怎么一片叶子都没有？", "rom": "Zhè kē shù zěnme yī piàn yèzi dōu méiyǒu?", "en": "Why doesn't this tree have a single leaf?" },
+            { "s": "B", "ko": "去年冬天太冷，已经死了。", "rom": "Qùnián dōngtiān tài lěng, yǐjīng sǐ le.", "en": "Last winter was too cold. It's dead." }] }] },
+        { "gloss": ["extremely", "terribly"], "note": "Spoken: adjective + 死了 means 'really, terribly': 累死了 'I'm exhausted', 饿死了 'I'm starving'.",
+          "examples": [
+            { "ko": "今天走了两万步，累死了。", "rom": "Jīntiān zǒu le liǎngwàn bù, lèi sǐ le.", "en": "I walked twenty thousand steps today. I'm exhausted.", "form": "死" },
+            { "ko": "外面热死了，快把空调打开吧。", "rom": "Wàimiàn rè sǐ le, kuài bǎ kōngtiáo dǎkāi ba.", "en": "It's boiling outside. Quick, turn on the air conditioning.", "form": "死" }],
+          "dialogues": [{ "form": "死", "lines": [
+            { "s": "A", "ko": "饭做好了没有？我饿死了。", "rom": "Fàn zuò hǎo le méiyǒu? Wǒ è sǐ le.", "en": "Is dinner ready? I'm starving." },
+            { "s": "B", "ko": "马上就好，再等五分钟。", "rom": "Mǎshàng jiù hǎo, zài děng wǔ fēnzhōng.", "en": "Almost. Just five more minutes." }] }] }] },
+
+    { "unit": 72, "lemma": "痛", "pos": "adjective", "rom": "tòng", "note": "Means the same as 疼; 痛 is a bit more formal and appears in words like 头痛 and 痛苦.",
+      "senses": [{ "gloss": ["to hurt", "painful", "pain"],
+        "examples": [
+          { "ko": "我头痛得厉害，想早点儿睡。", "rom": "Wǒ tóu tòng de lìhai, xiǎng zǎo diǎnr shuì.", "en": "I've got a terrible headache. I want to go to bed early.", "form": "痛" },
+          { "ko": "跑完步以后，我的腿痛了好几天。", "rom": "Pǎo wán bù yǐhòu, wǒ de tuǐ tòng le hǎo jǐ tiān.", "en": "After the run my legs hurt for several days.", "form": "痛" }],
+        "dialogues": [{ "form": "痛", "lines": [
+          { "s": "A", "ko": "打针痛不痛？", "rom": "Dǎ zhēn tòng bù tòng?", "en": "Does the injection hurt?" },
+          { "s": "B", "ko": "有一点儿，不过很快就过去了。", "rom": "Yǒu yīdiǎnr, bùguò hěn kuài jiù guòqu le.", "en": "A little, but it's over quickly." }] }] }] },
+
+    { "unit": 72, "lemma": "痛苦", "pos": "adjective", "rom": "tòngkǔ",
+      "senses": [{ "gloss": ["painful", "miserable", "suffering"],
+        "examples": [
+          { "ko": "和家人分开让他很痛苦。", "rom": "Hé jiārén fēnkāi ràng tā hěn tòngkǔ.", "en": "Being apart from his family made him miserable.", "form": "痛苦" },
+          { "ko": "每天做不喜欢的工作，真是一件痛苦的事。", "rom": "Měi tiān zuò bù xǐhuan de gōngzuò, zhēn shì yī jiàn tòngkǔ de shì.", "en": "Doing a job you don't like every day is really painful.", "form": "痛苦" }],
+        "dialogues": [{ "form": "痛苦", "lines": [
+          { "s": "A", "ko": "你减肥减得怎么样了？", "rom": "Nǐ jiǎnféi jiǎn de zěnmeyàng le?", "en": "How's the diet going?" },
+          { "s": "B", "ko": "别说了，不能吃甜的，太痛苦了。", "rom": "Bié shuō le, bù néng chī tián de, tài tòngkǔ le.", "en": "Don't ask. No sweets. It's torture." }] }] }] },
+
+    { "unit": 72, "lemma": "头脑", "pos": "noun", "rom": "tóunǎo",
+      "senses": [{ "gloss": ["mind", "brains", "a head (for something)"],
+        "examples": [
+          { "ko": "她很有生意头脑。", "rom": "Tā hěn yǒu shēngyi tóunǎo.", "en": "She has a good head for business.", "form": "头脑" },
+          { "ko": "遇到问题的时候要保持头脑冷静。", "rom": "Yù dào wèntí de shíhou yào bǎochí tóunǎo lěngjìng.", "en": "When you run into problems, keep a cool head.", "form": "头脑" }],
+        "dialogues": [{ "form": "头脑", "lines": [
+          { "s": "A", "ko": "我一着急就不知道该说什么。", "rom": "Wǒ yī zháojí jiù bù zhīdào gāi shuō shénme.", "en": "Whenever I get nervous I don't know what to say." },
+          { "s": "B", "ko": "先深呼吸，让头脑清楚一点儿再说。", "rom": "Xiān shēn hūxī, ràng tóunǎo qīngchu yīdiǎnr zài shuō.", "en": "Take a deep breath first and clear your head, then speak." }] }] }] },
+
+    { "unit": 72, "lemma": "卫生", "pos": "noun", "rom": "wèishēng",
+      "senses": [{ "gloss": ["hygiene", "clean", "sanitary"],
+        "examples": [
+          { "ko": "这家饭馆不太卫生，我们换一家吧。", "rom": "Zhè jiā fànguǎn bù tài wèishēng, wǒmen huàn yī jiā ba.", "en": "This restaurant isn't very clean. Let's go somewhere else.", "form": "卫生" },
+          { "ko": "饭前洗手是个好的卫生习惯。", "rom": "Fàn qián xǐ shǒu shì gè hǎo de wèishēng xíguàn.", "en": "Washing your hands before meals is a good hygiene habit.", "form": "卫生" }],
+        "dialogues": [{ "form": "卫生", "lines": [
+          { "s": "A", "ko": "今天轮到谁打扫卫生？", "rom": "Jīntiān lún dào shéi dǎsǎo wèishēng?", "en": "Whose turn is it to clean today?" },
+          { "s": "B", "ko": "是我，我下午就打扫。", "rom": "Shì wǒ, wǒ xiàwǔ jiù dǎsǎo.", "en": "Mine. I'll do it this afternoon." }] }] }] },
+
+    { "unit": 72, "lemma": "血", "pos": "noun", "rom": "xuè", "note": "In casual speech you will also hear xiě, as in 流血了.",
+      "senses": [{ "gloss": ["blood"],
+        "examples": [
+          { "ko": "我明天早上要去医院验血。", "rom": "Wǒ míngtiān zǎoshang yào qù yīyuàn yàn xuè.", "en": "I'm going to the hospital tomorrow morning for a blood test.", "form": "血" },
+          { "ko": "他的手指破了，流了一点儿血。", "rom": "Tā de shǒuzhǐ pò le, liú le yīdiǎnr xuè.", "en": "He cut his finger and it bled a little.", "form": "血" }],
+        "dialogues": [{ "form": "血", "lines": [
+          { "s": "A", "ko": "你鼻子流血了！", "rom": "Nǐ bízi liú xuè le!", "en": "Your nose is bleeding!" },
+          { "s": "B", "ko": "没事，天气太干了，给我一张纸吧。", "rom": "Méishì, tiānqì tài gān le, gěi wǒ yī zhāng zhǐ ba.", "en": "It's OK, the air's too dry. Pass me a tissue." }] }] }] },
+
+    { "unit": 72, "lemma": "心", "pos": "noun", "rom": "xīn",
+      "senses": [{ "gloss": ["heart", "mind", "feelings"],
+        "examples": [
+          { "ko": "你放心，这件事我一直放在心上。", "rom": "Nǐ fàngxīn, zhè jiàn shì wǒ yīzhí fàng zài xīn shang.", "en": "Don't worry, I haven't forgotten about it.", "form": "心" },
+          { "ko": "他是个心很好的人。", "rom": "Tā shì gè xīn hěn hǎo de rén.", "en": "He's a really kind-hearted person.", "form": "心" }],
+        "dialogues": [{ "form": "心", "lines": [
+          { "s": "A", "ko": "面试的时候你紧张吗？", "rom": "Miànshì de shíhou nǐ jǐnzhāng ma?", "en": "Were you nervous in the interview?" },
+          { "s": "B", "ko": "紧张极了，心一直跳得很快。", "rom": "Jǐnzhāng jí le, xīn yīzhí tiào de hěn kuài.", "en": "Extremely. My heart was pounding the whole time." }] }] }] },
+
+    { "unit": 72, "lemma": "营养", "pos": "noun", "rom": "yíngyǎng",
+      "senses": [{ "gloss": ["nutrition", "nourishment"],
+        "examples": [
+          { "ko": "早饭一定要吃，而且要有营养。", "rom": "Zǎofàn yīdìng yào chī, érqiě yào yǒu yíngyǎng.", "en": "Always eat breakfast, and make it a nutritious one.", "form": "营养" },
+          { "ko": "牛奶和鸡蛋的营养都很丰富。", "rom": "Niúnǎi hé jīdàn de yíngyǎng dōu hěn fēngfù.", "en": "Milk and eggs are both very nutritious.", "form": "营养" }],
+        "dialogues": [{ "form": "营养", "lines": [
+          { "s": "A", "ko": "你天天吃方便面，营养够吗？", "rom": "Nǐ tiāntiān chī fāngbiànmiàn, yíngyǎng gòu ma?", "en": "You eat instant noodles every day. Are you getting enough nutrition?" },
+          { "s": "B", "ko": "我知道不好，可是工作太忙了。", "rom": "Wǒ zhīdào bù hǎo, kěshì gōngzuò tài máng le.", "en": "I know it's not good, but work is so busy." }] }] }] }
+  ]
+}

@@ -42,6 +42,19 @@ const TIERS = {
       { words: 1244, goal: 'Everything in HSK 2: simple conversations on familiar topics.' },
     ],
   },
+  hsk3: {
+    id: 'hsk3',
+    name: 'HSK 3',
+    curriculum: 'HSK 3.0 (2021) level 3',
+    targetWords: 2193,
+    topik: 'HSK 3.0',
+    goal: 'Handle everyday life, work and study in China: explain, describe, tell short stories and give opinions.',
+    milestones: [
+      { words: 1500, goal: 'Describe people, places and events in more detail.' },
+      { words: 1850, goal: 'Explain plans, problems and opinions at work and school.' },
+      { words: 2193, goal: 'Everything in HSK 3: connected conversations about daily life.' },
+    ],
+  },
 };
 
 const draftPath = process.argv[2];

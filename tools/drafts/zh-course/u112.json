@@ -1,0 +1,215 @@
+{
+  "tier": "hsk3",
+  "units": [{ "id": 112, "title": "Moving things around", "goal": "Describe directions of movement and physical actions like pushing and catching." }],
+  "entries": [
+    { "unit": 112, "lemma": "上来", "pos": "verb", "rom": "shànglái", "note": "来 means towards the speaker: 上来 'come up (here)', 上去 'go up (there)'.",
+      "senses": [{ "gloss": ["to come up"],
+        "examples": [
+          { "ko": "你上来吧，我在三楼。", "rom": "Nǐ shànglái ba, wǒ zài sān lóu.", "en": "Come up, I'm on the third floor.", "form": "上来" },
+          { "ko": "他从楼下跑上来，满头是汗。", "rom": "Tā cóng lóu xià pǎo shànglái, mǎn tóu shì hàn.", "en": "He ran up from downstairs, dripping with sweat.", "form": "上来" }],
+        "dialogues": [{ "form": "上来", "lines": [
+          { "s": "A", "ko": "我到你家楼下了。", "rom": "Wǒ dào nǐ jiā lóu xià le.", "en": "I'm outside your building." },
+          { "s": "B", "ko": "门开了，你直接上来吧。", "rom": "Mén kāi le, nǐ zhíjiē shànglái ba.", "en": "The door's open. Come straight up." }] }] }] },
+
+    { "unit": 112, "lemma": "上去", "pos": "verb", "rom": "shàngqù",
+      "senses": [
+        { "gloss": ["to go up"],
+          "examples": [
+            { "ko": "电梯坏了，我们只能走上去。", "rom": "Diàntī huài le, wǒmen zhǐ néng zǒu shàngqù.", "en": "The lift is broken, so we have to walk up.", "form": "上去" },
+            { "ko": "山太高了，我爬不上去。", "rom": "Shān tài gāo le, wǒ pá bu shàngqù.", "en": "The mountain's too high; I can't climb up.", "form": "上去" }],
+          "dialogues": [{ "form": "上去", "lines": [
+            { "s": "A", "ko": "王老师在办公室吗？", "rom": "Wáng lǎoshī zài bàngōngshì ma?", "en": "Is Teacher Wang in the office?" },
+            { "s": "B", "ko": "在楼上，你上去找她吧。", "rom": "Zài lóu shàng, nǐ shàngqù zhǎo tā ba.", "en": "Upstairs. Go up and find her." }] }] },
+        { "gloss": ["(看上去) to look", "to seem"],
+          "examples": [
+            { "ko": "他看上去只有三十岁。", "rom": "Tā kàn shàngqù zhǐ yǒu sānshí suì.", "en": "He looks only about thirty.", "form": "上去" },
+            { "ko": "这个菜看上去很辣，其实不辣。", "rom": "Zhège cài kàn shàngqù hěn là, qíshí bù là.", "en": "This dish looks spicy, but it isn't really.", "form": "上去" }],
+          "dialogues": [{ "form": "上去", "lines": [
+            { "s": "A", "ko": "你今天看上去很累。", "rom": "Nǐ jīntiān kàn shàngqù hěn lèi.", "en": "You look tired today." },
+            { "s": "B", "ko": "是啊，昨晚加班到两点。", "rom": "Shì a, zuó wǎn jiābān dào liǎng diǎn.", "en": "Yeah, I worked overtime until two last night." }] }] }] },
+
+    { "unit": 112, "lemma": "下来", "pos": "verb", "rom": "xiàlái",
+      "senses": [
+        { "gloss": ["to come down", "to get off (or out)"],
+          "examples": [
+            { "ko": "你快下来，车到楼下了。", "rom": "Nǐ kuài xiàlái, chē dào lóu xià le.", "en": "Hurry down, the car's outside.", "form": "下来" },
+            { "ko": "他从车上下来，跟我们打招呼。", "rom": "Tā cóng chē shang xiàlái, gēn wǒmen dǎ zhāohu.", "en": "He got out of the car and said hello to us.", "form": "下来" }],
+          "dialogues": [{ "form": "下来", "lines": [
+            { "s": "A", "ko": "你在楼上干什么呢？快下来吃饭！", "rom": "Nǐ zài lóu shàng gàn shénme ne? Kuài xiàlái chīfàn!", "en": "What are you doing up there? Come down and eat!" },
+            { "s": "B", "ko": "马上下来，等我一分钟。", "rom": "Mǎshàng xiàlái, děng wǒ yī fēnzhōng.", "en": "Coming, give me a minute." }] }] },
+        { "gloss": ["(after a verb) down", "to a stop"], "note": "坐下来 'sit down', 停下来 'come to a stop', 写下来 'write down'.",
+          "examples": [
+            { "ko": "请把电话号码写下来。", "rom": "Qǐng bǎ diànhuà hàomǎ xiě xiàlai.", "en": "Please write down the phone number.", "form": "下来" },
+            { "ko": "车慢慢停了下来。", "rom": "Chē mànmàn tíng le xiàlai.", "en": "The car slowly came to a stop.", "form": "下来" }],
+          "dialogues": [{ "form": "下来", "lines": [
+            { "s": "A", "ko": "别着急，先坐下来喝杯水。", "rom": "Bié zháojí, xiān zuò xiàlai hē bēi shuǐ.", "en": "Don't rush. Sit down and have some water first." },
+            { "s": "B", "ko": "谢谢，我跑了一路，累死了。", "rom": "Xièxie, wǒ pǎo le yī lù, lèi sǐ le.", "en": "Thanks. I ran all the way here, I'm exhausted." }] }] }] },
+
+    { "unit": 112, "lemma": "下去", "pos": "verb", "rom": "xiàqù",
+      "senses": [
+        { "gloss": ["to go down"],
+          "examples": [
+            { "ko": "我下去拿个快递，马上回来。", "rom": "Wǒ xiàqù ná gè kuàidì, mǎshàng huílai.", "en": "I'm going down to get a parcel. Back soon.", "form": "下去" },
+            { "ko": "太阳下去了，天慢慢黑了。", "rom": "Tàiyáng xiàqù le, tiān mànmàn hēi le.", "en": "The sun has gone down and it's getting dark.", "form": "下去" }],
+          "dialogues": [{ "form": "下去", "lines": [
+            { "s": "A", "ko": "楼下有人找你。", "rom": "Lóu xià yǒu rén zhǎo nǐ.", "en": "Someone downstairs is looking for you." },
+            { "s": "B", "ko": "好，我现在就下去。", "rom": "Hǎo, wǒ xiànzài jiù xiàqù.", "en": "OK, I'll go down now." }] }] },
+        { "gloss": ["(after a verb) to go on", "to continue"],
+          "examples": [
+            { "ko": "别停，你说下去。", "rom": "Bié tíng, nǐ shuō xiàqu.", "en": "Don't stop, go on.", "form": "下去" },
+            { "ko": "再这样下去，身体会出问题的。", "rom": "Zài zhèyàng xiàqu, shēntǐ huì chū wèntí de.", "en": "If you carry on like this, your health will suffer.", "form": "下去" }],
+          "dialogues": [{ "form": "下去", "lines": [
+            { "s": "A", "ko": "这本书太难了，我不想看了。", "rom": "Zhè běn shū tài nán le, wǒ bù xiǎng kàn le.", "en": "This book is too hard. I don't want to read any more." },
+            { "s": "B", "ko": "坚持看下去，后面越来越有意思。", "rom": "Jiānchí kàn xiàqu, hòumiàn yuè lái yuè yǒu yìsi.", "en": "Keep reading. It gets more and more interesting." }] }] }] },
+
+    { "unit": 112, "lemma": "放到", "pos": "verb", "rom": "fàngdào",
+      "senses": [{ "gloss": ["to put (in or on)", "to place"],
+        "examples": [
+          { "ko": "把牛奶放到冰箱里。", "rom": "Bǎ niúnǎi fàng dào bīngxiāng lǐ.", "en": "Put the milk in the fridge.", "form": "放到" },
+          { "ko": "你的快递我放到门口了。", "rom": "Nǐ de kuàidì wǒ fàng dào ménkǒu le.", "en": "I've left your parcel at the door.", "form": "放到" }],
+        "dialogues": [{ "form": "放到", "lines": [
+          { "s": "A", "ko": "这些书放到哪儿？", "rom": "Zhèxiē shū fàng dào nǎr?", "en": "Where should these books go?" },
+          { "s": "B", "ko": "先放到桌子上，等会儿我来收拾。", "rom": "Xiān fàng dào zhuōzi shang, děng huìr wǒ lái shōushi.", "en": "Put them on the table for now. I'll sort them out later." }] }] }] },
+
+    { "unit": 112, "lemma": "赶", "pos": "verb", "rom": "gǎn",
+      "senses": [{ "gloss": ["to hurry", "to rush (to catch)"],
+        "examples": [
+          { "ko": "我得赶最后一班地铁。", "rom": "Wǒ děi gǎn zuìhòu yī bān dìtiě.", "en": "I have to rush for the last metro.", "form": "赶" },
+          { "ko": "别赶了，时间还早呢。", "rom": "Bié gǎn le, shíjiān hái zǎo ne.", "en": "No need to rush, it's still early.", "form": "赶" }],
+        "dialogues": [{ "form": "赶", "lines": [
+          { "s": "A", "ko": "你走这么快干什么？", "rom": "Nǐ zǒu zhème kuài gàn shénme?", "en": "Why are you walking so fast?" },
+          { "s": "B", "ko": "我赶时间，十点要开会。", "rom": "Wǒ gǎn shíjiān, shí diǎn yào kāihuì.", "en": "I'm in a hurry. I have a meeting at ten." }] }] }] },
+
+    { "unit": 112, "lemma": "赶到", "pos": "verb", "rom": "gǎndào",
+      "senses": [{ "gloss": ["to rush to", "to get there (in time)"],
+        "examples": [
+          { "ko": "我们终于在八点前赶到了机场。", "rom": "Wǒmen zhōngyú zài bā diǎn qián gǎndào le jīchǎng.", "en": "We finally made it to the airport before eight.", "form": "赶到" },
+          { "ko": "医生很快就赶到了。", "rom": "Yīshēng hěn kuài jiù gǎndào le.", "en": "The doctor got there very quickly.", "form": "赶到" }],
+        "dialogues": [{ "form": "赶到", "lines": [
+          { "s": "A", "ko": "路上堵车，你能按时赶到吗？", "rom": "Lù shang dǔchē, nǐ néng ànshí gǎndào ma?", "en": "There's traffic. Can you get there on time?" },
+          { "s": "B", "ko": "应该没问题，我坐地铁去。", "rom": "Yīnggāi méi wèntí, wǒ zuò dìtiě qù.", "en": "Should be fine. I'm taking the metro." }] }] }] },
+
+    { "unit": 112, "lemma": "推开", "pos": "verb", "rom": "tuīkāi",
+      "senses": [{ "gloss": ["to push open", "to push away"],
+        "examples": [
+          { "ko": "他推开门走了进来。", "rom": "Tā tuīkāi mén zǒu le jìnlai.", "en": "He pushed the door open and came in.", "form": "推开" },
+          { "ko": "我推开窗户，外面空气很好。", "rom": "Wǒ tuīkāi chuānghu, wàimiàn kōngqì hěn hǎo.", "en": "I pushed the window open; the air outside was fresh.", "form": "推开" }],
+        "dialogues": [{ "form": "推开", "lines": [
+          { "s": "A", "ko": "这个门怎么打不开？", "rom": "Zhège mén zěnme dǎ bu kāi?", "en": "Why won't this door open?" },
+          { "s": "B", "ko": "要往里推，不是拉，用力推开就行。", "rom": "Yào wǎng lǐ tuī, bù shì lā, yònglì tuīkāi jiù xíng.", "en": "You push it, not pull. Push hard and it'll open." }] }] }] },
+
+    { "unit": 112, "lemma": "退", "pos": "verb", "rom": "tuì",
+      "senses": [
+        { "gloss": ["to move back", "to step back"],
+          "examples": [
+            { "ko": "请往后退一步。", "rom": "Qǐng wǎng hòu tuì yī bù.", "en": "Please step back.", "form": "退" },
+            { "ko": "前面车太多了，我们只能往后退。", "rom": "Qiánmiàn chē tài duō le, wǒmen zhǐ néng wǎng hòu tuì.", "en": "There are too many cars ahead; we'll have to back up.", "form": "退" }],
+          "dialogues": [{ "form": "退", "lines": [
+            { "s": "A", "ko": "前面太危险了，大家往后退！", "rom": "Qiánmiàn tài wēixiǎn le, dàjiā wǎng hòu tuì!", "en": "It's dangerous up ahead. Everyone move back!" },
+            { "s": "B", "ko": "出什么事了？", "rom": "Chū shénme shì le?", "en": "What happened?" }] }] },
+        { "gloss": ["to return (goods)", "to cancel (a ticket)", "to refund"],
+          "examples": [
+            { "ko": "这件衣服太小了，我想退了。", "rom": "Zhè jiàn yīfu tài xiǎo le, wǒ xiǎng tuì le.", "en": "This top is too small. I want to return it.", "form": "退" },
+            { "ko": "火车票可以在网上退。", "rom": "Huǒchēpiào kěyǐ zài wǎng shang tuì.", "en": "You can cancel train tickets online.", "form": "退" }],
+          "dialogues": [{ "form": "退", "lines": [
+            { "s": "A", "ko": "买了七天内可以退吗？", "rom": "Mǎi le qī tiān nèi kěyǐ tuì ma?", "en": "Can I return it within seven days of buying?" },
+            { "s": "B", "ko": "可以，但是要带上小票。", "rom": "Kěyǐ, dànshì yào dài shàng xiǎopiào.", "en": "Yes, but you need to bring the receipt." }] }] }] },
+
+    { "unit": 112, "lemma": "退出", "pos": "verb", "rom": "tuìchū",
+      "senses": [{ "gloss": ["to quit", "to leave", "to log out"],
+        "examples": [
+          { "ko": "他因为工作太忙，退出了足球队。", "rom": "Tā yīnwèi gōngzuò tài máng, tuìchū le zúqiúduì.", "en": "He left the football team because work was too busy.", "form": "退出" },
+          { "ko": "用完电脑记得退出账号。", "rom": "Yòng wán diànnǎo jìde tuìchū zhànghào.", "en": "Remember to log out of your account after using the computer.", "form": "退出" }],
+        "dialogues": [{ "form": "退出", "lines": [
+          { "s": "A", "ko": "你怎么退出那个群了？", "rom": "Nǐ zěnme tuìchū nàge qún le?", "en": "Why did you leave that group chat?" },
+          { "s": "B", "ko": "消息太多了，每天响个不停。", "rom": "Xiāoxi tài duō le, měi tiān xiǎng gè bù tíng.", "en": "Too many messages. My phone never stopped pinging." }] }] }] },
+
+    { "unit": 112, "lemma": "追", "pos": "verb", "rom": "zhuī",
+      "senses": [
+        { "gloss": ["to chase", "to run after", "to catch up"],
+          "examples": [
+            { "ko": "小狗追着球跑来跑去。", "rom": "Xiǎo gǒu zhuī zhe qiú pǎo lái pǎo qù.", "en": "The puppy is chasing the ball around.", "form": "追" },
+            { "ko": "你先走，我一会儿追上你。", "rom": "Nǐ xiān zǒu, wǒ yīhuìr zhuī shàng nǐ.", "en": "You go ahead; I'll catch up with you in a bit.", "form": "追" }],
+          "dialogues": [{ "form": "追", "lines": [
+            { "s": "A", "ko": "公交车开走了！", "rom": "Gōngjiāochē kāi zǒu le!", "en": "The bus has gone!" },
+            { "s": "B", "ko": "别追了，下一辆十分钟就来。", "rom": "Bié zhuī le, xià yī liàng shí fēnzhōng jiù lái.", "en": "Don't run after it. The next one comes in ten minutes." }] }] },
+        { "gloss": ["to follow (a TV series, a star)", "to pursue (romantically)"],
+          "examples": [
+            { "ko": "我最近在追一部电视剧，每天看两集。", "rom": "Wǒ zuìjìn zài zhuī yī bù diànshìjù, měi tiān kàn liǎng jí.", "en": "I've been following a TV series lately, two episodes a day.", "form": "追" },
+            { "ko": "他追了她两年，她才答应。", "rom": "Tā zhuī le tā liǎng nián, tā cái dāying.", "en": "He pursued her for two years before she said yes.", "form": "追" }],
+          "dialogues": [{ "form": "追", "lines": [
+            { "s": "A", "ko": "你昨晚怎么睡得那么晚？", "rom": "Nǐ zuó wǎn zěnme shuì de nàme wǎn?", "en": "Why did you go to bed so late last night?" },
+            { "s": "B", "ko": "追剧呢，一不小心看到三点。", "rom": "Zhuī jù ne, yī bù xiǎoxīn kàn dào sān diǎn.", "en": "Binge-watching a show. Before I knew it, it was three." }] }] }] },
+
+    { "unit": 112, "lemma": "围", "pos": "verb", "rom": "wéi",
+      "senses": [{ "gloss": ["to surround", "to gather round", "to wrap round"],
+        "examples": [
+          { "ko": "孩子们围着老师问问题。", "rom": "Háizimen wéi zhe lǎoshī wèn wèntí.", "en": "The children gathered round the teacher asking questions.", "form": "围" },
+          { "ko": "天冷了，出门围上围巾吧。", "rom": "Tiān lěng le, chūmén wéi shàng wéijīn ba.", "en": "It's cold. Put a scarf on before you go out.", "form": "围" }],
+        "dialogues": [{ "form": "围", "lines": [
+          { "s": "A", "ko": "前面怎么围了那么多人？", "rom": "Qiánmiàn zěnme wéi le nàme duō rén?", "en": "Why are so many people crowded round up ahead?" },
+          { "s": "B", "ko": "有人在街上唱歌，唱得特别好。", "rom": "Yǒu rén zài jiē shang chànggē, chàng de tèbié hǎo.", "en": "Someone's singing in the street, really well." }] }] }] },
+
+    { "unit": 112, "lemma": "步", "pos": "noun", "rom": "bù",
+      "senses": [{ "gloss": ["step", "pace"],
+        "examples": [
+          { "ko": "我每天至少走一万步。", "rom": "Wǒ měi tiān zhìshǎo zǒu yī wàn bù.", "en": "I walk at least ten thousand steps a day.", "form": "步" },
+          { "ko": "学中文要一步一步来。", "rom": "Xué Zhōngwén yào yī bù yī bù lái.", "en": "You have to learn Chinese step by step.", "form": "步" }],
+        "dialogues": [{ "form": "步", "lines": [
+          { "s": "A", "ko": "下一步我们该做什么？", "rom": "Xià yī bù wǒmen gāi zuò shénme?", "en": "What should we do next?" },
+          { "s": "B", "ko": "先把计划发给经理看看。", "rom": "Xiān bǎ jìhuà fā gěi jīnglǐ kànkan.", "en": "First send the plan to the manager to look at." }] }] }] },
+
+    { "unit": 112, "lemma": "抓", "pos": "verb", "rom": "zhuā",
+      "senses": [{ "gloss": ["to grab", "to catch", "to scratch"],
+        "examples": [
+          { "ko": "他抓起包就往外跑。", "rom": "Tā zhuā qǐ bāo jiù wǎng wài pǎo.", "en": "He grabbed his bag and ran out.", "form": "抓" },
+          { "ko": "警察抓到了那个小偷。", "rom": "Jǐngchá zhuā dào le nàge xiǎotōu.", "en": "The police caught the thief.", "form": "抓" }],
+        "dialogues": [{ "form": "抓", "lines": [
+          { "s": "A", "ko": "你怎么一直抓头？", "rom": "Nǐ zěnme yīzhí zhuā tóu?", "en": "Why do you keep scratching your head?" },
+          { "s": "B", "ko": "这道题太难了，想了半天也不会。", "rom": "Zhè dào tí tài nán le, xiǎng le bàntiān yě bù huì.", "en": "This question is so hard. I've been thinking for ages and still can't do it." }] }] }] },
+
+    { "unit": 112, "lemma": "抓住", "pos": "verb", "rom": "zhuāzhù",
+      "senses": [{ "gloss": ["to catch hold of", "to seize"],
+        "examples": [
+          { "ko": "他一把抓住了我的手。", "rom": "Tā yī bǎ zhuāzhù le wǒ de shǒu.", "en": "He grabbed my hand.", "form": "抓住" },
+          { "ko": "这是个好机会，你一定要抓住。", "rom": "Zhè shì gè hǎo jīhuì, nǐ yīdìng yào zhuāzhù.", "en": "This is a great chance. You must grab it.", "form": "抓住" }],
+        "dialogues": [{ "form": "抓住", "lines": [
+          { "s": "A", "ko": "车开得太快了，我有点儿怕。", "rom": "Chē kāi de tài kuài le, wǒ yǒudiǎnr pà.", "en": "The bus is going too fast. I'm a bit scared." },
+          { "s": "B", "ko": "抓住扶手，一会儿就到了。", "rom": "Zhuāzhù fúshǒu, yīhuìr jiù dào le.", "en": "Hold on to the handrail. We'll be there soon." }] }] }] },
+
+    { "unit": 112, "lemma": "解开", "pos": "verb", "rom": "jiěkāi",
+      "senses": [{ "gloss": ["to untie", "to undo", "to clear up"],
+        "examples": [
+          { "ko": "他解开鞋带，换上了拖鞋。", "rom": "Tā jiěkāi xiédài, huàn shàng le tuōxié.", "en": "He undid his laces and put on slippers.", "form": "解开" },
+          { "ko": "我们聊了一个晚上，终于解开了误会。", "rom": "Wǒmen liáo le yī gè wǎnshang, zhōngyú jiěkāi le wùhuì.", "en": "We talked all evening and finally cleared up the misunderstanding.", "form": "解开" }],
+        "dialogues": [{ "form": "解开", "lines": [
+          { "s": "A", "ko": "这个袋子上的绳子太紧了，我解不开。", "rom": "Zhège dàizi shang de shéngzi tài jǐn le, wǒ jiě bu kāi.", "en": "The string on this bag is too tight. I can't untie it." },
+          { "s": "B", "ko": "给我，我来帮你解开。", "rom": "Gěi wǒ, wǒ lái bāng nǐ jiěkāi.", "en": "Give it here, I'll undo it for you." }] }] }] },
+
+    { "unit": 112, "lemma": "压", "pos": "verb", "rom": "yā",
+      "senses": [{ "gloss": ["to press", "to squash", "to weigh down"],
+        "examples": [
+          { "ko": "小心，别把蛋糕压坏了。", "rom": "Xiǎoxīn, bié bǎ dàngāo yā huài le.", "en": "Careful, don't squash the cake.", "form": "压" },
+          { "ko": "工作上的事压得我睡不好觉。", "rom": "Gōngzuò shang de shì yā de wǒ shuì bu hǎo jiào.", "en": "Work is weighing on me so much I can't sleep well.", "form": "压" }],
+        "dialogues": [{ "form": "压", "lines": [
+          { "s": "A", "ko": "你的手指怎么红了？", "rom": "Nǐ de shǒuzhǐ zěnme hóng le?", "en": "Why is your finger red?" },
+          { "s": "B", "ko": "刚才搬桌子，被压了一下。", "rom": "Gāngcái bān zhuōzi, bèi yā le yīxià.", "en": "I squashed it moving a table just now." }] }] }] },
+
+    { "unit": 112, "lemma": "指", "pos": "verb", "rom": "zhǐ",
+      "senses": [
+        { "gloss": ["to point (at)"],
+          "examples": [
+            { "ko": "他指着地图告诉我怎么走。", "rom": "Tā zhǐ zhe dìtú gàosu wǒ zěnme zǒu.", "en": "He pointed at the map and told me the way.", "form": "指" },
+            { "ko": "用手指人不太礼貌。", "rom": "Yòng shǒu zhǐ rén bù tài lǐmào.", "en": "It's not very polite to point at people.", "form": "指" }],
+          "dialogues": [{ "form": "指", "lines": [
+            { "s": "A", "ko": "你要哪个蛋糕？", "rom": "Nǐ yào nǎge dàngāo?", "en": "Which cake would you like?" },
+            { "s": "B", "ko": "我指给你看，就是左边那个。", "rom": "Wǒ zhǐ gěi nǐ kàn, jiùshì zuǒbian nàge.", "en": "Let me point it out. That one on the left." }] }] },
+        { "gloss": ["to mean", "to refer to"],
+          "examples": [
+            { "ko": "经理说的问题，是指上个月的报告吗？", "rom": "Jīnglǐ shuō de wèntí, shì zhǐ shàng gè yuè de bàogào ma?", "en": "Does the problem the manager mentioned mean last month's report?", "form": "指" },
+            { "ko": "他刚才的话不是指你，别生气。", "rom": "Tā gāngcái de huà bù shì zhǐ nǐ, bié shēngqì.", "en": "He wasn't talking about you just now. Don't be upset.", "form": "指" }],
+          "dialogues": [{ "form": "指", "lines": [
+            { "s": "A", "ko": "你说的那家店是指哪一家？", "rom": "Nǐ shuō de nà jiā diàn shì zhǐ nǎ yī jiā?", "en": "Which shop do you mean?" },
+            { "s": "B", "ko": "就是地铁站旁边那家面馆。", "rom": "Jiùshì dìtiězhàn pángbiān nà jiā miànguǎn.", "en": "The noodle place next to the metro station." }] }] }] }
+  ]
+}
