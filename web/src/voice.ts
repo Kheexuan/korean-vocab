@@ -1,4 +1,4 @@
-// Korean pronunciation with the phone's built-in voices (free, offline once downloaded).
+// Pronunciation with the phone's built-in voices for the course's language (Korean or Chinese; free, offline once downloaded).
 // iPhones ship several Korean voices; the "Enhanced"/"Premium" ones sound far more natural
 // but must be downloaded once in iOS Settings. We pick the best one installed automatically,
 // and the learner can override it in Settings.
@@ -10,16 +10,25 @@ export interface VoicePrefs {
 
 let cached: SpeechSynthesisVoice[] = [];
 
+// The course's speech language (Korean unless the Chinese course is open).
+let voicePrefix = 'ko';
+let speechLang = 'ko-KR';
+export function setVoiceLang(prefix: string, bcp47: string) {
+  voicePrefix = prefix;
+  speechLang = bcp47;
+}
+
 export function voicesSupported(): boolean {
   return 'speechSynthesis' in window;
 }
 
-export function koreanVoices(): SpeechSynthesisVoice[] {
+export function courseVoices(): SpeechSynthesisVoice[] {
   if (!voicesSupported()) return [];
   const all = speechSynthesis.getVoices();
   if (all.length) cached = all;
   return cached
-    .filter((v) => v.lang.replace('_', '-').toLowerCase().startsWith('ko'))
+    // Chinese: Mandarin only (not Cantonese voices, zh-HK / yue).
+    .filter((v) => { const l = v.lang.replace('_', '-').toLowerCase(); return l.startsWith(voicePrefix) && !/hk|yue/.test(l); })
     .sort((a, b) => score(b) - score(a) || a.name.localeCompare(b.name));
 }
 
@@ -29,9 +38,10 @@ export function score(v: SpeechSynthesisVoice): number {
   let s = 0;
   if (/premium/.test(n)) s += 40;
   if (/enhanced|neural|natural/.test(n)) s += 30;
-  if (/yuna|sora|jian|suhyun|minsu|google/.test(n)) s += 5;
+  if (/yuna|sora|jian|suhyun|minsu|google|tingting|meijia|lili|yu-shu|shanshan|xiaoxiao/.test(n)) s += 5;
   if (/compact|eloquence|grandma|grandpa|rocko|shelley|flo|reed|sandy/.test(n)) s -= 20;
   if (v.localService) s += 1;
+  if (/zh[-_]cn/i.test(v.lang)) s += 2; // Mainland Mandarin before Taiwan voices
   return s;
 }
 
@@ -41,7 +51,7 @@ export function quality(v: SpeechSynthesisVoice): 'best' | 'good' | 'basic' {
 }
 
 export function pickVoice(prefs: VoicePrefs): SpeechSynthesisVoice | undefined {
-  const list = koreanVoices();
+  const list = courseVoices();
   return list.find((v) => v.voiceURI === prefs.voice) ?? list[0];
 }
 
@@ -62,11 +72,11 @@ export function partnerVoice(list: SpeechSynthesisVoice[], main: SpeechSynthesis
 // Each new playback bumps this, so an older conversation stops queueing its next line.
 let playId = 0;
 
-export function speakKorean(text: string, prefs: VoicePrefs) {
+export function speakText(text: string, prefs: VoicePrefs) {
   if (!voicesSupported()) return;
   playId++;
   const u = new SpeechSynthesisUtterance(text);
-  u.lang = 'ko-KR';
+  u.lang = speechLang;
   const v = pickVoice(prefs);
   if (v) u.voice = v;
   u.rate = prefs.rate ?? 0.9;
@@ -75,7 +85,7 @@ export function speakKorean(text: string, prefs: VoicePrefs) {
 }
 
 /** Plays several sentences one after another, alternating speakers (A, B, A …). */
-export function speakKoreanLines(texts: string[], prefs: VoicePrefs) {
+export function speakLines(texts: string[], prefs: VoicePrefs) {
   speakConversation(texts.map((ko, i) => ({ s: i % 2 ? 'B' : 'A', ko })), prefs);
 }
 
@@ -89,14 +99,14 @@ export function speakConversation(lines: { s: string; ko: string }[], prefs: Voi
   speechSynthesis.cancel();
   const id = ++playId;
   const a = pickVoice(prefs);
-  const b = partnerVoice(koreanVoices(), a);
+  const b = partnerVoice(courseVoices(), a);
   let i = 0;
   const next = () => {
     if (id !== playId) return onLine?.(-1);
     if (i >= lines.length) return onLine?.(-1);
     const line = lines[i];
     const u = new SpeechSynthesisUtterance(line.ko);
-    u.lang = 'ko-KR';
+    u.lang = speechLang;
     const voice = line.s === 'B' ? b ?? a : a;
     if (voice) u.voice = voice;
     if (line.s === 'B' && !b) u.pitch = 1.25;

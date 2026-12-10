@@ -507,3 +507,6 @@ button.row-item, label.row-item { cursor: pointer; }
 .lang-options { display: grid; gap: 10px; margin: 0 0 16px; }
 .lang-options .btn { font-size: 1.05rem; padding: 14px; }
 .chip.hanja { font-weight: 600; }
+
+/* Pinyin under a Chinese sentence. */
+.py { margin: 2px 0 0; font-size: 0.82rem; color: var(--muted); letter-spacing: 0.01em; }

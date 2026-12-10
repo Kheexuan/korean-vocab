@@ -33,7 +33,8 @@ export interface GrammarPoint {
   make: MakeQ[];
 }
 
-export interface Grammar { version: number; points: GrammarPoint[] }
+/** `sets`: how the list is grouped (name, first index, end index); the Korean list uses the sets in main.ts. */
+export interface Grammar { version: number; points: GrammarPoint[]; sets?: { name: string; from: number; to: number }[] }
 
 interface Part { f: string; g: string; id?: string }
 interface WordParts { w: string; p: Part[] }

@@ -1,21 +1,55 @@
 import './style.css';
 import { pickWord } from '../../core/pick';
-import { buildQuestion, buildSentenceQuestion, checkTyped, glossText, setGlossSeparator, pickMode, typedHint, unitTopics, type Question, type Topics, type TypedResult } from '../../core/quiz';
+import { buildQuestion, buildSentenceQuestion, checkTyped, glossText, setGlossSeparator, pickMode, setCourseScript, typedHint, unitTopics, type Question, type Topics, type TypedResult } from '../../core/quiz';
 import { isChecked, isMastered, isMature, knownWordIds, planSession, Rating, review, setLearned, streak, type Progress } from '../../core/srs';
-import { analyse, buildIndex, type ReaderIndex, type Token } from '../../core/reader';
+import { analyse, analyseZh, buildIndex, type ReaderIndex, type Token } from '../../core/reader';
+import { COURSES, courseFromStorage, type CourseId } from '../../core/course';
+import { pinyinPlain } from '../../core/pinyin';
 import { allCards, dialogueExample, type CardRef, type Dialogue, type Entry, type Example, type Levels, type Vocab } from '../../core/types';
 import { afterPractice, afterReview, checkOrder, dueLabel, duePoints, findExamples, pointForPart, shuffle, shuffledOptions, type BuildQ, type Grammar, type GrammarPoint } from '../../core/grammar';
 import { icon } from './icons';
-import { koreanVoices, onVoicesChanged, quality, speakConversation, speakKorean, speakKoreanLines, stopSpeaking, voicesSupported } from './voice';
+import { courseVoices, setVoiceLang, onVoicesChanged, quality, speakConversation, speakText, speakLines, stopSpeaking, voicesSupported } from './voice';
 import { buildListenTest, checkDictation, checkPhrase, SPELL_PLAN, TEST_PLAN, WRITE_PLAN, type ListenItem, type PhraseResult } from '../../core/listentest';
 import { exportReview, nextToReview, reviewSentences, type Reviews } from '../../core/review';
 import { isSaved, removeText, saveText } from '../../core/texts';
 import { dailyGoal, dayCount, DAILY_GOALS, lastWeek, logPractice } from '../../core/daily';
-import { loadProgress, normalise, requestPersistence, saveProgress } from './store';
-import { dateText, lang, setLang, t, tk, tn } from './i18n';
+import { appWidePart, importCheck, loadProgress, normalise, requestPersistence, saveProgress, withAppWide } from './store';
+import { dateText, lang, setCourseNames, setLang, t, tk, tn } from './i18n';
 import { applyGrammarOverlay, applyLevelsOverlay, applyVocabOverlay, vocabCoverage, type Lang } from '../../core/lang';
 
 const app = document.getElementById('app')!;
+
+// ---------- course (the language being learned) ----------
+
+const COURSE_KEY = 'course';
+const storedCourse = (): string | null => {
+  try {
+    return localStorage.getItem(COURSE_KEY);
+  } catch {
+    return null;
+  }
+};
+{
+  const asked = location.hash.match(/^#course=(\w+)$/)?.[1];
+  if (asked === 'ko' || asked === 'zh') {
+    try {
+      localStorage.setItem(COURSE_KEY, asked);
+    } catch {
+      /* storage blocked */
+    }
+    history.replaceState(null, '', '#home');
+  }
+}
+const course = COURSES[courseFromStorage(storedCourse())];
+/** The `lang` attribute for text in the language being learned. */
+const la = `lang="${course.speechLang}"`;
+setCourseScript(course.id);
+if (course.id === 'zh') setCourseNames('Chinese', '中文');
+setVoiceLang(course.voicePrefix, course.speechLang);
+/** The language being learned, named in the app's text language. */
+const courseName = () => (lang() === 'zh' ? { ko: '韩语', zh: '中文' }[course.id] : course.name);
+/** Pinyin (or romanization) under a sentence, in the Chinese course unless turned off. */
+const pyLine = (rom?: string) => (rom && course.id === 'zh' && progress.settings.pinyin !== false ? `<p class="py">${esc(rom)}</p>` : '');
 /** `t` under another name, for code where `t` is a local variable. */
 const translate = t;
 
@@ -39,11 +73,13 @@ function highlight(ex: Example): string {
 const POS_KEY: Record<string, string> = {
   noun: tk('noun'), pronoun: tk('pronoun'), numeral: tk('number'), verb: tk('verb'), adjective: tk('adjective'),
   adverb: tk('adverb'), determiner: tk('determiner'), interjection: tk('interjection'), expression: tk('phrase'),
+  'measure word': tk('measure word'), particle: tk('particle'), preposition: tk('preposition'), conjunction: tk('conjunction'),
 };
 const posLabel = (pos: string) => (POS_KEY[pos] ? t(POS_KEY[pos]) : pos);
 
 const LEVEL_KEY: Record<string, string> = { haeyo: tk('polite'), hapsyo: tk('formal'), banmal: tk('casual') };
-const levelLabel = (l: string) => (LEVEL_KEY[l] ? t(LEVEL_KEY[l]) : l);
+const levelLabel = (l: string) => (l === 'neutral' ? '' : LEVEL_KEY[l] ? t(LEVEL_KEY[l]) : l);
+const levelChip = (l: string) => (levelLabel(l) ? `<span class="lvl">${levelLabel(l)}</span>` : '');
 
 /** A sentence's translation, or nothing when the chosen language doesn't have it yet. */
 const transl = (en: string, extra = '') => (en || extra ? `<p class="en">${esc(en)}${extra ? ` ${extra}` : ''}</p>` : '');
@@ -55,7 +91,7 @@ function speakButton(text: string, big = false): string {
 }
 
 function speak(text: string) {
-  speakKorean(text, progress.settings);
+  speakText(text, progress.settings);
 }
 
 function homographTag(e: Entry): string {
@@ -74,7 +110,7 @@ function metaChips(e: Entry): string {
 function wordHeader(e: Entry, big = true): string {
   return `
     <div class="lemma-row">
-      <h2 class="${big ? 'lemma' : 'lemma small'} grow" lang="ko">${esc(e.lemma)}${homographTag(e)}</h2>
+      <h2 class="${big ? 'lemma' : 'lemma small'} grow" ${la}>${esc(e.lemma)}${homographTag(e)}</h2>
       ${speakButton(e.lemma, true)}
     </div>`;
 }
@@ -108,14 +144,14 @@ function breakdownHtml(ex: object): string {
   const words = breakdown[exampleKeys.get(ex) ?? ''];
   if (!words?.length) return '';
   const part = (p: Part) => {
-    const ko = `<span class="bd-ko" lang="ko">${esc(p.f)}</span>`;
+    const ko = `<span class="bd-ko" ${la}>${esc(p.f)}</span>`;
     return `<span class="bd-part">${p.id ? `<a href="#word=${p.id}">${ko}</a>` : ko} ${grammarGloss(p)}</span>`;
   };
   return `
     <details class="bd">
       <summary>${t('Word by word')} ${icon.chevron()}</summary>
       <ul>${words
-        .map((w) => `<li><span class="bd-w" lang="ko">${esc(w.w)}</span><span class="bd-parts">${w.p.map(part).join('<span class="bd-plus">+</span>')}</span></li>`)
+        .map((w) => `<li><span class="bd-w" ${la}>${esc(w.w)}</span><span class="bd-parts">${w.p.map(part).join('<span class="bd-plus">+</span>')}</span></li>`)
         .join('')}</ul>
     </details>`;
 }
@@ -123,8 +159,9 @@ function breakdownHtml(ex: object): string {
 function exampleHtml(ex: Example): string {
   return `
     <li class="example">
-      <div class="ko-line"><p class="ko" lang="ko">${highlight(ex)}</p>${speakButton(ex.ko)}</div>
-      ${transl(ex.en, `<span class="lvl">${levelLabel(ex.level)}</span>`)}
+      <div class="ko-line"><p class="ko" ${la}>${highlight(ex)}</p>${speakButton(ex.ko)}</div>
+      ${pyLine(ex.rom)}
+      ${transl(ex.en, levelChip(ex.level))}
       ${breakdownHtml(ex)}
     </li>`;
 }
@@ -154,14 +191,15 @@ function dialogueHtml(d: Dialogue): string {
         (l) => `<div class="line">
           <span class="who who-${l.s}">${l.s}</span>
           <div>
-            <div class="ko-line"><p class="ko" lang="ko">${l.ko.includes(d.form) ? highlight({ ko: l.ko, en: l.en, form: d.form, level: d.level }) : esc(l.ko)}</p>${speakButton(l.ko)}</div>
+            <div class="ko-line"><p class="ko" ${la}>${l.ko.includes(d.form) ? highlight({ ko: l.ko, en: l.en, form: d.form, level: d.level }) : esc(l.ko)}</p>${speakButton(l.ko)}</div>
+            ${pyLine(l.rom)}
             ${transl(l.en)}
             ${breakdownHtml(l)}
           </div>
         </div>`,
       )
       .join('')}
-      <span class="lvl">${levelLabel(d.level)}</span>
+      ${levelChip(d.level)}
     </li>`;
 }
 
@@ -197,7 +235,7 @@ function relatedHtml(e: Entry): string {
   const rel = (e.related ?? []).map((id) => vocab.entries.find((x) => x.id === id)).filter(Boolean) as Entry[];
   if (!rel.length) return '';
   return `<div><h3>${t('See also')}</h3><div class="chips">${rel
-    .map((r) => `<a class="chip" href="#word=${r.id}"><span lang="ko">${esc(r.lemma)}${r.homograph ? `<sup>${r.homograph}</sup>` : ''}</span> <small>${esc(r.senses[0].gloss[0])}</small></a>`)
+    .map((r) => `<a class="chip" href="#word=${r.id}"><span ${la}>${esc(r.lemma)}${r.homograph ? `<sup>${r.homograph}</sup>` : ''}</span> <small>${esc(r.senses[0].gloss[0])}</small></a>`)
     .join('')}</div></div>`;
 }
 
@@ -208,7 +246,11 @@ function bar(value: number, max: number, label: string): string {
 
 async function commit(next: Progress) {
   progress = next;
-  await saveProgress(progress);
+  await saveProgress(progress, course.storeKey);
+  if (course.id !== 'ko') {
+    const ko = await loadProgress();
+    await saveProgress({ ...ko, settings: { ...ko.settings, ...appWidePart(progress) } });
+  }
 }
 
 // ---------- screens ----------
@@ -279,7 +321,7 @@ function renderHome() {
     <header class="page-head">
       <div>
         <p class="sub">${esc(dateText(now, { weekday: 'long', day: 'numeric', month: 'long' }))}</p>
-        <h1>오늘의 한국어</h1>
+        <h1 ${la}>${course.heading}</h1>
       </div>
     </header>
 
@@ -306,7 +348,8 @@ function renderHome() {
         .map((s, i) => `<li class="wc-gloss">${word.senses.length > 1 ? `<small>${i + 1}</small>` : ''}${esc(glossText(s.gloss))}</li>`)
         .join('')}</ol>
       <div class="wc-example">
-        <div class="ko-line"><p class="ko" lang="ko">${highlight(firstEx)}</p>${speakButton(firstEx.ko)}</div>
+        <div class="ko-line"><p class="ko" ${la}>${highlight(firstEx)}</p>${speakButton(firstEx.ko)}</div>
+        ${pyLine(firstEx.rom)}
         ${transl(firstEx.en)}
       </div>
       <div class="wc-actions">
@@ -331,10 +374,10 @@ function renderHome() {
         gDue.length ? '#greview' : '#grammar',
         icon.grammar(),
         t('Grammar'),
-        gDue.length ? `${tn(gDue.length, '{n} pattern due:', '{n} patterns due:')} <span lang="ko">${gDue.slice(0, 2).map((p) => esc(p.title)).join(', ')}${gDue.length > 2 ? ' …' : ''}</span>` : t('{n} patterns · nothing due', { n: grammar.points.length }),
+        gDue.length ? `${tn(gDue.length, '{n} pattern due:', '{n} patterns due:')} <span ${la}>${gDue.slice(0, 2).map((p) => esc(p.title)).join(', ')}${gDue.length > 2 ? ' …' : ''}</span>` : t('{n} patterns · nothing due', { n: grammar.points.length }),
       )}
       ${practiceRow('#listen', icon.speaker(), t('Listening test'), lt ? t('Last {a}/{n} · best {b}/{n}', { a: lt.last, b: lt.best, n: lt.of }) : t('10 questions by ear'))}
-      ${practiceRow('#write', icon.pen(), t('Writing practice'), wt ? t('Last {a}/{n} · best {b}/{n}', { a: wt.last, b: wt.best, n: wt.of }) : t('10 questions typed in Korean'))}
+      ${practiceRow('#write', icon.pen(), t('Writing practice'), wt ? t('Last {a}/{n} · best {b}/{n}', { a: wt.last, b: wt.best, n: wt.of }) : t('10 questions typed in {language}'))}
       ${practiceRow('#talks', icon.bubbles(), t('Conversations'), t('Just listen, text hidden'))}
     </nav>
 
@@ -383,7 +426,7 @@ function renderWord(id: string) {
     ${e.senses.map((_, i) => senseCard(e, i)).join('')}
 
     <section class="card extras">
-      ${e.forms?.length ? `<div><h3>${t("Forms you'll hear")}</h3><div class="chips">${e.forms.map((f) => `<span class="chip" lang="ko">${esc(f)}</span>`).join('')}</div></div>` : ''}
+      ${e.forms?.length ? `<div><h3>${t("Forms you'll hear")}</h3><div class="chips">${e.forms.map((f) => `<span class="chip" ${la}>${esc(f)}</span>`).join('')}</div></div>` : ''}
       ${relatedHtml(e)}
       <div class="status-line"><span>${status}</span>${e.review !== 'approved' ? `<span class="badge" title="${t('Not yet checked by a native speaker')}">${t('Draft')}</span>` : `<span class="badge ok">${t('Reviewed')}</span>`}</div>
     </section>`;
@@ -429,7 +472,7 @@ function wordRow(e: Entry): string {
   const on = isChecked(e, progress);
   return `<li class="${on ? 'is-on' : ''}">
     <a href="#word=${e.id}">
-      <span class="wl-ko" lang="ko">${esc(e.lemma)}${e.homograph ? `<sup>${e.homograph}</sup>` : ''}</span>
+      <span class="wl-ko" ${la}>${esc(e.lemma)}${e.homograph ? `<sup>${e.homograph}</sup>` : ''}</span>
       <span class="wl-en">${esc(e.senses.map((s) => s.gloss[0]).join(' · '))}</span>
     </a>
     <button class="tick ${on ? 'on' : ''}" data-check="${e.id}" aria-pressed="${on}" aria-label="${esc(on ? t('Unmark {w} as learned', { w: e.lemma }) : t('Mark {w} as learned', { w: e.lemma }))}">${on ? icon.check() : ''}</button>
@@ -459,6 +502,7 @@ function matchesWord(e: Entry): boolean {
   return (
     e.lemma.includes(q) ||
     e.rom.startsWith(q) ||
+    (course.id === 'zh' && pinyinPlain(e.rom).startsWith(pinyinPlain(q)) && /[a-z]/.test(q)) ||
     (e.forms ?? []).some((f) => f.includes(q)) ||
     e.senses.some((s) => s.gloss.some((g) => wordStart.test(g.toLowerCase())) || !!s.glossEn?.some((g) => wordStart.test(g.toLowerCase())))
   );
@@ -558,7 +602,7 @@ function renderWords(unitId?: number) {
       </div>
     </header>
     <div class="words-tools">
-      <label class="search">${icon.search()}<input type="search" id="word-search" placeholder="${t('Search Korean or English')}" value="${esc(wordsView.query)}" autocomplete="off" aria-label="${t('Search words')}" /></label>
+      <label class="search">${icon.search()}<input type="search" id="word-search" placeholder="${t('Search {language} or English')}" value="${esc(wordsView.query)}" autocomplete="off" aria-label="${t('Search words')}" /></label>
       <div class="segmented small" role="radiogroup" aria-label="${t('Show')}">
         ${(['all', 'todo', 'learned'] as const)
           .map((f) => `<button role="radio" aria-checked="${wordsView.filter === f}" data-filter="${f}">${{ all: t('All'), todo: t('To learn'), learned: t('Learned') }[f]}</button>`)
@@ -627,20 +671,20 @@ function renderWords(unitId?: number) {
 const RATES: [string, number][] = [[tk('Slow'), 0.7], [tk('Normal'), 0.9], [tk('Fast'), 1.05]];
 
 function voiceSettingsHtml(): string {
-  if (!voicesSupported()) return `<div class="row-stack"><p>${t('This browser cannot speak Korean.')}</p></div>`;
-  const voices = koreanVoices();
+  if (!voicesSupported()) return `<div class="row-stack"><p>${t('This browser cannot speak {language}.', { language: courseName() })}</p></div>`;
+  const voices = courseVoices();
   const current = voices.find((v) => v.voiceURI === progress.settings.voice) ?? voices[0];
   const label = (v: SpeechSynthesisVoice) => `${v.name}${quality(v) === 'best' ? ' ★' : ''}`;
   const rate = progress.settings.rate ?? 0.9;
   const hasGood = voices.some((v) => quality(v) === 'best');
   return `
     <div class="row-stack">
-      <div class="row-text"><b>${t('Voice')}</b><span>${voices.length ? tn(voices.length, '{n} Korean voice on this phone · ★ = most natural', '{n} Korean voices on this phone · ★ = most natural') : t('No Korean voice found yet.')}</span></div>
+      <div class="row-text"><b>${t('Voice')}</b><span>${voices.length ? tn(voices.length, '{n} {language} voice on this phone · ★ = most natural', '{n} {language} voices on this phone · ★ = most natural', { language: courseName() }) : t('No {language} voice found yet.', { language: courseName() })}</span></div>
       ${voices.length ? `<select id="voice-pick" class="select">${voices.map((v) => `<option value="${esc(v.voiceURI)}" ${v === current ? 'selected' : ''}>${esc(label(v))}</option>`).join('')}</select>` : ''}
       <div class="segmented" role="radiogroup" aria-label="${t('Speed')}">${RATES.map(([n, r]) => `<button role="radio" aria-checked="${Math.abs(rate - r) < 0.01}" data-rate="${r}">${t(n)}</button>`).join('')}</div>
       <button class="btn block" id="voice-test">${icon.speaker()} ${t('Test voice')}</button>
     </div>
-    ${hasGood ? '' : `<div class="row-stack"><p>${t('<b>Get a more natural voice (free):</b> on your iPhone open <b>Settings → Accessibility → Spoken Content → Voices → Korean</b>, download a voice marked <b>Enhanced</b> or <b>Premium</b> (for example Yuna), then reopen this app and pick it above.')}</p></div>`}`;
+    ${hasGood ? '' : `<div class="row-stack"><p>${t('<b>Get a more natural voice (free):</b> on your iPhone open <b>Settings → Accessibility → Spoken Content → Voices → {voices}</b>, download a voice marked <b>Enhanced</b> or <b>Premium</b> (for example {example}), then reopen this app and pick it above.', course.id === 'zh' ? { voices: 'Chinese (China mainland)', example: 'Tingting' } : { voices: 'Korean', example: 'Yuna' })}</p></div>`}`;
 }
 
 function renderSettings() {
@@ -652,6 +696,7 @@ function renderSettings() {
   app.innerHTML = `
     <header class="page-head"><h1>${t('Settings')}</h1></header>
 
+    ${courseRowHtml()}
     ${langRowHtml()}
 
     <p class="section-label">${t('Quiz')}</p>
@@ -675,7 +720,7 @@ function renderSettings() {
           .join('')}</div>
       </div>
       <div class="row-stack">
-        <div class="row-text"><b>${t('Typing questions')}</b><span>${t('About 1 in 5 review questions shows the meaning and asks you to type the Korean word. Needs a Korean keyboard.')}</span></div>
+        <div class="row-text"><b>${t('Typing questions')}</b><span>${t('About 1 in 5 review questions shows the meaning and asks you to type the {language} word. Needs a {language} keyboard.')}</span></div>
         <div class="segmented" role="radiogroup" aria-label="${t('Typing questions')}">${[true, false]
           .map((on) => `<button role="radio" aria-checked="${(progress.settings.writing !== false) === on}" data-write="${on}">${on ? t('On') : t('Off')}</button>`)
           .join('')}</div>
@@ -702,26 +747,33 @@ function renderSettings() {
     <div class="group">
       <div class="row-item">${row(icon.book(), t('Words'), t('Ordered by how often they come up in conversation'), `<span class="value">${vocab.entries.length}</span>`)}</div>
       <div class="row-item">${row(icon.check(), t('Checked by a native speaker'), t('Unreviewed entries are marked Draft'), `<span class="value">${approved}/${vocab.entries.length}</span>`)}</div>
-      <a class="row-item" href="#review">${row(icon.bubbles(), t('Review sentences'), t('For a Korean speaker: check the sentences and send back a file'), `<span class="value">${t('{n} done', { n: Object.keys(progress.reviews ?? {}).length })}</span>${icon.chevron()}`)}</a>
+      <a class="row-item" href="#review">${row(icon.bubbles(), t('Review sentences'), t('For a {language} speaker: check the sentences and send back a file'), `<span class="value">${t('{n} done', { n: Object.keys(progress.reviews ?? {}).length })}</span>${icon.chevron()}`)}</a>
     </div>
     <p class="foot-note">${t('Saved on this phone')}${persisted ? ` · ${t('protected storage')}` : ''} · ${t('data v{v}', { v: vocab.meta.version })}</p>`;
 
+  app.querySelectorAll<HTMLButtonElement>('[data-course]').forEach((b) => b.addEventListener('click', () => chooseCourse(b.dataset.course as CourseId)));
+  app.querySelectorAll<HTMLButtonElement>('[data-pinyin]').forEach((b) =>
+    b.addEventListener('click', async () => {
+      await commit({ ...progress, settings: { ...progress.settings, pinyin: b.dataset.pinyin === 'true' } });
+      renderSettings();
+    }),
+  );
   app.querySelectorAll<HTMLButtonElement>('[data-lang]').forEach((b) =>
     b.addEventListener('click', () => chooseLang(b.dataset.lang as Lang)),
   );
 
   app.querySelector<HTMLSelectElement>('#voice-pick')?.addEventListener('change', async (ev) => {
     await commit({ ...progress, settings: { ...progress.settings, voice: (ev.target as HTMLSelectElement).value } });
-    speak('안녕하세요');
+    speak(course.voiceTest[0]);
   });
   app.querySelectorAll<HTMLButtonElement>('[data-rate]').forEach((b) =>
     b.addEventListener('click', async () => {
       await commit({ ...progress, settings: { ...progress.settings, rate: Number(b.dataset.rate) } });
       app.querySelectorAll<HTMLButtonElement>('[data-rate]').forEach((x) => x.setAttribute('aria-checked', String(x === b)));
-      speak('천천히 말해 주세요');
+      speak(course.voiceTest[1]);
     }),
   );
-  app.querySelector('#voice-test')?.addEventListener('click', () => speak('안녕하세요, 만나서 반가워요.'));
+  app.querySelector('#voice-test')?.addEventListener('click', () => speak(course.voiceTest[2]));
   app.querySelectorAll<HTMLButtonElement>('[data-copy]').forEach((b) =>
     b.addEventListener('click', async () => {
       try {
@@ -757,9 +809,9 @@ function renderSettings() {
     }),
   );
   app.querySelector('#export')!.addEventListener('click', () => {
-    const payload = { ...progress, known: knownWordIds(vocab.entries, progress), exportedAt: new Date().toISOString() };
+    const payload = { ...progress, course: course.id, known: knownWordIds(vocab.entries, progress), exportedAt: new Date().toISOString() };
     const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
-    const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: `korean-progress-${new Date().toISOString().slice(0, 10)}.json` });
+    const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: `${course.id === 'zh' ? 'chinese' : 'korean'}-progress-${new Date().toISOString().slice(0, 10)}.json` });
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 5000);
   });
@@ -767,7 +819,10 @@ function renderSettings() {
     const file = (ev.target as HTMLInputElement).files?.[0];
     if (!file) return;
     try {
-      const next = normalise(JSON.parse(await file.text()));
+      const raw = JSON.parse(await file.text());
+      const from = importCheck(raw, course.id);
+      if (from !== 'ok') return alert(t('This backup is from the {language} course. Switch to that course in Settings first, then import it.', { language: lang() === 'zh' ? { ko: '韩语', zh: '中文' }[from] : COURSES[from].name }));
+      const next = normalise(raw);
       if (!confirm(t('Replace your current progress with this file ({n} cards)?', { n: Object.keys(next.cards).length }))) return;
       await commit({ ...next, settings: { ...next.settings, lang: next.settings.lang ?? progress.settings.lang } });
       alert(t('Progress imported.'));
@@ -786,9 +841,9 @@ function renderSettings() {
 
 // ---------- Reader: paste Korean text, see which words you know ----------
 
-const SAMPLE_TEXT =
-  '안녕하세요! 저는 요즘 한국어를 공부하고 있어요. 어제는 친구랑 같이 시장에 가서 떡볶이를 먹었어요. 조금 매웠지만 정말 맛있었어요. 주말에는 집에서 영화를 보고 싶어요.';
-const READER_KEY = 'reader-text';
+const SAMPLE_TEXT = course.sample;
+const READER_KEY = course.id === 'ko' ? 'reader-text' : `reader-text:${course.id}`;
+const analyseText = (text: string, index: ReaderIndex) => (course.id === 'zh' ? analyseZh(text, index) : analyse(text, index));
 
 const readerView: { text: string; sel?: number } = { text: '' };
 let readerIndex: ReaderIndex | undefined;
@@ -824,14 +879,14 @@ function readerSheet(t: Token): string {
   const label = { known: tr('Learned'), todo: tr('In the app · not learned yet'), unknown: tr('Not in the app yet') }[status];
   const entries = t.ids.map((id) => entryById!.get(id)).filter(Boolean) as Entry[];
   const parts = t.parts && t.parts.length > 1
-    ? `<p class="rs-parts"><span lang="ko">${esc(t.text)}</span> = ${t.parts
-        .map((p) => `<span class="rs-part"><b lang="ko">${esc(p.f)}</b>${p.g && shownGloss(p.g) ? ` <small>${grammarGloss(p, 'rs-g')}</small>` : ''}</span>`)
+    ? `<p class="rs-parts"><span ${la}>${esc(t.text)}</span> = ${t.parts
+        .map((p) => `<span class="rs-part"><b ${la}>${esc(p.f)}</b>${p.g && shownGloss(p.g) ? ` <small>${grammarGloss(p, 'rs-g')}</small>` : ''}</span>`)
         .join(' + ')}</p>`
     : '';
   return `
     <div class="reader-sheet" role="dialog" aria-label="${esc(t.text)}">
       <div class="rs-head">
-        <div><h2 lang="ko">${esc(t.text)}</h2><span class="rs-status s-${status}">${label}</span></div>
+        <div><h2 ${la}>${esc(t.text)}</h2><span class="rs-status s-${status}">${label}</span></div>
         <button class="icon-btn" id="rs-close" aria-label="${tr('Close')}">${icon.close()}</button>
       </div>
       ${parts}
@@ -847,7 +902,7 @@ function readerSheet(t: Token): string {
         <div class="rs-entry ${t.byContext && ei === 0 ? 'rs-best' : ''}">
           ${t.byContext && ei === 0 ? `<span class="badge ok rs-best-tag">${tr('Best fit here')}</span>` : ''}
           <div class="rs-entry-top">
-            <a href="#word=${e.id}" class="rs-lemma" lang="ko">${esc(e.lemma)}${homographTag(e)}</a>
+            <a href="#word=${e.id}" class="rs-lemma" ${la}>${esc(e.lemma)}${homographTag(e)}</a>
             <span class="chip pos">${esc(posLabel(e.pos))}</span>
             ${speakButton(e.lemma)}
           </div>
@@ -862,7 +917,7 @@ function readerSheet(t: Token): string {
 
 /** Share (0–100) of a text's words that the learner has learned. */
 function knownShare(text: string): number {
-  const words = analyse(text, readerIndex!).filter((t) => t.kind === 'word');
+  const words = analyseText(text, readerIndex!).filter((t) => t.kind === 'word');
   return words.length ? Math.round((words.filter((t) => tokenStatus(t) === 'known').length / words.length) * 100) : 0;
 }
 
@@ -877,7 +932,7 @@ function savedTextsHtml(): string {
         const up = now - t.knewAtSave;
         return `<li class="${t.text === readerView.text.trim() ? 'on' : ''}">
           <button class="st-open" data-text-open="${t.id}">
-            <b lang="ko">${esc(t.title)}</b>
+            <b ${la}>${esc(t.title)}</b>
             <span>${dateText(new Date(t.at), { day: 'numeric', month: 'short' })} · ${translate('you know {n}%', { n: now })}${up > 0 ? ` <em class="st-up">${translate('+{n} since saved', { n: up })}</em>` : ''}</span>
           </button>
           <button class="icon-btn st-del" data-text-del="${t.id}" aria-label="${translate('Delete saved text')}">${icon.close()}</button>
@@ -889,7 +944,7 @@ function savedTextsHtml(): string {
 function renderReader() {
   readerIndex ??= buildIndex(vocab.entries, breakdown);
   entryById ??= new Map(vocab.entries.map((e) => [e.id, e]));
-  const tokens = readerView.text.trim() ? analyse(readerView.text, readerIndex) : [];
+  const tokens = readerView.text.trim() ? analyseText(readerView.text, readerIndex) : [];
   const wordTokens = tokens.filter((t) => t.kind === 'word');
   const count = { known: 0, todo: 0, unknown: 0 };
   for (const t of wordTokens) count[tokenStatus(t)]++;
@@ -915,11 +970,11 @@ function renderReader() {
     <header class="page-head">
       <div>
         <h1>${t('Read')}</h1>
-        <p class="sub">${t('Paste Korean text to see which words you know.')}</p>
+        <p class="sub">${t('Paste {language} text to see which words you know.')}</p>
       </div>
     </header>
     <section class="card reader-input">
-      <textarea id="reader-text" lang="ko" rows="4" placeholder="여기에 붙여 넣으세요 · ${t('Paste Korean text here')}" aria-label="${t('Korean text')}">${esc(readerView.text)}</textarea>
+      <textarea id="reader-text" ${la} rows="4" placeholder="${course.id === 'zh' ? '在这里粘贴' : '여기에 붙여 넣으세요'} · ${t('Paste {language} text here', { language: courseName() })}" aria-label="${t('{language} text', { language: courseName() })}">${esc(readerView.text)}</textarea>
       <div class="reader-actions">
         ${'clipboard' in navigator && typeof navigator.clipboard?.readText === 'function' ? `<button class="btn small" id="reader-paste">${icon.copy()} ${t('Paste')}</button>` : ''}
         <button class="btn small" id="reader-sample">${t('Try an example')}</button>
@@ -944,7 +999,7 @@ function renderReader() {
               <span><i class="dot s-unknown"></i>${t('Not in app')} ${count.unknown}</span>
             </div>
           </section>
-          <section class="card reader-out" lang="ko">${textHtml}</section>
+          <section class="card reader-out" ${la}>${textHtml}</section>
           <p class="muted reader-hint">${t('Tap a word to see its meaning. A dotted line means the match is a guess.')}</p>
           ${
             toLearn.length
@@ -956,7 +1011,7 @@ function renderReader() {
               : ''
           }`
         : readerView.text.trim()
-          ? `<p class="empty">${t('No Korean words found in this text.')}</p>`
+          ? `<p class="empty">${t('No {language} words found in this text.')}</p>`
           : ''
     }
     ${savedTextsHtml()}
@@ -1087,13 +1142,13 @@ function renderGrammarList() {
       const due = grammarDue();
       return due.length
         ? `<section class="card cta g-review-cta">
-            <div class="cta-text"><h3>${t('Review')}</h3><p>${tn(due.length, '{n} pattern to review:', '{n} patterns to review:')} <span lang="ko">${due.slice(0, 3).map((p) => esc(p.title)).join(', ')}${due.length > 3 ? ' …' : ''}</span></p></div>
+            <div class="cta-text"><h3>${t('Review')}</h3><p>${tn(due.length, '{n} pattern to review:', '{n} patterns to review:')} <span ${la}>${due.slice(0, 3).map((p) => esc(p.title)).join(', ')}${due.length > 3 ? ' …' : ''}</span></p></div>
             <a class="btn primary" href="#greview">${t('Review')}</a>
           </section>`
         : '';
     })()}
     <p class="muted g-intro">${t('Words carry meaning, but the endings and little words stuck to them tell you who did what, when, and why. Start at the top: each one builds on the last.')}</p>
-    ${GRAMMAR_SETS.map(([name, from, to]) => {
+    ${(grammar.sets?.map((x): [string, number, number] => [x.name, x.from, x.to]) ?? GRAMMAR_SETS).map(([name, from, to]) => {
       const set = grammar.points.slice(from, to);
       if (!set.length) return '';
       return `<p class="section-label">${esc(t(name))} · ${t('{a}/{b} practised', { a: set.filter((p) => progress.grammar?.[p.id]).length, b: set.length })}</p>
@@ -1101,7 +1156,7 @@ function renderGrammarList() {
           .map(
             (p, i) => `<li><a class="card g-item" href="#grammar=${p.id}">
               <span class="unit-num">${from + i + 1}</span>
-              <span class="g-item-text"><b lang="ko">${esc(p.title)}</b><span>${esc(p.meaning)}</span>${grammarScore(p.id)}</span>
+              <span class="g-item-text"><b ${la}>${esc(p.title)}</b><span>${esc(p.meaning)}</span>${grammarScore(p.id)}</span>
               ${icon.chevron()}
             </a></li>`,
           )
@@ -1133,8 +1188,8 @@ function renderGrammarPoint(id: string) {
     </header>
 
     <section class="card word-hero">
-      <h2 class="lemma g-title" lang="ko">${esc(p.title)}</h2>
-      <p class="g-pattern" lang="ko">${esc(p.pattern)}</p>
+      <h2 class="lemma g-title" ${la}>${esc(p.title)}</h2>
+      <p class="g-pattern" ${la}>${esc(p.pattern)}</p>
       <p class="callout">${esc(p.meaning)}</p>
     </section>
 
@@ -1143,21 +1198,21 @@ function renderGrammarPoint(id: string) {
       <ul class="g-explain">${p.explain.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
       <p class="block-label">${t('How to form it')}</p>
       <div class="g-forms">${p.forms
-        .map((f) => `<div class="g-form"><span>${esc(f.when)}</span><b lang="ko">${esc(f.add)}</b><small lang="ko">${esc(f.eg)}</small></div>`)
+        .map((f) => `<div class="g-form"><span>${esc(f.when)}</span><b ${la}>${esc(f.add)}</b><small ${la}>${esc(f.eg)}</small></div>`)
         .join('')}</div>
     </section>
 
     <section class="card">
       <p class="block-label">${t('Examples')}</p>
       <ul class="examples">${p.examples
-        .map((x) => `<li class="example"><div class="ko-line"><p class="ko" lang="ko">${esc(x.ko)}</p>${speakButton(x.ko)}</div>${transl(x.en)}</li>`)
+        .map((x) => `<li class="example"><div class="ko-line"><p class="ko" ${la}>${esc(x.ko)}</p>${speakButton(x.ko)}</div>${transl(x.en)}</li>`)
         .join('')}</ul>
       ${
         real.length
           ? `<p class="block-label">${t('In sentences from the app')}</p>
              <ul class="examples">${real
                .map(
-                 (x) => `<li class="example"><div class="ko-line"><p class="ko" lang="ko">${markWord(x.ko, x.word)}</p>${speakButton(x.ko)}</div>
+                 (x) => `<li class="example"><div class="ko-line"><p class="ko" ${la}>${markWord(x.ko, x.word)}</p>${speakButton(x.ko)}</div>
                    ${transl(x.en, `<a href="#word=${x.key.split(':')[0]}">${t('word →')}</a>`)}</li>`,
                )
                .join('')}</ul>`
@@ -1174,8 +1229,8 @@ function renderGrammarPoint(id: string) {
     </section>
 
     <nav class="g-nav">
-      ${prev ? `<a class="btn small" href="#grammar=${prev.id}">${icon.back()} <span lang="ko">${esc(prev.title)}</span></a>` : '<span></span>'}
-      ${next ? `<a class="btn small" href="#grammar=${next.id}"><span lang="ko">${esc(next.title)}</span> ${icon.chevron()}</a>` : ''}
+      ${prev ? `<a class="btn small" href="#grammar=${prev.id}">${icon.back()} <span ${la}>${esc(prev.title)}</span></a>` : '<span></span>'}
+      ${next ? `<a class="btn small" href="#grammar=${next.id}"><span ${la}>${esc(next.title)}</span> ${icon.chevron()}</a>` : ''}
     </nav>`;
 }
 
@@ -1278,7 +1333,7 @@ async function gNext() {
 function reviewTag(pid: string): string {
   if (!gp?.review) return '';
   const p = grammar.points.find((x) => x.id === pid);
-  return p ? ` · <span lang="ko">${esc(p.title)}</span>` : '';
+  return p ? ` · <span ${la}>${esc(p.title)}</span>` : '';
 }
 
 function renderGrammarPractice() {
@@ -1302,7 +1357,7 @@ function renderGrammarPractice() {
           .map((p) => {
             const t = gp!.tally?.[p.id];
             const r = progress.grammar?.[p.id];
-            return `<li><a href="#grammar=${p.id}"><b lang="ko">${esc(p.title)}</b><span>${t ? translate('{a}/{b} right', { a: t.right, b: t.asked }) : ''} · ${translate('next {when}', { when: r ? dueText(r) : '' })}</span></a></li>`;
+            return `<li><a href="#grammar=${p.id}"><b ${la}>${esc(p.title)}</b><span>${t ? translate('{a}/{b} right', { a: t.right, b: t.asked }) : ''} · ${translate('next {when}', { when: r ? dueText(r) : '' })}</span></a></li>`;
           })
           .join('')}</ul>
         <div class="g-done-actions">
@@ -1321,7 +1376,7 @@ function renderGrammarPractice() {
     const pct = Math.round((gp.correct / total) * 100);
     app.innerHTML = `${head}
       <section class="card done">
-        <p class="eyebrow" lang="ko">${esc(gp.point.title)}</p>
+        <p class="eyebrow" ${la}>${esc(gp.point.title)}</p>
         <h1>${pct >= 80 ? t('Great job!') : t('Nice work!')}</h1>
         <div class="score-ring" style="--p:${pct}"><div><b>${gp.correct}/${total}</b></div></div>
         <p>${pct >= 80 ? t('You have this one. Try the next pattern.') : t('Read the note again, then have another go.')}</p>
@@ -1330,7 +1385,7 @@ function renderGrammarPractice() {
           <button class="btn block" id="g-again">${t('Practise again')}</button>
           ${(() => {
             const n = grammar.points[grammar.points.indexOf(gp.point) + 1];
-            return n ? `<a class="btn primary block" href="#grammar=${n.id}">${t('Next:')} <span lang="ko">${esc(n.title)}</span></a>` : `<a class="btn primary block" href="#grammar">${t('All grammar')}</a>`;
+            return n ? `<a class="btn primary block" href="#grammar=${n.id}">${t('Next:')} <span ${la}>${esc(n.title)}</span></a>` : `<a class="btn primary block" href="#grammar">${t('All grammar')}</a>`;
           })()}
         </div>
       </section>`;
@@ -1349,28 +1404,28 @@ function renderGrammarPractice() {
     const prompt =
       item.type === 'understand'
         ? `<p class="eyebrow">${t('Understand')}${reviewTag(item.pid)}</p>
-           <div class="ko-line"><h2 class="prompt-sentence" lang="ko">${esc(item.ko)}</h2>${speakButton(item.ko.replace(/·/g, ','))}</div>
+           <div class="ko-line"><h2 class="prompt-sentence" ${la}>${esc(item.ko)}</h2>${speakButton(item.ko.replace(/·/g, ','))}</div>
            <p class="g-q">${esc(item.q)}</p>`
         : `<p class="eyebrow">${t('Make · fill the gap')}${reviewTag(item.pid)}</p>
-           <h2 class="prompt-sentence" lang="ko">${esc(item.ko).replace('___', `<span class="g-gap">${fb ? esc(item.options[item.answer]) : '&nbsp;?&nbsp;'}</span>`)}</h2>
+           <h2 class="prompt-sentence" ${la}>${esc(item.ko).replace('___', `<span class="g-gap">${fb ? esc(item.options[item.answer]) : '&nbsp;?&nbsp;'}</span>`)}</h2>
            <p class="context">${esc(item.en)}</p>`;
     body = `${prompt}
       <div class="options ${koOptions ? 'ko-options' : ''}">${item.options
         .map((o, i) => {
           const cls = fb ? (i === item.answer ? 'right' : i === gp!.chosen ? 'wrong' : 'dim') : '';
-          return `<button class="option ${cls}" data-gi="${i}" ${fb ? 'disabled' : ''} ${koOptions ? 'lang="ko"' : ''}><span class="key">${'ABCD'[i]}</span><span>${esc(o)}</span></button>`;
+          return `<button class="option ${cls}" data-gi="${i}" ${fb ? 'disabled' : ''} ${koOptions ? la : ''}><span class="key">${'ABCD'[i]}</span><span>${esc(o)}</span></button>`;
         })
         .join('')}</div>`;
     rightText = item.options[item.answer];
     if (item.type === 'choose') fullKo = item.ko.replace('___', item.options[item.answer]);
   } else {
     const { q, tiles, picked } = item;
-    const answerLine = picked.map((ti) => `<button class="g-tile in" data-unpick="${ti}" ${fb ? 'disabled' : ''} lang="ko">${esc(tiles[ti])}</button>`).join('');
+    const answerLine = picked.map((ti) => `<button class="g-tile in" data-unpick="${ti}" ${fb ? 'disabled' : ''} ${la}>${esc(tiles[ti])}</button>`).join('');
     body = `<p class="eyebrow">${t('Make · build the sentence')}${reviewTag(item.pid)}</p>
       <h2 class="prompt-en">${esc(q.en)}</h2>
       <div class="g-answer ${fb ? (gp.right ? 'ok' : 'no') : ''}" aria-label="${t('Your sentence')}">${answerLine || `<span class="muted">${t('Tap the tiles in order')}</span>`}</div>
       <div class="g-tiles">${tiles
-        .map((t, ti) => (picked.includes(ti) ? `<span class="g-tile ghost" aria-hidden="true">${esc(t)}</span>` : `<button class="g-tile" data-pick="${ti}" ${fb ? 'disabled' : ''} lang="ko">${esc(t)}</button>`))
+        .map((t, ti) => (picked.includes(ti) ? `<span class="g-tile ghost" aria-hidden="true">${esc(t)}</span>` : `<button class="g-tile" data-pick="${ti}" ${fb ? 'disabled' : ''} ${la}>${esc(t)}</button>`))
         .join('')}</div>
       ${fb ? '' : `<button class="btn primary block" id="g-check" ${picked.length ? '' : 'disabled'}>${t('Check')}</button>`}`;
     rightText = q.answer.join(' ');
@@ -1384,8 +1439,8 @@ function renderGrammarPractice() {
         fb
           ? `<div class="feedback ${gp.right ? 'ok' : 'no'}">
               <p class="verdict">${gp.right ? icon.check() + ' ' + t('Correct') : icon.close() + ' ' + t('Not quite')}</p>
-              ${!gp.right ? `<p class="g-right">${t('Answer:')} <b ${item.type === 'understand' ? '' : 'lang="ko"'}>${esc(rightText)}</b></p>` : ''}
-              ${fullKo ? `<div class="ko-line"><p class="ko" lang="ko">${esc(fullKo)}</p>${speakButton(fullKo)}</div>` : ''}
+              ${!gp.right ? `<p class="g-right">${t('Answer:')} <b ${item.type === 'understand' ? '' : la}>${esc(rightText)}</b></p>` : ''}
+              ${fullKo ? `<div class="ko-line"><p class="ko" ${la}>${esc(fullKo)}</p>${speakButton(fullKo)}</div>` : ''}
               <p class="g-why">${esc(item.type === 'build' ? item.q.why : item.why)}</p>
             </div>`
           : ''
@@ -1502,7 +1557,7 @@ function nextQuestion() {
 
 /** Listening questions need a Korean voice and can be switched off in Settings. */
 function listeningOn(): boolean {
-  return progress.settings.listening !== false && voicesSupported() && koreanVoices().length > 0;
+  return progress.settings.listening !== false && voicesSupported() && courseVoices().length > 0;
 }
 
 async function answer(index: number) {
@@ -1570,16 +1625,16 @@ function renderQuiz() {
        </div>`
     : q.direction === 'sentence'
       ? `<p class="eyebrow">${quiz.dialogue ? t('In conversation · what does this line mean?') : t('What does this sentence mean?')}</p>
-       <h2 class="prompt-sentence" lang="ko">${highlight(q.context)}</h2>`
+       <h2 class="prompt-sentence" ${la}>${highlight(q.context)}</h2>`
       : koPrompt
     ? `<p class="eyebrow">${quiz.dialogue ? t('In conversation · what does it mean here?') : t('What does it mean here?')}</p>
-       <h2 class="lemma" lang="ko">${esc(entry.lemma)}</h2>
-       <p class="context ko" lang="ko">${highlight(q.context)}</p>`
+       <h2 class="lemma" ${la}>${esc(entry.lemma)}</h2>
+       <p class="context ko" ${la}>${highlight(q.context)}</p>`
     : quiz.write
-      ? `<p class="eyebrow">${t('Type the Korean word')}</p>
+      ? `<p class="eyebrow">${t('Type the {language} word')}</p>
        <h2 class="prompt-en">${esc(q.prompt)}</h2>
        ${q.context.en ? `<p class="context">${esc(q.context.en)}</p>` : ''}`
-    : `<p class="eyebrow">${t('Which Korean word fits?')}</p>
+    : `<p class="eyebrow">${t('Which {language} word fits?')}</p>
        <h2 class="prompt-en">${esc(q.prompt)}</h2>
        ${q.context.en ? `<p class="context">${esc(q.context.en)}</p>` : ''}`;
 
@@ -1587,8 +1642,8 @@ function renderQuiz() {
   const right = fb && (quiz.write ? tr?.verdict !== 'wrong' : quiz.chosen === q.answerIndex);
   const answerArea = quiz.write
     ? `<form class="write-form" id="write-form" autocomplete="off">
-        <input class="write-input ${fb ? (right ? 'ok' : 'no') : ''}" id="write-input" lang="ko" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="한국어로" aria-label="${t('Korean word')}" value="${esc(quiz.typed ?? '')}" ${fb ? 'disabled' : ''}>
-        ${quiz.hint ? `<p class="write-hint" lang="ko" aria-label="${t('Hint')}">${esc(typedHint(entry.lemma))}</p>` : ''}
+        <input class="write-input ${fb ? (right ? 'ok' : 'no') : ''}" id="write-input" ${la} type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="${course.typePlaceholder}" aria-label="${t('{language} word', { language: courseName() })}" value="${esc(quiz.typed ?? '')}" ${fb ? 'disabled' : ''}>
+        ${quiz.hint ? `<p class="write-hint" ${la} aria-label="${t('Hint')}">${esc(typedHint(entry.lemma))}</p>` : ''}
         ${fb ? '' : `<div class="write-actions">
             ${quiz.hint ? '' : `<button type="button" class="btn" id="write-hint">${t('Hint')}</button>`}
             <button type="button" class="btn" id="write-skip">${t("I don't know")}</button>
@@ -1598,11 +1653,11 @@ function renderQuiz() {
     : `<div class="options ${koPrompt ? '' : 'ko-options'}">${q.options
         .map((o, i) => {
           const cls = fb ? (i === q.answerIndex ? 'right' : i === quiz!.chosen ? 'wrong' : 'dim') : '';
-          return `<button class="option ${cls}" data-i="${i}" ${fb ? 'disabled' : ''} ${koPrompt ? '' : 'lang="ko"'}><span class="key">${'ABCD'[i]}</span><span>${esc(o)}</span></button>`;
+          return `<button class="option ${cls}" data-i="${i}" ${fb ? 'disabled' : ''} ${koPrompt ? '' : la}><span class="key">${'ABCD'[i]}</span><span>${esc(o)}</span></button>`;
         })
         .join('')}</div>`;
-  const alsoNote = tr?.verdict === 'also' ? `<p class="g-right">${t('{a} also means this. The word here was {b}.', { a: `<span lang="ko">${esc(tr.lemma)}</span>`, b: `<b lang="ko">${esc(entry.lemma)}</b>` })}</p>` : '';
-  const missNote = fb && quiz.write && !right ? `<p class="g-right">${t('Answer:')} <b lang="ko">${esc(entry.lemma)}</b></p>` : '';
+  const alsoNote = tr?.verdict === 'also' ? `<p class="g-right">${t('{a} also means this. The word here was {b}.', { a: `<span ${la}>${esc(tr.lemma)}</span>`, b: `<b ${la}>${esc(entry.lemma)}</b>` })}</p>` : '';
+  const missNote = fb && quiz.write && !right ? `<p class="g-right">${t('Answer:')} <b ${la}>${esc(entry.lemma)}</b></p>` : '';
   app.innerHTML = `${head}
     <section class="card q-card">
       ${prompt}
@@ -1645,7 +1700,7 @@ function renderQuiz() {
     input.setSelectionRange(input.value.length, input.value.length);
   }
   app.querySelector('#listen-play')?.addEventListener('click', () => speak(q.context.ko));
-  app.querySelector('#listen-slow')?.addEventListener('click', () => speakKorean(q.context.ko, { ...progress.settings, rate: 0.6 }));
+  app.querySelector('#listen-slow')?.addEventListener('click', () => speakText(q.context.ko, { ...progress.settings, rate: 0.6 }));
   if (fb && !koPrompt && right) speak(entry.lemma);
 }
 
@@ -1676,19 +1731,19 @@ const TEST_PROMPT: Record<ListenItem['kind'], string> = {
   word: tk('Listen · Which word did you hear?'),
   sentence: tk('Listen · What does the sentence mean?'),
   dialogue: tk('Listen · Two people talk. What did the second one mean?'),
-  spell: tk('Type the Korean word'),
+  spell: tk('Type the {language} word'),
   dictation: tk('Listen · Type the word you hear.'),
   phrase: tk('Listen · Type the sentence you hear.'),
 };
 
 const TEST_INFO: Record<TestMode, { title: string; sub: string; hash: string }> = {
   listen: { title: tk('Listening test'), sub: tk('10 questions by ear: pick the word, the sentence meaning or the reply in a short conversation.'), hash: '#listen' },
-  write: { title: tk('Writing practice'), sub: tk('10 questions typed in Korean: words from their meaning, then words and short sentences you hear. Needs a Korean keyboard.'), hash: '#write' },
+  write: { title: tk('Writing practice'), sub: tk('10 questions typed in {language}: words from their meaning, then words and short sentences you hear. Needs a {language} keyboard.'), hash: '#write' },
 };
 
 const testRecord = (mode: TestMode) => (mode === 'write' ? progress.writeTest : progress.listenTest);
 const testScope = (mode: TestMode) => (mode === 'write' ? progress.settings.writeScope : progress.settings.listenScope);
-const hasKoreanVoice = () => voicesSupported() && koreanVoices().length > 0;
+const hasKoreanVoice = () => voicesSupported() && courseVoices().length > 0;
 
 /** The current unit: the first one with words not yet learned. */
 function currentUnitId(): number {
@@ -1731,7 +1786,7 @@ function renderListenSetup(mode: TestMode = 'listen') {
   const lastLine = rec ? t('Last score {a}/{n}, best {b}/{n}.', { a: rec.last, b: rec.best, n: rec.of }) : '';
   const noVoice =
     mode === 'write' && !hasKoreanVoice()
-      ? `<p class="callout">${t('No Korean voice on this device, so every question will be a word from its meaning. Add a Korean voice to hear words and sentences too.')}</p>`
+      ? `<p class="callout">${t('No {language} voice on this device, so every question will be a word from its meaning. Add a {language} voice to hear words and sentences too.')}</p>`
       : '';
   app.innerHTML = `
     <div class="sub-top"><a class="back-link" href="#home">${icon.back()} ${t('Home')}</a></div>
@@ -1762,7 +1817,7 @@ function startListenTest(mode: TestMode = 'listen') {
   if (mode === 'listen' && !voice) {
     app.innerHTML = `<section class="card done">
         <h1>${t('Listening test')}</h1>
-        <p>${t("This test needs a Korean voice on this device. On iPhone, add one in Settings → Accessibility → Spoken Content → Voices → Korean, then choose it under Voice in this app's Settings.")}</p>
+        <p>${t("This test needs a {language} voice on this device. On iPhone, add one in Settings → Accessibility → Spoken Content → Voices → {language}, then choose it under Voice in this app's Settings.")}</p>
         <a class="btn primary block" href="#settings">${t('Open Settings')}</a>
       </section>`;
     return;
@@ -1775,7 +1830,7 @@ function startListenTest(mode: TestMode = 'listen') {
 
 function playListen(rate?: number) {
   const item = lt?.items[lt.i];
-  if (item?.audio.length) speakKoreanLines(item.audio, rate ? { ...progress.settings, rate } : progress.settings);
+  if (item?.audio.length) speakLines(item.audio, rate ? { ...progress.settings, rate } : progress.settings);
 }
 
 async function answerListen(index: number) {
@@ -1797,7 +1852,7 @@ async function answerDictation(text: string) {
     const r = checkTyped(text, item.card, cards);
     lt.verdict = r.verdict === 'wrong' ? 'wrong' : 'right';
     lt.also = r.verdict === 'also' ? r.lemma : undefined;
-  } else lt.verdict = checkDictation(text, item.card.entry.lemma, item.card.entry.pron);
+  } else lt.verdict = checkDictation(text, item.card.entry.lemma, course.id === 'zh' ? item.card.entry.rom : item.card.entry.pron);
   lt.chosen = lt.verdict === 'right' ? item.answerIndex : -2;
   if (lt.verdict === 'right') lt.score++;
   renderListenTest();
@@ -1866,12 +1921,12 @@ function renderListenTest() {
       : `${icon.close()} ${t('Not quite')}`
     : lt.verdict === 'right'
       ? lt.also
-        ? `${icon.check()} ${t('Correct: {a} means the same. This one was {b}', { a: `<span lang="ko">${esc(lt.also)}</span>`, b: `<span lang="ko">${esc(item.card.entry.lemma)}</span>` })}`
+        ? `${icon.check()} ${t('Correct: {a} means the same. This one was {b}', { a: `<span ${la}>${esc(lt.also)}</span>`, b: `<span ${la}>${esc(item.card.entry.lemma)}</span>` })}`
         : `${icon.check()} ${t('Correct')}`
       : lt.verdict === 'sound'
         ? ph
           ? `${icon.close()} ${t('Sounds right, but some spellings differ')}`
-          : `${icon.close()} ${t("Sounds right, but it's spelled {w}", { w: `<span lang="ko">${esc(item.card.entry.lemma)}</span>` })}`
+          : `${icon.close()} ${t("Sounds right, but it's spelled {w}", { w: `<span ${la}>${esc(item.card.entry.lemma)}</span>` })}`
         : lt.verdict === 'close'
           ? `${icon.close()} ${t('Nearly: {a} of {b} syllables right', { a: ph?.right ?? 0, b: ph?.of ?? 0 })}`
           : ph && lt.typed
@@ -1880,18 +1935,18 @@ function renderListenTest() {
   // For a typed sentence, the sentence with the missed syllables marked.
   const marked =
     ph && lt.verdict !== 'right'
-      ? `<p class="ko lt-marked" lang="ko">${ph.marks.map((m) => (m.ok ? esc(m.ch) : `<mark>${esc(m.ch)}</mark>`)).join('')}</p>
-         <p class="lt-yours">${t('You typed:')} <span lang="ko">${lt.typed ? esc(lt.typed) : t('(nothing)')}</span></p>`
+      ? `<p class="ko lt-marked" ${la}>${ph.marks.map((m) => (m.ok ? esc(m.ch) : `<mark>${esc(m.ch)}</mark>`)).join('')}</p>
+         <p class="lt-yours">${t('You typed:')} <span ${la}>${lt.typed ? esc(lt.typed) : t('(nothing)')}</span></p>`
       : '';
   const answerArea = typedQ
     ? `<form class="write-form" id="lt-form" autocomplete="off">
-        <input class="write-input${fb ? (right ? ' ok' : ' no') : ''}" id="lt-input" lang="ko" placeholder="한국어로 쓰세요" value="${esc(lt.typed ?? '')}" ${fb ? 'disabled' : ''} autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" />
+        <input class="write-input${fb ? (right ? ' ok' : ' no') : ''}" id="lt-input" ${la} placeholder="${course.typePlaceholder}" value="${esc(lt.typed ?? '')}" ${fb ? 'disabled' : ''} autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" />
         ${fb ? '' : `<div class="write-actions"><button type="button" class="btn" id="lt-skip">${t("I don't know")}</button><button class="btn primary" type="submit">${t('Check')}</button></div>`}
       </form>`
     : `<div class="options ${ko ? 'ko-options' : ''}">${item.options
         .map((o, i) => {
           const cls = fb ? (i === item.answerIndex ? 'right' : i === lt!.chosen ? 'wrong' : 'dim') : '';
-          return `<button class="option ${cls}" data-li="${i}" ${fb ? 'disabled' : ''} ${ko ? 'lang="ko"' : ''}><span class="key">${'ABCD'[i]}</span><span>${esc(o)}</span></button>`;
+          return `<button class="option ${cls}" data-li="${i}" ${fb ? 'disabled' : ''} ${ko ? la : ''}><span class="key">${'ABCD'[i]}</span><span>${esc(o)}</span></button>`;
         })
         .join('')}</div>`;
   const prompt = item.clue
@@ -1911,7 +1966,7 @@ function renderListenTest() {
               <p class="verdict">${verdict}</p>
               ${marked}
               <ul class="lt-reveal">${item.reveal
-                .map((l) => `<li><div class="ko-line"><p class="ko" lang="ko">${item.kind === 'dialogue' ? `<b>${l.s}</b> ` : ''}${esc(l.ko)}</p>${speakButton(l.ko)}</div>${transl(l.en)}</li>`)
+                .map((l) => `<li><div class="ko-line"><p class="ko" ${la}>${item.kind === 'dialogue' ? `<b>${l.s}</b> ` : ''}${esc(l.ko)}</p>${speakButton(l.ko)}</div>${transl(l.en)}</li>`)
                 .join('')}</ul>
               <a class="more-link" href="#word=${item.card.entry.id}">${esc(t('{w}: all examples →', { w: item.card.entry.lemma }))}</a>
             </div>`
@@ -1987,7 +2042,7 @@ function renderTalks() {
       ${
         talks.show
           ? `<ul class="dialogues">${dialogueHtml(t.d)}</ul>
-             <a class="more-link" href="#word=${t.entry.id}"><span lang="ko">${esc(t.entry.lemma)}</span>: ${esc(glossText(t.entry.senses[t.sense].gloss))} →</a>`
+             <a class="more-link" href="#word=${t.entry.id}"><span ${la}>${esc(t.entry.lemma)}</span>: ${esc(glossText(t.entry.senses[t.sense].gloss))} →</a>`
           : `<ul class="dialogues"><li class="dialogue">${placeholder}</li></ul>`
       }
     </section>
@@ -2035,7 +2090,7 @@ function renderReviewStart() {
   const approved = vocab.entries.filter((e) => e.review === 'approved').length;
   app.innerHTML = `
     <header class="sub-top"><a class="back-link" href="#settings">${icon.back()} ${t('Settings')}</a></header>
-    <header class="page-head"><div><h1>${t('Review sentences')}</h1><p class="sub">${t('For a Korean speaker · {a}/{b} words checked so far', { a: approved, b: vocab.entries.length })}</p></div></header>
+    <header class="page-head"><div><h1>${t('Review sentences')}</h1><p class="sub">${t('For a {language} speaker · {a}/{b} words checked so far', { a: approved, b: vocab.entries.length })}</p></div></header>
     <section class="card">
       <p>이 앱의 예문은 아직 원어민 검토를 받지 않았어요. 단어마다 예문과 대화가 자연스러운지 봐 주세요.</p>
       <p class="muted">${t("These sentences haven't been checked by a native speaker yet. For each word, tap <b>All natural</b>, or tap any sentence that sounds wrong (grammar, word choice, politeness, or the English meaning), add a note if you like, and save. When you've done some, export the file and send it back.")}</p>
@@ -2082,7 +2137,7 @@ function renderReviewEntry() {
       <ul class="rv-list">${sentences
         .map(
           (s) => `<li><button class="rv-item ${rv.flagged.has(s.key) ? 'bad' : ''}" data-rv="${esc(s.key)}" aria-pressed="${rv.flagged.has(s.key)}">
-            <span class="ko" lang="ko">${esc(s.ko)}</span><span class="en">${esc(s.en)}</span>
+            <span class="ko" ${la}>${esc(s.ko)}</span><span class="en">${esc(s.en)}</span>
           </button></li>`,
         )
         .join('')}</ul>
@@ -2219,13 +2274,75 @@ async function chooseLang(l: Lang) {
   location.reload();
 }
 
+/**
+ * Courses offered on the first-launch picker and in Settings. Chinese is added once every HSK 1
+ * word is in; until then it can be opened with #course=zh (and #course=ko goes back).
+ */
+const OFFERED_COURSES: CourseId[] = ['ko'];
+
+function chooseCourse(c: CourseId) {
+  try {
+    localStorage.setItem(COURSE_KEY, c);
+  } catch {
+    /* storage blocked */
+  }
+  location.hash = '#home';
+  location.reload();
+}
+
+/** Settings: which language you are learning, and pinyin under sentences in Chinese. */
+function courseRowHtml(): string {
+  const list = OFFERED_COURSES.includes(course.id) ? OFFERED_COURSES : [...OFFERED_COURSES, course.id];
+  const pinyin =
+    course.id === 'zh'
+      ? `<div class="row-stack">
+      <div class="row-text"><b>${t('Pinyin under sentences')}</b><span>${t('Shows how each example sentence is read.')}</span></div>
+      <div class="segmented" role="radiogroup" aria-label="${t('Pinyin under sentences')}">${[true, false]
+        .map((on) => `<button role="radio" aria-checked="${(progress.settings.pinyin !== false) === on}" data-pinyin="${on}">${on ? t('Show') : t('Hide')}</button>`)
+        .join('')}</div>
+    </div>`
+      : '';
+  if (list.length < 2 && !pinyin) return '';
+  return `<p class="section-label">${lang() === 'zh' ? '学习 · Learning' : 'Learning · 学习'}</p>
+    <div class="group">${
+      list.length > 1
+        ? `<div class="row-stack">
+      <div class="row-text"><b>${t('Language you are learning')}</b><span>${t('Each language keeps its own progress.')}</span></div>
+      <div class="segmented" role="radiogroup" aria-label="${t('Language you are learning')}">${list
+        .map((c) => `<button role="radio" aria-checked="${course.id === c}" data-course="${c}" lang="${COURSES[c].speechLang}">${COURSES[c].nativeName}</button>`)
+        .join('')}</div>
+    </div>`
+        : ''
+    }${pinyin}</div>`;
+}
+
+/** First launch, after the meaning language: which language to learn. */
+function renderCoursePicker() {
+  document.body.classList.add('in-quiz');
+  app.innerHTML = `
+    <section class="card lang-pick">
+      <h1>${t('What do you want to learn?')}</h1>
+      <div class="lang-options">${OFFERED_COURSES.map(
+        (c) => `<button class="btn block${c === 'ko' ? ' primary' : ''}" data-pick-course="${c}" lang="${COURSES[c].speechLang}">${COURSES[c].nativeName}</button>`,
+      ).join('')}</div>
+      <p class="muted">${t('You can change this later in Settings')}</p>
+    </section>`;
+  app.querySelectorAll<HTMLButtonElement>('[data-pick-course]').forEach((b) =>
+    b.addEventListener('click', () => {
+      document.body.classList.remove('in-quiz');
+      chooseCourse(b.dataset.pickCourse as CourseId);
+    }),
+  );
+}
+
 /** Settings row, shown once there is a choice (or when a language is being tried). */
 function langRowHtml(): string {
-  const langs = OFFERED.includes(lang()) ? OFFERED : [...OFFERED, lang()];
+  const offered = OFFERED;
+  const langs = offered.includes(lang()) ? offered : [...offered, lang()];
   if (langs.length < 2) return '';
   return `<p class="section-label">${lang() === 'zh' ? '语言 · Language' : 'Language · 语言'}</p>
     <div class="group"><div class="row-stack">
-      <div class="row-text"><b>${t('Meanings and app text in')}</b><span>${t('Korean is always shown. This is the language for meanings, notes and buttons.')}</span></div>
+      <div class="row-text"><b>${t('Meanings and app text in')}</b><span>${t('{language} is always shown. This is the language for meanings, notes and buttons.')}</span></div>
       <div class="segmented" role="radiogroup" aria-label="${t('Language')}">${langs
         .map((l) => `<button role="radio" aria-checked="${lang() === l}" data-lang="${l}">${LANG_NAME[l]}</button>`)
         .join('')}</div>
@@ -2237,7 +2354,7 @@ function renderLangPicker() {
   document.body.classList.add('in-quiz');
   app.innerHTML = `
     <section class="card lang-pick">
-      <h1 lang="ko">한국어</h1>
+      <h1>${OFFERED_COURSES.map((c) => `<span lang="${COURSES[c].speechLang}">${COURSES[c].nativeName}</span>`).join(' · ')}</h1>
       <p>Choose your language<br><span lang="zh-Hans">请选择你的语言</span></p>
       <div class="lang-options">${OFFERED.map(
         (l) => `<button class="btn block${l === 'en' ? '' : ' primary'}" data-pick-lang="${l}">${LANG_NAME[l]}</button>`,
@@ -2256,31 +2373,34 @@ const fetchJson = (url: string) => fetch(url).then((r) => (r.ok ? r.json() : nul
 
 async function boot() {
   app.innerHTML = '<p class="loading">불러오는 중… Loading… 加载中…</p>';
-  const [v, l, p, b, g] = await Promise.all([
-    fetch('./vocab.json').then((r) => r.json()),
-    fetch('./levels.json').then((r) => r.json()),
-    loadProgress(),
-    fetch('./breakdown.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
-    fetch('./grammar.json').then((r) => (r.ok ? r.json() : null)).catch(() => null),
+  const dir = course.dataPath;
+  const [v, l, p, b, g, ko] = await Promise.all([
+    fetch(`${dir}vocab.json`).then((r) => r.json()),
+    fetch(`${dir}levels.json`).then((r) => r.json()),
+    loadProgress(course.storeKey),
+    fetch(`${dir}breakdown.json`).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
+    fetch(`${dir}grammar.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null),
+    // App-wide settings (language, daily goal, pinyin) are kept in the Korean record.
+    course.id === 'ko' ? null : loadProgress(),
   ]);
   if (g?.points) grammar = g;
   vocab = v;
   levels = l;
-  progress = p;
+  progress = ko ? withAppWide(p, ko) : p;
   breakdown = b;
   // Trying a language that isn't offered yet: #lang=zh (or #lang=en to go back).
   const asked = location.hash.match(/^#lang=(\w+)$/)?.[1] as Lang | undefined;
   if (asked === 'en' || asked === 'zh') {
     progress = { ...progress, settings: { ...progress.settings, lang: asked } };
-    await saveProgress(progress);
+    await commit(progress);
     history.replaceState(null, '', '#home');
   }
   // Topic keywords come from the English unit titles, so take them before any translation.
   topics = unitTopics(levels.units);
   const chosen: Lang = progress.settings.lang ?? 'en';
   await setLang(chosen);
-  if (chosen === 'zh') setGlossSeparator('；');
-  if (chosen !== 'en') {
+  if (chosen === 'zh' && course.id === 'ko') setGlossSeparator('；');
+  if (chosen !== 'en' && course.id === 'ko') {
     const [zv, zl, zg, zb] = await Promise.all([fetchJson(`./${chosen}/vocab.json`), fetchJson(`./${chosen}/levels.json`), fetchJson(`./${chosen}/grammar.json`), fetchJson(`./${chosen}/glosses.json`)]);
     glossLang = zb ?? {};
     applyVocabOverlay(vocab.entries, zv ?? {});
@@ -2315,6 +2435,10 @@ async function boot() {
     renderLangPicker();
     return;
   }
+  if (storedCourse() === null && OFFERED_COURSES.length > 1 && !Object.keys(progress.learned).length) {
+    renderCoursePicker();
+    return;
+  }
   onVoicesChanged(() => {
     if (location.hash === '#settings') route(false);
   });
@@ -2333,7 +2457,7 @@ async function registerOffline() {
     await navigator.serviceWorker.ready;
     // Store everything this page loaded so the app opens in airplane mode.
     const urls = performance.getEntriesByType('resource').map((r) => r.name).filter((u) => u.startsWith(location.origin));
-    const cache = await caches.open('korean-vocab-v5');
+    const cache = await caches.open('korean-vocab-v6');
     await cache.addAll([...new Set([location.href.split('#')[0], ...urls])]);
   } catch (e) {
     console.warn('Offline support unavailable', e);

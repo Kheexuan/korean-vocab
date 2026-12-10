@@ -23,9 +23,15 @@ function fill(text: string, vars?: Record<string, string | number>): string {
   return text.replace(/\{(\w+)\}/g, (m, k: string) => (k in vars ? (typeof vars[k] === 'number' ? (vars[k] as number).toLocaleString() : String(vars[k])) : m));
 }
 
+/** The language being learned, as {language} in app text: [English text, Chinese text]. */
+let courseNames: [string, string] = ['Korean', '韩语'];
+export function setCourseNames(en: string, zh: string): void {
+  courseNames = [en, zh];
+}
+
 /** Text for `key` in the current language; numbers in `vars` get thousands separators. */
 export function t(key: string, vars?: Record<string, string | number>): string {
-  return fill(table[key] ?? key, vars);
+  return fill(table[key] ?? key, { language: current === 'zh' ? courseNames[1] : courseNames[0], ...vars });
 }
 
 /** Singular or plural English key, picked by `n` (passed as {n}). */
