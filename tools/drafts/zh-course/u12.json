@@ -1,0 +1,194 @@
+{ "tier": "hsk1",
+  "units": [{ "id": 12, "title": "Coming and going", "goal": "Say you are going out, coming back, getting on and getting off." }],
+  "entries": [
+    { "unit": 12, "lemma": "去", "pos": "verb", "rom": "qù",
+      "senses": [{ "gloss": ["to go"],
+        "examples": [
+          { "ko": "明天我去北京。", "rom": "Míngtiān wǒ qù Běijīng.", "en": "I'm going to Beijing tomorrow.", "form": "去" },
+          { "ko": "我们去吃饭吧。", "rom": "Wǒmen qù chīfàn ba.", "en": "Let's go and eat.", "form": "去" }],
+        "dialogues": [{ "form": "去", "lines": [
+          { "s": "A", "ko": "周末你想去哪儿玩儿？", "rom": "Zhōumò nǐ xiǎng qù nǎr wánr?", "en": "Where do you want to go this weekend?" },
+          { "s": "B", "ko": "去公园吧。", "rom": "Qù gōngyuán ba.", "en": "Let's go to the park." }] }] }] },
+
+    { "unit": 12, "lemma": "来", "pos": "verb", "rom": "lái",
+      "note": "来 is movement towards the speaker, 去 is movement away.",
+      "senses": [{ "gloss": ["to come"],
+        "examples": [
+          { "ko": "你什么时候来？", "rom": "Nǐ shénme shíhou lái?", "en": "When are you coming?", "form": "来" },
+          { "ko": "明天我朋友来我家。", "rom": "Míngtiān wǒ péngyou lái wǒ jiā.", "en": "A friend is coming to my place tomorrow.", "form": "来" }],
+        "dialogues": [{ "form": "来", "lines": [
+          { "s": "A", "ko": "小王，你来一下。", "rom": "Xiǎo Wáng, nǐ lái yīxià.", "en": "Xiao Wang, come here a moment." },
+          { "s": "B", "ko": "好，马上来。", "rom": "Hǎo, mǎshàng lái.", "en": "OK, coming." }] }] }] },
+
+    { "unit": 12, "lemma": "回", "pos": "verb", "rom": "huí",
+      "senses": [{ "gloss": ["to return", "to go back", "to reply"],
+        "examples": [
+          { "ko": "他回北京了。", "rom": "Tā huí Běijīng le.", "en": "He's gone back to Beijing.", "form": "回" },
+          { "ko": "我晚上回你电话。", "rom": "Wǒ wǎnshang huí nǐ diànhuà.", "en": "I'll call you back this evening.", "form": "回" }],
+        "dialogues": [{ "form": "回", "lines": [
+          { "s": "A", "ko": "你几点回公司？", "rom": "Nǐ jǐ diǎn huí gōngsī?", "en": "What time are you going back to the office?" },
+          { "s": "B", "ko": "吃完饭就回。", "rom": "Chīwán fàn jiù huí.", "en": "Right after lunch." }] }] }] },
+
+    { "unit": 12, "lemma": "回家", "pos": "verb", "rom": "huíjiā",
+      "senses": [{ "gloss": ["to go home", "to come home"],
+        "examples": [
+          { "ko": "我想回家。", "rom": "Wǒ xiǎng huíjiā.", "en": "I want to go home.", "form": "回家" },
+          { "ko": "他每天六点回家。", "rom": "Tā měi tiān liù diǎn huíjiā.", "en": "He gets home at six every day.", "form": "回家" }],
+        "dialogues": [{ "form": "回家", "lines": [
+          { "s": "A", "ko": "下课了，你回家吗？", "rom": "Xiàkè le, nǐ huíjiā ma?", "en": "Class is over. Are you going home?" },
+          { "s": "B", "ko": "不，我去图书馆。", "rom": "Bù, wǒ qù túshūguǎn.", "en": "No, I'm going to the library." }] }] }] },
+
+    { "unit": 12, "lemma": "回来", "pos": "verb", "rom": "huílai",
+      "senses": [{ "gloss": ["to come back", "to be back"],
+        "examples": [
+          { "ko": "妈妈回来了！", "rom": "Māma huílai le!", "en": "Mom's back!", "form": "回来" },
+          { "ko": "爸爸明天回来。", "rom": "Bàba míngtiān huílai.", "en": "Dad is coming back tomorrow.", "form": "回来" }],
+        "dialogues": [{ "form": "回来", "lines": [
+          { "s": "A", "ko": "王老师在吗？", "rom": "Wáng lǎoshī zài ma?", "en": "Is Teacher Wang in?" },
+          { "s": "B", "ko": "不在，她十分钟以后回来。", "rom": "Bù zài, tā shí fēnzhōng yǐhòu huílai.", "en": "No, she'll be back in ten minutes." }] }] }] },
+
+    { "unit": 12, "lemma": "回去", "pos": "verb", "rom": "huíqu",
+      "senses": [{ "gloss": ["to go back"],
+        "examples": [
+          { "ko": "我明天回去。", "rom": "Wǒ míngtiān huíqu.", "en": "I'm going back tomorrow.", "form": "回去" },
+          { "ko": "太晚了，你回去吧。", "rom": "Tài wǎn le, nǐ huíqu ba.", "en": "It's late, you should head back.", "form": "回去" }],
+        "dialogues": [{ "form": "回去", "lines": [
+          { "s": "A", "ko": "春节你回去吗？", "rom": "Chūnjié nǐ huíqu ma?", "en": "Are you going back for Spring Festival?" },
+          { "s": "B", "ko": "回去，我买好火车票了。", "rom": "Huíqu, wǒ mǎihǎo huǒchēpiào le.", "en": "Yes, I've already got my train ticket." }] }] }] },
+
+    { "unit": 12, "lemma": "出", "pos": "verb", "rom": "chū",
+      "senses": [{ "gloss": ["to go out", "to come out", "to exit"],
+        "examples": [
+          { "ko": "他出门了。", "rom": "Tā chūmén le.", "en": "He's gone out.", "form": "出" },
+          { "ko": "我们从这个门出。", "rom": "Wǒmen cóng zhège mén chū.", "en": "We go out through this door.", "form": "出" }],
+        "dialogues": [{ "form": "出", "lines": [
+          { "s": "A", "ko": "你今天出门吗？", "rom": "Nǐ jīntiān chūmén ma?", "en": "Are you going out today?" },
+          { "s": "B", "ko": "不出，外面太冷了。", "rom": "Bù chū, wàimiàn tài lěng le.", "en": "No, it's too cold out." }] }] }] },
+
+    { "unit": 12, "lemma": "出来", "pos": "verb", "rom": "chūlai",
+      "senses": [{ "gloss": ["to come out"],
+        "examples": [
+          { "ko": "你出来一下。", "rom": "Nǐ chūlai yīxià.", "en": "Come out for a second.", "form": "出来" },
+          { "ko": "太阳出来了。", "rom": "Tàiyáng chūlai le.", "en": "The sun has come out.", "form": "出来" }],
+        "dialogues": [{ "form": "出来", "lines": [
+          { "s": "A", "ko": "我在门口，你出来吧。", "rom": "Wǒ zài ménkǒu, nǐ chūlai ba.", "en": "I'm at the door, come on out." },
+          { "s": "B", "ko": "好，等我一下。", "rom": "Hǎo, děng wǒ yīxià.", "en": "OK, give me a moment." }] }] }] },
+
+    { "unit": 12, "lemma": "出去", "pos": "verb", "rom": "chūqu",
+      "senses": [{ "gloss": ["to go out"],
+        "examples": [
+          { "ko": "我出去买点儿东西。", "rom": "Wǒ chūqu mǎi diǎnr dōngxi.", "en": "I'm going out to buy a few things.", "form": "出去" },
+          { "ko": "今天下雨，别出去了。", "rom": "Jīntiān xià yǔ, bié chūqu le.", "en": "It's raining today, don't go out.", "form": "出去" }],
+        "dialogues": [{ "form": "出去", "lines": [
+          { "s": "A", "ko": "晚上出去吃饭吗？", "rom": "Wǎnshang chūqu chīfàn ma?", "en": "Shall we eat out tonight?" },
+          { "s": "B", "ko": "好啊，我请你。", "rom": "Hǎo a, wǒ qǐng nǐ.", "en": "Sure, my treat." }] }] }] },
+
+    { "unit": 12, "lemma": "进", "pos": "verb", "rom": "jìn",
+      "senses": [{ "gloss": ["to enter", "to come in", "to go in"],
+        "examples": [
+          { "ko": "别进我的房间！", "rom": "Bié jìn wǒ de fángjiān!", "en": "Don't go into my room!", "form": "进" },
+          { "ko": "他进了教室。", "rom": "Tā jìnle jiàoshì.", "en": "He went into the classroom.", "form": "进" }],
+        "dialogues": [{ "form": "进", "lines": [
+          { "s": "A", "ko": "我可以进吗？", "rom": "Wǒ kěyǐ jìn ma?", "en": "May I come in?" },
+          { "s": "B", "ko": "可以，请坐。", "rom": "Kěyǐ, qǐng zuò.", "en": "Yes, please have a seat." }] }] }] },
+
+    { "unit": 12, "lemma": "进来", "pos": "verb", "rom": "jìnlai",
+      "senses": [{ "gloss": ["to come in"],
+        "examples": [
+          { "ko": "外面冷，快进来吧。", "rom": "Wàimiàn lěng, kuài jìnlai ba.", "en": "It's cold out, come on in.", "form": "进来" },
+          { "ko": "老师进来了。", "rom": "Lǎoshī jìnlai le.", "en": "The teacher came in.", "form": "进来" }],
+        "dialogues": [{ "form": "进来", "lines": [
+          { "s": "A", "ko": "有人吗？", "rom": "Yǒu rén ma?", "en": "Anyone there?" },
+          { "s": "B", "ko": "有，请进来。", "rom": "Yǒu, qǐng jìnlai.", "en": "Yes, please come in." }] }] }] },
+
+    { "unit": 12, "lemma": "进去", "pos": "verb", "rom": "jìnqu",
+      "senses": [{ "gloss": ["to go in"],
+        "examples": [
+          { "ko": "我们进去看看吧。", "rom": "Wǒmen jìnqu kànkan ba.", "en": "Let's go in and have a look.", "form": "进去" },
+          { "ko": "里面人太多，我不进去了。", "rom": "Lǐmiàn rén tài duō, wǒ bù jìnqu le.", "en": "It's too crowded inside, I won't go in.", "form": "进去" }],
+        "dialogues": [{ "form": "进去", "lines": [
+          { "s": "A", "ko": "这个商店可以进去吗？", "rom": "Zhège shāngdiàn kěyǐ jìnqu ma?", "en": "Can we go into this shop?" },
+          { "s": "B", "ko": "不行，九点才开门。", "rom": "Bù xíng, jiǔ diǎn cái kāimén.", "en": "No, it doesn't open till nine." }] }] }] },
+
+    { "unit": 12, "lemma": "来到", "pos": "verb", "rom": "láidào",
+      "senses": [{ "gloss": ["to arrive", "to come to"],
+        "examples": [
+          { "ko": "欢迎来到北京！", "rom": "Huānyíng láidào Běijīng!", "en": "Welcome to Beijing!", "form": "来到" },
+          { "ko": "他去年来到上海工作。", "rom": "Tā qùnián láidào Shànghǎi gōngzuò.", "en": "He came to Shanghai to work last year.", "form": "来到" }],
+        "dialogues": [{ "form": "来到", "lines": [
+          { "s": "A", "ko": "你是什么时候来到中国的？", "rom": "Nǐ shì shénme shíhou láidào Zhōngguó de?", "en": "When did you come to China?" },
+          { "s": "B", "ko": "去年九月。", "rom": "Qùnián jiǔ yuè.", "en": "Last September." }] }] }] },
+
+    { "unit": 12, "lemma": "回到", "pos": "verb", "rom": "huídào",
+      "senses": [{ "gloss": ["to get back to", "to return to"],
+        "examples": [
+          { "ko": "我晚上十点回到家。", "rom": "Wǒ wǎnshang shí diǎn huídào jiā.", "en": "I got home at ten in the evening.", "form": "回到" },
+          { "ko": "他回到了学校。", "rom": "Tā huídàole xuéxiào.", "en": "He went back to school.", "form": "回到" }],
+        "dialogues": [{ "form": "回到", "lines": [
+          { "s": "A", "ko": "你回到北京了吗？", "rom": "Nǐ huídào Běijīng le ma?", "en": "Are you back in Beijing?" },
+          { "s": "B", "ko": "回到了，昨天晚上到的。", "rom": "Huídào le, zuótiān wǎnshang dào de.", "en": "Yes, I got in last night." }] }] }] },
+
+    { "unit": 12, "lemma": "上车", "pos": "verb", "rom": "shàngchē",
+      "senses": [{ "gloss": ["to get on (a bus or train)", "to get in (a car)"],
+        "examples": [
+          { "ko": "车来了，我们上车吧。", "rom": "Chē lái le, wǒmen shàngchē ba.", "en": "The bus is here, let's get on.", "form": "上车" },
+          { "ko": "我在北京站上车。", "rom": "Wǒ zài Běijīng Zhàn shàngchē.", "en": "I get on at Beijing Station.", "form": "上车" }],
+        "dialogues": [{ "form": "上车", "lines": [
+          { "s": "A", "ko": "你上车了吗？", "rom": "Nǐ shàngchē le ma?", "en": "Are you on the bus?" },
+          { "s": "B", "ko": "上了，半个小时到。", "rom": "Shàng le, bàn ge xiǎoshí dào.", "en": "Yes, I'll be there in half an hour." }] }] }] },
+
+    { "unit": 12, "lemma": "下车", "pos": "verb", "rom": "xiàchē",
+      "senses": [{ "gloss": ["to get off (a bus or train)", "to get out (of a car)"],
+        "examples": [
+          { "ko": "我们在下一站下车。", "rom": "Wǒmen zài xià yī zhàn xiàchē.", "en": "We get off at the next stop.", "form": "下车" },
+          { "ko": "请从后门下车。", "rom": "Qǐng cóng hòumén xiàchē.", "en": "Please get off by the back door.", "form": "下车" }],
+        "dialogues": [{ "form": "下车", "lines": [
+          { "s": "A", "ko": "师傅，我在前面下车。", "rom": "Shīfu, wǒ zài qiánmiàn xiàchē.", "en": "Driver, I'll get out up ahead." },
+          { "s": "B", "ko": "好，二十块。", "rom": "Hǎo, èrshí kuài.", "en": "OK, that's 20 yuan." }] }] }] },
+
+    { "unit": 12, "lemma": "车上", "pos": "noun", "rom": "chēshang",
+      "senses": [{ "gloss": ["in the car", "on the bus", "on the train"],
+        "examples": [
+          { "ko": "车上人很多。", "rom": "Chēshang rén hěn duō.", "en": "The bus is really crowded.", "form": "车上" },
+          { "ko": "我的书包在车上。", "rom": "Wǒ de shūbāo zài chēshang.", "en": "My schoolbag is in the car.", "form": "车上" }],
+        "dialogues": [{ "form": "车上", "lines": [
+          { "s": "A", "ko": "你现在在哪儿呢？", "rom": "Nǐ xiànzài zài nǎr ne?", "en": "Where are you now?" },
+          { "s": "B", "ko": "在车上，快到了。", "rom": "Zài chēshang, kuài dào le.", "en": "On the bus, almost there." }] }] }] },
+
+    { "unit": 12, "lemma": "飞", "pos": "verb", "rom": "fēi",
+      "senses": [{ "gloss": ["to fly"],
+        "examples": [
+          { "ko": "鸟在天上飞。", "rom": "Niǎo zài tiānshang fēi.", "en": "Birds are flying in the sky.", "form": "飞" },
+          { "ko": "飞机飞得很高。", "rom": "Fēijī fēi de hěn gāo.", "en": "The plane is flying very high.", "form": "飞" }],
+        "dialogues": [{ "form": "飞", "lines": [
+          { "s": "A", "ko": "从北京飞上海要多久？", "rom": "Cóng Běijīng fēi Shànghǎi yào duō jiǔ?", "en": "How long is the flight from Beijing to Shanghai?" },
+          { "s": "B", "ko": "两个多小时。", "rom": "Liǎng ge duō xiǎoshí.", "en": "A bit over two hours." }] }] }] },
+
+    { "unit": 12, "lemma": "跑", "pos": "verb", "rom": "pǎo",
+      "senses": [{ "gloss": ["to run"],
+        "examples": [
+          { "ko": "他跑得很快。", "rom": "Tā pǎo de hěn kuài.", "en": "He runs fast.", "form": "跑" },
+          { "ko": "我每天早上去跑步。", "rom": "Wǒ měi tiān zǎoshang qù pǎobù.", "en": "I go running every morning.", "form": "跑" }],
+        "dialogues": [{ "form": "跑", "lines": [
+          { "s": "A", "ko": "你怎么跑来了？", "rom": "Nǐ zěnme pǎo lái le?", "en": "Why did you come running?" },
+          { "s": "B", "ko": "我怕上课晚了。", "rom": "Wǒ pà shàngkè wǎn le.", "en": "I was afraid I'd be late for class." }] }] }] },
+
+    { "unit": 12, "lemma": "快", "pos": "adjective", "rom": "kuài",
+      "senses": [
+        { "gloss": ["fast", "quick"],
+          "examples": [
+            { "ko": "坐飞机比坐火车快。", "rom": "Zuò fēijī bǐ zuò huǒchē kuài.", "en": "Flying is faster than the train.", "form": "快" },
+            { "ko": "快点儿，要上课了！", "rom": "Kuài diǎnr, yào shàngkè le!", "en": "Hurry up, class is about to start!", "form": "快" }],
+          "dialogues": [{ "form": "快", "lines": [
+            { "s": "A", "ko": "你说得太快了。", "rom": "Nǐ shuō de tài kuài le.", "en": "You're speaking too fast." },
+            { "s": "B", "ko": "对不起，我说慢一点儿。", "rom": "Duìbuqǐ, wǒ shuō màn yīdiǎnr.", "en": "Sorry, I'll speak a bit slower." }] }] },
+        { "gloss": ["soon", "almost"],
+          "note": "快…了 means something is about to happen: 快到了 \"almost there\".",
+          "examples": [
+            { "ko": "快到了。", "rom": "Kuài dào le.", "en": "We're almost there.", "form": "快" },
+            { "ko": "我快下班了。", "rom": "Wǒ kuài xiàbān le.", "en": "I'm about to finish work.", "form": "快" }],
+          "dialogues": [{ "form": "快", "lines": [
+            { "s": "A", "ko": "饭好了吗？", "rom": "Fàn hǎo le ma?", "en": "Is the food ready?" },
+            { "s": "B", "ko": "快好了，再等五分钟。", "rom": "Kuài hǎo le, zài děng wǔ fēnzhōng.", "en": "Almost, give it five more minutes." }] }] }] }
+  ]
+}

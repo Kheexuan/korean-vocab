@@ -1,0 +1,193 @@
+{
+  "tier": "hsk1",
+  "units": [{ "id": 5, "title": "Days and years", "goal": "Say today, tomorrow and yesterday, days of the week, and birthdays." }],
+  "entries": [
+    { "unit": 5, "lemma": "今天", "pos": "noun", "rom": "jīntiān",
+      "senses": [{ "gloss": ["today"],
+        "examples": [
+          { "ko": "今天很热。", "rom": "Jīntiān hěn rè.", "en": "It's hot today.", "form": "今天" },
+          { "ko": "我今天很忙。", "rom": "Wǒ jīntiān hěn máng.", "en": "I'm busy today.", "form": "今天" }],
+        "dialogues": [{ "form": "今天", "lines": [
+          { "s": "A", "ko": "今天星期几？", "rom": "Jīntiān xīngqī jǐ?", "en": "What day is it today?" },
+          { "s": "B", "ko": "今天星期三。", "rom": "Jīntiān xīngqīsān.", "en": "It's Wednesday." }] }] }] },
+
+    { "unit": 5, "lemma": "明天", "pos": "noun", "rom": "míngtiān",
+      "senses": [{ "gloss": ["tomorrow"],
+        "examples": [
+          { "ko": "明天见！", "rom": "Míngtiān jiàn!", "en": "See you tomorrow!", "form": "明天" },
+          { "ko": "明天我们去公园吧。", "rom": "Míngtiān wǒmen qù gōngyuán ba.", "en": "Let's go to the park tomorrow.", "form": "明天" }],
+        "dialogues": [{ "form": "明天", "lines": [
+          { "s": "A", "ko": "你明天有时间吗？", "rom": "Nǐ míngtiān yǒu shíjiān ma?", "en": "Do you have time tomorrow?" },
+          { "s": "B", "ko": "有，什么事？", "rom": "Yǒu, shénme shì?", "en": "Yes, what's up?" }] }] }] },
+
+    { "unit": 5, "lemma": "昨天", "pos": "noun", "rom": "zuótiān",
+      "senses": [{ "gloss": ["yesterday"],
+        "examples": [
+          { "ko": "昨天下雨了。", "rom": "Zuótiān xiàyǔ le.", "en": "It rained yesterday.", "form": "昨天" },
+          { "ko": "我昨天没去上班。", "rom": "Wǒ zuótiān méi qù shàngbān.", "en": "I didn't go to work yesterday.", "form": "昨天" }],
+        "dialogues": [{ "form": "昨天", "lines": [
+          { "s": "A", "ko": "你昨天去哪儿了？", "rom": "Nǐ zuótiān qù nǎr le?", "en": "Where did you go yesterday?" },
+          { "s": "B", "ko": "我去看电影了。", "rom": "Wǒ qù kàn diànyǐng le.", "en": "I went to see a film." }] }] }] },
+
+    { "unit": 5, "lemma": "后天", "pos": "noun", "rom": "hòutiān",
+      "senses": [{ "gloss": ["the day after tomorrow"],
+        "examples": [
+          { "ko": "后天是我的生日。", "rom": "Hòutiān shì wǒ de shēngrì.", "en": "The day after tomorrow is my birthday.", "form": "后天" },
+          { "ko": "我后天回北京。", "rom": "Wǒ hòutiān huí Běijīng.", "en": "I'm going back to Beijing the day after tomorrow.", "form": "后天" }],
+        "dialogues": [{ "form": "后天", "lines": [
+          { "s": "A", "ko": "我们哪天见面？", "rom": "Wǒmen nǎ tiān jiànmiàn?", "en": "Which day shall we meet?" },
+          { "s": "B", "ko": "后天怎么样？", "rom": "Hòutiān zěnmeyàng?", "en": "How about the day after tomorrow?" }] }] }] },
+
+    { "unit": 5, "lemma": "前天", "pos": "noun", "rom": "qiántiān",
+      "senses": [{ "gloss": ["the day before yesterday"],
+        "examples": [
+          { "ko": "前天我很累。", "rom": "Qiántiān wǒ hěn lèi.", "en": "I was tired the day before yesterday.", "form": "前天" },
+          { "ko": "他前天去上海了。", "rom": "Tā qiántiān qù Shànghǎi le.", "en": "He went to Shanghai the day before yesterday.", "form": "前天" }],
+        "dialogues": [{ "form": "前天", "lines": [
+          { "s": "A", "ko": "你什么时候来的？", "rom": "Nǐ shénme shíhou lái de?", "en": "When did you get here?" },
+          { "s": "B", "ko": "前天来的。", "rom": "Qiántiān lái de.", "en": "The day before yesterday." }] }] }] },
+
+    { "unit": 5, "lemma": "天", "pos": "noun", "rom": "tiān",
+      "senses": [
+        { "gloss": ["day"], "note": "Counts days without a measure word: 三天 'three days'.",
+          "examples": [
+            { "ko": "我在北京住了三天。", "rom": "Wǒ zài Běijīng zhùle sān tiān.", "en": "I stayed in Beijing for three days.", "form": "天" },
+            { "ko": "他每天都跑步。", "rom": "Tā měi tiān dōu pǎobù.", "en": "He runs every day.", "form": "天" }],
+          "dialogues": [{ "form": "天", "lines": [
+            { "s": "A", "ko": "你要去几天？", "rom": "Nǐ yào qù jǐ tiān?", "en": "How many days are you going for?" },
+            { "s": "B", "ko": "两天。", "rom": "Liǎng tiān.", "en": "Two days." }] }] },
+        { "gloss": ["sky"],
+          "examples": [
+            { "ko": "天很蓝。", "rom": "Tiān hěn lán.", "en": "The sky is very blue.", "form": "天" },
+            { "ko": "天黑了，我们回家吧。", "rom": "Tiān hēi le, wǒmen huí jiā ba.", "en": "It's getting dark. Let's go home.", "form": "天" }],
+          "dialogues": [{ "form": "天", "lines": [
+            { "s": "A", "ko": "你看，天上有飞机！", "rom": "Nǐ kàn, tiān shang yǒu fēijī!", "en": "Look, there's a plane in the sky!" },
+            { "s": "B", "ko": "真的，好高啊！", "rom": "Zhēn de, hǎo gāo a!", "en": "Oh yes, it's so high!" }] }] }] },
+
+    { "unit": 5, "lemma": "年", "pos": "noun", "rom": "nián", "note": "Counts years without a measure word: 两年 'two years'.",
+      "senses": [{ "gloss": ["year"],
+        "examples": [
+          { "ko": "我在中国住了五年。", "rom": "Wǒ zài Zhōngguó zhùle wǔ nián.", "en": "I've lived in China for five years.", "form": "年" },
+          { "ko": "一年有十二个月。", "rom": "Yī nián yǒu shí'èr ge yuè.", "en": "A year has twelve months.", "form": "年" }],
+        "dialogues": [{ "form": "年", "lines": [
+          { "s": "A", "ko": "你学汉语几年了？", "rom": "Nǐ xué Hànyǔ jǐ nián le?", "en": "How many years have you been learning Chinese?" },
+          { "s": "B", "ko": "两年了。", "rom": "Liǎng nián le.", "en": "Two years." }] }] }] },
+
+    { "unit": 5, "lemma": "今年", "pos": "noun", "rom": "jīnnián",
+      "senses": [{ "gloss": ["this year"],
+        "examples": [
+          { "ko": "今年我去了上海。", "rom": "Jīnnián wǒ qùle Shànghǎi.", "en": "I went to Shanghai this year.", "form": "今年" },
+          { "ko": "今年冬天很冷。", "rom": "Jīnnián dōngtiān hěn lěng.", "en": "It's a cold winter this year.", "form": "今年" }],
+        "dialogues": [{ "form": "今年", "lines": [
+          { "s": "A", "ko": "你今年多大？", "rom": "Nǐ jīnnián duō dà?", "en": "How old are you?" },
+          { "s": "B", "ko": "我今年十八岁。", "rom": "Wǒ jīnnián shíbā suì.", "en": "I'm eighteen." }] }] }] },
+
+    { "unit": 5, "lemma": "明年", "pos": "noun", "rom": "míngnián",
+      "senses": [{ "gloss": ["next year"],
+        "examples": [
+          { "ko": "明年我想去北京。", "rom": "Míngnián wǒ xiǎng qù Běijīng.", "en": "I want to go to Beijing next year.", "form": "明年" },
+          { "ko": "我姐姐明年上大学。", "rom": "Wǒ jiějie míngnián shàng dàxué.", "en": "My older sister starts university next year.", "form": "明年" }],
+        "dialogues": [{ "form": "明年", "lines": [
+          { "s": "A", "ko": "你明年还在这儿工作吗？", "rom": "Nǐ míngnián hái zài zhèr gōngzuò ma?", "en": "Will you still be working here next year?" },
+          { "s": "B", "ko": "不知道。", "rom": "Bù zhīdào.", "en": "I don't know." }] }] }] },
+
+    { "unit": 5, "lemma": "去年", "pos": "noun", "rom": "qùnián",
+      "senses": [{ "gloss": ["last year"],
+        "examples": [
+          { "ko": "去年我来到中国。", "rom": "Qùnián wǒ láidào Zhōngguó.", "en": "I came to China last year.", "form": "去年" },
+          { "ko": "他去年二十岁。", "rom": "Tā qùnián èrshí suì.", "en": "He was twenty last year.", "form": "去年" }],
+        "dialogues": [{ "form": "去年", "lines": [
+          { "s": "A", "ko": "你是什么时候认识他的？", "rom": "Nǐ shì shénme shíhou rènshi tā de?", "en": "When did you meet him?" },
+          { "s": "B", "ko": "去年。", "rom": "Qùnián.", "en": "Last year." }] }] }] },
+
+    { "unit": 5, "lemma": "月", "pos": "noun", "rom": "yuè", "note": "Months are number + 月: 一月 'January', 十二月 'December'.",
+      "senses": [{ "gloss": ["month"],
+        "examples": [
+          { "ko": "我下个月去上海。", "rom": "Wǒ xià ge yuè qù Shànghǎi.", "en": "I'm going to Shanghai next month.", "form": "月" },
+          { "ko": "这个月我很忙。", "rom": "Zhège yuè wǒ hěn máng.", "en": "I'm busy this month.", "form": "月" }],
+        "dialogues": [{ "form": "月", "lines": [
+          { "s": "A", "ko": "现在是几月？", "rom": "Xiànzài shì jǐ yuè?", "en": "What month is it now?" },
+          { "s": "B", "ko": "十二月。", "rom": "Shí'èr yuè.", "en": "December." }] }] }] },
+
+    { "unit": 5, "lemma": "日", "pos": "noun", "rom": "rì", "note": "日 is used for dates in writing; in speech people usually say 号.",
+      "senses": [{ "gloss": ["day (of the month)", "date"],
+        "examples": [
+          { "ko": "今天是十月一日。", "rom": "Jīntiān shì shí yuè yī rì.", "en": "Today is October 1st.", "form": "日" },
+          { "ko": "我的生日是七月九日。", "rom": "Wǒ de shēngrì shì qī yuè jiǔ rì.", "en": "My birthday is July 9th.", "form": "日" }],
+        "dialogues": [{ "form": "日", "lines": [
+          { "s": "A", "ko": "票上写的是几月几日？", "rom": "Piào shang xiě de shì jǐ yuè jǐ rì?", "en": "What date is on the ticket?" },
+          { "s": "B", "ko": "八月十五日。", "rom": "Bā yuè shíwǔ rì.", "en": "August 15th." }] }] }] },
+
+    { "unit": 5, "lemma": "星期", "pos": "noun", "rom": "xīngqī", "note": "Days of the week are 星期 + number: 星期一 'Monday' … 星期六 'Saturday'.",
+      "senses": [{ "gloss": ["week"],
+        "examples": [
+          { "ko": "我下个星期去北京。", "rom": "Wǒ xià ge xīngqī qù Běijīng.", "en": "I'm going to Beijing next week.", "form": "星期" },
+          { "ko": "我一个星期上五天课。", "rom": "Wǒ yī ge xīngqī shàng wǔ tiān kè.", "en": "I have classes five days a week.", "form": "星期" }],
+        "dialogues": [{ "form": "星期", "lines": [
+          { "s": "A", "ko": "你星期几有空？", "rom": "Nǐ xīngqī jǐ yǒu kòng?", "en": "Which day are you free?" },
+          { "s": "B", "ko": "星期五下午。", "rom": "Xīngqīwǔ xiàwǔ.", "en": "Friday afternoon." }] }] }] },
+
+    { "unit": 5, "lemma": "星期日", "pos": "noun", "rom": "xīngqīrì", "note": "Same as 星期天; 星期日 is more common in writing.",
+      "senses": [{ "gloss": ["Sunday"],
+        "examples": [
+          { "ko": "星期日我在家休息。", "rom": "Xīngqīrì wǒ zài jiā xiūxi.", "en": "I rest at home on Sundays.", "form": "星期日" },
+          { "ko": "商店星期日也开门。", "rom": "Shāngdiàn xīngqīrì yě kāimén.", "en": "The shop is open on Sundays too.", "form": "星期日" }],
+        "dialogues": [{ "form": "星期日", "lines": [
+          { "s": "A", "ko": "明天是星期日吧？", "rom": "Míngtiān shì xīngqīrì ba?", "en": "Tomorrow's Sunday, isn't it?" },
+          { "s": "B", "ko": "对，我们不上课。", "rom": "Duì, wǒmen bù shàngkè.", "en": "Yes, we don't have class." }] }] }] },
+
+    { "unit": 5, "lemma": "星期天", "pos": "noun", "rom": "xīngqītiān", "note": "The everyday spoken word for Sunday.",
+      "senses": [{ "gloss": ["Sunday"],
+        "examples": [
+          { "ko": "星期天我们去爬山吧。", "rom": "Xīngqītiān wǒmen qù pá shān ba.", "en": "Let's go hiking on Sunday.", "form": "星期天" },
+          { "ko": "我星期天不工作。", "rom": "Wǒ xīngqītiān bù gōngzuò.", "en": "I don't work on Sundays.", "form": "星期天" }],
+        "dialogues": [{ "form": "星期天", "lines": [
+          { "s": "A", "ko": "星期天你做什么？", "rom": "Xīngqītiān nǐ zuò shénme?", "en": "What are you doing on Sunday?" },
+          { "s": "B", "ko": "我去看爷爷奶奶。", "rom": "Wǒ qù kàn yéye nǎinai.", "en": "I'm going to see my grandparents." }] }] }] },
+
+    { "unit": 5, "lemma": "日期", "pos": "noun", "rom": "rìqī",
+      "senses": [{ "gloss": ["date"],
+        "examples": [
+          { "ko": "请写上今天的日期。", "rom": "Qǐng xiěshang jīntiān de rìqī.", "en": "Please write today's date.", "form": "日期" },
+          { "ko": "这个日期不对。", "rom": "Zhège rìqī bù duì.", "en": "This date is wrong.", "form": "日期" }],
+        "dialogues": [{ "form": "日期", "lines": [
+          { "s": "A", "ko": "考试的日期是哪天？", "rom": "Kǎoshì de rìqī shì nǎ tiān?", "en": "What's the date of the exam?" },
+          { "s": "B", "ko": "下个月五号。", "rom": "Xià ge yuè wǔ hào.", "en": "The 5th of next month." }] }] }] },
+
+    { "unit": 5, "lemma": "新年", "pos": "noun", "rom": "xīnnián", "note": "Usually means January 1st; Chinese New Year is 春节.",
+      "senses": [{ "gloss": ["New Year"],
+        "examples": [
+          { "ko": "新年快乐！", "rom": "Xīnnián kuàilè!", "en": "Happy New Year!", "form": "新年" },
+          { "ko": "新年你去哪儿玩儿？", "rom": "Xīnnián nǐ qù nǎr wánr?", "en": "Where are you going for New Year?", "form": "新年" }],
+        "dialogues": [{ "form": "新年", "lines": [
+          { "s": "A", "ko": "祝你新年快乐！", "rom": "Zhù nǐ xīnnián kuàilè!", "en": "Wishing you a happy New Year!" },
+          { "s": "B", "ko": "谢谢，你也新年快乐！", "rom": "Xièxie, nǐ yě xīnnián kuàilè!", "en": "Thanks, Happy New Year to you too!" }] }] }] },
+
+    { "unit": 5, "lemma": "生日", "pos": "noun", "rom": "shēngrì",
+      "senses": [{ "gloss": ["birthday"],
+        "examples": [
+          { "ko": "生日快乐！", "rom": "Shēngrì kuàilè!", "en": "Happy birthday!", "form": "生日" },
+          { "ko": "今天是我妈妈的生日。", "rom": "Jīntiān shì wǒ māma de shēngrì.", "en": "Today is my mom's birthday.", "form": "生日" }],
+        "dialogues": [{ "form": "生日", "lines": [
+          { "s": "A", "ko": "你的生日是哪天？", "rom": "Nǐ de shēngrì shì nǎ tiān?", "en": "When's your birthday?" },
+          { "s": "B", "ko": "十一月三号。", "rom": "Shíyī yuè sān hào.", "en": "November 3rd." }] }] }] },
+
+    { "unit": 5, "lemma": "时候", "pos": "noun", "rom": "shíhou", "note": "…的时候 means 'when…' (吃饭的时候 'when eating'); 什么时候 means 'when?'.",
+      "senses": [{ "gloss": ["time", "(the time) when"],
+        "examples": [
+          { "ko": "你什么时候回家？", "rom": "Nǐ shénme shíhou huí jiā?", "en": "When are you going home?", "form": "时候" },
+          { "ko": "我小的时候住在上海。", "rom": "Wǒ xiǎo de shíhou zhù zài Shànghǎi.", "en": "When I was little, I lived in Shanghai.", "form": "时候" }],
+        "dialogues": [{ "form": "时候", "lines": [
+          { "s": "A", "ko": "吃饭的时候别看手机。", "rom": "Chī fàn de shíhou bié kàn shǒujī.", "en": "Don't look at your phone while you're eating." },
+          { "s": "B", "ko": "好的，妈妈。", "rom": "Hǎo de, māma.", "en": "OK, Mom." }] }] }] },
+
+    { "unit": 5, "lemma": "现在", "pos": "noun", "rom": "xiànzài",
+      "senses": [{ "gloss": ["now", "at the moment"],
+        "examples": [
+          { "ko": "现在下雨了。", "rom": "Xiànzài xiàyǔ le.", "en": "It's raining now.", "form": "现在" },
+          { "ko": "他现在在家。", "rom": "Tā xiànzài zài jiā.", "en": "He's at home now.", "form": "现在" }],
+        "dialogues": [{ "form": "现在", "lines": [
+          { "s": "A", "ko": "你现在有空吗？", "rom": "Nǐ xiànzài yǒu kòng ma?", "en": "Are you free right now?" },
+          { "s": "B", "ko": "有，你说吧。", "rom": "Yǒu, nǐ shuō ba.", "en": "Yes, go ahead." }] }] }] }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "tier": "hsk1",
+  "units": [{ "id": 18, "title": "Body, feelings and weather", "goal": "Say how you feel, that you are ill, hungry or thirsty, and what the weather is like." }],
+  "entries": [
+    { "unit": 18, "lemma": "身体", "pos": "noun", "rom": "shēntǐ",
+      "senses": [{ "gloss": ["body", "health"],
+        "examples": [
+          { "ko": "你身体好吗？", "rom": "Nǐ shēntǐ hǎo ma?", "en": "Are you in good health?", "form": "身体" },
+          { "ko": "多吃水果，对身体好。", "rom": "Duō chī shuǐguǒ, duì shēntǐ hǎo.", "en": "Eating more fruit is good for you.", "form": "身体" }],
+        "dialogues": [{ "form": "身体", "lines": [
+          { "s": "A", "ko": "您最近身体怎么样？", "rom": "Nín zuìjìn shēntǐ zěnmeyàng?", "en": "How have you been keeping lately?" },
+          { "s": "B", "ko": "很好，谢谢你。", "rom": "Hěn hǎo, xièxie nǐ.", "en": "Very well, thank you." }] }] }] },
+
+    { "unit": 18, "lemma": "手", "pos": "noun", "rom": "shǒu",
+      "senses": [{ "gloss": ["hand"],
+        "examples": [
+          { "ko": "他的手很大。", "rom": "Tā de shǒu hěn dà.", "en": "His hands are big.", "form": "手" },
+          { "ko": "我的手很冷。", "rom": "Wǒ de shǒu hěn lěng.", "en": "My hands are cold.", "form": "手" }],
+        "dialogues": [{ "form": "手", "lines": [
+          { "s": "A", "ko": "你手里拿的是什么？", "rom": "Nǐ shǒu li ná de shì shénme?", "en": "What's that in your hand?" },
+          { "s": "B", "ko": "是给你的书。", "rom": "Shì gěi nǐ de shū.", "en": "A book for you." }] }] }] },
+
+    { "unit": 18, "lemma": "口", "pos": "noun", "rom": "kǒu",
+      "senses": [
+        { "gloss": ["mouth", "mouthful", "bite"],
+          "examples": [
+            { "ko": "他一口就喝完了。", "rom": "Tā yī kǒu jiù hē wán le.", "en": "He drank it all in one go.", "form": "口" },
+            { "ko": "他喝了一口水。", "rom": "Tā hē le yī kǒu shuǐ.", "en": "He took a sip of water.", "form": "口" }],
+          "dialogues": [{ "form": "口", "lines": [
+            { "s": "A", "ko": "你吃一口，很好吃。", "rom": "Nǐ chī yī kǒu, hěn hǎochī.", "en": "Have a bite, it's delicious." },
+            { "s": "B", "ko": "真的很好吃！", "rom": "Zhēn de hěn hǎochī!", "en": "It really is good!" }] }] },
+        { "gloss": ["(measure word for people in a family)"],
+          "note": "Used when counting the people in a family: 我家有三口人.",
+          "examples": [
+            { "ko": "我家有四口人。", "rom": "Wǒ jiā yǒu sì kǒu rén.", "en": "There are four people in my family.", "form": "口" },
+            { "ko": "他们家有几口人？", "rom": "Tāmen jiā yǒu jǐ kǒu rén?", "en": "How many people are there in their family?", "form": "口" }],
+          "dialogues": [{ "form": "口", "lines": [
+            { "s": "A", "ko": "你们家有几口人？", "rom": "Nǐmen jiā yǒu jǐ kǒu rén?", "en": "How many people are in your family?" },
+            { "s": "B", "ko": "三口人，爸爸、妈妈和我。", "rom": "Sān kǒu rén, bàba, māma hé wǒ.", "en": "Three: my dad, my mom and me." }] }] }] },
+
+    { "unit": 18, "lemma": "病", "pos": "noun", "rom": "bìng", "related": ["生病", "看病"],
+      "senses": [{ "gloss": ["illness", "to be ill"],
+        "examples": [
+          { "ko": "他的病好了。", "rom": "Tā de bìng hǎo le.", "en": "He's got better.", "form": "病" },
+          { "ko": "我病了，今天不去学校。", "rom": "Wǒ bìng le, jīntiān bù qù xuéxiào.", "en": "I'm ill, so I'm not going to school today.", "form": "病" }],
+        "dialogues": [{ "form": "病", "lines": [
+          { "s": "A", "ko": "你怎么了？病了吗？", "rom": "Nǐ zěnme le? Bìng le ma?", "en": "What's wrong? Are you ill?" },
+          { "s": "B", "ko": "没有，就是没睡好。", "rom": "Méiyǒu, jiùshì méi shuì hǎo.", "en": "No, I just didn't sleep well." }] }] }] },
+
+    { "unit": 18, "lemma": "生病", "pos": "verb", "rom": "shēngbìng", "related": ["病"],
+      "senses": [{ "gloss": ["to get ill", "to be sick"],
+        "examples": [
+          { "ko": "我妈妈生病了。", "rom": "Wǒ māma shēngbìng le.", "en": "My mom is ill.", "form": "生病" },
+          { "ko": "天冷了，别生病。", "rom": "Tiān lěng le, bié shēngbìng.", "en": "It's getting cold, take care not to get sick.", "form": "生病" }],
+        "dialogues": [{ "form": "生病", "lines": [
+          { "s": "A", "ko": "小李今天怎么没来上课？", "rom": "Xiǎo Lǐ jīntiān zěnme méi lái shàngkè?", "en": "Why isn't Xiao Li in class today?" },
+          { "s": "B", "ko": "他生病了，在家休息。", "rom": "Tā shēngbìng le, zài jiā xiūxi.", "en": "He's sick and resting at home." }] }] }] },
+
+    { "unit": 18, "lemma": "病人", "pos": "noun", "rom": "bìngrén",
+      "senses": [{ "gloss": ["patient", "sick person"],
+        "examples": [
+          { "ko": "医院里有很多病人。", "rom": "Yīyuàn li yǒu hěn duō bìngrén.", "en": "There are lots of patients in the hospital.", "form": "病人" },
+          { "ko": "这个病人要多喝水。", "rom": "Zhège bìngrén yào duō hē shuǐ.", "en": "This patient needs to drink plenty of water.", "form": "病人" }],
+        "dialogues": [{ "form": "病人", "lines": [
+          { "s": "A", "ko": "医生，病人怎么样了？", "rom": "Yīshēng, bìngrén zěnmeyàng le?", "en": "Doctor, how is the patient?" },
+          { "s": "B", "ko": "好多了，明天能回家。", "rom": "Hǎo duō le, míngtiān néng huí jiā.", "en": "Much better. They can go home tomorrow." }] }] }] },
+
+    { "unit": 18, "lemma": "看病", "pos": "verb", "rom": "kànbìng", "related": ["病", "医院"],
+      "note": "Said of the patient (\"see a doctor\") and of the doctor (\"treat a patient\").",
+      "senses": [{ "gloss": ["to see a doctor", "to treat a patient"],
+        "examples": [
+          { "ko": "我下午要去医院看病。", "rom": "Wǒ xiàwǔ yào qù yīyuàn kànbìng.", "en": "I'm going to the hospital to see a doctor this afternoon.", "form": "看病" },
+          { "ko": "王医生在给病人看病。", "rom": "Wáng yīshēng zài gěi bìngrén kànbìng.", "en": "Dr Wang is seeing a patient.", "form": "看病" }],
+        "dialogues": [{ "form": "看病", "lines": [
+          { "s": "A", "ko": "你病了，快去看病吧。", "rom": "Nǐ bìng le, kuài qù kànbìng ba.", "en": "You're ill. Go and see a doctor." },
+          { "s": "B", "ko": "好，我明天去。", "rom": "Hǎo, wǒ míngtiān qù.", "en": "OK, I'll go tomorrow." }] }] }] },
+
+    { "unit": 18, "lemma": "医院", "pos": "noun", "rom": "yīyuàn",
+      "senses": [{ "gloss": ["hospital"],
+        "examples": [
+          { "ko": "我妈妈在医院工作。", "rom": "Wǒ māma zài yīyuàn gōngzuò.", "en": "My mom works at a hospital.", "form": "医院" },
+          { "ko": "医院离这儿很近。", "rom": "Yīyuàn lí zhèr hěn jìn.", "en": "The hospital is close to here.", "form": "医院" }],
+        "dialogues": [{ "form": "医院", "lines": [
+          { "s": "A", "ko": "请问，去医院怎么走？", "rom": "Qǐngwèn, qù yīyuàn zěnme zǒu?", "en": "Excuse me, how do I get to the hospital?" },
+          { "s": "B", "ko": "往前走，就在右边。", "rom": "Wǎng qián zǒu, jiù zài yòubian.", "en": "Go straight on, it's on the right." }] }] }] },
+
+    { "unit": 18, "lemma": "饿", "pos": "adjective", "rom": "è",
+      "senses": [{ "gloss": ["hungry"],
+        "examples": [
+          { "ko": "我饿了，我们吃饭吧。", "rom": "Wǒ è le, wǒmen chīfàn ba.", "en": "I'm hungry, let's eat.", "form": "饿" },
+          { "ko": "早上没吃饭，现在很饿。", "rom": "Zǎoshang méi chīfàn, xiànzài hěn è.", "en": "I skipped breakfast, so I'm really hungry now.", "form": "饿" }],
+        "dialogues": [{ "form": "饿", "lines": [
+          { "s": "A", "ko": "你饿不饿？", "rom": "Nǐ è bù è?", "en": "Are you hungry?" },
+          { "s": "B", "ko": "有点儿饿。", "rom": "Yǒudiǎnr è.", "en": "A little." }] }] }] },
+
+    { "unit": 18, "lemma": "渴", "pos": "adjective", "rom": "kě",
+      "senses": [{ "gloss": ["thirsty"],
+        "examples": [
+          { "ko": "我渴了，想喝水。", "rom": "Wǒ kě le, xiǎng hē shuǐ.", "en": "I'm thirsty, I'd like some water.", "form": "渴" },
+          { "ko": "天太热，大家都很渴。", "rom": "Tiān tài rè, dàjiā dōu hěn kě.", "en": "It's so hot that everyone's thirsty.", "form": "渴" }],
+        "dialogues": [{ "form": "渴", "lines": [
+          { "s": "A", "ko": "你渴吗？要不要喝点儿茶？", "rom": "Nǐ kě ma? Yào bù yào hē diǎnr chá?", "en": "Are you thirsty? Would you like some tea?" },
+          { "s": "B", "ko": "好啊，谢谢。", "rom": "Hǎo a, xièxie.", "en": "Yes please, thanks." }] }] }] },
+
+    { "unit": 18, "lemma": "冷", "pos": "adjective", "rom": "lěng",
+      "senses": [{ "gloss": ["cold"],
+        "examples": [
+          { "ko": "今天很冷。", "rom": "Jīntiān hěn lěng.", "en": "It's cold today.", "form": "冷" },
+          { "ko": "北京的冬天很冷。", "rom": "Běijīng de dōngtiān hěn lěng.", "en": "Winters in Beijing are cold.", "form": "冷" }],
+        "dialogues": [{ "form": "冷", "lines": [
+          { "s": "A", "ko": "外面冷不冷？", "rom": "Wàimiàn lěng bù lěng?", "en": "Is it cold outside?" },
+          { "s": "B", "ko": "很冷，你多穿点儿。", "rom": "Hěn lěng, nǐ duō chuān diǎnr.", "en": "Very. Wrap up warm." }] }] }] },
+
+    { "unit": 18, "lemma": "热", "pos": "adjective", "rom": "rè",
+      "senses": [{ "gloss": ["hot"],
+        "examples": [
+          { "ko": "今天太热了！", "rom": "Jīntiān tài rè le!", "en": "It's so hot today!", "form": "热" },
+          { "ko": "这个茶很热，慢点儿喝。", "rom": "Zhège chá hěn rè, màn diǎnr hē.", "en": "This tea is hot, drink it slowly.", "form": "热" }],
+        "dialogues": [{ "form": "热", "lines": [
+          { "s": "A", "ko": "上海热吗？", "rom": "Shànghǎi rè ma?", "en": "Is it hot in Shanghai?" },
+          { "s": "B", "ko": "七月非常热。", "rom": "Qī yuè fēicháng rè.", "en": "July is very hot." }] }] }] },
+
+    { "unit": 18, "lemma": "身上", "pos": "noun", "rom": "shēnshang",
+      "senses": [{ "gloss": ["on one's body", "on (someone)", "on you"],
+        "examples": [
+          { "ko": "我身上没有钱。", "rom": "Wǒ shēnshang méiyǒu qián.", "en": "I don't have any money on me.", "form": "身上" },
+          { "ko": "他身上都是水。", "rom": "Tā shēnshang dōu shì shuǐ.", "en": "He's soaking wet.", "form": "身上" }],
+        "dialogues": [{ "form": "身上", "lines": [
+          { "s": "A", "ko": "你身上有钱吗？", "rom": "Nǐ shēnshang yǒu qián ma?", "en": "Have you got any money on you?" },
+          { "s": "B", "ko": "有一百块。", "rom": "Yǒu yībǎi kuài.", "en": "I've got a hundred kuai." }] }] }] },
+
+    { "unit": 18, "lemma": "笑", "pos": "verb", "rom": "xiào",
+      "senses": [{ "gloss": ["to smile", "to laugh", "to laugh at"],
+        "examples": [
+          { "ko": "她笑得很好看。", "rom": "Tā xiào de hěn hǎokàn.", "en": "She has a lovely smile.", "form": "笑" },
+          { "ko": "别笑我！", "rom": "Bié xiào wǒ!", "en": "Don't laugh at me!", "form": "笑" }],
+        "dialogues": [{ "form": "笑", "lines": [
+          { "s": "A", "ko": "你笑什么？", "rom": "Nǐ xiào shénme?", "en": "What are you laughing at?" },
+          { "s": "B", "ko": "你看，小狗在玩儿球。", "rom": "Nǐ kàn, xiǎo gǒu zài wánr qiú.", "en": "Look, the puppy is playing with a ball." }] }] }] },
+
+    { "unit": 18, "lemma": "生气", "pos": "verb", "rom": "shēngqì",
+      "senses": [{ "gloss": ["to get angry", "angry"],
+        "examples": [
+          { "ko": "妈妈生气了。", "rom": "Māma shēngqì le.", "en": "Mom is angry.", "form": "生气" },
+          { "ko": "别生气了，是我不好。", "rom": "Bié shēngqì le, shì wǒ bù hǎo.", "en": "Don't be angry, it was my fault.", "form": "生气" }],
+        "dialogues": [{ "form": "生气", "lines": [
+          { "s": "A", "ko": "你怎么不说话？生气了？", "rom": "Nǐ zěnme bù shuōhuà? Shēngqì le?", "en": "Why so quiet? Are you angry?" },
+          { "s": "B", "ko": "没有，我只是有点儿累。", "rom": "Méiyǒu, wǒ zhǐshì yǒudiǎnr lèi.", "en": "No, I'm just a bit tired." }] }] }] },
+
+    { "unit": 18, "lemma": "高兴", "pos": "adjective", "rom": "gāoxìng",
+      "senses": [{ "gloss": ["happy", "glad"],
+        "examples": [
+          { "ko": "孩子们玩儿得很高兴。", "rom": "Háizimen wánr de hěn gāoxìng.", "en": "The kids had a great time.", "form": "高兴" },
+          { "ko": "听到这个，我很高兴。", "rom": "Tīngdào zhège, wǒ hěn gāoxìng.", "en": "I'm glad to hear that.", "form": "高兴" }],
+        "dialogues": [{ "form": "高兴", "lines": [
+          { "s": "A", "ko": "你今天怎么这么高兴？", "rom": "Nǐ jīntiān zěnme zhème gāoxìng?", "en": "Why are you so happy today?" },
+          { "s": "B", "ko": "我明天去北京玩儿！", "rom": "Wǒ míngtiān qù Běijīng wánr!", "en": "I'm off to Beijing tomorrow for a trip!" }] }] }] },
+
+    { "unit": 18, "lemma": "坏", "pos": "adjective", "rom": "huài",
+      "senses": [{ "gloss": ["bad", "broken", "gone off"],
+        "examples": [
+          { "ko": "我的手机坏了。", "rom": "Wǒ de shǒujī huài le.", "en": "My phone is broken.", "form": "坏" },
+          { "ko": "他不是坏人。", "rom": "Tā bù shì huài rén.", "en": "He's not a bad person.", "form": "坏" }],
+        "dialogues": [{ "form": "坏", "lines": [
+          { "s": "A", "ko": "这个苹果坏了，别吃。", "rom": "Zhège píngguǒ huài le, bié chī.", "en": "This apple has gone bad, don't eat it." },
+          { "s": "B", "ko": "那我吃这个吧。", "rom": "Nà wǒ chī zhège ba.", "en": "Then I'll have this one." }] }] }] },
+
+    { "unit": 18, "lemma": "天气", "pos": "noun", "rom": "tiānqì",
+      "senses": [{ "gloss": ["weather"],
+        "examples": [
+          { "ko": "今天天气真好，我们出去吧。", "rom": "Jīntiān tiānqì zhēn hǎo, wǒmen chūqu ba.", "en": "The weather's lovely today, let's go out.", "form": "天气" },
+          { "ko": "明天的天气怎么样？", "rom": "Míngtiān de tiānqì zěnmeyàng?", "en": "What's the weather like tomorrow?", "form": "天气" }],
+        "dialogues": [{ "form": "天气", "lines": [
+          { "s": "A", "ko": "北京的天气怎么样？", "rom": "Běijīng de tiānqì zěnmeyàng?", "en": "What's the weather like in Beijing?" },
+          { "s": "B", "ko": "不太好，天天下雨。", "rom": "Bù tài hǎo, tiāntiān xiàyǔ.", "en": "Not great, it rains every day." }] }] }] },
+
+    { "unit": 18, "lemma": "雨", "pos": "noun", "rom": "yǔ", "related": ["下雨"],
+      "senses": [{ "gloss": ["rain"],
+        "examples": [
+          { "ko": "外面的雨很大。", "rom": "Wàimiàn de yǔ hěn dà.", "en": "It's raining hard outside.", "form": "雨" },
+          { "ko": "雨小了，我们走吧。", "rom": "Yǔ xiǎo le, wǒmen zǒu ba.", "en": "The rain has eased off, let's go.", "form": "雨" }],
+        "dialogues": [{ "form": "雨", "lines": [
+          { "s": "A", "ko": "雨还在下吗？", "rom": "Yǔ hái zài xià ma?", "en": "Is it still raining?" },
+          { "s": "B", "ko": "不下了。", "rom": "Bù xià le.", "en": "No, it's stopped." }] }] }] },
+
+    { "unit": 18, "lemma": "下雨", "pos": "verb", "rom": "xiàyǔ", "related": ["雨"],
+      "senses": [{ "gloss": ["to rain"],
+        "examples": [
+          { "ko": "明天会下雨吗？", "rom": "Míngtiān huì xiàyǔ ma?", "en": "Will it rain tomorrow?", "form": "下雨" },
+          { "ko": "下雨的时候我不想出门。", "rom": "Xiàyǔ de shíhou wǒ bù xiǎng chūmén.", "en": "When it rains I don't feel like going out.", "form": "下雨" }],
+        "dialogues": [{ "form": "下雨", "lines": [
+          { "s": "A", "ko": "你看，下雨了！", "rom": "Nǐ kàn, xiàyǔ le!", "en": "Look, it's raining!" },
+          { "s": "B", "ko": "那我们在家看电视吧。", "rom": "Nà wǒmen zài jiā kàn diànshì ba.", "en": "Then let's stay in and watch TV." }] }] }] },
+
+    { "unit": 18, "lemma": "风", "pos": "noun", "rom": "fēng",
+      "senses": [{ "gloss": ["wind"],
+        "examples": [
+          { "ko": "今天风很大。", "rom": "Jīntiān fēng hěn dà.", "en": "It's very windy today.", "form": "风" },
+          { "ko": "外面有风，有点儿冷。", "rom": "Wàimiàn yǒu fēng, yǒudiǎnr lěng.", "en": "It's windy outside and a bit cold.", "form": "风" }],
+        "dialogues": [{ "form": "风", "lines": [
+          { "s": "A", "ko": "风好大啊！", "rom": "Fēng hǎo dà a!", "en": "What a strong wind!" },
+          { "s": "B", "ko": "是啊，快回家吧。", "rom": "Shì a, kuài huí jiā ba.", "en": "I know, let's hurry home." }] }] }] }
+  ]
+}

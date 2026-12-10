@@ -1,0 +1,209 @@
+{
+  "tier": "hsk1",
+  "units": [{ "id": 6, "title": "Telling the time", "goal": "Say the time, parts of the day, and what happens first and later." }],
+  "entries": [
+    { "unit": 6, "lemma": "点", "pos": "measure word", "rom": "diǎn",
+      "note": "Clock times use 点: 三点 is three o'clock. Two o'clock is 两点, not 二点.",
+      "senses": [{ "gloss": ["o'clock"],
+        "examples": [
+          { "ko": "现在三点。", "rom": "Xiànzài sān diǎn.", "en": "It's three o'clock now.", "form": "点" },
+          { "ko": "我七点起床。", "rom": "Wǒ qī diǎn qǐchuáng.", "en": "I get up at seven.", "form": "点" }],
+        "dialogues": [{ "form": "点", "lines": [
+          { "s": "A", "ko": "你明天几点来？", "rom": "Nǐ míngtiān jǐ diǎn lái?", "en": "What time are you coming tomorrow?" },
+          { "s": "B", "ko": "下午两点。", "rom": "Xiàwǔ liǎng diǎn.", "en": "At two in the afternoon." }] }] }] },
+
+    { "unit": 6, "lemma": "分", "pos": "measure word", "rom": "fēn",
+      "note": "In clock times 分 is minutes past the hour: 八点十分 is 8:10. It is also the smallest unit of money (a cent).",
+      "senses": [{ "gloss": ["minute (of the clock)"],
+        "examples": [
+          { "ko": "现在八点十分。", "rom": "Xiànzài bā diǎn shí fēn.", "en": "It's ten past eight.", "form": "分" },
+          { "ko": "电影六点二十分开始。", "rom": "Diànyǐng liù diǎn èrshí fēn kāishǐ.", "en": "The film starts at 6:20.", "form": "分" }],
+        "dialogues": [{ "form": "分", "lines": [
+          { "s": "A", "ko": "火车几点开？", "rom": "Huǒchē jǐ diǎn kāi?", "en": "What time does the train leave?" },
+          { "s": "B", "ko": "九点四十五分。", "rom": "Jiǔ diǎn sìshíwǔ fēn.", "en": "At 9:45." }] }] }] },
+
+    { "unit": 6, "lemma": "小时", "pos": "noun", "rom": "xiǎoshí",
+      "note": "小时 is an amount of time (两个小时 'two hours'); 点 is a time on the clock.",
+      "senses": [{ "gloss": ["hour"],
+        "examples": [
+          { "ko": "我每天工作八个小时。", "rom": "Wǒ měi tiān gōngzuò bā ge xiǎoshí.", "en": "I work eight hours a day.", "form": "小时" },
+          { "ko": "坐车要一个小时。", "rom": "Zuò chē yào yī ge xiǎoshí.", "en": "It's an hour by car.", "form": "小时" }],
+        "dialogues": [{ "form": "小时", "lines": [
+          { "s": "A", "ko": "你睡了几个小时？", "rom": "Nǐ shuì le jǐ ge xiǎoshí?", "en": "How many hours did you sleep?" },
+          { "s": "B", "ko": "只睡了五个小时。", "rom": "Zhǐ shuì le wǔ ge xiǎoshí.", "en": "Only five hours." }] }] }] },
+
+    { "unit": 6, "lemma": "时间", "pos": "noun", "rom": "shíjiān",
+      "senses": [{ "gloss": ["time", "free time"],
+        "examples": [
+          { "ko": "我今天没有时间。", "rom": "Wǒ jīntiān méiyǒu shíjiān.", "en": "I don't have time today.", "form": "时间" },
+          { "ko": "时间不早了。", "rom": "Shíjiān bù zǎo le.", "en": "It's getting late.", "form": "时间" }],
+        "dialogues": [{ "form": "时间", "lines": [
+          { "s": "A", "ko": "明天你有时间吗？", "rom": "Míngtiān nǐ yǒu shíjiān ma?", "en": "Are you free tomorrow?" },
+          { "s": "B", "ko": "有，下午有时间。", "rom": "Yǒu, xiàwǔ yǒu shíjiān.", "en": "Yes, I'm free in the afternoon." }] }] }] },
+
+    { "unit": 6, "lemma": "半天", "pos": "noun", "rom": "bàntiān",
+      "note": "In everyday speech 半天 often just means 'ages, a long time': 等了半天 'waited for ages'.",
+      "senses": [{ "gloss": ["half a day", "a long time"],
+        "examples": [
+          { "ko": "我等了你半天。", "rom": "Wǒ děng le nǐ bàntiān.", "en": "I waited ages for you.", "form": "半天" },
+          { "ko": "明天我只上半天班。", "rom": "Míngtiān wǒ zhǐ shàng bàntiān bān.", "en": "Tomorrow I only work half a day.", "form": "半天" }],
+        "dialogues": [{ "form": "半天", "lines": [
+          { "s": "A", "ko": "你怎么才来？", "rom": "Nǐ zěnme cái lái?", "en": "Why are you only getting here now?" },
+          { "s": "B", "ko": "对不起，我找了半天。", "rom": "Duìbuqǐ, wǒ zhǎo le bàntiān.", "en": "Sorry, I spent ages looking for the place." }] }] }] },
+
+    { "unit": 6, "lemma": "半年", "pos": "noun", "rom": "bànnián",
+      "senses": [{ "gloss": ["half a year", "six months"],
+        "examples": [
+          { "ko": "我学了半年中文。", "rom": "Wǒ xué le bànnián Zhōngwén.", "en": "I've studied Chinese for six months.", "form": "半年" },
+          { "ko": "他去北京半年了。", "rom": "Tā qù Běijīng bànnián le.", "en": "He's been in Beijing for half a year.", "form": "半年" }],
+        "dialogues": [{ "form": "半年", "lines": [
+          { "s": "A", "ko": "你在上海住了多长时间？", "rom": "Nǐ zài Shànghǎi zhù le duō cháng shíjiān?", "en": "How long did you live in Shanghai?" },
+          { "s": "B", "ko": "半年。", "rom": "Bànnián.", "en": "Six months." }] }] }] },
+
+    { "unit": 6, "lemma": "早上", "pos": "noun", "rom": "zǎoshang",
+      "senses": [{ "gloss": ["morning", "early morning"],
+        "examples": [
+          { "ko": "我早上喝一杯牛奶。", "rom": "Wǒ zǎoshang hē yī bēi niúnǎi.", "en": "I drink a glass of milk in the morning.", "form": "早上" },
+          { "ko": "早上好！", "rom": "Zǎoshang hǎo!", "en": "Good morning!", "form": "早上" }],
+        "dialogues": [{ "form": "早上", "lines": [
+          { "s": "A", "ko": "你早上几点起床？", "rom": "Nǐ zǎoshang jǐ diǎn qǐchuáng?", "en": "What time do you get up in the morning?" },
+          { "s": "B", "ko": "六点半。", "rom": "Liù diǎn bàn.", "en": "Half past six." }] }] }] },
+
+    { "unit": 6, "lemma": "上午", "pos": "noun", "rom": "shàngwǔ",
+      "note": "上午 is the whole morning up to noon; 早上 is the early part of it.",
+      "senses": [{ "gloss": ["morning (before noon)", "a.m."],
+        "examples": [
+          { "ko": "上午我有课。", "rom": "Shàngwǔ wǒ yǒu kè.", "en": "I have class in the morning.", "form": "上午" },
+          { "ko": "商店上午九点开门。", "rom": "Shāngdiàn shàngwǔ jiǔ diǎn kāimén.", "en": "The shop opens at 9 a.m.", "form": "上午" }],
+        "dialogues": [{ "form": "上午", "lines": [
+          { "s": "A", "ko": "我们上午去还是下午去？", "rom": "Wǒmen shàngwǔ qù háishi xiàwǔ qù?", "en": "Shall we go in the morning or the afternoon?" },
+          { "s": "B", "ko": "上午去吧。", "rom": "Shàngwǔ qù ba.", "en": "Let's go in the morning." }] }] }] },
+
+    { "unit": 6, "lemma": "中午", "pos": "noun", "rom": "zhōngwǔ",
+      "senses": [{ "gloss": ["noon", "midday"],
+        "examples": [
+          { "ko": "中午我在学校吃饭。", "rom": "Zhōngwǔ wǒ zài xuéxiào chīfàn.", "en": "At noon I eat at school.", "form": "中午" },
+          { "ko": "中午太热了。", "rom": "Zhōngwǔ tài rè le.", "en": "It's too hot at midday.", "form": "中午" }],
+        "dialogues": [{ "form": "中午", "lines": [
+          { "s": "A", "ko": "中午一起吃饭吗？", "rom": "Zhōngwǔ yīqǐ chīfàn ma?", "en": "Lunch together?" },
+          { "s": "B", "ko": "好啊，十二点见。", "rom": "Hǎo a, shí'èr diǎn jiàn.", "en": "Sure, see you at twelve." }] }] }] },
+
+    { "unit": 6, "lemma": "下午", "pos": "noun", "rom": "xiàwǔ",
+      "senses": [{ "gloss": ["afternoon", "p.m."],
+        "examples": [
+          { "ko": "下午三点开会。", "rom": "Xiàwǔ sān diǎn kāihuì.", "en": "The meeting is at 3 p.m.", "form": "下午" },
+          { "ko": "我下午去看朋友。", "rom": "Wǒ xiàwǔ qù kàn péngyou.", "en": "I'm going to see a friend this afternoon.", "form": "下午" }],
+        "dialogues": [{ "form": "下午", "lines": [
+          { "s": "A", "ko": "你下午在家吗？", "rom": "Nǐ xiàwǔ zài jiā ma?", "en": "Are you home this afternoon?" },
+          { "s": "B", "ko": "不在，我下午上班。", "rom": "Bù zài, wǒ xiàwǔ shàngbān.", "en": "No, I'm working this afternoon." }] }] }] },
+
+    { "unit": 6, "lemma": "晚上", "pos": "noun", "rom": "wǎnshang",
+      "senses": [{ "gloss": ["evening", "night"],
+        "examples": [
+          { "ko": "晚上我看电视。", "rom": "Wǎnshang wǒ kàn diànshì.", "en": "I watch TV in the evening.", "form": "晚上" },
+          { "ko": "昨天晚上我睡得很晚。", "rom": "Zuótiān wǎnshang wǒ shuì de hěn wǎn.", "en": "I went to bed late last night.", "form": "晚上" }],
+        "dialogues": [{ "form": "晚上", "lines": [
+          { "s": "A", "ko": "今天晚上你想做什么？", "rom": "Jīntiān wǎnshang nǐ xiǎng zuò shénme?", "en": "What do you want to do tonight?" },
+          { "s": "B", "ko": "去看电影吧。", "rom": "Qù kàn diànyǐng ba.", "en": "Let's go and see a film." }] }] }] },
+
+    { "unit": 6, "lemma": "白天", "pos": "noun", "rom": "báitiān",
+      "senses": [{ "gloss": ["daytime", "during the day"],
+        "examples": [
+          { "ko": "白天我在公司。", "rom": "Báitiān wǒ zài gōngsī.", "en": "During the day I'm at the office.", "form": "白天" },
+          { "ko": "白天不冷，晚上冷。", "rom": "Báitiān bù lěng, wǎnshang lěng.", "en": "It's not cold in the daytime, but it's cold at night.", "form": "白天" }],
+        "dialogues": [{ "form": "白天", "lines": [
+          { "s": "A", "ko": "你白天工作吗？", "rom": "Nǐ báitiān gōngzuò ma?", "en": "Do you work during the day?" },
+          { "s": "B", "ko": "不，我晚上工作。", "rom": "Bù, wǒ wǎnshang gōngzuò.", "en": "No, I work at night." }] }] }] },
+
+    { "unit": 6, "lemma": "早", "pos": "adjective", "rom": "zǎo",
+      "senses": [
+        { "gloss": ["early"],
+          "examples": [
+            { "ko": "你今天来得很早。", "rom": "Nǐ jīntiān lái de hěn zǎo.", "en": "You're early today.", "form": "早" },
+            { "ko": "我明天要早起。", "rom": "Wǒ míngtiān yào zǎo qǐ.", "en": "I have to get up early tomorrow.", "form": "早" }],
+          "dialogues": [{ "form": "早", "lines": [
+            { "s": "A", "ko": "你怎么这么早？", "rom": "Nǐ zěnme zhème zǎo?", "en": "How come you're up so early?" },
+            { "s": "B", "ko": "我要去机场。", "rom": "Wǒ yào qù jīchǎng.", "en": "I have to go to the airport." }] }] },
+        { "gloss": ["good morning", "morning!"], "note": "A quick, friendly morning greeting, shorter than 早上好.",
+          "examples": [
+            { "ko": "王老师，早！", "rom": "Wáng lǎoshī, zǎo!", "en": "Morning, Teacher Wang!", "form": "早" },
+            { "ko": "大家早！", "rom": "Dàjiā zǎo!", "en": "Morning, everyone!", "form": "早" }],
+          "dialogues": [{ "form": "早", "lines": [
+            { "s": "A", "ko": "早！", "rom": "Zǎo!", "en": "Morning!" },
+            { "s": "B", "ko": "早！吃早饭了吗？", "rom": "Zǎo! Chī zǎofàn le ma?", "en": "Morning! Have you had breakfast?" }] }] }] },
+
+    { "unit": 6, "lemma": "晚", "pos": "adjective", "rom": "wǎn",
+      "senses": [{ "gloss": ["late"],
+        "examples": [
+          { "ko": "他今天回家很晚。", "rom": "Tā jīntiān huí jiā hěn wǎn.", "en": "He got home very late today.", "form": "晚" },
+          { "ko": "太晚了，我们回家吧。", "rom": "Tài wǎn le, wǒmen huí jiā ba.", "en": "It's too late, let's go home.", "form": "晚" }],
+        "dialogues": [{ "form": "晚", "lines": [
+          { "s": "A", "ko": "快走吧，要晚了！", "rom": "Kuài zǒu ba, yào wǎn le!", "en": "Hurry up, we'll be late!" },
+          { "s": "B", "ko": "好，我们走。", "rom": "Hǎo, wǒmen zǒu.", "en": "OK, let's go." }] }] }] },
+
+    { "unit": 6, "lemma": "一会儿", "pos": "noun", "rom": "yīhuìr",
+      "note": "Also used for 'in a moment, soon': 我一会儿去 'I'll go in a bit'.",
+      "senses": [{ "gloss": ["a moment", "a little while"],
+        "examples": [
+          { "ko": "请等一会儿。", "rom": "Qǐng děng yīhuìr.", "en": "Please wait a moment.", "form": "一会儿" },
+          { "ko": "我们休息一会儿吧。", "rom": "Wǒmen xiūxi yīhuìr ba.", "en": "Let's rest for a bit.", "form": "一会儿" }],
+        "dialogues": [{ "form": "一会儿", "lines": [
+          { "s": "A", "ko": "你什么时候回来？", "rom": "Nǐ shénme shíhou huílai?", "en": "When are you coming back?" },
+          { "s": "B", "ko": "一会儿就回来。", "rom": "Yīhuìr jiù huílai.", "en": "I'll be back in a little while." }] }] }] },
+
+    { "unit": 6, "lemma": "马上", "pos": "adverb", "rom": "mǎshàng",
+      "senses": [{ "gloss": ["right away", "immediately", "soon"],
+        "examples": [
+          { "ko": "我马上到。", "rom": "Wǒ mǎshàng dào.", "en": "I'll be there right away.", "form": "马上" },
+          { "ko": "电影马上开始了。", "rom": "Diànyǐng mǎshàng kāishǐ le.", "en": "The film is about to start.", "form": "马上" }],
+        "dialogues": [{ "form": "马上", "lines": [
+          { "s": "A", "ko": "饭好了，快来吃！", "rom": "Fàn hǎo le, kuài lái chī!", "en": "Food's ready, come and eat!" },
+          { "s": "B", "ko": "马上来！", "rom": "Mǎshàng lái!", "en": "Coming!" }] }] }] },
+
+    { "unit": 6, "lemma": "先", "pos": "adverb", "rom": "xiān",
+      "note": "先……再…… means 'first ..., then ...'.",
+      "senses": [{ "gloss": ["first", "before (others)"],
+        "examples": [
+          { "ko": "你先走吧。", "rom": "Nǐ xiān zǒu ba.", "en": "You go first.", "form": "先" },
+          { "ko": "我先吃饭，再看书。", "rom": "Wǒ xiān chīfàn, zài kàn shū.", "en": "I'll eat first, then read.", "form": "先" }],
+        "dialogues": [{ "form": "先", "lines": [
+          { "s": "A", "ko": "我们先去哪儿？", "rom": "Wǒmen xiān qù nǎr?", "en": "Where shall we go first?" },
+          { "s": "B", "ko": "先去商场，再去饭店。", "rom": "Xiān qù shāngchǎng, zài qù fàndiàn.", "en": "The mall first, then the restaurant." }] }] }] },
+
+    { "unit": 6, "lemma": "再", "pos": "adverb", "rom": "zài",
+      "note": "再 is for something that has not happened yet: 明天再来 'come again tomorrow'.",
+      "senses": [
+        { "gloss": ["again", "once more"],
+          "examples": [
+            { "ko": "请再说一遍。", "rom": "Qǐng zài shuō yī biàn.", "en": "Please say it again.", "form": "再" },
+            { "ko": "欢迎再来！", "rom": "Huānyíng zài lái!", "en": "Do come again!", "form": "再" }],
+          "dialogues": [{ "form": "再", "lines": [
+            { "s": "A", "ko": "这个包子真好吃。", "rom": "Zhège bāozi zhēn hǎochī.", "en": "This bun is really tasty." },
+            { "s": "B", "ko": "那再吃一个吧。", "rom": "Nà zài chī yī ge ba.", "en": "Then have another one." }] }] },
+        { "gloss": ["then", "after that"],
+          "examples": [
+            { "ko": "吃了饭再走吧。", "rom": "Chī le fàn zài zǒu ba.", "en": "Have something to eat before you go.", "form": "再" },
+            { "ko": "你先洗手，再吃水果。", "rom": "Nǐ xiān xǐ shǒu, zài chī shuǐguǒ.", "en": "Wash your hands first, then have some fruit.", "form": "再" }],
+          "dialogues": [{ "form": "再", "lines": [
+            { "s": "A", "ko": "现在去吗？", "rom": "Xiànzài qù ma?", "en": "Are we going now?" },
+            { "s": "B", "ko": "等一下，我喝了茶再去。", "rom": "Děng yīxià, wǒ hē le chá zài qù.", "en": "Hang on, I'll go after I've had my tea." }] }] }] },
+
+    { "unit": 6, "lemma": "最后", "pos": "noun", "rom": "zuìhòu",
+      "senses": [{ "gloss": ["last", "finally", "in the end"],
+        "examples": [
+          { "ko": "他最后一个到。", "rom": "Tā zuìhòu yī ge dào.", "en": "He was the last one to arrive.", "form": "最后" },
+          { "ko": "最后我们坐出租车回家了。", "rom": "Zuìhòu wǒmen zuò chūzūchē huí jiā le.", "en": "In the end we took a taxi home.", "form": "最后" }],
+        "dialogues": [{ "form": "最后", "lines": [
+          { "s": "A", "ko": "你最后买了哪个？", "rom": "Nǐ zuìhòu mǎi le nǎge?", "en": "Which one did you buy in the end?" },
+          { "s": "B", "ko": "买了白的。", "rom": "Mǎi le bái de.", "en": "The white one." }] }] }] },
+
+    { "unit": 6, "lemma": "常常", "pos": "adverb", "rom": "chángcháng",
+      "senses": [{ "gloss": ["often"],
+        "examples": [
+          { "ko": "我常常去那个饭店。", "rom": "Wǒ chángcháng qù nàge fàndiàn.", "en": "I often go to that restaurant.", "form": "常常" },
+          { "ko": "她常常给妈妈打电话。", "rom": "Tā chángcháng gěi māma dǎ diànhuà.", "en": "She often calls her mum.", "form": "常常" }],
+        "dialogues": [{ "form": "常常", "lines": [
+          { "s": "A", "ko": "你常常运动吗？", "rom": "Nǐ chángcháng yùndòng ma?", "en": "Do you exercise often?" },
+          { "s": "B", "ko": "不常，我很忙。", "rom": "Bù cháng, wǒ hěn máng.", "en": "Not often, I'm busy." }] }] }] }
+  ]
+}

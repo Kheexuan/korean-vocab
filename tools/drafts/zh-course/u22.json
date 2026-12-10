@@ -1,0 +1,233 @@
+{ "tier": "hsk1",
+  "units": [{ "id": 22, "title": "Actions and when they happen", "goal": "Open, close, sit and stand, and say something is happening, has happened or did happen." }],
+  "entries": [
+    { "unit": 22, "lemma": "打", "pos": "verb", "rom": "dǎ",
+      "senses": [
+        { "gloss": ["to hit", "to beat"],
+          "examples": [
+            { "ko": "别打他！", "rom": "Bié dǎ tā!", "en": "Don't hit him!", "form": "打" },
+            { "ko": "哥哥打了我一下。", "rom": "Gēge dǎ le wǒ yīxià.", "en": "My older brother hit me.", "form": "打" }],
+          "dialogues": [{ "form": "打", "lines": [
+            { "s": "A", "ko": "妈妈，弟弟打我！", "rom": "Māma, dìdi dǎ wǒ!", "en": "Mom, my little brother hit me!" },
+            { "s": "B", "ko": "他为什么打你？", "rom": "Tā wèishénme dǎ nǐ?", "en": "Why did he hit you?" }] }] },
+        { "gloss": ["to play (ball games)", "to make (a phone call)"],
+          "note": "打 goes with many everyday activities: 打球 'play ball', 打电话 'make a call', 打车 'take a taxi'.",
+          "examples": [
+            { "ko": "我们去打球吧。", "rom": "Wǒmen qù dǎ qiú ba.", "en": "Let's go and play ball.", "form": "打" },
+            { "ko": "晚上给我打电话。", "rom": "Wǎnshang gěi wǒ dǎ diànhuà.", "en": "Call me this evening.", "form": "打" }],
+          "dialogues": [{ "form": "打", "lines": [
+            { "s": "A", "ko": "你周末常做什么？", "rom": "Nǐ zhōumò cháng zuò shénme?", "en": "What do you usually do at the weekend?" },
+            { "s": "B", "ko": "我常跟朋友打篮球。", "rom": "Wǒ cháng gēn péngyou dǎ lánqiú.", "en": "I often play basketball with friends." }] }] }] },
+
+    { "unit": 22, "lemma": "打开", "pos": "verb", "rom": "dǎkāi",
+      "related": ["关上", "开"],
+      "senses": [{ "gloss": ["to open", "to turn on"],
+        "examples": [
+          { "ko": "请打开书。", "rom": "Qǐng dǎkāi shū.", "en": "Please open your books.", "form": "打开" },
+          { "ko": "我打开了电视。", "rom": "Wǒ dǎkāi le diànshì.", "en": "I turned on the TV.", "form": "打开" }],
+        "dialogues": [{ "form": "打开", "lines": [
+          { "s": "A", "ko": "房间里太热了。", "rom": "Fángjiān li tài rè le.", "en": "It's too hot in the room." },
+          { "s": "B", "ko": "我打开窗户吧。", "rom": "Wǒ dǎkāi chuānghu ba.", "en": "I'll open the window." }] }] }] },
+
+    { "unit": 22, "lemma": "关上", "pos": "verb", "rom": "guānshàng",
+      "related": ["打开"],
+      "senses": [{ "gloss": ["to close", "to shut"],
+        "examples": [
+          { "ko": "请关上门。", "rom": "Qǐng guānshàng mén.", "en": "Please close the door.", "form": "关上" },
+          { "ko": "他关上了电脑。", "rom": "Tā guānshàng le diànnǎo.", "en": "He shut down the computer.", "form": "关上" }],
+        "dialogues": [{ "form": "关上", "lines": [
+          { "s": "A", "ko": "外面很冷，关上窗户吧。", "rom": "Wàimiàn hěn lěng, guānshàng chuānghu ba.", "en": "It's cold outside. Let's close the window." },
+          { "s": "B", "ko": "好的，我来关。", "rom": "Hǎo de, wǒ lái guān.", "en": "OK, I'll do it." }] }] }] },
+
+    { "unit": 22, "lemma": "开", "pos": "verb", "rom": "kāi",
+      "related": ["打开"],
+      "senses": [
+        { "gloss": ["to open"],
+          "examples": [
+            { "ko": "银行今天不开。", "rom": "Yínháng jīntiān bù kāi.", "en": "The bank isn't open today.", "form": "开" },
+            { "ko": "你开一下门。", "rom": "Nǐ kāi yīxià mén.", "en": "Could you open the door?", "form": "开" }],
+          "dialogues": [{ "form": "开", "lines": [
+            { "s": "A", "ko": "超市几点开门？", "rom": "Chāoshì jǐ diǎn kāi mén?", "en": "What time does the supermarket open?" },
+            { "s": "B", "ko": "早上八点。", "rom": "Zǎoshang bā diǎn.", "en": "Eight in the morning." }] }] },
+        { "gloss": ["to turn on", "to drive"],
+          "examples": [
+            { "ko": "开灯吧，太黑了。", "rom": "Kāi dēng ba, tài hēi le.", "en": "Turn the light on, it's too dark.", "form": "开" },
+            { "ko": "我爸爸开车上班。", "rom": "Wǒ bàba kāi chē shàngbān.", "en": "My dad drives to work.", "form": "开" }],
+          "dialogues": [{ "form": "开", "lines": [
+            { "s": "A", "ko": "我能开空调吗？", "rom": "Wǒ néng kāi kōngtiáo ma?", "en": "Can I turn on the air conditioning?" },
+            { "s": "B", "ko": "开吧，今天很热。", "rom": "Kāi ba, jīntiān hěn rè.", "en": "Go ahead, it's hot today." }] }] }] },
+
+    { "unit": 22, "lemma": "坐下", "pos": "verb", "rom": "zuòxia",
+      "senses": [{ "gloss": ["to sit down"],
+        "examples": [
+          { "ko": "请坐下。", "rom": "Qǐng zuòxia.", "en": "Please sit down.", "form": "坐下" },
+          { "ko": "他坐下喝了一杯水。", "rom": "Tā zuòxia hē le yī bēi shuǐ.", "en": "He sat down and drank a glass of water.", "form": "坐下" }],
+        "dialogues": [{ "form": "坐下", "lines": [
+          { "s": "A", "ko": "老师，我能坐下吗？", "rom": "Lǎoshī, wǒ néng zuòxia ma?", "en": "Can I sit down, teacher?" },
+          { "s": "B", "ko": "坐下吧。", "rom": "Zuòxia ba.", "en": "Yes, sit down." }] }] }] },
+
+    { "unit": 22, "lemma": "站", "pos": "verb", "rom": "zhàn",
+      "senses": [
+        { "gloss": ["to stand"],
+          "examples": [
+            { "ko": "他站在门口。", "rom": "Tā zhàn zài ménkǒu.", "en": "He's standing at the door.", "form": "站" },
+            { "ko": "我站了一个小时。", "rom": "Wǒ zhàn le yī ge xiǎoshí.", "en": "I stood for an hour.", "form": "站" }],
+          "dialogues": [{ "form": "站", "lines": [
+            { "s": "A", "ko": "车上人太多，我一直站着。", "rom": "Chē shang rén tài duō, wǒ yīzhí zhàn zhe.", "en": "The bus was so full I had to stand the whole way." },
+            { "s": "B", "ko": "累了吧？快坐下休息。", "rom": "Lèi le ba? Kuài zuòxia xiūxi.", "en": "You must be tired. Sit down and rest." }] }] },
+        { "gloss": ["station", "stop"],
+          "examples": [
+            { "ko": "下一站是北京站。", "rom": "Xià yī zhàn shì Běijīng Zhàn.", "en": "The next stop is Beijing Station.", "form": "站" },
+            { "ko": "我在地铁站等你。", "rom": "Wǒ zài dìtiě zhàn děng nǐ.", "en": "I'll wait for you at the metro station.", "form": "站" }],
+          "dialogues": [{ "form": "站", "lines": [
+            { "s": "A", "ko": "去火车站坐几路车？", "rom": "Qù huǒchēzhàn zuò jǐ lù chē?", "en": "Which bus goes to the train station?" },
+            { "s": "B", "ko": "坐三路，第五站下车。", "rom": "Zuò sān lù, dì wǔ zhàn xià chē.", "en": "Take the number 3 and get off at the fifth stop." }] }] }] },
+
+    { "unit": 22, "lemma": "住", "pos": "verb", "rom": "zhù",
+      "senses": [{ "gloss": ["to live (somewhere)", "to stay"],
+        "examples": [
+          { "ko": "你住在哪儿？", "rom": "Nǐ zhù zài nǎr?", "en": "Where do you live?", "form": "住" },
+          { "ko": "我在朋友家住了三天。", "rom": "Wǒ zài péngyou jiā zhù le sān tiān.", "en": "I stayed at a friend's place for three days.", "form": "住" }],
+        "dialogues": [{ "form": "住", "lines": [
+          { "s": "A", "ko": "你家住在几楼？", "rom": "Nǐ jiā zhù zài jǐ lóu?", "en": "Which floor do you live on?" },
+          { "s": "B", "ko": "我家住六楼。", "rom": "Wǒ jiā zhù liù lóu.", "en": "We live on the sixth floor." }] }] }] },
+
+    { "unit": 22, "lemma": "动", "pos": "verb", "rom": "dòng",
+      "senses": [{ "gloss": ["to move"],
+        "examples": [
+          { "ko": "别动！", "rom": "Bié dòng!", "en": "Don't move!", "form": "动" },
+          { "ko": "他累得不想动。", "rom": "Tā lèi de bù xiǎng dòng.", "en": "He's too tired to move.", "form": "动" }],
+        "dialogues": [{ "form": "动", "lines": [
+          { "s": "A", "ko": "你别动，我给你拍张照片。", "rom": "Nǐ bié dòng, wǒ gěi nǐ pāi zhāng zhàopiàn.", "en": "Hold still, I'll take a photo of you." },
+          { "s": "B", "ko": "好，我不动。", "rom": "Hǎo, wǒ bù dòng.", "en": "OK, I won't move." }] }] }] },
+
+    { "unit": 22, "lemma": "动作", "pos": "noun", "rom": "dòngzuò",
+      "senses": [{ "gloss": ["movement", "action"],
+        "examples": [
+          { "ko": "这个动作很难。", "rom": "Zhège dòngzuò hěn nán.", "en": "This move is hard.", "form": "动作" },
+          { "ko": "他的动作很快。", "rom": "Tā de dòngzuò hěn kuài.", "en": "He moves very fast.", "form": "动作" }],
+        "dialogues": [{ "form": "动作", "lines": [
+          { "s": "A", "ko": "老师，这个动作对不对？", "rom": "Lǎoshī, zhège dòngzuò duì bù duì?", "en": "Teacher, am I doing this move right?" },
+          { "s": "B", "ko": "很好，再做一次。", "rom": "Hěn hǎo, zài zuò yī cì.", "en": "Very good. Do it once more." }] }] }] },
+
+    { "unit": 22, "lemma": "起", "pos": "verb", "rom": "qǐ",
+      "related": ["起来"],
+      "senses": [{ "gloss": ["to get up", "to rise"],
+        "examples": [
+          { "ko": "我每天六点起。", "rom": "Wǒ měi tiān liù diǎn qǐ.", "en": "I get up at six every day.", "form": "起" },
+          { "ko": "你今天起得很早。", "rom": "Nǐ jīntiān qǐ de hěn zǎo.", "en": "You're up early today.", "form": "起" }],
+        "dialogues": [{ "form": "起", "lines": [
+          { "s": "A", "ko": "快起，要迟到了！", "rom": "Kuài qǐ, yào chídào le!", "en": "Get up, you'll be late!" },
+          { "s": "B", "ko": "我再睡五分钟。", "rom": "Wǒ zài shuì wǔ fēnzhōng.", "en": "Five more minutes." }] }] }] },
+
+    { "unit": 22, "lemma": "起来", "pos": "verb", "rom": "qǐlai",
+      "note": "After another verb, 起来 means 'up' (站起来 'stand up') or 'start to' (笑起来 'start laughing').",
+      "related": ["起"],
+      "senses": [{ "gloss": ["to get up", "to stand up"],
+        "examples": [
+          { "ko": "他站起来说话。", "rom": "Tā zhàn qǐlai shuōhuà.", "en": "He stood up to speak.", "form": "起来" },
+          { "ko": "太晚了，快起来！", "rom": "Tài wǎn le, kuài qǐlai!", "en": "It's late, get up!", "form": "起来" }],
+        "dialogues": [{ "form": "起来", "lines": [
+          { "s": "A", "ko": "你起来了吗？", "rom": "Nǐ qǐlai le ma?", "en": "Are you up yet?" },
+          { "s": "B", "ko": "起来了，在吃早饭。", "rom": "Qǐlai le, zài chī zǎofàn.", "en": "Yes, I'm having breakfast." }] }] }] },
+
+    { "unit": 22, "lemma": "了", "pos": "particle", "rom": "le",
+      "note": "After a verb, 了 shows the action is done (我买了). At the end of a sentence it shows something new or changed (下雨了). To say something did not happen, use 没 and drop 了.",
+      "senses": [{ "gloss": ["completed action (particle)", "change of situation (particle)"],
+        "examples": [
+          { "ko": "我喝了三杯茶。", "rom": "Wǒ hē le sān bēi chá.", "en": "I had three cups of tea.", "form": "了" },
+          { "ko": "天冷了。", "rom": "Tiān lěng le.", "en": "It's got cold.", "form": "了" }],
+        "dialogues": [{ "form": "了", "lines": [
+          { "s": "A", "ko": "你下班了吗？", "rom": "Nǐ xiàbān le ma?", "en": "Have you finished work?" },
+          { "s": "B", "ko": "下班了，你呢？", "rom": "Xiàbān le, nǐ ne?", "en": "Yes. Have you?" }] }] }] },
+
+    { "unit": 22, "lemma": "着", "pos": "particle", "rom": "zhe",
+      "note": "着 after a verb shows a state that goes on: 门开着 'the door is open', 坐着 'sitting'.",
+      "senses": [{ "gloss": ["ongoing state (particle)", "-ing"],
+        "examples": [
+          { "ko": "门开着。", "rom": "Mén kāi zhe.", "en": "The door is open.", "form": "着" },
+          { "ko": "外面下着雨。", "rom": "Wàimiàn xià zhe yǔ.", "en": "It's raining outside.", "form": "着" }],
+        "dialogues": [{ "form": "着", "lines": [
+          { "s": "A", "ko": "灯怎么还开着？", "rom": "Dēng zěnme hái kāi zhe?", "en": "Why is the light still on?" },
+          { "s": "B", "ko": "对不起，我忘了关。", "rom": "Duìbuqǐ, wǒ wàng le guān.", "en": "Sorry, I forgot to turn it off." }] }] }] },
+
+    { "unit": 22, "lemma": "过", "pos": "particle", "rom": "guo",
+      "note": "过 after a verb means you have had the experience at some time: 我去过北京 'I've been to Beijing'. The negative is 没…过.",
+      "senses": [{ "gloss": ["have done before (particle)", "ever"],
+        "examples": [
+          { "ko": "我去过上海。", "rom": "Wǒ qù guo Shànghǎi.", "en": "I've been to Shanghai.", "form": "过" },
+          { "ko": "我没吃过北京烤鸭。", "rom": "Wǒ méi chī guo Běijīng kǎoyā.", "en": "I've never had Peking duck.", "form": "过" }],
+        "dialogues": [{ "form": "过", "lines": [
+          { "s": "A", "ko": "你看过这个电影吗？", "rom": "Nǐ kàn guo zhège diànyǐng ma?", "en": "Have you seen this movie?" },
+          { "s": "B", "ko": "看过，很好看。", "rom": "Kàn guo, hěn hǎokàn.", "en": "Yes, it's really good." }] }] }] },
+
+    { "unit": 22, "lemma": "过", "pos": "verb", "rom": "guò",
+      "senses": [{ "gloss": ["to spend (a birthday, holiday)", "to cross", "to pass"],
+        "examples": [
+          { "ko": "你怎么过生日？", "rom": "Nǐ zěnme guò shēngrì?", "en": "How are you spending your birthday?", "form": "过" },
+          { "ko": "我们从这儿过马路吧。", "rom": "Wǒmen cóng zhèr guò mǎlù ba.", "en": "Let's cross the road here.", "form": "过" }],
+        "dialogues": [{ "form": "过", "lines": [
+          { "s": "A", "ko": "春节你在哪儿过？", "rom": "Chūnjié nǐ zài nǎr guò?", "en": "Where are you spending Spring Festival?" },
+          { "s": "B", "ko": "回家过，跟爸爸妈妈一起。", "rom": "Huí jiā guò, gēn bàba māma yīqǐ.", "en": "At home, with my mom and dad." }] }] }] },
+
+    { "unit": 22, "lemma": "正在", "pos": "adverb", "rom": "zhèngzài",
+      "note": "正在 + verb says an action is going on right now; 呢 is often added at the end.",
+      "related": ["正"],
+      "senses": [{ "gloss": ["in the middle of (doing)", "right now"],
+        "examples": [
+          { "ko": "我正在做饭呢。", "rom": "Wǒ zhèngzài zuò fàn ne.", "en": "I'm cooking right now.", "form": "正在" },
+          { "ko": "他们正在开会。", "rom": "Tāmen zhèngzài kāihuì.", "en": "They're in a meeting.", "form": "正在" }],
+        "dialogues": [{ "form": "正在", "lines": [
+          { "s": "A", "ko": "喂，你在干什么？", "rom": "Wéi, nǐ zài gàn shénme?", "en": "Hello? What are you up to?" },
+          { "s": "B", "ko": "我正在看书呢。", "rom": "Wǒ zhèngzài kàn shū ne.", "en": "I'm reading." }] }] }] },
+
+    { "unit": 22, "lemma": "正", "pos": "adverb", "rom": "zhèng",
+      "note": "正 + verb is like 正在: something is happening at that moment. 正要 means 'just about to'.",
+      "related": ["正在"],
+      "senses": [{ "gloss": ["just (at that moment)", "in the middle of"],
+        "examples": [
+          { "ko": "我正要给你打电话。", "rom": "Wǒ zhèng yào gěi nǐ dǎ diànhuà.", "en": "I was just about to call you.", "form": "正" },
+          { "ko": "他来的时候，我正吃饭。", "rom": "Tā lái de shíhou, wǒ zhèng chī fàn.", "en": "When he came, I was eating.", "form": "正" }],
+        "dialogues": [{ "form": "正", "lines": [
+          { "s": "A", "ko": "你现在忙吗？", "rom": "Nǐ xiànzài máng ma?", "en": "Are you busy now?" },
+          { "s": "B", "ko": "我正上课呢，等一下给你打。", "rom": "Wǒ zhèng shàngkè ne, děng yīxià gěi nǐ dǎ.", "en": "I'm in class. I'll call you back in a bit." }] }] }] },
+
+    { "unit": 22, "lemma": "在家", "pos": "expression", "rom": "zài jiā",
+      "senses": [{ "gloss": ["at home", "to be at home"],
+        "examples": [
+          { "ko": "我今天在家。", "rom": "Wǒ jīntiān zài jiā.", "en": "I'm at home today.", "form": "在家" },
+          { "ko": "周末我喜欢在家看书。", "rom": "Zhōumò wǒ xǐhuan zài jiā kàn shū.", "en": "At the weekend I like reading at home.", "form": "在家" }],
+        "dialogues": [{ "form": "在家", "lines": [
+          { "s": "A", "ko": "你爸爸在家吗？", "rom": "Nǐ bàba zài jiā ma?", "en": "Is your dad at home?" },
+          { "s": "B", "ko": "不在，他去上班了。", "rom": "Bù zài, tā qù shàngbān le.", "en": "No, he's gone to work." }] }] }] },
+
+    { "unit": 22, "lemma": "别", "pos": "adverb", "rom": "bié",
+      "note": "别 + verb tells someone not to do something. 别…了 means 'stop doing it': 别说了.",
+      "senses": [{ "gloss": ["don't"],
+        "examples": [
+          { "ko": "别走！", "rom": "Bié zǒu!", "en": "Don't go!", "form": "别" },
+          { "ko": "别忘了带手机。", "rom": "Bié wàng le dài shǒujī.", "en": "Don't forget your phone.", "form": "别" }],
+        "dialogues": [{ "form": "别", "lines": [
+          { "s": "A", "ko": "我有点儿不舒服。", "rom": "Wǒ yǒudiǎnr bù shūfu.", "en": "I don't feel very well." },
+          { "s": "B", "ko": "别去上班了，在家休息吧。", "rom": "Bié qù shàngbān le, zài jiā xiūxi ba.", "en": "Don't go to work. Stay home and rest." }] }] }] },
+
+    { "unit": 22, "lemma": "别人", "pos": "pronoun", "rom": "biéren",
+      "senses": [{ "gloss": ["other people", "others", "someone else"],
+        "examples": [
+          { "ko": "别告诉别人。", "rom": "Bié gàosu biéren.", "en": "Don't tell anyone else.", "form": "别人" },
+          { "ko": "他总是帮别人。", "rom": "Tā zǒngshì bāng biéren.", "en": "He always helps others.", "form": "别人" }],
+        "dialogues": [{ "form": "别人", "lines": [
+          { "s": "A", "ko": "这个手机是你的吗？", "rom": "Zhège shǒujī shì nǐ de ma?", "en": "Is this phone yours?" },
+          { "s": "B", "ko": "不是，是别人的。", "rom": "Bù shì, shì biéren de.", "en": "No, it's someone else's." }] }] }] },
+
+    { "unit": 22, "lemma": "不用", "pos": "adverb", "rom": "bùyòng",
+      "note": "不用谢 means 'you're welcome'.",
+      "senses": [{ "gloss": ["no need to", "don't have to"],
+        "examples": [
+          { "ko": "你不用来了。", "rom": "Nǐ bùyòng lái le.", "en": "You don't need to come.", "form": "不用" },
+          { "ko": "明天不用上课。", "rom": "Míngtiān bùyòng shàngkè.", "en": "There's no class tomorrow.", "form": "不用" }],
+        "dialogues": [{ "form": "不用", "lines": [
+          { "s": "A", "ko": "谢谢你送我回来。", "rom": "Xièxie nǐ sòng wǒ huílai.", "en": "Thanks for bringing me back." },
+          { "s": "B", "ko": "不用谢。", "rom": "Bùyòng xiè.", "en": "You're welcome." }] }] }] }
+  ]
+}

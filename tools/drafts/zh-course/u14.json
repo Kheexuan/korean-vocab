@@ -1,0 +1,194 @@
+{ "tier": "hsk1",
+  "units": [{ "id": 14, "title": "Studying", "goal": "Read, write, ask and answer, and talk about tests." }],
+  "entries": [
+    { "unit": 14, "lemma": "学", "pos": "verb", "rom": "xué",
+      "senses": [{ "gloss": ["to learn", "to study"],
+        "examples": [
+          { "ko": "我在学中文。", "rom": "Wǒ zài xué Zhōngwén.", "en": "I'm learning Chinese.", "form": "学" },
+          { "ko": "她想学开车。", "rom": "Tā xiǎng xué kāichē.", "en": "She wants to learn to drive.", "form": "学" }],
+        "dialogues": [{ "form": "学", "lines": [
+          { "s": "A", "ko": "你在大学学什么？", "rom": "Nǐ zài dàxué xué shénme?", "en": "What do you study at university?" },
+          { "s": "B", "ko": "我学电脑。", "rom": "Wǒ xué diànnǎo.", "en": "Computing." }] }] }] },
+
+    { "unit": 14, "lemma": "学习", "pos": "verb", "rom": "xuéxí",
+      "note": "学 is short and usually takes an object (学中文); 学习 is common on its own (他在学习).",
+      "senses": [{ "gloss": ["to study", "to learn"],
+        "examples": [
+          { "ko": "他学习很认真。", "rom": "Tā xuéxí hěn rènzhēn.", "en": "He studies very hard.", "form": "学习" },
+          { "ko": "我们一起学习吧。", "rom": "Wǒmen yīqǐ xuéxí ba.", "en": "Let's study together.", "form": "学习" }],
+        "dialogues": [{ "form": "学习", "lines": [
+          { "s": "A", "ko": "周末你做什么？", "rom": "Zhōumò nǐ zuò shénme?", "en": "What are you doing this weekend?" },
+          { "s": "B", "ko": "在家学习，下星期考试。", "rom": "Zài jiā xuéxí, xià xīngqī kǎoshì.", "en": "Studying at home. I have an exam next week." }] }] }] },
+
+    { "unit": 14, "lemma": "教", "pos": "verb", "rom": "jiāo",
+      "note": "Read jiāo as a verb \"to teach\"; in 教室 and 教学楼 it is jiào.",
+      "senses": [{ "gloss": ["to teach"],
+        "examples": [
+          { "ko": "张老师教我们汉语。", "rom": "Zhāng lǎoshī jiāo wǒmen Hànyǔ.", "en": "Teacher Zhang teaches us Chinese.", "form": "教" },
+          { "ko": "你能教我做饭吗？", "rom": "Nǐ néng jiāo wǒ zuòfàn ma?", "en": "Can you teach me to cook?", "form": "教" }],
+        "dialogues": [{ "form": "教", "lines": [
+          { "s": "A", "ko": "这个字怎么写？", "rom": "Zhège zì zěnme xiě?", "en": "How do you write this character?" },
+          { "s": "B", "ko": "我教你，看好了。", "rom": "Wǒ jiāo nǐ, kànhǎo le.", "en": "I'll show you. Watch closely." }] }] }] },
+
+    { "unit": 14, "lemma": "读", "pos": "verb", "rom": "dú",
+      "senses": [{ "gloss": ["to read aloud", "to read", "to pronounce"],
+        "examples": [
+          { "ko": "请大家跟我读。", "rom": "Qǐng dàjiā gēn wǒ dú.", "en": "Everyone, please read after me.", "form": "读" },
+          { "ko": "这个字怎么读？", "rom": "Zhège zì zěnme dú?", "en": "How do you pronounce this character?", "form": "读" }],
+        "dialogues": [{ "form": "读", "lines": [
+          { "s": "A", "ko": "你每天读中文吗？", "rom": "Nǐ měi tiān dú Zhōngwén ma?", "en": "Do you read Chinese every day?" },
+          { "s": "B", "ko": "读，每天读二十分钟。", "rom": "Dú, měi tiān dú èrshí fēnzhōng.", "en": "Yes, for twenty minutes a day." }] }] }] },
+
+    { "unit": 14, "lemma": "读书", "pos": "verb", "rom": "dúshū",
+      "senses": [
+        { "gloss": ["to read (books)"],
+          "examples": [
+            { "ko": "我喜欢读书。", "rom": "Wǒ xǐhuan dúshū.", "en": "I like reading.", "form": "读书" },
+            { "ko": "他晚上常常在家读书。", "rom": "Tā wǎnshang chángcháng zài jiā dúshū.", "en": "He often reads at home in the evening.", "form": "读书" }],
+          "dialogues": [{ "form": "读书", "lines": [
+            { "s": "A", "ko": "你有什么爱好？", "rom": "Nǐ yǒu shénme àihào?", "en": "What are your hobbies?" },
+            { "s": "B", "ko": "读书和看电影。", "rom": "Dúshū hé kàn diànyǐng.", "en": "Reading and watching films." }] }] },
+        { "gloss": ["to study (at school)", "to be a student"],
+          "examples": [
+            { "ko": "她在北京读书。", "rom": "Tā zài Běijīng dúshū.", "en": "She's studying in Beijing.", "form": "读书" },
+            { "ko": "我儿子还在读书。", "rom": "Wǒ érzi hái zài dúshū.", "en": "My son is still in school.", "form": "读书" }],
+          "dialogues": [{ "form": "读书", "lines": [
+            { "s": "A", "ko": "你哥哥工作了吗？", "rom": "Nǐ gēge gōngzuò le ma?", "en": "Has your older brother started working?" },
+            { "s": "B", "ko": "没有，他在上海读书。", "rom": "Méiyǒu, tā zài Shànghǎi dúshū.", "en": "No, he's studying in Shanghai." }] }] }] },
+
+    { "unit": 14, "lemma": "写", "pos": "verb", "rom": "xiě",
+      "senses": [{ "gloss": ["to write"],
+        "examples": [
+          { "ko": "请写你的名字。", "rom": "Qǐng xiě nǐ de míngzi.", "en": "Please write your name.", "form": "写" },
+          { "ko": "他写字写得很好。", "rom": "Tā xiězì xiě de hěn hǎo.", "en": "He has very good handwriting.", "form": "写" }],
+        "dialogues": [{ "form": "写", "lines": [
+          { "s": "A", "ko": "你在写什么？", "rom": "Nǐ zài xiě shénme?", "en": "What are you writing?" },
+          { "s": "B", "ko": "写作业呢。", "rom": "Xiě zuòyè ne.", "en": "My homework." }] }] }] },
+
+    { "unit": 14, "lemma": "字", "pos": "noun", "rom": "zì",
+      "senses": [{ "gloss": ["character", "word", "handwriting"],
+        "examples": [
+          { "ko": "这个字我不认识。", "rom": "Zhège zì wǒ bù rènshi.", "en": "I don't know this character.", "form": "字" },
+          { "ko": "你的字很漂亮。", "rom": "Nǐ de zì hěn piàoliang.", "en": "Your handwriting is beautiful.", "form": "字" }],
+        "dialogues": [{ "form": "字", "lines": [
+          { "s": "A", "ko": "这个字是什么意思？", "rom": "Zhège zì shì shénme yìsi?", "en": "What does this character mean?" },
+          { "s": "B", "ko": "我也不知道，问老师吧。", "rom": "Wǒ yě bù zhīdào, wèn lǎoshī ba.", "en": "I don't know either. Let's ask the teacher." }] }] }] },
+
+    { "unit": 14, "lemma": "汉字", "pos": "noun", "rom": "Hànzì",
+      "senses": [{ "gloss": ["Chinese character"],
+        "examples": [
+          { "ko": "汉字很难写。", "rom": "Hànzì hěn nán xiě.", "en": "Chinese characters are hard to write.", "form": "汉字" },
+          { "ko": "我会写一百个汉字。", "rom": "Wǒ huì xiě yībǎi ge Hànzì.", "en": "I can write a hundred characters.", "form": "汉字" }],
+        "dialogues": [{ "form": "汉字", "lines": [
+          { "s": "A", "ko": "你每天学几个汉字？", "rom": "Nǐ měi tiān xué jǐ ge Hànzì?", "en": "How many characters do you learn a day?" },
+          { "s": "B", "ko": "十个，不多。", "rom": "Shí ge, bù duō.", "en": "Ten. Not many." }] }] }] },
+
+    { "unit": 14, "lemma": "听写", "pos": "verb", "rom": "tīngxiě",
+      "senses": [{ "gloss": ["dictation", "to do dictation"],
+        "examples": [
+          { "ko": "明天有听写。", "rom": "Míngtiān yǒu tīngxiě.", "en": "There's a dictation tomorrow.", "form": "听写" },
+          { "ko": "我听写全对了。", "rom": "Wǒ tīngxiě quán duì le.", "en": "I got everything right in the dictation.", "form": "听写" }],
+        "dialogues": [{ "form": "听写", "lines": [
+          { "s": "A", "ko": "今天听写哪一课？", "rom": "Jīntiān tīngxiě nǎ yī kè?", "en": "Which lesson is today's dictation on?" },
+          { "s": "B", "ko": "第三课的汉字。", "rom": "Dì sān kè de Hànzì.", "en": "The characters from Lesson 3." }] }] }] },
+
+    { "unit": 14, "lemma": "考", "pos": "verb", "rom": "kǎo",
+      "senses": [{ "gloss": ["to take a test", "to test"],
+        "examples": [
+          { "ko": "你考得怎么样？", "rom": "Nǐ kǎo de zěnmeyàng?", "en": "How did your exam go?", "form": "考" },
+          { "ko": "明天考数学。", "rom": "Míngtiān kǎo shùxué.", "en": "We have a maths test tomorrow.", "form": "考" }],
+        "dialogues": [{ "form": "考", "lines": [
+          { "s": "A", "ko": "我考了一百分！", "rom": "Wǒ kǎole yībǎi fēn!", "en": "I got a hundred!" },
+          { "s": "B", "ko": "太好了！", "rom": "Tài hǎo le!", "en": "Fantastic!" }] }] }] },
+
+    { "unit": 14, "lemma": "考试", "pos": "noun", "rom": "kǎoshì",
+      "senses": [{ "gloss": ["exam", "test", "to take an exam"],
+        "examples": [
+          { "ko": "下个星期有考试。", "rom": "Xià ge xīngqī yǒu kǎoshì.", "en": "There's an exam next week.", "form": "考试" },
+          { "ko": "这次考试不难。", "rom": "Zhè cì kǎoshì bù nán.", "en": "This exam wasn't hard.", "form": "考试" }],
+        "dialogues": [{ "form": "考试", "lines": [
+          { "s": "A", "ko": "你准备好考试了吗？", "rom": "Nǐ zhǔnbèi hǎo kǎoshì le ma?", "en": "Are you ready for the exam?" },
+          { "s": "B", "ko": "还没有，今天晚上再看看书。", "rom": "Hái méiyǒu, jīntiān wǎnshang zài kànkan shū.", "en": "Not yet, I'll study some more tonight." }] }] }] },
+
+    { "unit": 14, "lemma": "问", "pos": "verb", "rom": "wèn",
+      "senses": [{ "gloss": ["to ask"],
+        "examples": [
+          { "ko": "我可以问你一个问题吗？", "rom": "Wǒ kěyǐ wèn nǐ yī ge wèntí ma?", "en": "Can I ask you a question?", "form": "问" },
+          { "ko": "不懂就问老师。", "rom": "Bù dǒng jiù wèn lǎoshī.", "en": "If you don't understand, ask the teacher.", "form": "问" }],
+        "dialogues": [{ "form": "问", "lines": [
+          { "s": "A", "ko": "他什么时候来？", "rom": "Tā shénme shíhou lái?", "en": "When is he coming?" },
+          { "s": "B", "ko": "我不知道，你问问他吧。", "rom": "Wǒ bù zhīdào, nǐ wènwen tā ba.", "en": "I don't know. Ask him." }] }] }] },
+
+    { "unit": 14, "lemma": "回答", "pos": "verb", "rom": "huídá",
+      "senses": [{ "gloss": ["to answer", "answer"],
+        "examples": [
+          { "ko": "请回答我的问题。", "rom": "Qǐng huídá wǒ de wèntí.", "en": "Please answer my question.", "form": "回答" },
+          { "ko": "他的回答很好。", "rom": "Tā de huídá hěn hǎo.", "en": "His answer was very good.", "form": "回答" }],
+        "dialogues": [{ "form": "回答", "lines": [
+          { "s": "A", "ko": "谁来回答？", "rom": "Shéi lái huídá?", "en": "Who'd like to answer?" },
+          { "s": "B", "ko": "老师，我来！", "rom": "Lǎoshī, wǒ lái!", "en": "Me, teacher!" }] }] }] },
+
+    { "unit": 14, "lemma": "说", "pos": "verb", "rom": "shuō",
+      "senses": [{ "gloss": ["to say", "to speak"],
+        "examples": [
+          { "ko": "请你再说一次。", "rom": "Qǐng nǐ zài shuō yī cì.", "en": "Please say it again.", "form": "说" },
+          { "ko": "他说明天不来了。", "rom": "Tā shuō míngtiān bù lái le.", "en": "He said he isn't coming tomorrow.", "form": "说" }],
+        "dialogues": [{ "form": "说", "lines": [
+          { "s": "A", "ko": "对不起，你说什么？", "rom": "Duìbuqǐ, nǐ shuō shénme?", "en": "Sorry, what did you say?" },
+          { "s": "B", "ko": "我说，我们几点走？", "rom": "Wǒ shuō, wǒmen jǐ diǎn zǒu?", "en": "I said, what time are we leaving?" }] }] }] },
+
+    { "unit": 14, "lemma": "说话", "pos": "verb", "rom": "shuōhuà",
+      "senses": [{ "gloss": ["to talk", "to speak"],
+        "examples": [
+          { "ko": "他不爱说话。", "rom": "Tā bù ài shuōhuà.", "en": "He doesn't talk much.", "form": "说话" },
+          { "ko": "请大家别说话了。", "rom": "Qǐng dàjiā bié shuōhuà le.", "en": "Everyone, please stop talking.", "form": "说话" }],
+        "dialogues": [{ "form": "说话", "lines": [
+          { "s": "A", "ko": "刚才谁在说话？", "rom": "Gāngcái shéi zài shuōhuà?", "en": "Who was talking just now?" },
+          { "s": "B", "ko": "是小王和小李。", "rom": "Shì Xiǎo Wáng hé Xiǎo Lǐ.", "en": "Xiao Wang and Xiao Li." }] }] }] },
+
+    { "unit": 14, "lemma": "话", "pos": "noun", "rom": "huà",
+      "senses": [{ "gloss": ["words", "what someone says", "speech"],
+        "examples": [
+          { "ko": "我听不懂他的话。", "rom": "Wǒ tīng bù dǒng tā de huà.", "en": "I can't understand what he says.", "form": "话" },
+          { "ko": "你说的话对。", "rom": "Nǐ shuō de huà duì.", "en": "What you said is right.", "form": "话" }],
+        "dialogues": [{ "form": "话", "lines": [
+          { "s": "A", "ko": "妈妈说什么了？", "rom": "Māma shuō shénme le?", "en": "What did Mom say?" },
+          { "s": "B", "ko": "她让你听老师的话。", "rom": "Tā ràng nǐ tīng lǎoshī de huà.", "en": "She says you should listen to your teacher." }] }] }] },
+
+    { "unit": 14, "lemma": "明白", "pos": "verb", "rom": "míngbai",
+      "senses": [{ "gloss": ["to understand", "clear"],
+        "examples": [
+          { "ko": "我明白了。", "rom": "Wǒ míngbai le.", "en": "I get it.", "form": "明白" },
+          { "ko": "这个问题你明白吗？", "rom": "Zhège wèntí nǐ míngbai ma?", "en": "Do you understand this question?", "form": "明白" }],
+        "dialogues": [{ "form": "明白", "lines": [
+          { "s": "A", "ko": "我说的你明白吗？", "rom": "Wǒ shuō de nǐ míngbai ma?", "en": "Do you understand what I said?" },
+          { "s": "B", "ko": "不太明白，你再说一次吧。", "rom": "Bù tài míngbai, nǐ zài shuō yī cì ba.", "en": "Not really. Could you say it again?" }] }] }] },
+
+    { "unit": 14, "lemma": "知道", "pos": "verb", "rom": "zhīdào",
+      "senses": [{ "gloss": ["to know", "to be aware of"],
+        "examples": [
+          { "ko": "我不知道他的电话。", "rom": "Wǒ bù zhīdào tā de diànhuà.", "en": "I don't know his phone number.", "form": "知道" },
+          { "ko": "你知道他住在哪儿吗？", "rom": "Nǐ zhīdào tā zhù zài nǎr ma?", "en": "Do you know where he lives?", "form": "知道" }],
+        "dialogues": [{ "form": "知道", "lines": [
+          { "s": "A", "ko": "明天不上课，你知道吗？", "rom": "Míngtiān bù shàngkè, nǐ zhīdào ma?", "en": "There's no class tomorrow, did you know?" },
+          { "s": "B", "ko": "知道，老师说了。", "rom": "Zhīdào, lǎoshī shuō le.", "en": "Yes, the teacher told us." }] }] }] },
+
+    { "unit": 14, "lemma": "知识", "pos": "noun", "rom": "zhīshi",
+      "senses": [{ "gloss": ["knowledge"],
+        "examples": [
+          { "ko": "书里有很多知识。", "rom": "Shū li yǒu hěn duō zhīshi.", "en": "There's a lot of knowledge in books.", "form": "知识" },
+          { "ko": "他的电脑知识很多。", "rom": "Tā de diànnǎo zhīshi hěn duō.", "en": "He knows a lot about computers.", "form": "知识" }],
+        "dialogues": [{ "form": "知识", "lines": [
+          { "s": "A", "ko": "你为什么每天看书？", "rom": "Nǐ wèishénme měi tiān kàn shū?", "en": "Why do you read every day?" },
+          { "s": "B", "ko": "看书能学到很多知识。", "rom": "Kàn shū néng xuédào hěn duō zhīshi.", "en": "You learn a lot from reading." }] }] }] },
+
+    { "unit": 14, "lemma": "认真", "pos": "adjective", "rom": "rènzhēn",
+      "senses": [{ "gloss": ["serious", "conscientious", "careful"],
+        "examples": [
+          { "ko": "她工作很认真。", "rom": "Tā gōngzuò hěn rènzhēn.", "en": "She takes her work very seriously.", "form": "认真" },
+          { "ko": "请认真听。", "rom": "Qǐng rènzhēn tīng.", "en": "Please listen carefully.", "form": "认真" }],
+        "dialogues": [{ "form": "认真", "lines": [
+          { "s": "A", "ko": "这次考试你考得很好！", "rom": "Zhè cì kǎoshì nǐ kǎo de hěn hǎo!", "en": "You did really well in this exam!" },
+          { "s": "B", "ko": "谢谢，我学得很认真。", "rom": "Xièxie, wǒ xué de hěn rènzhēn.", "en": "Thanks, I studied really hard." }] }] }] }
+  ]
+}

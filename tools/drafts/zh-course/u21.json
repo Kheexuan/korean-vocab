@@ -1,0 +1,218 @@
+{ "tier": "hsk1",
+  "units": [{ "id": 21, "title": "With other people", "goal": "Help, introduce, tell, meet and wait for people." }],
+  "entries": [
+    { "unit": 21, "lemma": "帮", "pos": "verb", "rom": "bāng",
+      "note": "帮 is followed by the person, then the action: 帮我买水 'buy water for me'.",
+      "related": ["帮忙"],
+      "senses": [{ "gloss": ["to help"],
+        "examples": [
+          { "ko": "你能帮我吗？", "rom": "Nǐ néng bāng wǒ ma?", "en": "Can you help me?", "form": "帮" },
+          { "ko": "我帮妈妈做饭。", "rom": "Wǒ bāng māma zuò fàn.", "en": "I help my mom cook.", "form": "帮" }],
+        "dialogues": [{ "form": "帮", "lines": [
+          { "s": "A", "ko": "这个太重了。", "rom": "Zhège tài zhòng le.", "en": "This is too heavy." },
+          { "s": "B", "ko": "我帮你拿吧。", "rom": "Wǒ bāng nǐ ná ba.", "en": "Let me carry it for you." },
+          { "s": "A", "ko": "你真好，谢谢！", "rom": "Nǐ zhēn hǎo, xièxie!", "en": "You're so kind, thanks!" }] }] }] },
+
+    { "unit": 21, "lemma": "帮忙", "pos": "verb", "rom": "bāngmáng",
+      "note": "帮忙 takes no object: say 帮我 or 帮我一个忙, not 帮忙我.",
+      "related": ["帮"],
+      "senses": [{ "gloss": ["to help", "to do a favour"],
+        "examples": [
+          { "ko": "谢谢你来帮忙。", "rom": "Xièxie nǐ lái bāngmáng.", "en": "Thanks for coming to help.", "form": "帮忙" },
+          { "ko": "要我帮忙吗？", "rom": "Yào wǒ bāngmáng ma?", "en": "Do you need a hand?", "form": "帮忙" }],
+        "dialogues": [{ "form": "帮忙", "lines": [
+          { "s": "A", "ko": "今天客人很多，我好忙啊。", "rom": "Jīntiān kèrén hěn duō, wǒ hǎo máng a.", "en": "There are lots of guests today. I'm so busy." },
+          { "s": "B", "ko": "别急，我来帮忙。", "rom": "Bié jí, wǒ lái bāngmáng.", "en": "Don't worry, I'll help." },
+          { "s": "A", "ko": "太谢谢你了！", "rom": "Tài xièxie nǐ le!", "en": "Thanks so much!" }] }] }] },
+
+    { "unit": 21, "lemma": "送", "pos": "verb", "rom": "sòng",
+      "senses": [
+        { "gloss": ["to give (as a present)"],
+          "examples": [
+            { "ko": "我送你一本书。", "rom": "Wǒ sòng nǐ yī běn shū.", "en": "I'll give you a book.", "form": "送" },
+            { "ko": "这是朋友送我的。", "rom": "Zhè shì péngyou sòng wǒ de.", "en": "This was a present from a friend.", "form": "送" }],
+          "dialogues": [{ "form": "送", "lines": [
+            { "s": "A", "ko": "生日快乐！这个送你。", "rom": "Shēngrì kuàilè! Zhège sòng nǐ.", "en": "Happy birthday! This is for you." },
+            { "s": "B", "ko": "哇，谢谢！是什么？", "rom": "Wā, xièxie! Shì shénme?", "en": "Wow, thanks! What is it?" },
+            { "s": "A", "ko": "你打开看看。", "rom": "Nǐ dǎkāi kànkan.", "en": "Open it and see." }] }] },
+        { "gloss": ["to take (someone somewhere)", "to see off", "to deliver"],
+          "examples": [
+            { "ko": "我送你去机场。", "rom": "Wǒ sòng nǐ qù jīchǎng.", "en": "I'll take you to the airport.", "form": "送" },
+            { "ko": "爸爸每天送我上学。", "rom": "Bàba měi tiān sòng wǒ shàngxué.", "en": "Dad takes me to school every day.", "form": "送" }],
+          "dialogues": [{ "form": "送", "lines": [
+            { "s": "A", "ko": "太晚了，我送你回家吧。", "rom": "Tài wǎn le, wǒ sòng nǐ huí jiā ba.", "en": "It's late. Let me take you home." },
+            { "s": "B", "ko": "不用了，我坐出租车。", "rom": "Bùyòng le, wǒ zuò chūzūchē.", "en": "No need, I'll take a taxi." }] }] }] },
+
+    { "unit": 21, "lemma": "介绍", "pos": "verb", "rom": "jièshào",
+      "senses": [{ "gloss": ["to introduce", "to tell about"],
+        "examples": [
+          { "ko": "我来介绍一下。", "rom": "Wǒ lái jièshào yīxià.", "en": "Let me introduce everyone.", "form": "介绍" },
+          { "ko": "你给我介绍一个朋友吧。", "rom": "Nǐ gěi wǒ jièshào yī ge péngyou ba.", "en": "Introduce me to one of your friends.", "form": "介绍" }],
+        "dialogues": [{ "form": "介绍", "lines": [
+          { "s": "A", "ko": "请介绍一下你的家。", "rom": "Qǐng jièshào yīxià nǐ de jiā.", "en": "Please tell us about your family." },
+          { "s": "B", "ko": "我家有五口人。", "rom": "Wǒ jiā yǒu wǔ kǒu rén.", "en": "There are five people in my family." }] }] }] },
+
+    { "unit": 21, "lemma": "告诉", "pos": "verb", "rom": "gàosu",
+      "senses": [{ "gloss": ["to tell", "to let know"],
+        "examples": [
+          { "ko": "请告诉我你的电话。", "rom": "Qǐng gàosu wǒ nǐ de diànhuà.", "en": "Please tell me your phone number.", "form": "告诉" },
+          { "ko": "他没告诉我。", "rom": "Tā méi gàosu wǒ.", "en": "He didn't tell me.", "form": "告诉" }],
+        "dialogues": [{ "form": "告诉", "lines": [
+          { "s": "A", "ko": "你知道明天几点上课吗？", "rom": "Nǐ zhīdào míngtiān jǐ diǎn shàngkè ma?", "en": "Do you know what time class starts tomorrow?" },
+          { "s": "B", "ko": "不知道，老师没告诉我们。", "rom": "Bù zhīdào, lǎoshī méi gàosu wǒmen.", "en": "No, the teacher didn't tell us." }] }] }] },
+
+    { "unit": 21, "lemma": "见", "pos": "verb", "rom": "jiàn",
+      "related": ["见面"],
+      "senses": [{ "gloss": ["to see", "to meet"],
+        "examples": [
+          { "ko": "我们下午三点见吧。", "rom": "Wǒmen xiàwǔ sān diǎn jiàn ba.", "en": "Let's meet at three in the afternoon.", "form": "见" },
+          { "ko": "我很想见你。", "rom": "Wǒ hěn xiǎng jiàn nǐ.", "en": "I really want to see you.", "form": "见" }],
+        "dialogues": [{ "form": "见", "lines": [
+          { "s": "A", "ko": "你今天见到小李了吗？", "rom": "Nǐ jīntiān jiàndào Xiǎo Lǐ le ma?", "en": "Did you see Xiao Li today?" },
+          { "s": "B", "ko": "见到了，他在图书馆。", "rom": "Jiàndào le, tā zài túshūguǎn.", "en": "Yes, he's at the library." }] }] }] },
+
+    { "unit": 21, "lemma": "见面", "pos": "verb", "rom": "jiànmiàn",
+      "note": "见面 takes no object: 跟朋友见面 'meet a friend', not 见面朋友.",
+      "related": ["见"],
+      "senses": [{ "gloss": ["to meet (up)", "to see each other"],
+        "examples": [
+          { "ko": "我们在哪儿见面？", "rom": "Wǒmen zài nǎr jiànmiàn?", "en": "Where shall we meet?", "form": "见面" },
+          { "ko": "我跟他明天见面。", "rom": "Wǒ gēn tā míngtiān jiànmiàn.", "en": "I'm meeting him tomorrow.", "form": "见面" }],
+        "dialogues": [{ "form": "见面", "lines": [
+          { "s": "A", "ko": "我们几点见面？", "rom": "Wǒmen jǐ diǎn jiànmiàn?", "en": "What time shall we meet?" },
+          { "s": "B", "ko": "下午三点，在学校门口。", "rom": "Xiàwǔ sān diǎn, zài xuéxiào ménkǒu.", "en": "Three in the afternoon, at the school gate." },
+          { "s": "A", "ko": "好的，下午见！", "rom": "Hǎo de, xiàwǔ jiàn!", "en": "OK, see you this afternoon!" }] }] }] },
+
+    { "unit": 21, "lemma": "等", "pos": "verb", "rom": "děng",
+      "senses": [{ "gloss": ["to wait (for)"],
+        "examples": [
+          { "ko": "请等一下。", "rom": "Qǐng děng yīxià.", "en": "Please wait a moment.", "form": "等" },
+          { "ko": "我在门口等你。", "rom": "Wǒ zài ménkǒu děng nǐ.", "en": "I'll wait for you at the door.", "form": "等" }],
+        "dialogues": [{ "form": "等", "lines": [
+          { "s": "A", "ko": "你在哪儿？我等了半个小时了！", "rom": "Nǐ zài nǎr? Wǒ děng le bàn ge xiǎoshí le!", "en": "Where are you? I've been waiting for half an hour!" },
+          { "s": "B", "ko": "对不起，路上车太多了。", "rom": "Duìbuqǐ, lùshang chē tài duō le.", "en": "Sorry, the traffic is really bad." }] }] }] },
+
+    { "unit": 21, "lemma": "跟", "pos": "preposition", "rom": "gēn",
+      "note": "跟 and 和 both mean 'with' or 'and'; 跟 is more common in everyday speech.",
+      "related": ["和"],
+      "senses": [{ "gloss": ["with", "and"],
+        "examples": [
+          { "ko": "我跟妈妈去商店。", "rom": "Wǒ gēn māma qù shāngdiàn.", "en": "I'm going to the shop with Mom.", "form": "跟" },
+          { "ko": "我想跟你说一件事。", "rom": "Wǒ xiǎng gēn nǐ shuō yī jiàn shì.", "en": "I want to tell you something.", "form": "跟" }],
+        "dialogues": [{ "form": "跟", "lines": [
+          { "s": "A", "ko": "周末你跟谁一起玩儿？", "rom": "Zhōumò nǐ gēn shéi yīqǐ wánr?", "en": "Who are you hanging out with this weekend?" },
+          { "s": "B", "ko": "跟我的同学。", "rom": "Gēn wǒ de tóngxué.", "en": "With my classmates." }] }] }] },
+
+    { "unit": 21, "lemma": "和", "pos": "conjunction", "rom": "hé",
+      "note": "和 joins nouns and pronouns (我和你). It is not used to join two sentences.",
+      "related": ["跟"],
+      "senses": [{ "gloss": ["and", "with"],
+        "examples": [
+          { "ko": "我和妹妹都是学生。", "rom": "Wǒ hé mèimei dōu shì xuésheng.", "en": "My little sister and I are both students.", "form": "和" },
+          { "ko": "我要一杯茶和一个包子。", "rom": "Wǒ yào yī bēi chá hé yī ge bāozi.", "en": "I'd like a cup of tea and a steamed bun.", "form": "和" }],
+        "dialogues": [{ "form": "和", "lines": [
+          { "s": "A", "ko": "你和谁一起来的？", "rom": "Nǐ hé shéi yīqǐ lái de?", "en": "Who did you come with?" },
+          { "s": "B", "ko": "我和我哥哥。", "rom": "Wǒ hé wǒ gēge.", "en": "My older brother and me." }] }] }] },
+
+    { "unit": 21, "lemma": "一起", "pos": "adverb", "rom": "yīqǐ",
+      "related": ["一块儿"],
+      "senses": [{ "gloss": ["together"],
+        "examples": [
+          { "ko": "我们一起吃饭吧。", "rom": "Wǒmen yīqǐ chī fàn ba.", "en": "Let's eat together.", "form": "一起" },
+          { "ko": "他们一起住在上海。", "rom": "Tāmen yīqǐ zhù zài Shànghǎi.", "en": "They live together in Shanghai.", "form": "一起" }],
+        "dialogues": [{ "form": "一起", "lines": [
+          { "s": "A", "ko": "我去买咖啡，你要不要一起去？", "rom": "Wǒ qù mǎi kāfēi, nǐ yào bù yào yīqǐ qù?", "en": "I'm going for coffee. Do you want to come?" },
+          { "s": "B", "ko": "好啊，一起去吧。", "rom": "Hǎo a, yīqǐ qù ba.", "en": "Sure, let's go together." }] }] }] },
+
+    { "unit": 21, "lemma": "一块儿", "pos": "adverb", "rom": "yīkuàir",
+      "note": "一块儿 means the same as 一起 but is more casual, especially in the north.",
+      "related": ["一起"],
+      "senses": [{ "gloss": ["together"],
+        "examples": [
+          { "ko": "我们一块儿走吧。", "rom": "Wǒmen yīkuàir zǒu ba.", "en": "Let's walk together.", "form": "一块儿" },
+          { "ko": "晚上一块儿看电影？", "rom": "Wǎnshang yīkuàir kàn diànyǐng?", "en": "Want to see a movie together tonight?", "form": "一块儿" }],
+        "dialogues": [{ "form": "一块儿", "lines": [
+          { "s": "A", "ko": "中午一块儿吃饭吗？", "rom": "Zhōngwǔ yīkuàir chī fàn ma?", "en": "Lunch together?" },
+          { "s": "B", "ko": "好，十二点我去找你。", "rom": "Hǎo, shí'èr diǎn wǒ qù zhǎo nǐ.", "en": "Sure, I'll come and find you at twelve." }] }] }] },
+
+    { "unit": 21, "lemma": "男朋友", "pos": "noun", "rom": "nánpéngyou",
+      "related": ["女朋友"],
+      "senses": [{ "gloss": ["boyfriend"],
+        "examples": [
+          { "ko": "她有男朋友了。", "rom": "Tā yǒu nánpéngyou le.", "en": "She has a boyfriend now.", "form": "男朋友" },
+          { "ko": "我男朋友是医生。", "rom": "Wǒ nánpéngyou shì yīshēng.", "en": "My boyfriend is a doctor.", "form": "男朋友" }],
+        "dialogues": [{ "form": "男朋友", "lines": [
+          { "s": "A", "ko": "跟小红说话的人是谁？", "rom": "Gēn Xiǎohóng shuōhuà de rén shì shéi?", "en": "Who's that talking to Xiaohong?" },
+          { "s": "B", "ko": "是她的男朋友。", "rom": "Shì tā de nánpéngyou.", "en": "That's her boyfriend." }] }] }] },
+
+    { "unit": 21, "lemma": "女朋友", "pos": "noun", "rom": "nǚpéngyou",
+      "related": ["男朋友"],
+      "senses": [{ "gloss": ["girlfriend"],
+        "examples": [
+          { "ko": "他女朋友很漂亮。", "rom": "Tā nǚpéngyou hěn piàoliang.", "en": "His girlfriend is very pretty.", "form": "女朋友" },
+          { "ko": "我想给女朋友买花。", "rom": "Wǒ xiǎng gěi nǚpéngyou mǎi huā.", "en": "I want to buy flowers for my girlfriend.", "form": "女朋友" }],
+        "dialogues": [{ "form": "女朋友", "lines": [
+          { "s": "A", "ko": "你女朋友是哪儿人？", "rom": "Nǐ nǚpéngyou shì nǎr rén?", "en": "Where's your girlfriend from?" },
+          { "s": "B", "ko": "她是上海人。", "rom": "Tā shì Shànghǎi rén.", "en": "She's from Shanghai." }] }] }] },
+
+    { "unit": 21, "lemma": "男生", "pos": "noun", "rom": "nánshēng",
+      "related": ["女生"],
+      "senses": [{ "gloss": ["male student", "boy", "guy"],
+        "examples": [
+          { "ko": "我们班有二十个男生。", "rom": "Wǒmen bān yǒu èrshí ge nánshēng.", "en": "There are twenty boys in our class.", "form": "男生" },
+          { "ko": "那个男生是我同学。", "rom": "Nàge nánshēng shì wǒ tóngxué.", "en": "That boy is my classmate.", "form": "男生" }],
+        "dialogues": [{ "form": "男生", "lines": [
+          { "s": "A", "ko": "你们班男生多还是女生多？", "rom": "Nǐmen bān nánshēng duō háishi nǚshēng duō?", "en": "Are there more boys or girls in your class?" },
+          { "s": "B", "ko": "女生多。", "rom": "Nǚshēng duō.", "en": "More girls." }] }] }] },
+
+    { "unit": 21, "lemma": "女生", "pos": "noun", "rom": "nǚshēng",
+      "related": ["男生"],
+      "senses": [{ "gloss": ["female student", "girl"],
+        "examples": [
+          { "ko": "这个女生是新来的。", "rom": "Zhège nǚshēng shì xīn lái de.", "en": "This girl is new here.", "form": "女生" },
+          { "ko": "三个女生在打球。", "rom": "Sān ge nǚshēng zài dǎ qiú.", "en": "Three girls are playing ball.", "form": "女生" }],
+        "dialogues": [{ "form": "女生", "lines": [
+          { "s": "A", "ko": "跟你说话的女生是谁？", "rom": "Gēn nǐ shuōhuà de nǚshēng shì shéi?", "en": "Who was the girl talking to you?" },
+          { "s": "B", "ko": "她是我的同学，叫王小红。", "rom": "Tā shì wǒ de tóngxué, jiào Wáng Xiǎohóng.", "en": "She's my classmate, Wang Xiaohong." }] }] }] },
+
+    { "unit": 21, "lemma": "男孩儿", "pos": "noun", "rom": "nánháir", "forms": ["男孩"],
+      "related": ["女孩儿"],
+      "senses": [{ "gloss": ["boy"],
+        "examples": [
+          { "ko": "那个男孩儿五岁了。", "rom": "Nàge nánháir wǔ suì le.", "en": "That boy is five.", "form": "男孩儿" },
+          { "ko": "她有一个男孩儿。", "rom": "Tā yǒu yī ge nánháir.", "en": "She has a little boy.", "form": "男孩儿" }],
+        "dialogues": [{ "form": "男孩儿", "lines": [
+          { "s": "A", "ko": "你的孩子是男孩儿还是女孩儿？", "rom": "Nǐ de háizi shì nánháir háishi nǚháir?", "en": "Is your child a boy or a girl?" },
+          { "s": "B", "ko": "是男孩儿，今年三岁。", "rom": "Shì nánháir, jīnnián sān suì.", "en": "A boy. Three this year." }] }] }] },
+
+    { "unit": 21, "lemma": "女孩儿", "pos": "noun", "rom": "nǚháir", "forms": ["女孩"],
+      "related": ["男孩儿"],
+      "senses": [{ "gloss": ["girl"],
+        "examples": [
+          { "ko": "这个女孩儿很爱笑。", "rom": "Zhège nǚháir hěn ài xiào.", "en": "This girl loves to laugh.", "form": "女孩儿" },
+          { "ko": "门口有个小女孩儿。", "rom": "Ménkǒu yǒu ge xiǎo nǚháir.", "en": "There's a little girl at the door.", "form": "女孩儿" }],
+        "dialogues": [{ "form": "女孩儿", "lines": [
+          { "s": "A", "ko": "穿红衣服的女孩儿是谁？", "rom": "Chuān hóng yīfu de nǚháir shì shéi?", "en": "Who's the girl in red?" },
+          { "s": "B", "ko": "是我妹妹。", "rom": "Shì wǒ mèimei.", "en": "That's my little sister." }] }] }] },
+
+    { "unit": 21, "lemma": "小朋友", "pos": "noun", "rom": "xiǎopéngyou",
+      "note": "Adults often call a child they don't know 小朋友, like 'little one'.",
+      "senses": [{ "gloss": ["child", "kid"],
+        "examples": [
+          { "ko": "小朋友，你几岁了？", "rom": "Xiǎopéngyou, nǐ jǐ suì le?", "en": "How old are you, little one?", "form": "小朋友" },
+          { "ko": "公园里有很多小朋友。", "rom": "Gōngyuán li yǒu hěn duō xiǎopéngyou.", "en": "There are lots of kids in the park.", "form": "小朋友" }],
+        "dialogues": [{ "form": "小朋友", "lines": [
+          { "s": "A", "ko": "小朋友，你叫什么名字？", "rom": "Xiǎopéngyou, nǐ jiào shénme míngzi?", "en": "What's your name, little one?" },
+          { "s": "B", "ko": "我叫小明。", "rom": "Wǒ jiào Xiǎo Míng.", "en": "I'm Xiao Ming." }] }] }] },
+
+    { "unit": 21, "lemma": "开玩笑", "pos": "verb", "rom": "kāi wánxiào",
+      "senses": [{ "gloss": ["to joke", "to be kidding"],
+        "examples": [
+          { "ko": "我是开玩笑的。", "rom": "Wǒ shì kāi wánxiào de.", "en": "I was only joking.", "form": "开玩笑" },
+          { "ko": "别开玩笑了！", "rom": "Bié kāi wánxiào le!", "en": "Stop kidding around!", "form": "开玩笑" }],
+        "dialogues": [{ "form": "开玩笑", "lines": [
+          { "s": "A", "ko": "我明天去北京工作。", "rom": "Wǒ míngtiān qù Běijīng gōngzuò.", "en": "I'm going to work in Beijing tomorrow." },
+          { "s": "B", "ko": "真的吗？你不是开玩笑吧？", "rom": "Zhēn de ma? Nǐ bù shì kāi wánxiào ba?", "en": "Really? You're not joking, are you?" },
+          { "s": "A", "ko": "不是，是真的。", "rom": "Bù shì, shì zhēn de.", "en": "No, it's true." }] }] }] }
+  ]
+}

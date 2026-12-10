@@ -116,7 +116,7 @@ function wordHeader(e: Entry, big = true): string {
 }
 
 // Word-by-word breakdown of each example (built by tools/breakdown.py from data/lexicon.json).
-interface Part { f: string; g: string; id?: string }
+interface Part { f: string; g: string; id?: string; r?: string }
 interface WordParts { w: string; p: Part[] }
 let breakdown: Record<string, WordParts[]> = {};
 const exampleKeys = new Map<object, string>();
@@ -145,13 +145,15 @@ function breakdownHtml(ex: object): string {
   if (!words?.length) return '';
   const part = (p: Part) => {
     const ko = `<span class="bd-ko" ${la}>${esc(p.f)}</span>`;
-    return `<span class="bd-part">${p.id ? `<a href="#word=${p.id}">${ko}</a>` : ko} ${grammarGloss(p)}</span>`;
+    const py = p.r ? ` <span class="bd-r">${esc(p.r)}</span>` : '';
+    return `<span class="bd-part">${p.id ? `<a href="#word=${p.id}">${ko}</a>` : ko}${py} ${grammarGloss(p)}</span>`;
   };
   return `
     <details class="bd">
       <summary>${t('Word by word')} ${icon.chevron()}</summary>
       <ul>${words
-        .map((w) => `<li><span class="bd-w" ${la}>${esc(w.w)}</span><span class="bd-parts">${w.p.map(part).join('<span class="bd-plus">+</span>')}</span></li>`)
+        // Chinese words are one piece each, so the word is not repeated before its part.
+        .map((w) => `<li>${course.id === 'zh' && w.p.length === 1 ? '' : `<span class="bd-w" ${la}>${esc(w.w)}</span>`}<span class="bd-parts">${w.p.map(part).join('<span class="bd-plus">+</span>')}</span></li>`)
         .join('')}</ul>
     </details>`;
 }
@@ -1147,7 +1149,7 @@ function renderGrammarList() {
           </section>`
         : '';
     })()}
-    <p class="muted g-intro">${t('Words carry meaning, but the endings and little words stuck to them tell you who did what, when, and why. Start at the top: each one builds on the last.')}</p>
+    <p class="muted g-intro">${(course.id === 'zh' ? t('Chinese words never change their form: word order and little words like 了, 吗 and 的 do the work. Start at the top: each one builds on the last.') : t('Words carry meaning, but the endings and little words stuck to them tell you who did what, when, and why. Start at the top: each one builds on the last.'))}</p>
     ${(grammar.sets?.map((x): [string, number, number] => [x.name, x.from, x.to]) ?? GRAMMAR_SETS).map(([name, from, to]) => {
       const set = grammar.points.slice(from, to);
       if (!set.length) return '';
@@ -2278,7 +2280,7 @@ async function chooseLang(l: Lang) {
  * Courses offered on the first-launch picker and in Settings. Chinese is added once every HSK 1
  * word is in; until then it can be opened with #course=zh (and #course=ko goes back).
  */
-const OFFERED_COURSES: CourseId[] = ['ko'];
+const OFFERED_COURSES: CourseId[] = ['ko', 'zh'];
 
 function chooseCourse(c: CourseId) {
   try {

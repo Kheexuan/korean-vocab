@@ -26,8 +26,8 @@ const check = (key, text, rom) => {
   chars.forEach((c, i) => {
     const a = mine[i];
     const b = theirs[i] ?? '';
-    if (!a || untone(a).plain.replace(/r$/, '') === untone(b).plain && (untone(a).tones === untone(b).tones || loose(c, a, b))) return;
-    if (untone(a).plain.replace(/r$/, '') === untone(b).plain.replace('v', 'ü') && untone(a).tones === untone(b).tones) return;
+    if (!a || untone(a).plain.replace(/(?<!^e)r$/, '') === untone(b).plain && (untone(a).tones === untone(b).tones || loose(c, a, b))) return;
+    if (untone(a).plain.replace(/(?<!^e)r$/, '') === untone(b).plain.replace('v', 'ü') && untone(a).tones === untone(b).tones) return;
     if (accepted.has(`${c}:${a}`)) return;
     diffs++;
     console.log(`${key}\t${c}\tdraft ${a}\tpinyin-pro ${b}\t${text}`);

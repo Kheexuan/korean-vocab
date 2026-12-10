@@ -1,0 +1,195 @@
+{
+  "tier": "hsk1",
+  "units": [{ "id": 20, "title": "Seeing, finding and remembering", "goal": "Say you saw, heard, found, remembered or forgot something." }],
+  "entries": [
+    { "unit": 20, "lemma": "看见", "pos": "verb", "rom": "kànjiàn", "related": ["看", "看到"],
+      "note": "看 is to look; 看见 and 看到 are to actually see. They are close; 看到 also means \"to get to see\".",
+      "senses": [{ "gloss": ["to see", "to catch sight of"],
+        "examples": [
+          { "ko": "我看见他了。", "rom": "Wǒ kànjiàn tā le.", "en": "I saw him.", "form": "看见" },
+          { "ko": "你看见我的手机了吗？", "rom": "Nǐ kànjiàn wǒ de shǒujī le ma?", "en": "Have you seen my phone?", "form": "看见" }],
+        "dialogues": [{ "form": "看见", "lines": [
+          { "s": "A", "ko": "你看见小王了吗？", "rom": "Nǐ kànjiàn Xiǎo Wáng le ma?", "en": "Have you seen Xiao Wang?" },
+          { "s": "B", "ko": "看见了，他在楼下。", "rom": "Kànjiàn le, tā zài lóuxià.", "en": "Yes, he's downstairs." }] }] }] },
+
+    { "unit": 20, "lemma": "看到", "pos": "verb", "rom": "kàndào", "related": ["看见"],
+      "senses": [{ "gloss": ["to see", "to get to see"],
+        "examples": [
+          { "ko": "我在电视上看到你了！", "rom": "Wǒ zài diànshì shang kàndào nǐ le!", "en": "I saw you on TV!", "form": "看到" },
+          { "ko": "很高兴看到你。", "rom": "Hěn gāoxìng kàndào nǐ.", "en": "It's good to see you.", "form": "看到" }],
+        "dialogues": [{ "form": "看到", "lines": [
+          { "s": "A", "ko": "我到了，可是没看到你。", "rom": "Wǒ dào le, kěshì méi kàndào nǐ.", "en": "I'm here, but I can't see you." },
+          { "s": "B", "ko": "我在门口，穿白衣服。", "rom": "Wǒ zài ménkǒu, chuān bái yīfu.", "en": "I'm at the entrance, in white." }] }] }] },
+
+    { "unit": 20, "lemma": "听见", "pos": "verb", "rom": "tīngjiàn", "related": ["听", "听到"],
+      "senses": [{ "gloss": ["to hear"],
+        "examples": [
+          { "ko": "你听见了吗？有人在叫你。", "rom": "Nǐ tīngjiàn le ma? Yǒu rén zài jiào nǐ.", "en": "Did you hear that? Someone's calling you.", "form": "听见" },
+          { "ko": "我没听见你说什么。", "rom": "Wǒ méi tīngjiàn nǐ shuō shénme.", "en": "I didn't hear what you said.", "form": "听见" }],
+        "dialogues": [{ "form": "听见", "lines": [
+          { "s": "A", "ko": "你听见什么了吗？", "rom": "Nǐ tīngjiàn shénme le ma?", "en": "Did you hear something?" },
+          { "s": "B", "ko": "没有，什么也没听见。", "rom": "Méiyǒu, shénme yě méi tīngjiàn.", "en": "No, I didn't hear anything." }] }] }] },
+
+    { "unit": 20, "lemma": "听到", "pos": "verb", "rom": "tīngdào", "related": ["听见"],
+      "senses": [{ "gloss": ["to hear"],
+        "examples": [
+          { "ko": "我听到外面有人说话。", "rom": "Wǒ tīngdào wàimiàn yǒu rén shuōhuà.", "en": "I can hear people talking outside.", "form": "听到" },
+          { "ko": "我听到这个歌就想家。", "rom": "Wǒ tīngdào zhège gē jiù xiǎng jiā.", "en": "Whenever I hear this song, I get homesick.", "form": "听到" }],
+        "dialogues": [{ "form": "听到", "lines": [
+          { "s": "A", "ko": "喂，你能听到我吗？", "rom": "Wèi, nǐ néng tīngdào wǒ ma?", "en": "Hello, can you hear me?" },
+          { "s": "B", "ko": "能，你说吧。", "rom": "Néng, nǐ shuō ba.", "en": "Yes, go ahead." }] }] }] },
+
+    { "unit": 20, "lemma": "找", "pos": "verb", "rom": "zhǎo", "related": ["找到"],
+      "senses": [{ "gloss": ["to look for", "to go and see (someone)"],
+        "examples": [
+          { "ko": "你在找什么？", "rom": "Nǐ zài zhǎo shénme?", "en": "What are you looking for?", "form": "找" },
+          { "ko": "我去找王老师。", "rom": "Wǒ qù zhǎo Wáng lǎoshī.", "en": "I'm going to see Teacher Wang.", "form": "找" }],
+        "dialogues": [{ "form": "找", "lines": [
+          { "s": "A", "ko": "您找谁？", "rom": "Nín zhǎo shéi?", "en": "Who are you looking for?" },
+          { "s": "B", "ko": "我找李明，他在家吗？", "rom": "Wǒ zhǎo Lǐ Míng, tā zài jiā ma?", "en": "I'm looking for Li Ming. Is he home?" }] }] }] },
+
+    { "unit": 20, "lemma": "找到", "pos": "verb", "rom": "zhǎodào", "related": ["找"],
+      "senses": [{ "gloss": ["to find"],
+        "examples": [
+          { "ko": "我找到我的包了。", "rom": "Wǒ zhǎodào wǒ de bāo le.", "en": "I've found my bag.", "form": "找到" },
+          { "ko": "他在北京找到了工作。", "rom": "Tā zài Běijīng zhǎodào le gōngzuò.", "en": "He found a job in Beijing.", "form": "找到" }],
+        "dialogues": [{ "form": "找到", "lines": [
+          { "s": "A", "ko": "你的手机找到了吗？", "rom": "Nǐ de shǒujī zhǎodào le ma?", "en": "Did you find your phone?" },
+          { "s": "B", "ko": "找到了，在床上。", "rom": "Zhǎodào le, zài chuáng shang.", "en": "Yes, it was on the bed." }] }] }] },
+
+    { "unit": 20, "lemma": "得到", "pos": "verb", "rom": "dédào",
+      "senses": [{ "gloss": ["to get", "to receive", "to obtain"],
+        "examples": [
+          { "ko": "我从老师那儿得到了很多帮助。", "rom": "Wǒ cóng lǎoshī nàr dédào le hěn duō bāngzhù.", "en": "I got a lot of help from my teacher.", "form": "得到" },
+          { "ko": "这个东西你是怎么得到的？", "rom": "Zhège dōngxi nǐ shì zěnme dédào de?", "en": "How did you get hold of this?", "form": "得到" }],
+        "dialogues": [{ "form": "得到", "lines": [
+          { "s": "A", "ko": "我得到了两张电影票！", "rom": "Wǒ dédào le liǎng zhāng diànyǐngpiào!", "en": "I got two cinema tickets!" },
+          { "s": "B", "ko": "太好了，我们一起去吧！", "rom": "Tài hǎo le, wǒmen yīqǐ qù ba!", "en": "Great, let's go together!" }] }] }] },
+
+    { "unit": 20, "lemma": "记", "pos": "verb", "rom": "jì", "related": ["记得", "记住"],
+      "senses": [{ "gloss": ["to write down", "to note", "to memorize"],
+        "examples": [
+          { "ko": "你记一下我的手机号。", "rom": "Nǐ jì yīxià wǒ de shǒujī hào.", "en": "Take down my mobile number.", "form": "记" },
+          { "ko": "我记了很多新字。", "rom": "Wǒ jì le hěn duō xīn zì.", "en": "I've learned lots of new characters.", "form": "记" }],
+        "dialogues": [{ "form": "记", "lines": [
+          { "s": "A", "ko": "老师说的你记了吗？", "rom": "Lǎoshī shuō de nǐ jì le ma?", "en": "Did you write down what the teacher said?" },
+          { "s": "B", "ko": "记了，都在本子上。", "rom": "Jì le, dōu zài běnzi shang.", "en": "Yes, it's all in my notebook." }] }] }] },
+
+    { "unit": 20, "lemma": "记得", "pos": "verb", "rom": "jìde", "related": ["记住", "忘"],
+      "note": "记得 is to still remember something; 记住 is to fix it in your memory.",
+      "senses": [{ "gloss": ["to remember"],
+        "examples": [
+          { "ko": "你还记得我吗？", "rom": "Nǐ hái jìde wǒ ma?", "en": "Do you still remember me?", "form": "记得" },
+          { "ko": "我不记得他的名字了。", "rom": "Wǒ bù jìde tā de míngzi le.", "en": "I can't remember his name.", "form": "记得" }],
+        "dialogues": [{ "form": "记得", "lines": [
+          { "s": "A", "ko": "记得明天早点儿来。", "rom": "Jìde míngtiān zǎo diǎnr lái.", "en": "Remember to come early tomorrow." },
+          { "s": "B", "ko": "好，我记得。", "rom": "Hǎo, wǒ jìde.", "en": "OK, I won't forget." }] }] }] },
+
+    { "unit": 20, "lemma": "记住", "pos": "verb", "rom": "jìzhu", "related": ["记得"],
+      "senses": [{ "gloss": ["to remember", "to memorize", "to learn by heart"],
+        "examples": [
+          { "ko": "我记住你的电话了。", "rom": "Wǒ jìzhu nǐ de diànhuà le.", "en": "I've memorized your number.", "form": "记住" },
+          { "ko": "这些字你要记住。", "rom": "Zhèxiē zì nǐ yào jìzhu.", "en": "You need to learn these characters.", "form": "记住" }],
+        "dialogues": [{ "form": "记住", "lines": [
+          { "s": "A", "ko": "我家在三楼，记住了吗？", "rom": "Wǒ jiā zài sān lóu, jìzhu le ma?", "en": "My place is on the third floor, got it?" },
+          { "s": "B", "ko": "记住了。", "rom": "Jìzhu le.", "en": "Got it." }] }] }] },
+
+    { "unit": 20, "lemma": "忘", "pos": "verb", "rom": "wàng", "related": ["忘记", "记得"],
+      "senses": [{ "gloss": ["to forget", "to leave (something) behind"],
+        "examples": [
+          { "ko": "我忘了他叫什么。", "rom": "Wǒ wàng le tā jiào shénme.", "en": "I've forgotten his name.", "form": "忘" },
+          { "ko": "别忘了买水果。", "rom": "Bié wàng le mǎi shuǐguǒ.", "en": "Don't forget to buy fruit.", "form": "忘" }],
+        "dialogues": [{ "form": "忘", "lines": [
+          { "s": "A", "ko": "门票呢？", "rom": "Ménpiào ne?", "en": "Where are the tickets?" },
+          { "s": "B", "ko": "不好，我忘在家里了！", "rom": "Bù hǎo, wǒ wàng zài jiā li le!", "en": "Oh no, I left them at home!" }] }] }] },
+
+    { "unit": 20, "lemma": "忘记", "pos": "verb", "rom": "wàngjì", "related": ["忘"],
+      "senses": [{ "gloss": ["to forget"],
+        "examples": [
+          { "ko": "我忘记带钱了。", "rom": "Wǒ wàngjì dài qián le.", "en": "I forgot to bring money.", "form": "忘记" },
+          { "ko": "我不会忘记这一天。", "rom": "Wǒ bù huì wàngjì zhè yī tiān.", "en": "I'll never forget this day.", "form": "忘记" }],
+        "dialogues": [{ "form": "忘记", "lines": [
+          { "s": "A", "ko": "你今天怎么没来上课？", "rom": "Nǐ jīntiān zěnme méi lái shàngkè?", "en": "Why weren't you in class today?" },
+          { "s": "B", "ko": "我忘记今天有课了。", "rom": "Wǒ wàngjì jīntiān yǒu kè le.", "en": "I forgot I had class today." }] }] }] },
+
+    { "unit": 20, "lemma": "觉得", "pos": "verb", "rom": "juéde",
+      "senses": [{ "gloss": ["to think", "to feel", "to find"],
+        "examples": [
+          { "ko": "我觉得这个很好吃。", "rom": "Wǒ juéde zhège hěn hǎochī.", "en": "I think this is delicious.", "form": "觉得" },
+          { "ko": "你觉得冷吗？", "rom": "Nǐ juéde lěng ma?", "en": "Do you feel cold?", "form": "觉得" }],
+        "dialogues": [{ "form": "觉得", "lines": [
+          { "s": "A", "ko": "你觉得这件衣服怎么样？", "rom": "Nǐ juéde zhè jiàn yīfu zěnmeyàng?", "en": "What do you think of this top?" },
+          { "s": "B", "ko": "我觉得有点儿大。", "rom": "Wǒ juéde yǒudiǎnr dà.", "en": "I think it's a bit big." }] }] }] },
+
+    { "unit": 20, "lemma": "想", "pos": "verb", "rom": "xiǎng",
+      "senses": [
+        { "gloss": ["to want to", "would like to"],
+          "examples": [
+            { "ko": "我想去北京学中文。", "rom": "Wǒ xiǎng qù Běijīng xué Zhōngwén.", "en": "I want to go to Beijing to study Chinese.", "form": "想" },
+            { "ko": "你想喝点儿什么？", "rom": "Nǐ xiǎng hē diǎnr shénme?", "en": "What would you like to drink?", "form": "想" }],
+          "dialogues": [{ "form": "想", "lines": [
+            { "s": "A", "ko": "你想看什么电影？", "rom": "Nǐ xiǎng kàn shénme diànyǐng?", "en": "What film do you want to see?" },
+            { "s": "B", "ko": "都可以，你看吧。", "rom": "Dōu kěyǐ, nǐ kàn ba.", "en": "Anything's fine, you choose." }] }] },
+        { "gloss": ["to miss", "to think (about)"],
+          "examples": [
+            { "ko": "我很想家。", "rom": "Wǒ hěn xiǎng jiā.", "en": "I really miss home.", "form": "想" },
+            { "ko": "你在想什么？", "rom": "Nǐ zài xiǎng shénme?", "en": "What are you thinking about?", "form": "想" }],
+          "dialogues": [{ "form": "想", "lines": [
+            { "s": "A", "ko": "妈妈，我想你了。", "rom": "Māma, wǒ xiǎng nǐ le.", "en": "Mom, I miss you." },
+            { "s": "B", "ko": "我也想你，早点儿回家吧。", "rom": "Wǒ yě xiǎng nǐ, zǎo diǎnr huí jiā ba.", "en": "I miss you too. Come home soon." }] }] }] },
+
+    { "unit": 20, "lemma": "用", "pos": "verb", "rom": "yòng", "related": ["有用"],
+      "senses": [{ "gloss": ["to use"],
+        "examples": [
+          { "ko": "我可以用一下你的电话吗？", "rom": "Wǒ kěyǐ yòng yīxià nǐ de diànhuà ma?", "en": "Could I use your phone for a moment?", "form": "用" },
+          { "ko": "我用手机买东西。", "rom": "Wǒ yòng shǒujī mǎi dōngxi.", "en": "I pay for things with my phone.", "form": "用" }],
+        "dialogues": [{ "form": "用", "lines": [
+          { "s": "A", "ko": "这个怎么用？", "rom": "Zhège zěnme yòng?", "en": "How do you use this?" },
+          { "s": "B", "ko": "我来教你。", "rom": "Wǒ lái jiāo nǐ.", "en": "Let me show you." }] }] }] },
+
+    { "unit": 20, "lemma": "有用", "pos": "adjective", "rom": "yǒuyòng", "related": ["用"],
+      "senses": [{ "gloss": ["useful"],
+        "examples": [
+          { "ko": "这本书很有用。", "rom": "Zhè běn shū hěn yǒuyòng.", "en": "This book is very useful.", "form": "有用" },
+          { "ko": "学中文很有用。", "rom": "Xué Zhōngwén hěn yǒuyòng.", "en": "Learning Chinese is very useful.", "form": "有用" }],
+        "dialogues": [{ "form": "有用", "lines": [
+          { "s": "A", "ko": "你觉得这个有用吗？", "rom": "Nǐ juéde zhège yǒuyòng ma?", "en": "Do you think this is useful?" },
+          { "s": "B", "ko": "非常有用，谢谢你！", "rom": "Fēicháng yǒuyòng, xièxie nǐ!", "en": "Very useful, thank you!" }] }] }] },
+
+    { "unit": 20, "lemma": "试", "pos": "verb", "rom": "shì",
+      "senses": [{ "gloss": ["to try", "to try on"],
+        "examples": [
+          { "ko": "我可以试一下吗？", "rom": "Wǒ kěyǐ shì yīxià ma?", "en": "Can I try it?", "form": "试" },
+          { "ko": "你试试这个菜。", "rom": "Nǐ shìshi zhège cài.", "en": "Try this dish.", "form": "试" }],
+        "dialogues": [{ "form": "试", "lines": [
+          { "s": "A", "ko": "这件衣服可以试吗？", "rom": "Zhè jiàn yīfu kěyǐ shì ma?", "en": "Can I try this on?" },
+          { "s": "B", "ko": "可以，请到这边来。", "rom": "Kěyǐ, qǐng dào zhèbiān lái.", "en": "Of course, this way please." }] }] }] },
+
+    { "unit": 20, "lemma": "拿", "pos": "verb", "rom": "ná",
+      "senses": [{ "gloss": ["to take", "to hold", "to carry", "to fetch"],
+        "examples": [
+          { "ko": "你拿这个，我拿那个。", "rom": "Nǐ ná zhège, wǒ ná nàge.", "en": "You take this one, I'll take that one.", "form": "拿" },
+          { "ko": "我去拿一下手机。", "rom": "Wǒ qù ná yīxià shǒujī.", "en": "I'll just go and get my phone.", "form": "拿" }],
+        "dialogues": [{ "form": "拿", "lines": [
+          { "s": "A", "ko": "我来帮你拿吧。", "rom": "Wǒ lái bāng nǐ ná ba.", "en": "Let me carry that for you." },
+          { "s": "B", "ko": "不用，不重。", "rom": "Bù yòng, bù zhòng.", "en": "No need, it's not heavy." }] }] }] },
+
+    { "unit": 20, "lemma": "放", "pos": "verb", "rom": "fàng",
+      "senses": [{ "gloss": ["to put", "to place", "to leave"],
+        "examples": [
+          { "ko": "书放在桌子上吧。", "rom": "Shū fàng zài zhuōzi shang ba.", "en": "Put the books on the table.", "form": "放" },
+          { "ko": "你的包放在哪儿了？", "rom": "Nǐ de bāo fàng zài nǎr le?", "en": "Where did you put your bag?", "form": "放" }],
+        "dialogues": [{ "form": "放", "lines": [
+          { "s": "A", "ko": "这些东西放哪儿？", "rom": "Zhèxiē dōngxi fàng nǎr?", "en": "Where shall I put these things?" },
+          { "s": "B", "ko": "放门口就行。", "rom": "Fàng ménkǒu jiù xíng.", "en": "Just leave them by the door." }] }] }] },
+
+    { "unit": 20, "lemma": "关", "pos": "verb", "rom": "guān",
+      "senses": [{ "gloss": ["to close", "to shut", "to turn off"],
+        "examples": [
+          { "ko": "请关门。", "rom": "Qǐng guān mén.", "en": "Please close the door.", "form": "关" },
+          { "ko": "上课的时候请关手机。", "rom": "Shàngkè de shíhou qǐng guān shǒujī.", "en": "Please turn off your phone during class.", "form": "关" }],
+        "dialogues": [{ "form": "关", "lines": [
+          { "s": "A", "ko": "有点儿冷，把门关上吧。", "rom": "Yǒudiǎnr lěng, bǎ mén guānshang ba.", "en": "It's a bit cold, shut the door." },
+          { "s": "B", "ko": "好，我来关。", "rom": "Hǎo, wǒ lái guān.", "en": "OK, I'll do it." }] }] }] }
+  ]
+}

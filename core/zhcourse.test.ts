@@ -42,3 +42,11 @@ describe.skipIf(!has)('Chinese course data', () => {
     expect(missing).toEqual([]);
   });
 });
+
+describe.skipIf(!has || !existsSync(new URL('grammar.json', dir)))('Chinese grammar', () => {
+  it('tags only words that are in the course', () => {
+    const ids = new Set(load<Vocab>('vocab.json').entries.map((e) => e.id));
+    const grammar = load<{ points: { id: string; tags: { id?: string }[] }[] }>('grammar.json');
+    expect(grammar.points.flatMap((p) => p.tags.filter((t) => !t.id || !ids.has(t.id)).map(() => p.id))).toEqual([]);
+  });
+});

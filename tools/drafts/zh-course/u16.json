@@ -1,0 +1,187 @@
+{
+  "tier": "hsk1",
+  "units": [{ "id": 16, "title": "Home and things", "goal": "Name rooms and things at home, and make a phone call." }],
+  "entries": [
+    { "unit": 16, "lemma": "房子", "pos": "noun", "rom": "fángzi", "related": ["房间"],
+      "senses": [{ "gloss": ["house", "home", "flat"],
+        "examples": [
+          { "ko": "他家的房子很大。", "rom": "Tā jiā de fángzi hěn dà.", "en": "His family's house is big.", "form": "房子" },
+          { "ko": "我们想在北京买房子。", "rom": "Wǒmen xiǎng zài Běijīng mǎi fángzi.", "en": "We want to buy a home in Beijing.", "form": "房子" }],
+        "dialogues": [{ "form": "房子", "lines": [
+          { "s": "A", "ko": "你住的房子大吗？", "rom": "Nǐ zhù de fángzi dà ma?", "en": "Is the place you live in big?" },
+          { "s": "B", "ko": "不大，只有两个房间。", "rom": "Bù dà, zhǐ yǒu liǎng ge fángjiān.", "en": "Not really, it only has two rooms." }] }] }] },
+
+    { "unit": 16, "lemma": "房间", "pos": "noun", "rom": "fángjiān",
+      "senses": [{ "gloss": ["room"],
+        "examples": [
+          { "ko": "我的房间在楼上。", "rom": "Wǒ de fángjiān zài lóushàng.", "en": "My room is upstairs.", "form": "房间" },
+          { "ko": "这个房间很干净。", "rom": "Zhège fángjiān hěn gānjìng.", "en": "This room is very clean.", "form": "房间" }],
+        "dialogues": [{ "form": "房间", "lines": [
+          { "s": "A", "ko": "请问，我的房间是几号？", "rom": "Qǐngwèn, wǒ de fángjiān shì jǐ hào?", "en": "Excuse me, what number is my room?" },
+          { "s": "B", "ko": "八零六，在八楼。", "rom": "Bā líng liù, zài bā lóu.", "en": "806, on the eighth floor." }] }] }] },
+
+    { "unit": 16, "lemma": "门", "pos": "noun", "rom": "mén",
+      "senses": [{ "gloss": ["door", "gate"],
+        "examples": [
+          { "ko": "请开一下门。", "rom": "Qǐng kāi yīxià mén.", "en": "Please open the door.", "form": "门" },
+          { "ko": "门开着，你进来吧。", "rom": "Mén kāizhe, nǐ jìnlai ba.", "en": "The door's open, come in.", "form": "门" }],
+        "dialogues": [{ "form": "门", "lines": [
+          { "s": "A", "ko": "有人在门外。", "rom": "Yǒu rén zài mén wài.", "en": "There's someone at the door." },
+          { "s": "B", "ko": "我去开门。", "rom": "Wǒ qù kāi mén.", "en": "I'll get it." }] }] }] },
+
+    { "unit": 16, "lemma": "门口", "pos": "noun", "rom": "ménkǒu",
+      "senses": [{ "gloss": ["entrance", "doorway", "gate"],
+        "examples": [
+          { "ko": "我在学校门口等你。", "rom": "Wǒ zài xuéxiào ménkǒu děng nǐ.", "en": "I'll wait for you at the school gate.", "form": "门口" },
+          { "ko": "门口有很多人。", "rom": "Ménkǒu yǒu hěn duō rén.", "en": "There are a lot of people at the entrance.", "form": "门口" }],
+        "dialogues": [{ "form": "门口", "lines": [
+          { "s": "A", "ko": "你在哪儿呢？", "rom": "Nǐ zài nǎr ne?", "en": "Where are you?" },
+          { "s": "B", "ko": "我在饭店门口。", "rom": "Wǒ zài fàndiàn ménkǒu.", "en": "I'm at the restaurant entrance." }] }] }] },
+
+    { "unit": 16, "lemma": "楼", "pos": "noun", "rom": "lóu",
+      "senses": [{ "gloss": ["building", "floor (of a building)"],
+        "examples": [
+          { "ko": "我家住在六楼。", "rom": "Wǒ jiā zhù zài liù lóu.", "en": "We live on the sixth floor.", "form": "楼" },
+          { "ko": "前面那个楼是医院。", "rom": "Qiánmiàn nàge lóu shì yīyuàn.", "en": "The building in front is the hospital.", "form": "楼" }],
+        "dialogues": [{ "form": "楼", "lines": [
+          { "s": "A", "ko": "你们的教室在几楼？", "rom": "Nǐmen de jiàoshì zài jǐ lóu?", "en": "Which floor is your classroom on?" },
+          { "s": "B", "ko": "在三楼。", "rom": "Zài sān lóu.", "en": "On the third floor." }] }] }] },
+
+    { "unit": 16, "lemma": "楼上", "pos": "noun", "rom": "lóushàng", "related": ["楼下"],
+      "senses": [{ "gloss": ["upstairs"],
+        "examples": [
+          { "ko": "楼上有人在唱歌。", "rom": "Lóushàng yǒu rén zài chànggē.", "en": "Someone upstairs is singing.", "form": "楼上" },
+          { "ko": "妈妈在楼上睡觉。", "rom": "Māma zài lóushàng shuìjiào.", "en": "Mom is sleeping upstairs.", "form": "楼上" }],
+        "dialogues": [{ "form": "楼上", "lines": [
+          { "s": "A", "ko": "小红呢？", "rom": "Xiǎohóng ne?", "en": "Where's Xiaohong?" },
+          { "s": "B", "ko": "她在楼上看书。", "rom": "Tā zài lóushàng kàn shū.", "en": "She's upstairs reading." }] }] }] },
+
+    { "unit": 16, "lemma": "楼下", "pos": "noun", "rom": "lóuxià", "related": ["楼上"],
+      "senses": [{ "gloss": ["downstairs"],
+        "examples": [
+          { "ko": "楼下有一个小商店。", "rom": "Lóuxià yǒu yī ge xiǎo shāngdiàn.", "en": "There's a little shop downstairs.", "form": "楼下" },
+          { "ko": "我在楼下等你。", "rom": "Wǒ zài lóuxià děng nǐ.", "en": "I'll wait for you downstairs.", "form": "楼下" }],
+        "dialogues": [{ "form": "楼下", "lines": [
+          { "s": "A", "ko": "车来了吗？", "rom": "Chē lái le ma?", "en": "Is the car here?" },
+          { "s": "B", "ko": "来了，就在楼下。", "rom": "Lái le, jiù zài lóuxià.", "en": "Yes, it's right downstairs." }] }] }] },
+
+    { "unit": 16, "lemma": "床", "pos": "noun", "rom": "chuáng",
+      "senses": [{ "gloss": ["bed"],
+        "examples": [
+          { "ko": "我的床很小。", "rom": "Wǒ de chuáng hěn xiǎo.", "en": "My bed is small.", "form": "床" },
+          { "ko": "他十一点上床睡觉。", "rom": "Tā shíyī diǎn shàng chuáng shuìjiào.", "en": "He goes to bed at eleven.", "form": "床" }],
+        "dialogues": [{ "form": "床", "lines": [
+          { "s": "A", "ko": "你起床了吗？", "rom": "Nǐ qǐchuáng le ma?", "en": "Are you up?" },
+          { "s": "B", "ko": "还没有，我还在床上。", "rom": "Hái méiyǒu, wǒ hái zài chuáng shang.", "en": "Not yet, I'm still in bed." }] }] }] },
+
+    { "unit": 16, "lemma": "桌子", "pos": "noun", "rom": "zhuōzi",
+      "senses": [{ "gloss": ["table", "desk"],
+        "examples": [
+          { "ko": "书在桌子上。", "rom": "Shū zài zhuōzi shang.", "en": "The book is on the table.", "form": "桌子" },
+          { "ko": "这张桌子是新的。", "rom": "Zhè zhāng zhuōzi shì xīn de.", "en": "This table is new.", "form": "桌子" }],
+        "dialogues": [{ "form": "桌子", "lines": [
+          { "s": "A", "ko": "我的杯子呢？", "rom": "Wǒ de bēizi ne?", "en": "Where's my cup?" },
+          { "s": "B", "ko": "在桌子上，你看。", "rom": "Zài zhuōzi shang, nǐ kàn.", "en": "On the table, look." }] }] }] },
+
+    { "unit": 16, "lemma": "电脑", "pos": "noun", "rom": "diànnǎo",
+      "senses": [{ "gloss": ["computer"],
+        "examples": [
+          { "ko": "我每天用电脑工作。", "rom": "Wǒ měitiān yòng diànnǎo gōngzuò.", "en": "I work on a computer every day.", "form": "电脑" },
+          { "ko": "这个电脑太贵了。", "rom": "Zhège diànnǎo tài guì le.", "en": "This computer is too expensive.", "form": "电脑" }],
+        "dialogues": [{ "form": "电脑", "lines": [
+          { "s": "A", "ko": "你的电脑是新的吗？", "rom": "Nǐ de diànnǎo shì xīn de ma?", "en": "Is your computer new?" },
+          { "s": "B", "ko": "不是，是我哥哥的。", "rom": "Bù shì, shì wǒ gēge de.", "en": "No, it's my older brother's." }] }] }] },
+
+    { "unit": 16, "lemma": "电视", "pos": "noun", "rom": "diànshì", "related": ["电视机"],
+      "note": "电视 is television in general and the programmes; 电视机 is the TV set itself, but people often say 电视 for both.",
+      "senses": [{ "gloss": ["TV", "television"],
+        "examples": [
+          { "ko": "爸爸喜欢看电视。", "rom": "Bàba xǐhuan kàn diànshì.", "en": "Dad likes watching TV.", "form": "电视" },
+          { "ko": "今天晚上电视上有什么？", "rom": "Jīntiān wǎnshang diànshì shang yǒu shénme?", "en": "What's on TV tonight?", "form": "电视" }],
+        "dialogues": [{ "form": "电视", "lines": [
+          { "s": "A", "ko": "别看电视了，吃饭吧。", "rom": "Bié kàn diànshì le, chīfàn ba.", "en": "Stop watching TV, let's eat." },
+          { "s": "B", "ko": "好，我来了。", "rom": "Hǎo, wǒ lái le.", "en": "OK, coming." }] }] }] },
+
+    { "unit": 16, "lemma": "电视机", "pos": "noun", "rom": "diànshìjī", "related": ["电视"],
+      "senses": [{ "gloss": ["TV set"],
+        "examples": [
+          { "ko": "我们家的电视机很大。", "rom": "Wǒmen jiā de diànshìjī hěn dà.", "en": "Our TV at home is big.", "form": "电视机" },
+          { "ko": "这个电视机多少钱？", "rom": "Zhège diànshìjī duōshao qián?", "en": "How much is this TV?", "form": "电视机" }],
+        "dialogues": [{ "form": "电视机", "lines": [
+          { "s": "A", "ko": "电视机怎么不能看了？", "rom": "Diànshìjī zěnme bù néng kàn le?", "en": "Why isn't the TV working?" },
+          { "s": "B", "ko": "是不是坏了？", "rom": "Shì bù shì huài le?", "en": "Maybe it's broken?" }] }] }] },
+
+    { "unit": 16, "lemma": "电话", "pos": "noun", "rom": "diànhuà", "related": ["打电话", "手机"],
+      "senses": [{ "gloss": ["telephone", "phone call", "phone number"],
+        "examples": [
+          { "ko": "你的电话是多少？", "rom": "Nǐ de diànhuà shì duōshao?", "en": "What's your phone number?", "form": "电话" },
+          { "ko": "王老师给你来电话了。", "rom": "Wáng lǎoshī gěi nǐ lái diànhuà le.", "en": "Teacher Wang called you.", "form": "电话" }],
+        "dialogues": [{ "form": "电话", "lines": [
+          { "s": "A", "ko": "你家有电话吗？", "rom": "Nǐ jiā yǒu diànhuà ma?", "en": "Do you have a landline at home?" },
+          { "s": "B", "ko": "没有，我们都用手机。", "rom": "Méiyǒu, wǒmen dōu yòng shǒujī.", "en": "No, we all use mobile phones." }] }] }] },
+
+    { "unit": 16, "lemma": "手机", "pos": "noun", "rom": "shǒujī",
+      "senses": [{ "gloss": ["mobile phone", "cell phone"],
+        "examples": [
+          { "ko": "我的手机没电了。", "rom": "Wǒ de shǒujī méi diàn le.", "en": "My phone is dead.", "form": "手机" },
+          { "ko": "他在用手机看电影。", "rom": "Tā zài yòng shǒujī kàn diànyǐng.", "en": "He's watching a film on his phone.", "form": "手机" }],
+        "dialogues": [{ "form": "手机", "lines": [
+          { "s": "A", "ko": "这是你的新手机吗？", "rom": "Zhè shì nǐ de xīn shǒujī ma?", "en": "Is this your new phone?" },
+          { "s": "B", "ko": "是啊，昨天买的。", "rom": "Shì a, zuótiān mǎi de.", "en": "Yes, I bought it yesterday." }] }] }] },
+
+    { "unit": 16, "lemma": "打电话", "pos": "verb", "rom": "dǎ diànhuà", "related": ["电话"],
+      "note": "The person you call goes before it with 给: 给妈妈打电话 \"call Mom\".",
+      "senses": [{ "gloss": ["to make a phone call", "to call"],
+        "examples": [
+          { "ko": "我晚上给妈妈打电话。", "rom": "Wǒ wǎnshang gěi māma dǎ diànhuà.", "en": "I call my mom in the evening.", "form": "打电话" },
+          { "ko": "她在打电话呢。", "rom": "Tā zài dǎ diànhuà ne.", "en": "She's on the phone.", "form": "打电话" }],
+        "dialogues": [{ "form": "打个电话", "lines": [
+          { "s": "A", "ko": "到家了给我打个电话。", "rom": "Dào jiā le gěi wǒ dǎ ge diànhuà.", "en": "Give me a call when you get home." },
+          { "s": "B", "ko": "好的，我知道了。", "rom": "Hǎo de, wǒ zhīdào le.", "en": "OK, will do." }] }] }] },
+
+    { "unit": 16, "lemma": "电", "pos": "noun", "rom": "diàn",
+      "senses": [{ "gloss": ["electricity", "power", "battery (charge)"],
+        "examples": [
+          { "ko": "我的电脑快没电了。", "rom": "Wǒ de diànnǎo kuài méi diàn le.", "en": "My computer's battery is almost flat.", "form": "电" },
+          { "ko": "我们楼今天下午没有电。", "rom": "Wǒmen lóu jīntiān xiàwǔ méiyǒu diàn.", "en": "Our building has no power this afternoon.", "form": "电" }],
+        "dialogues": [{ "form": "电", "lines": [
+          { "s": "A", "ko": "怎么什么都不能用了？", "rom": "Zěnme shénme dōu bù néng yòng le?", "en": "Why has everything stopped working?" },
+          { "s": "B", "ko": "没电了。", "rom": "Méi diàn le.", "en": "The power's out." }] }] }] },
+
+    { "unit": 16, "lemma": "本", "pos": "measure word", "rom": "běn",
+      "senses": [{ "gloss": ["(measure word for books)"],
+        "examples": [
+          { "ko": "我买了两本书。", "rom": "Wǒ mǎi le liǎng běn shū.", "en": "I bought two books.", "form": "本" },
+          { "ko": "你有几本中文书？", "rom": "Nǐ yǒu jǐ běn Zhōngwén shū?", "en": "How many Chinese books do you have?", "form": "本" }],
+        "dialogues": [{ "form": "本", "lines": [
+          { "s": "A", "ko": "这种本子你要几本？", "rom": "Zhè zhǒng běnzi nǐ yào jǐ běn?", "en": "How many of these notebooks do you want?" },
+          { "s": "B", "ko": "一本就行。", "rom": "Yī běn jiù xíng.", "en": "Just one, thanks." }] }] }] },
+
+    { "unit": 16, "lemma": "包", "pos": "noun", "rom": "bāo",
+      "senses": [{ "gloss": ["bag"],
+        "examples": [
+          { "ko": "你的包真好看。", "rom": "Nǐ de bāo zhēn hǎokàn.", "en": "Your bag is really nice.", "form": "包" },
+          { "ko": "他的包里有很多书。", "rom": "Tā de bāo li yǒu hěn duō shū.", "en": "There are lots of books in his bag.", "form": "包" }],
+        "dialogues": [{ "form": "包", "lines": [
+          { "s": "A", "ko": "这是谁的包？", "rom": "Zhè shì shéi de bāo?", "en": "Whose bag is this?" },
+          { "s": "B", "ko": "是我的，谢谢！", "rom": "Shì wǒ de, xièxie!", "en": "It's mine, thanks!" }] }] }] },
+
+    { "unit": 16, "lemma": "衣服", "pos": "noun", "rom": "yīfu",
+      "senses": [{ "gloss": ["clothes", "clothing"],
+        "examples": [
+          { "ko": "今天我要洗衣服。", "rom": "Jīntiān wǒ yào xǐ yīfu.", "en": "I need to do the laundry today.", "form": "衣服" },
+          { "ko": "这件衣服很便宜。", "rom": "Zhè jiàn yīfu hěn piányi.", "en": "This top is really cheap.", "form": "衣服" }],
+        "dialogues": [{ "form": "衣服", "lines": [
+          { "s": "A", "ko": "你的新衣服在哪儿买的？", "rom": "Nǐ de xīn yīfu zài nǎr mǎi de?", "en": "Where did you buy your new clothes?" },
+          { "s": "B", "ko": "网上买的。", "rom": "Wǎngshàng mǎi de.", "en": "Online." }] }] }] },
+
+    { "unit": 16, "lemma": "穿", "pos": "verb", "rom": "chuān",
+      "senses": [{ "gloss": ["to wear", "to put on"],
+        "examples": [
+          { "ko": "今天冷，多穿点儿衣服。", "rom": "Jīntiān lěng, duō chuān diǎnr yīfu.", "en": "It's cold today, wrap up warm.", "form": "穿" },
+          { "ko": "她穿了一件白衣服。", "rom": "Tā chuān le yī jiàn bái yīfu.", "en": "She put on a white top.", "form": "穿" }],
+        "dialogues": [{ "form": "穿", "lines": [
+          { "s": "A", "ko": "我穿这个好看吗？", "rom": "Wǒ chuān zhège hǎokàn ma?", "en": "Does this look good on me?" },
+          { "s": "B", "ko": "很好看！", "rom": "Hěn hǎokàn!", "en": "It looks great!" }] }] }] }
+  ]
+}

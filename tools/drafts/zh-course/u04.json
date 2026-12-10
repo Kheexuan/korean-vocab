@@ -1,0 +1,960 @@
+{
+ "tier": "hsk1",
+ "units": [
+  {
+   "id": 4,
+   "title": "Family",
+   "goal": "Talk about the people in your family."
+  }
+ ],
+ "entries": [
+  {
+   "unit": 4,
+   "lemma": "家",
+   "pos": "noun",
+   "rom": "jiā",
+   "note": "我家 can mean 'my home' or 'my family'. 回家 means 'to go home'.",
+   "senses": [
+    {
+     "gloss": [
+      "home",
+      "family",
+      "house"
+     ],
+     "examples": [
+      {
+       "ko": "我家在上海。",
+       "rom": "Wǒ jiā zài Shànghǎi.",
+       "en": "My home is in Shanghai.",
+       "form": "家"
+      },
+      {
+       "ko": "我们回家吧。",
+       "rom": "Wǒmen huí jiā ba.",
+       "en": "Let's go home.",
+       "form": "家"
+      }
+     ],
+     "dialogues": [
+      {
+       "form": "家",
+       "lines": [
+        {
+         "s": "A",
+         "ko": "你家有几个人？",
+         "rom": "Nǐ jiā yǒu jǐ ge rén?",
+         "en": "How many people are in your family?"
+        },
+        {
+         "s": "B",
+         "ko": "五个。",
+         "rom": "Wǔ ge.",
+         "en": "Five."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "lemma": "家人",
+   "pos": "noun",
+   "rom": "jiārén",
+   "senses": [
+    {
+     "gloss": [
+      "family members",
+      "family"
+     ],
+     "examples": [
+      {
+       "ko": "我很想家人。",
+       "rom": "Wǒ hěn xiǎng jiārén.",
+       "en": "I really miss my family.",
+       "form": "家人"
+      },
+      {
+       "ko": "这是我的家人。",
+       "rom": "Zhè shì wǒ de jiārén.",
+       "en": "This is my family.",
+       "form": "家人"
+      }
+     ],
+     "dialogues": [
+      {
+       "form": "家人",
+       "lines": [
+        {
+         "s": "A",
+         "ko": "你的家人都在北京吗？",
+         "rom": "Nǐ de jiārén dōu zài Běijīng ma?",
+         "en": "Is all your family in Beijing?"
+        },
+        {
+         "s": "B",
+         "ko": "不，他们在上海。",
+         "rom": "Bù, tāmen zài Shànghǎi.",
+         "en": "No, they're in Shanghai."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "lemma": "家里",
+   "pos": "noun",
+   "rom": "jiāli",
+   "senses": [
+    {
+     "gloss": [
+      "at home",
+      "in the family"
+     ],
+     "examples": [
+      {
+       "ko": "家里没有人。",
+       "rom": "Jiāli méiyǒu rén.",
+       "en": "Nobody's home.",
+       "form": "家里"
+      },
+      {
+       "ko": "我今天在家里吃饭。",
+       "rom": "Wǒ jīntiān zài jiāli chī fàn.",
+       "en": "I'm eating at home today.",
+       "form": "家里"
+      }
+     ],
+     "dialogues": [
+      {
+       "form": "家里",
+       "lines": [
+        {
+         "s": "A",
+         "ko": "你家里有几个孩子？",
+         "rom": "Nǐ jiāli yǒu jǐ ge háizi?",
+         "en": "How many kids are there in your family?"
+        },
+        {
+         "s": "B",
+         "ko": "两个，我和我弟弟。",
+         "rom": "Liǎng ge, wǒ hé wǒ dìdi.",
+         "en": "Two, me and my younger brother."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "lemma": "爸爸",
+   "pos": "noun",
+   "rom": "bàba",
+   "forms": [
+    "爸"
+   ],
+   "senses": [
+    {
+     "gloss": [
+      "dad",
+      "father"
+     ],
+     "examples": [
+      {
+       "ko": "我爸爸是医生。",
+       "rom": "Wǒ bàba shì yīshēng.",
+       "en": "My dad is a doctor.",
+       "form": "爸爸"
+      },
+      {
+       "ko": "爸爸，我回来了！",
+       "rom": "Bàba, wǒ huílai le!",
+       "en": "Dad, I'm home!",
+       "form": "爸爸"
+      }
+     ],
+     "dialogues": [
+      {
+       "form": "爸爸",
+       "lines": [
+        {
+         "s": "A",
+         "ko": "你爸爸做什么工作？",
+         "rom": "Nǐ bàba zuò shénme gōngzuò?",
+         "en": "What does your dad do?"
+        },
+        {
+         "s": "B",
+         "ko": "他是老师。",
+         "rom": "Tā shì lǎoshī.",
+         "en": "He's a teacher."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "lemma": "妈妈",
+   "pos": "noun",
+   "rom": "māma",
+   "forms": [
+    "妈"
+   ],
+   "senses": [
+    {
+     "gloss": [
+      "mom",
+      "mother"
+     ],
+     "examples": [
+      {
+       "ko": "妈妈，我饿了。",
+       "rom": "Māma, wǒ è le.",
+       "en": "Mom, I'm hungry.",
+       "form": "妈妈"
+      },
+      {
+       "ko": "我妈妈在家做饭。",
+       "rom": "Wǒ māma zài jiā zuò fàn.",
+       "en": "My mom is cooking at home.",
+       "form": "妈妈"
+      }
+     ],
+     "dialogues": [
+      {
+       "form": "妈妈",
+       "lines": [
+        {
+         "s": "A",
+         "ko": "这是你妈妈吗？",
+         "rom": "Zhè shì nǐ māma ma?",
+         "en": "Is this your mom?"
+        },
+        {
+         "s": "B",
+         "ko": "对，这是我妈。",
+         "rom": "Duì, zhè shì wǒ mā.",
+         "en": "Yes, this is my mom."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "lemma": "哥哥",
+   "pos": "noun",
+   "rom": "gēge",
+   "senses": [
+    {
+     "gloss": [
+      "older brother"
+     ],
+     "examples": [
+      {
+       "ko": "我哥哥在北京工作。",
+       "rom": "Wǒ gēge zài Běijīng gōngzuò.",
+       "en": "My older brother works in Beijing.",
+       "form": "哥哥"
+      },
+      {
+       "ko": "哥哥比我高。",
+       "rom": "Gēge bǐ wǒ gāo.",
+       "en": "My older brother is taller than me.",
+       "form": "哥哥"
+      }
+     ],
+     "dialogues": [
+      {
+       "form": "哥哥",
+       "lines": [
+        {
+         "s": "A",
+         "ko": "你有哥哥吗？",
+         "rom": "Nǐ yǒu gēge ma?",
+         "en": "Do you have an older brother?"
+        },
+        {
+         "s": "B",
+         "ko": "有，他二十五岁。",
+         "rom": "Yǒu, tā èrshíwǔ suì.",
+         "en": "Yes, he's twenty-five."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "lemma": "姐姐",
+   "pos": "noun",
+   "rom": "jiějie",
+   "senses": [
+    {
+     "gloss": [
+      "older sister"
+     ],
+     "examples": [
+      {
+       "ko": "我姐姐很喜欢唱歌。",
+       "rom": "Wǒ jiějie hěn xǐhuan chàng gē.",
+       "en": "My older sister loves singing.",
+       "form": "姐姐"
+      },
+      {
+       "ko": "姐姐，等等我！",
+       "rom": "Jiějie, děngdeng wǒ!",
+       "en": "Wait for me, sis!",
+       "form": "姐姐"
+      }
+     ],
+     "dialogues": [
+      {
+       "form": "姐姐",
+       "lines": [
+        {
+         "s": "A",
+         "ko": "你姐姐在哪儿工作？",
+         "rom": "Nǐ jiějie zài nǎr gōngzuò?",
+         "en": "Where does your older sister work?"
+        },
+        {
+         "s": "B",
+         "ko": "她在医院工作。",
+         "rom": "Tā zài yīyuàn gōngzuò.",
+         "en": "She works at a hospital."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "lemma": "弟弟",
+   "pos": "noun",
+   "rom": "dìdi",
+   "senses": [
+    {
+     "gloss": [
+      "younger brother"
+     ],
+     "examples": [
+      {
+       "ko": "我弟弟上小学。",
+       "rom": "Wǒ dìdi shàng xiǎoxué.",
+       "en": "My younger brother is in primary school.",
+       "form": "弟弟"
+      },
+      {
+       "ko": "我有一个弟弟。",
+       "rom": "Wǒ yǒu yī ge dìdi.",
+       "en": "I have a younger brother.",
+       "form": "弟弟"
+      }
+     ],
+     "dialogues": [
+      {
+       "form": "弟弟",
+       "lines": [
+        {
+         "s": "A",
+         "ko": "你弟弟多大了？",
+         "rom": "Nǐ dìdi duō dà le?",
+         "en": "How old is your younger brother?"
+        },
+        {
+         "s": "B",
+         "ko": "他十五岁。",
+         "rom": "Tā shíwǔ suì.",
+         "en": "He's fifteen."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "lemma": "妹妹",
+   "pos": "noun",
+   "rom": "mèimei",
+   "senses": [
+    {
+     "gloss": [
+      "younger sister"
+     ],
+     "examples": [
+      {
+       "ko": "妹妹在看电视。",
+       "rom": "Mèimei zài kàn diànshì.",
+       "en": "My younger sister is watching TV.",
+       "form": "妹妹"
+      },
+      {
+       "ko": "这是我妹妹小月。",
+       "rom": "Zhè shì wǒ mèimei Xiǎoyuè.",
+       "en": "This is my younger sister, Xiaoyue.",
+       "form": "妹妹"
+      }
+     ],
+     "dialogues": [
+      {
+       "form": "妹妹",
+       "lines": [
+        {
+         "s": "A",
+         "ko": "你妹妹也是学生吗？",
+         "rom": "Nǐ mèimei yě shì xuésheng ma?",
+         "en": "Is your younger sister a student too?"
+        },
+        {
+         "s": "B",
+         "ko": "是，她上大学。",
+         "rom": "Shì, tā shàng dàxué.",
+         "en": "Yes, she's at university."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "lemma": "爷爷",
+   "pos": "noun",
+   "rom": "yéye",
+   "note": "Your father's father. Children also call any old man 爷爷.",
+   "senses": [
+    {
+     "gloss": [
+      "grandpa (father's father)"
+     ],
+     "examples": [
+      {
+       "ko": "爷爷每天早上喝茶。",
+       "rom": "Yéye měi tiān zǎoshang hē chá.",
+       "en": "Grandpa drinks tea every morning.",
+       "form": "爷爷"
+      },
+      {
+       "ko": "爷爷家在北京。",
+       "rom": "Yéye jiā zài Běijīng.",
+       "en": "Grandpa's home is in Beijing.",
+       "form": "爷爷"
+      }
+     ],
+     "dialogues": [
+      {
+       "form": "爷爷",
+       "lines": [
+        {
+         "s": "A",
+         "ko": "爷爷，您身体好吗？",
+         "rom": "Yéye, nín shēntǐ hǎo ma?",
+         "en": "Grandpa, how are you keeping?"
+        },
+        {
+         "s": "B",
+         "ko": "很好，很好！",
+         "rom": "Hěn hǎo, hěn hǎo!",
+         "en": "Very well, very well!"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "lemma": "奶奶",
+   "pos": "noun",
+   "rom": "nǎinai",
+   "note": "Your father's mother. Children also call any old woman 奶奶.",
+   "senses": [
+    {
+     "gloss": [
+      "grandma (father's mother)"
+     ],
+     "examples": [
+      {
+       "ko": "奶奶做的饭很好吃。",
+       "rom": "Nǎinai zuò de fàn hěn hǎochī.",
+       "en": "Grandma's cooking is delicious.",
+       "form": "奶奶"
+      },
+      {
+       "ko": "我周末去看奶奶。",
+       "rom": "Wǒ zhōumò qù kàn nǎinai.",
+       "en": "I'm visiting Grandma at the weekend.",
+       "form": "奶奶"
+      }
+     ],
+     "dialogues": [
+      {
+       "form": "奶奶",
+       "lines": [
+        {
+         "s": "A",
+         "ko": "你奶奶多大了？",
+         "rom": "Nǐ nǎinai duō dà le?",
+         "en": "How old is your grandma?"
+        },
+        {
+         "s": "B",
+         "ko": "她八十多岁了。",
+         "rom": "Tā bāshí duō suì le.",
+         "en": "She's over eighty."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "lemma": "儿子",
+   "pos": "noun",
+   "rom": "érzi",
+   "senses": [
+    {
+     "gloss": [
+      "son"
+     ],
+     "examples": [
+      {
+       "ko": "他儿子在上海上大学。",
+       "rom": "Tā érzi zài Shànghǎi shàng dàxué.",
+       "en": "His son is at university in Shanghai.",
+       "form": "儿子"
+      },
+      {
+       "ko": "我儿子很喜欢踢足球。",
+       "rom": "Wǒ érzi hěn xǐhuan tī zúqiú.",
+       "en": "My son loves playing football.",
+       "form": "儿子"
+      }
+     ],
+     "dialogues": [
+      {
+       "form": "儿子",
+       "lines": [
+        {
+         "s": "A",
+         "ko": "您有孩子吗？",
+         "rom": "Nín yǒu háizi ma?",
+         "en": "Do you have children?"
+        },
+        {
+         "s": "B",
+         "ko": "有，一个儿子。",
+         "rom": "Yǒu, yī ge érzi.",
+         "en": "Yes, a son."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "lemma": "女儿",
+   "pos": "noun",
+   "rom": "nǚ'ér",
+   "senses": [
+    {
+     "gloss": [
+      "daughter"
+     ],
+     "examples": [
+      {
+       "ko": "我女儿今年上小学。",
+       "rom": "Wǒ nǚ'ér jīnnián shàng xiǎoxué.",
+       "en": "My daughter starts primary school this year.",
+       "form": "女儿"
+      },
+      {
+       "ko": "这是我女儿的书。",
+       "rom": "Zhè shì wǒ nǚ'ér de shū.",
+       "en": "This is my daughter's book.",
+       "form": "女儿"
+      }
+     ],
+     "dialogues": [
+      {
+       "form": "女儿",
+       "lines": [
+        {
+         "s": "A",
+         "ko": "你女儿叫什么名字？",
+         "rom": "Nǐ nǚ'ér jiào shénme míngzi?",
+         "en": "What's your daughter's name?"
+        },
+        {
+         "s": "B",
+         "ko": "她叫丽丽。",
+         "rom": "Tā jiào Lìli.",
+         "en": "She's called Lili."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "lemma": "孩子",
+   "pos": "noun",
+   "rom": "háizi",
+   "senses": [
+    {
+     "gloss": [
+      "child",
+      "kid"
+     ],
+     "examples": [
+      {
+       "ko": "孩子们在外面玩儿。",
+       "rom": "Háizimen zài wàimiàn wánr.",
+       "en": "The kids are playing outside.",
+       "form": "孩子"
+      },
+      {
+       "ko": "这个孩子很高。",
+       "rom": "Zhège háizi hěn gāo.",
+       "en": "This kid is tall.",
+       "form": "孩子"
+      }
+     ],
+     "dialogues": [
+      {
+       "form": "孩子",
+       "lines": [
+        {
+         "s": "A",
+         "ko": "你的孩子多大了？",
+         "rom": "Nǐ de háizi duō dà le?",
+         "en": "How old is your child?"
+        },
+        {
+         "s": "B",
+         "ko": "三岁了。",
+         "rom": "Sān suì le.",
+         "en": "Three."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "lemma": "男",
+   "pos": "adjective",
+   "rom": "nán",
+   "note": "Used before a noun (男学生 'male student') or with 的 (男的 'a man').",
+   "senses": [
+    {
+     "gloss": [
+      "male",
+      "man"
+     ],
+     "examples": [
+      {
+       "ko": "我们班有十个男学生。",
+       "rom": "Wǒmen bān yǒu shí ge nán xuésheng.",
+       "en": "Our class has ten male students.",
+       "form": "男"
+      },
+      {
+       "ko": "他是我的男朋友。",
+       "rom": "Tā shì wǒ de nánpéngyou.",
+       "en": "He's my boyfriend.",
+       "form": "男"
+      }
+     ],
+     "dialogues": [
+      {
+       "form": "男",
+       "lines": [
+        {
+         "s": "A",
+         "ko": "这个孩子是男孩儿吗？",
+         "rom": "Zhège háizi shì nánháir ma?",
+         "en": "Is this child a boy?"
+        },
+        {
+         "s": "B",
+         "ko": "不，是女孩儿。",
+         "rom": "Bù, shì nǚháir.",
+         "en": "No, a girl."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "lemma": "女",
+   "pos": "adjective",
+   "rom": "nǚ",
+   "note": "Used before a noun (女学生 'female student') or with 的 (女的 'a woman').",
+   "senses": [
+    {
+     "gloss": [
+      "female",
+      "woman"
+     ],
+     "examples": [
+      {
+       "ko": "我们老师是女的。",
+       "rom": "Wǒmen lǎoshī shì nǚ de.",
+       "en": "Our teacher is a woman.",
+       "form": "女"
+      },
+      {
+       "ko": "女生在那边。",
+       "rom": "Nǚshēng zài nàbiān.",
+       "en": "The girls are over there.",
+       "form": "女",
+       "compound": true
+      }
+     ],
+     "dialogues": [
+      {
+       "form": "女",
+       "lines": [
+        {
+         "s": "A",
+         "ko": "你的新同学是男的还是女的？",
+         "rom": "Nǐ de xīn tóngxué shì nán de háishi nǚ de?",
+         "en": "Is your new classmate a boy or a girl?"
+        },
+        {
+         "s": "B",
+         "ko": "是女的。",
+         "rom": "Shì nǚ de.",
+         "en": "A girl."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "lemma": "男人",
+   "pos": "noun",
+   "rom": "nánrén",
+   "senses": [
+    {
+     "gloss": [
+      "man",
+      "men"
+     ],
+     "examples": [
+      {
+       "ko": "那个男人是谁？",
+       "rom": "Nàge nánrén shì shéi?",
+       "en": "Who's that man?",
+       "form": "男人"
+      },
+      {
+       "ko": "这儿有三个男人。",
+       "rom": "Zhèr yǒu sān ge nánrén.",
+       "en": "There are three men here.",
+       "form": "男人"
+      }
+     ],
+     "dialogues": [
+      {
+       "form": "男人",
+       "lines": [
+        {
+         "s": "A",
+         "ko": "门口有个男人找你。",
+         "rom": "Ménkǒu yǒu ge nánrén zhǎo nǐ.",
+         "en": "There's a man at the door asking for you."
+        },
+        {
+         "s": "B",
+         "ko": "是我爸爸吧。",
+         "rom": "Shì wǒ bàba ba.",
+         "en": "That's probably my dad."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "lemma": "女人",
+   "pos": "noun",
+   "rom": "nǚrén",
+   "senses": [
+    {
+     "gloss": [
+      "woman",
+      "women"
+     ],
+     "examples": [
+      {
+       "ko": "那个女人是我们老师。",
+       "rom": "Nàge nǚrén shì wǒmen lǎoshī.",
+       "en": "That woman is our teacher.",
+       "form": "女人"
+      },
+      {
+       "ko": "有个女人在外面等你。",
+       "rom": "Yǒu ge nǚrén zài wàimiàn děng nǐ.",
+       "en": "A woman is waiting for you outside.",
+       "form": "女人"
+      }
+     ],
+     "dialogues": [
+      {
+       "form": "女人",
+       "lines": [
+        {
+         "s": "A",
+         "ko": "穿红衣服的女人是谁？",
+         "rom": "Chuān hóng yīfu de nǚrén shì shéi?",
+         "en": "Who's the woman in red?"
+        },
+        {
+         "s": "B",
+         "ko": "是我姐姐。",
+         "rom": "Shì wǒ jiějie.",
+         "en": "That's my older sister."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "lemma": "老人",
+   "pos": "noun",
+   "rom": "lǎorén",
+   "senses": [
+    {
+     "gloss": [
+      "old person",
+      "the elderly"
+     ],
+     "examples": [
+      {
+       "ko": "公园里有很多老人。",
+       "rom": "Gōngyuán li yǒu hěn duō lǎorén.",
+       "en": "There are lots of old people in the park.",
+       "form": "老人"
+      },
+      {
+       "ko": "那个老人是我爷爷。",
+       "rom": "Nàge lǎorén shì wǒ yéye.",
+       "en": "That old man is my grandpa.",
+       "form": "老人"
+      }
+     ],
+     "dialogues": [
+      {
+       "form": "老人",
+       "lines": [
+        {
+         "s": "A",
+         "ko": "车上有老人吗？",
+         "rom": "Chē shang yǒu lǎorén ma?",
+         "en": "Are there any elderly people on the bus?"
+        },
+        {
+         "s": "B",
+         "ko": "有，你站起来吧。",
+         "rom": "Yǒu, nǐ zhàn qǐlai ba.",
+         "en": "Yes, you should stand up for them."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "unit": 4,
+   "lemma": "小孩儿",
+   "pos": "noun",
+   "rom": "xiǎoháir",
+   "forms": [
+    "小孩"
+   ],
+   "senses": [
+    {
+     "gloss": [
+      "child",
+      "kid"
+     ],
+     "examples": [
+      {
+       "ko": "那个小孩儿在哭。",
+       "rom": "Nàge xiǎoháir zài kū.",
+       "en": "That kid is crying.",
+       "form": "小孩儿"
+      },
+      {
+       "ko": "小孩儿都喜欢吃糖。",
+       "rom": "Xiǎoháir dōu xǐhuan chī táng.",
+       "en": "All kids love sweets.",
+       "form": "小孩儿"
+      }
+     ],
+     "dialogues": [
+      {
+       "form": "小孩儿",
+       "lines": [
+        {
+         "s": "A",
+         "ko": "你家有小孩儿吗？",
+         "rom": "Nǐ jiā yǒu xiǎoháir ma?",
+         "en": "Are there any kids in your family?"
+        },
+        {
+         "s": "B",
+         "ko": "有一个，五岁了。",
+         "rom": "Yǒu yī ge, wǔ suì le.",
+         "en": "One, who's five."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

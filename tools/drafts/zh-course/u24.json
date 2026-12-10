@@ -1,0 +1,251 @@
+{ "tier": "hsk1",
+  "units": [{ "id": 24, "title": "Right, wrong and able", "goal": "Say right and wrong, can and cannot, have and have not, better and worse." }],
+  "entries": [
+    { "unit": 24, "lemma": "对", "pos": "adjective", "rom": "duì",
+      "related": ["不对", "错"],
+      "senses": [
+        { "gloss": ["right", "correct", "yes"],
+          "examples": [
+            { "ko": "你说得对。", "rom": "Nǐ shuō de duì.", "en": "You're right.", "form": "对" },
+            { "ko": "对，我是李明。", "rom": "Duì, wǒ shì Lǐ Míng.", "en": "Yes, I'm Li Ming.", "form": "对" }],
+          "dialogues": [{ "form": "对", "lines": [
+            { "s": "A", "ko": "这个字是这样写的，对吗？", "rom": "Zhège zì shì zhèyàng xiě de, duì ma?", "en": "This is how you write this character, right?" },
+            { "s": "B", "ko": "对，写得很好。", "rom": "Duì, xiě de hěn hǎo.", "en": "Right, nicely written." }] }] },
+        { "gloss": ["to", "towards", "for (preposition)"],
+          "note": "对 before a person or thing means 'to' or 'towards': 他对我很好 'he's good to me'.",
+          "examples": [
+            { "ko": "他对我很好。", "rom": "Tā duì wǒ hěn hǎo.", "en": "He's very good to me.", "form": "对" },
+            { "ko": "多喝水对身体好。", "rom": "Duō hē shuǐ duì shēntǐ hǎo.", "en": "Drinking plenty of water is good for you.", "form": "对" }],
+          "dialogues": [{ "form": "对", "lines": [
+            { "s": "A", "ko": "老师对你们怎么样？", "rom": "Lǎoshī duì nǐmen zěnmeyàng?", "en": "How does your teacher treat you?" },
+            { "s": "B", "ko": "很好，我们都喜欢她。", "rom": "Hěn hǎo, wǒmen dōu xǐhuan tā.", "en": "Very well. We all like her." }] }] }] },
+
+    { "unit": 24, "lemma": "不对", "pos": "adjective", "rom": "bù duì",
+      "related": ["对", "错"],
+      "senses": [{ "gloss": ["wrong", "not right"],
+        "examples": [
+          { "ko": "这个答案不对。", "rom": "Zhège dá'àn bù duì.", "en": "This answer is wrong.", "form": "不对" },
+          { "ko": "你这样做不对。", "rom": "Nǐ zhèyàng zuò bù duì.", "en": "It's wrong of you to do that.", "form": "不对" }],
+        "dialogues": [{ "form": "不对", "lines": [
+          { "s": "A", "ko": "今天是星期三吧？", "rom": "Jīntiān shì xīngqīsān ba?", "en": "Today's Wednesday, right?" },
+          { "s": "B", "ko": "不对，今天是星期四。", "rom": "Bù duì, jīntiān shì xīngqīsì.", "en": "No, today's Thursday." }] }] }] },
+
+    { "unit": 24, "lemma": "错", "pos": "adjective", "rom": "cuò",
+      "note": "After a verb, 错 means doing it wrongly: 打错 'dial the wrong number'. 不错 means 'pretty good'.",
+      "related": ["对"],
+      "senses": [{ "gloss": ["wrong", "mistaken"],
+        "examples": [
+          { "ko": "对不起，我错了。", "rom": "Duìbuqǐ, wǒ cuò le.", "en": "Sorry, I was wrong.", "form": "错" },
+          { "ko": "你坐错车了。", "rom": "Nǐ zuò cuò chē le.", "en": "You're on the wrong bus.", "form": "错" }],
+        "dialogues": [{ "form": "错", "lines": [
+          { "s": "A", "ko": "喂，是王先生吗？", "rom": "Wéi, shì Wáng xiānsheng ma?", "en": "Hello, is that Mr Wang?" },
+          { "s": "B", "ko": "不是，你打错了。", "rom": "Bù shì, nǐ dǎ cuò le.", "en": "No, you've got the wrong number." }] }] }] },
+
+    { "unit": 24, "lemma": "行", "pos": "adjective", "rom": "xíng",
+      "note": "行 answers a request: 行 'OK', 不行 'no, that won't work'.",
+      "senses": [{ "gloss": ["OK", "all right", "will do"],
+        "examples": [
+          { "ko": "行，就这么办。", "rom": "Xíng, jiù zhème bàn.", "en": "OK, let's do it that way.", "form": "行" },
+          { "ko": "明天不行，后天行吗？", "rom": "Míngtiān bù xíng, hòutiān xíng ma?", "en": "Tomorrow's no good. Is the day after OK?", "form": "行" }],
+        "dialogues": [{ "form": "行", "lines": [
+          { "s": "A", "ko": "我用一下你的电脑，行吗？", "rom": "Wǒ yòng yīxià nǐ de diànnǎo, xíng ma?", "en": "Can I use your computer for a bit?" },
+          { "s": "B", "ko": "行，你用吧。", "rom": "Xíng, nǐ yòng ba.", "en": "Sure, go ahead." }] }] }] },
+
+    { "unit": 24, "lemma": "能", "pos": "verb", "rom": "néng",
+      "note": "能 is about being able to or being allowed to; 会 is about a skill you have learned.",
+      "related": ["会"],
+      "senses": [{ "gloss": ["can", "to be able to", "may"],
+        "examples": [
+          { "ko": "我明天能来。", "rom": "Wǒ míngtiān néng lái.", "en": "I can come tomorrow.", "form": "能" },
+          { "ko": "这儿不能抽烟。", "rom": "Zhèr bù néng chōuyān.", "en": "You can't smoke here.", "form": "能" }],
+        "dialogues": [{ "form": "能", "lines": [
+          { "s": "A", "ko": "你能帮我拿一下吗？", "rom": "Nǐ néng bāng wǒ ná yīxià ma?", "en": "Could you hold this for me?" },
+          { "s": "B", "ko": "能，给我吧。", "rom": "Néng, gěi wǒ ba.", "en": "Sure, give it here." }] }] }] },
+
+    { "unit": 24, "lemma": "会", "pos": "verb", "rom": "huì",
+      "related": ["能"],
+      "senses": [
+        { "gloss": ["can (learned skill)", "to know how to"],
+          "examples": [
+            { "ko": "他会写很多汉字。", "rom": "Tā huì xiě hěn duō Hànzì.", "en": "He can write a lot of Chinese characters.", "form": "会" },
+            { "ko": "你会开车吗？", "rom": "Nǐ huì kāi chē ma?", "en": "Can you drive?", "form": "会" }],
+          "dialogues": [{ "form": "会", "lines": [
+            { "s": "A", "ko": "你会游泳吗？", "rom": "Nǐ huì yóuyǒng ma?", "en": "Can you swim?" },
+            { "s": "B", "ko": "不会，你能教我吗？", "rom": "Bù huì, nǐ néng jiāo wǒ ma?", "en": "No. Could you teach me?" }] }] },
+        { "gloss": ["will (likely)"],
+          "examples": [
+            { "ko": "明天会下雨。", "rom": "Míngtiān huì xià yǔ.", "en": "It will rain tomorrow.", "form": "会" },
+            { "ko": "他不会来了。", "rom": "Tā bù huì lái le.", "en": "He won't be coming now.", "form": "会" }],
+          "dialogues": [{ "form": "会", "lines": [
+            { "s": "A", "ko": "你说她会喜欢这个吗？", "rom": "Nǐ shuō tā huì xǐhuan zhège ma?", "en": "Do you think she'll like this?" },
+            { "s": "B", "ko": "会的，她最喜欢红色。", "rom": "Huì de, tā zuì xǐhuan hóngsè.", "en": "She will. Red is her favourite colour." }] }] }] },
+
+    { "unit": 24, "lemma": "比", "pos": "preposition", "rom": "bǐ",
+      "note": "A 比 B + describing word: 我比他高 'I'm taller than him'. Don't put 很 before the describing word.",
+      "senses": [{ "gloss": ["than", "compared with"],
+        "examples": [
+          { "ko": "我比我哥哥高。", "rom": "Wǒ bǐ wǒ gēge gāo.", "en": "I'm taller than my older brother.", "form": "比" },
+          { "ko": "今天比昨天热。", "rom": "Jīntiān bǐ zuótiān rè.", "en": "Today is hotter than yesterday.", "form": "比" }],
+        "dialogues": [{ "form": "比", "lines": [
+          { "s": "A", "ko": "坐地铁比打车快吗？", "rom": "Zuò dìtiě bǐ dǎchē kuài ma?", "en": "Is the metro faster than a taxi?" },
+          { "s": "B", "ko": "快多了，也便宜。", "rom": "Kuài duō le, yě piányi.", "en": "Much faster, and cheaper too." }] }] }] },
+
+    { "unit": 24, "lemma": "差", "pos": "adjective", "rom": "chà",
+      "senses": [
+        { "gloss": ["poor", "bad (quality)"],
+          "examples": [
+            { "ko": "这家店的菜很差。", "rom": "Zhè jiā diàn de cài hěn chà.", "en": "The food at this place is bad.", "form": "差" },
+            { "ko": "我的英文很差。", "rom": "Wǒ de Yīngwén hěn chà.", "en": "My English is poor.", "form": "差" }],
+          "dialogues": [{ "form": "差", "lines": [
+            { "s": "A", "ko": "今天考得怎么样？", "rom": "Jīntiān kǎo de zěnmeyàng?", "en": "How did the exam go today?" },
+            { "s": "B", "ko": "很差，我不想说。", "rom": "Hěn chà, wǒ bù xiǎng shuō.", "en": "Badly. I don't want to talk about it." }] }] },
+        { "gloss": ["to be short of", "to (in telling the time)"],
+          "examples": [
+            { "ko": "现在差五分八点。", "rom": "Xiànzài chà wǔ fēn bā diǎn.", "en": "It's five to eight.", "form": "差" },
+            { "ko": "还差十块钱。", "rom": "Hái chà shí kuài qián.", "en": "We're still ten kuai short.", "form": "差" }],
+          "dialogues": [{ "form": "差", "lines": [
+            { "s": "A", "ko": "人都到了吗？", "rom": "Rén dōu dào le ma?", "en": "Is everyone here?" },
+            { "s": "B", "ko": "还差一个，小王还没来。", "rom": "Hái chà yī ge, Xiǎo Wáng hái méi lái.", "en": "One more to come. Xiao Wang isn't here yet." }] }] }] },
+
+    { "unit": 24, "lemma": "慢", "pos": "adjective", "rom": "màn",
+      "note": "慢走 is a polite goodbye to a guest who is leaving: 'take care'.",
+      "senses": [{ "gloss": ["slow"],
+        "examples": [
+          { "ko": "请慢一点儿说。", "rom": "Qǐng màn yīdiǎnr shuō.", "en": "Please speak a little more slowly.", "form": "慢" },
+          { "ko": "这个电脑太慢了。", "rom": "Zhège diànnǎo tài màn le.", "en": "This computer is too slow.", "form": "慢" }],
+        "dialogues": [{ "form": "慢", "lines": [
+          { "s": "A", "ko": "时间不早了，我走了。", "rom": "Shíjiān bù zǎo le, wǒ zǒu le.", "en": "It's getting late, I'll be going." },
+          { "s": "B", "ko": "好，慢走！", "rom": "Hǎo, màn zǒu!", "en": "OK, take care!" }] }] }] },
+
+    { "unit": 24, "lemma": "真的", "pos": "adverb", "rom": "zhēn de",
+      "senses": [{ "gloss": ["really", "truly", "real"],
+        "examples": [
+          { "ko": "真的吗？", "rom": "Zhēn de ma?", "en": "Really?", "form": "真的" },
+          { "ko": "这件衣服真的很便宜。", "rom": "Zhè jiàn yīfu zhēn de hěn piányi.", "en": "This top is really cheap.", "form": "真的" }],
+        "dialogues": [{ "form": "真的", "lines": [
+          { "s": "A", "ko": "明天不上课！", "rom": "Míngtiān bù shàngkè!", "en": "There's no class tomorrow!" },
+          { "s": "B", "ko": "真的？太好了！", "rom": "Zhēn de? Tài hǎo le!", "en": "Really? That's great!" }] }] }] },
+
+    { "unit": 24, "lemma": "是不是", "pos": "expression", "rom": "shì bù shì",
+      "note": "是不是 makes a question that checks something you think is true.",
+      "senses": [{ "gloss": ["is it ...?", "isn't it?", "or not"],
+        "examples": [
+          { "ko": "你是不是累了？", "rom": "Nǐ shì bù shì lèi le?", "en": "Are you tired?", "form": "是不是" },
+          { "ko": "他是不是你哥哥？", "rom": "Tā shì bù shì nǐ gēge?", "en": "Is he your older brother?", "form": "是不是" }],
+        "dialogues": [{ "form": "是不是", "lines": [
+          { "s": "A", "ko": "你是不是不舒服？", "rom": "Nǐ shì bù shì bù shūfu?", "en": "Are you not feeling well?" },
+          { "s": "B", "ko": "有点儿头疼。", "rom": "Yǒudiǎnr tóuténg.", "en": "I have a bit of a headache." }] }] }] },
+
+    { "unit": 24, "lemma": "没什么", "pos": "expression", "rom": "méi shénme",
+      "senses": [{ "gloss": ["it's nothing", "never mind", "nothing much"],
+        "examples": [
+          { "ko": "没什么，别担心。", "rom": "Méi shénme, bié dānxīn.", "en": "It's nothing, don't worry.", "form": "没什么" },
+          { "ko": "我没什么事。", "rom": "Wǒ méi shénme shì.", "en": "I don't have anything on.", "form": "没什么" }],
+        "dialogues": [{ "form": "没什么", "lines": [
+          { "s": "A", "ko": "谢谢你帮我。", "rom": "Xièxie nǐ bāng wǒ.", "en": "Thanks for helping me." },
+          { "s": "B", "ko": "没什么，小事。", "rom": "Méi shénme, xiǎo shì.", "en": "It was nothing." }] }] }] },
+
+    { "unit": 24, "lemma": "没有", "pos": "verb", "rom": "méiyǒu",
+      "note": "没有 is the negative of 有, and also says something did not happen. 不有 is never used.",
+      "related": ["没", "有"],
+      "senses": [
+        { "gloss": ["to not have", "there is no"],
+          "examples": [
+            { "ko": "我没有钱了。", "rom": "Wǒ méiyǒu qián le.", "en": "I'm out of money.", "form": "没有" },
+            { "ko": "这儿没有人。", "rom": "Zhèr méiyǒu rén.", "en": "There's nobody here.", "form": "没有" }],
+          "dialogues": [{ "form": "没有", "lines": [
+            { "s": "A", "ko": "你有笔吗？", "rom": "Nǐ yǒu bǐ ma?", "en": "Do you have a pen?" },
+            { "s": "B", "ko": "没有，你问问小李吧。", "rom": "Méiyǒu, nǐ wènwen Xiǎo Lǐ ba.", "en": "No. Try asking Xiao Li." }] }] },
+        { "gloss": ["did not", "have not (before a verb)"],
+          "examples": [
+            { "ko": "我昨天没有去上班。", "rom": "Wǒ zuótiān méiyǒu qù shàngbān.", "en": "I didn't go to work yesterday.", "form": "没有" },
+            { "ko": "他还没有回来。", "rom": "Tā hái méiyǒu huílai.", "en": "He hasn't come back yet.", "form": "没有" }],
+          "dialogues": [{ "form": "没有", "lines": [
+            { "s": "A", "ko": "你看到我的手机了吗？", "rom": "Nǐ kàndào wǒ de shǒujī le ma?", "en": "Have you seen my phone?" },
+            { "s": "B", "ko": "没有啊，你找找桌子上。", "rom": "Méiyǒu a, nǐ zhǎozhao zhuōzi shang.", "en": "No. Have a look on the table." }] }] }] },
+
+    { "unit": 24, "lemma": "没", "pos": "adverb", "rom": "méi",
+      "note": "没 is short for 没有. Use 没, not 不, for something that did not happen: 我没去 'I didn't go'.",
+      "related": ["没有"],
+      "senses": [{ "gloss": ["not have", "did not"],
+        "examples": [
+          { "ko": "我没时间。", "rom": "Wǒ méi shíjiān.", "en": "I don't have time.", "form": "没" },
+          { "ko": "他今天没来上课。", "rom": "Tā jīntiān méi lái shàngkè.", "en": "He didn't come to class today.", "form": "没" }],
+        "dialogues": [{ "form": "没", "lines": [
+          { "s": "A", "ko": "你今天吃早饭了吗？", "rom": "Nǐ jīntiān chī zǎofàn le ma?", "en": "Did you have breakfast today?" },
+          { "s": "B", "ko": "没吃，起晚了。", "rom": "Méi chī, qǐ wǎn le.", "en": "No, I got up late." }] }] }] },
+
+    { "unit": 24, "lemma": "不大", "pos": "adverb", "rom": "bù dà",
+      "senses": [{ "gloss": ["not very", "not much", "not often"],
+        "examples": [
+          { "ko": "我不大喜欢吃辣的。", "rom": "Wǒ bù dà xǐhuan chī là de.", "en": "I'm not big on spicy food.", "form": "不大" },
+          { "ko": "他不大说话。", "rom": "Tā bù dà shuōhuà.", "en": "He doesn't talk much.", "form": "不大" }],
+        "dialogues": [{ "form": "不大", "lines": [
+          { "s": "A", "ko": "你常去那家店吗？", "rom": "Nǐ cháng qù nà jiā diàn ma?", "en": "Do you go to that shop a lot?" },
+          { "s": "B", "ko": "不大去，太远了。", "rom": "Bù dà qù, tài yuǎn le.", "en": "Not really, it's too far." }] }] }] },
+
+    { "unit": 24, "lemma": "最好", "pos": "adverb", "rom": "zuìhǎo",
+      "senses": [
+        { "gloss": ["best"],
+          "examples": [
+            { "ko": "他是我最好的朋友。", "rom": "Tā shì wǒ zuìhǎo de péngyou.", "en": "He's my best friend.", "form": "最好" },
+            { "ko": "这是我们店最好的茶。", "rom": "Zhè shì wǒmen diàn zuìhǎo de chá.", "en": "This is the best tea in our shop.", "form": "最好" }],
+          "dialogues": [{ "form": "最好", "lines": [
+            { "s": "A", "ko": "什么时候去北京最好？", "rom": "Shénme shíhou qù Běijīng zuìhǎo?", "en": "When's the best time to go to Beijing?" },
+            { "s": "B", "ko": "秋天最好，不冷也不热。", "rom": "Qiūtiān zuìhǎo, bù lěng yě bù rè.", "en": "Autumn. It's not too cold or too hot." }] }] },
+        { "gloss": ["had better", "it's best to"],
+          "examples": [
+            { "ko": "你最好早点儿来。", "rom": "Nǐ zuìhǎo zǎo diǎnr lái.", "en": "You'd better come early.", "form": "最好" },
+            { "ko": "明天最好带伞。", "rom": "Míngtiān zuìhǎo dài sǎn.", "en": "Better take an umbrella tomorrow.", "form": "最好" }],
+          "dialogues": [{ "form": "最好", "lines": [
+            { "s": "A", "ko": "我头有点儿疼。", "rom": "Wǒ tóu yǒudiǎnr téng.", "en": "My head hurts a bit." },
+            { "s": "B", "ko": "你最好去看看医生。", "rom": "Nǐ zuìhǎo qù kànkan yīshēng.", "en": "You'd better go and see a doctor." }] }] }] },
+
+    { "unit": 24, "lemma": "有", "pos": "verb", "rom": "yǒu",
+      "note": "The negative of 有 is always 没有 (or 没), never 不有.",
+      "related": ["没有"],
+      "senses": [
+        { "gloss": ["to have"],
+          "examples": [
+            { "ko": "我有两个姐姐。", "rom": "Wǒ yǒu liǎng ge jiějie.", "en": "I have two older sisters.", "form": "有" },
+            { "ko": "你有时间吗？", "rom": "Nǐ yǒu shíjiān ma?", "en": "Do you have time?", "form": "有" }],
+          "dialogues": [{ "form": "有", "lines": [
+            { "s": "A", "ko": "你有微信吗？", "rom": "Nǐ yǒu Wēixìn ma?", "en": "Are you on WeChat?" },
+            { "s": "B", "ko": "有，我们加一下吧。", "rom": "Yǒu, wǒmen jiā yīxià ba.", "en": "Yes, let's add each other." }] }] },
+        { "gloss": ["there is", "there are"],
+          "examples": [
+            { "ko": "桌子上有一杯茶。", "rom": "Zhuōzi shang yǒu yī bēi chá.", "en": "There's a cup of tea on the table.", "form": "有" },
+            { "ko": "附近有银行吗？", "rom": "Fùjìn yǒu yínháng ma?", "en": "Is there a bank nearby?", "form": "有" }],
+          "dialogues": [{ "form": "有", "lines": [
+            { "s": "A", "ko": "冰箱里有什么？", "rom": "Bīngxiāng li yǒu shénme?", "en": "What's in the fridge?" },
+            { "s": "B", "ko": "有牛奶和鸡蛋。", "rom": "Yǒu niúnǎi hé jīdàn.", "en": "Milk and eggs." }] }] }] },
+
+    { "unit": 24, "lemma": "有时候", "pos": "adverb", "rom": "yǒushíhou", "forms": ["有时"],
+      "senses": [{ "gloss": ["sometimes"],
+        "examples": [
+          { "ko": "我有时候坐地铁上班。", "rom": "Wǒ yǒushíhou zuò dìtiě shàngbān.", "en": "Sometimes I take the metro to work.", "form": "有时候" },
+          { "ko": "他有时候很忙。", "rom": "Tā yǒushíhou hěn máng.", "en": "He's busy sometimes.", "form": "有时候" }],
+        "dialogues": [{ "form": "有时候", "lines": [
+          { "s": "A", "ko": "周末你做饭吗？", "rom": "Zhōumò nǐ zuò fàn ma?", "en": "Do you cook at the weekend?" },
+          { "s": "B", "ko": "有时候做，有时候出去吃。", "rom": "Yǒushíhou zuò, yǒushíhou chūqu chī.", "en": "Sometimes I cook, sometimes I eat out." }] }] }] },
+
+    { "unit": 24, "lemma": "常", "pos": "adverb", "rom": "cháng",
+      "note": "常常 means the same and is just as common.",
+      "senses": [{ "gloss": ["often"],
+        "examples": [
+          { "ko": "我常去这家咖啡店。", "rom": "Wǒ cháng qù zhè jiā kāfēi diàn.", "en": "I often go to this coffee shop.", "form": "常" },
+          { "ko": "我们常见面。", "rom": "Wǒmen cháng jiànmiàn.", "en": "We see each other often.", "form": "常" }],
+        "dialogues": [{ "form": "常", "lines": [
+          { "s": "A", "ko": "你常回家吗？", "rom": "Nǐ cháng huí jiā ma?", "en": "Do you go home often?" },
+          { "s": "B", "ko": "不常，一年两次。", "rom": "Bù cháng, yī nián liǎng cì.", "en": "Not often, twice a year." }] }] }] },
+
+    { "unit": 24, "lemma": "干什么", "pos": "expression", "rom": "gàn shénme",
+      "senses": [{ "gloss": ["what are you doing", "what for", "why"],
+        "examples": [
+          { "ko": "你们在干什么？", "rom": "Nǐmen zài gàn shénme?", "en": "What are you all doing?", "form": "干什么" },
+          { "ko": "你明天干什么？", "rom": "Nǐ míngtiān gàn shénme?", "en": "What are you doing tomorrow?", "form": "干什么" }],
+        "dialogues": [{ "form": "干什么", "lines": [
+          { "s": "A", "ko": "你买这么多菜干什么？", "rom": "Nǐ mǎi zhème duō cài gàn shénme?", "en": "Why are you buying so much food?" },
+          { "s": "B", "ko": "今天朋友来我家吃饭。", "rom": "Jīntiān péngyou lái wǒ jiā chī fàn.", "en": "Some friends are coming over for dinner." }] }] }] }
+  ]
+}

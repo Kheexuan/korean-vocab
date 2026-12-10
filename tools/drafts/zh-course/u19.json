@@ -1,0 +1,198 @@
+{
+  "tier": "hsk1",
+  "units": [{ "id": 19, "title": "Describing things", "goal": "Say big, small, new, old, hard, clean, and how much." }],
+  "entries": [
+    { "unit": 19, "lemma": "山", "pos": "noun", "rom": "shān",
+      "senses": [{ "gloss": ["mountain", "hill"],
+        "examples": [
+          { "ko": "山上有很多树。", "rom": "Shān shang yǒu hěn duō shù.", "en": "There are lots of trees on the mountain.", "form": "山" },
+          { "ko": "北京西边有很多山。", "rom": "Běijīng xībian yǒu hěn duō shān.", "en": "There are lots of mountains west of Beijing.", "form": "山" }],
+        "dialogues": [{ "form": "山", "lines": [
+          { "s": "A", "ko": "周末去哪儿玩儿？", "rom": "Zhōumò qù nǎr wánr?", "en": "Where shall we go this weekend?" },
+          { "s": "B", "ko": "去山上看花吧。", "rom": "Qù shān shang kàn huā ba.", "en": "Let's go up the mountain and see the flowers." }] }] }] },
+
+    { "unit": 19, "lemma": "树", "pos": "noun", "rom": "shù",
+      "senses": [{ "gloss": ["tree"],
+        "examples": [
+          { "ko": "学校里有很多大树。", "rom": "Xuéxiào li yǒu hěn duō dà shù.", "en": "There are lots of big trees at the school.", "form": "树" },
+          { "ko": "小狗在树下睡觉。", "rom": "Xiǎo gǒu zài shù xià shuìjiào.", "en": "The puppy is sleeping under the tree.", "form": "树" }],
+        "dialogues": [{ "form": "树", "lines": [
+          { "s": "A", "ko": "这是什么树？", "rom": "Zhè shì shénme shù?", "en": "What kind of tree is this?" },
+          { "s": "B", "ko": "我也不知道，你上网看看。", "rom": "Wǒ yě bù zhīdào, nǐ shàngwǎng kànkan.", "en": "I don't know either. Look it up online." }] }] }] },
+
+    { "unit": 19, "lemma": "花", "pos": "noun", "rom": "huā",
+      "senses": [
+        { "gloss": ["flower"],
+          "examples": [
+            { "ko": "这些花真好看。", "rom": "Zhèxiē huā zhēn hǎokàn.", "en": "These flowers are beautiful.", "form": "花" },
+            { "ko": "我给妈妈买了花。", "rom": "Wǒ gěi māma mǎi le huā.", "en": "I bought my mom some flowers.", "form": "花" }],
+          "dialogues": [{ "form": "花", "lines": [
+            { "s": "A", "ko": "你喜欢什么花？", "rom": "Nǐ xǐhuan shénme huā?", "en": "What flowers do you like?" },
+            { "s": "B", "ko": "我最喜欢白的。", "rom": "Wǒ zuì xǐhuan bái de.", "en": "I like white ones best." }] }] },
+        { "gloss": ["to spend (money, time)"],
+          "examples": [
+            { "ko": "我每天花一个小时学中文。", "rom": "Wǒ měi tiān huā yī ge xiǎoshí xué Zhōngwén.", "en": "I spend an hour a day studying Chinese.", "form": "花" },
+            { "ko": "买这个包花了三百块。", "rom": "Mǎi zhège bāo huā le sānbǎi kuài.", "en": "This bag cost me three hundred kuai.", "form": "花" }],
+          "dialogues": [{ "form": "花", "lines": [
+            { "s": "A", "ko": "你学中文花了多长时间？", "rom": "Nǐ xué Zhōngwén huā le duō cháng shíjiān?", "en": "How long did you spend learning Chinese?" },
+            { "s": "B", "ko": "两年。", "rom": "Liǎng nián.", "en": "Two years." }] }] }] },
+
+    { "unit": 19, "lemma": "白", "pos": "adjective", "rom": "bái",
+      "senses": [{ "gloss": ["white"],
+        "examples": [
+          { "ko": "我想要白的那个。", "rom": "Wǒ xiǎng yào bái de nàge.", "en": "I'd like the white one.", "form": "白" },
+          { "ko": "这只小狗是白的。", "rom": "Zhè zhī xiǎo gǒu shì bái de.", "en": "This puppy is white.", "form": "白" }],
+        "dialogues": [{ "form": "白", "lines": [
+          { "s": "A", "ko": "你的车是白的吗？", "rom": "Nǐ de chē shì bái de ma?", "en": "Is your car white?" },
+          { "s": "B", "ko": "不是，是黑的。", "rom": "Bù shì, shì hēi de.", "en": "No, it's black." }] }] }] },
+
+    { "unit": 19, "lemma": "大", "pos": "adjective", "rom": "dà", "related": ["小"],
+      "senses": [{ "gloss": ["big", "large", "old (in age)"],
+        "examples": [
+          { "ko": "他们家的房间很大。", "rom": "Tāmen jiā de fángjiān hěn dà.", "en": "The rooms in their home are big.", "form": "大" },
+          { "ko": "你哥哥多大了？", "rom": "Nǐ gēge duō dà le?", "en": "How old is your older brother?", "form": "大" }],
+        "dialogues": [{ "form": "大", "lines": [
+          { "s": "A", "ko": "这件衣服太大了。", "rom": "Zhè jiàn yīfu tài dà le.", "en": "This top is too big." },
+          { "s": "B", "ko": "那你试试小一点儿的。", "rom": "Nà nǐ shìshi xiǎo yīdiǎnr de.", "en": "Then try a smaller one." }] }] }] },
+
+    { "unit": 19, "lemma": "小", "pos": "adjective", "rom": "xiǎo", "related": ["大"],
+      "senses": [{ "gloss": ["small", "little", "young"],
+        "examples": [
+          { "ko": "我的房间很小。", "rom": "Wǒ de fángjiān hěn xiǎo.", "en": "My room is small.", "form": "小" },
+          { "ko": "我是家里最小的。", "rom": "Wǒ shì jiā li zuì xiǎo de.", "en": "I'm the youngest in my family.", "form": "小" }],
+        "dialogues": [{ "form": "小", "lines": [
+          { "s": "A", "ko": "你儿子几岁了？", "rom": "Nǐ érzi jǐ suì le?", "en": "How old is your son?" },
+          { "s": "B", "ko": "还小，才三岁。", "rom": "Hái xiǎo, cái sān suì.", "en": "Still little, only three." }] }] }] },
+
+    { "unit": 19, "lemma": "高", "pos": "adjective", "rom": "gāo",
+      "senses": [{ "gloss": ["tall", "high"],
+        "examples": [
+          { "ko": "我哥哥很高。", "rom": "Wǒ gēge hěn gāo.", "en": "My older brother is tall.", "form": "高" },
+          { "ko": "那个山真高啊！", "rom": "Nàge shān zhēn gāo a!", "en": "That mountain is so high!", "form": "高" }],
+        "dialogues": [{ "form": "高", "lines": [
+          { "s": "A", "ko": "你爸爸很高吧？", "rom": "Nǐ bàba hěn gāo ba?", "en": "Your dad must be tall, right?" },
+          { "s": "B", "ko": "对，一米八。", "rom": "Duì, yī mǐ bā.", "en": "Yes, one eighty." }] }] }] },
+
+    { "unit": 19, "lemma": "新", "pos": "adjective", "rom": "xīn",
+      "senses": [{ "gloss": ["new"],
+        "examples": [
+          { "ko": "我买了一个新电脑。", "rom": "Wǒ mǎi le yī ge xīn diànnǎo.", "en": "I bought a new computer.", "form": "新" },
+          { "ko": "我们有一个新老师。", "rom": "Wǒmen yǒu yī ge xīn lǎoshī.", "en": "We have a new teacher.", "form": "新" }],
+        "dialogues": [{ "form": "新", "lines": [
+          { "s": "A", "ko": "你的衣服是新的吗？", "rom": "Nǐ de yīfu shì xīn de ma?", "en": "Are your clothes new?" },
+          { "s": "B", "ko": "对，今天第一次穿。", "rom": "Duì, jīntiān dìyī cì chuān.", "en": "Yes, it's the first time I've worn them." }] }] }] },
+
+    { "unit": 19, "lemma": "老", "pos": "adjective", "rom": "lǎo", "related": ["新"],
+      "senses": [{ "gloss": ["old"],
+        "examples": [
+          { "ko": "这个房子很老了。", "rom": "Zhège fángzi hěn lǎo le.", "en": "This house is very old.", "form": "老" },
+          { "ko": "他是我的老朋友。", "rom": "Tā shì wǒ de lǎo péngyou.", "en": "He's an old friend of mine.", "form": "老" }],
+        "dialogues": [{ "form": "老", "lines": [
+          { "s": "A", "ko": "你的手机太老了。", "rom": "Nǐ de shǒujī tài lǎo le.", "en": "Your phone is so old." },
+          { "s": "B", "ko": "是啊，我想买个新的。", "rom": "Shì a, wǒ xiǎng mǎi ge xīn de.", "en": "I know, I want to buy a new one." }] }] }] },
+
+    { "unit": 19, "lemma": "难", "pos": "adjective", "rom": "nán",
+      "senses": [{ "gloss": ["difficult", "hard"],
+        "examples": [
+          { "ko": "中文难吗？", "rom": "Zhōngwén nán ma?", "en": "Is Chinese hard?", "form": "难" },
+          { "ko": "这个问题太难了。", "rom": "Zhège wèntí tài nán le.", "en": "This question is too hard.", "form": "难" }],
+        "dialogues": [{ "form": "难", "lines": [
+          { "s": "A", "ko": "今天的考试难不难？", "rom": "Jīntiān de kǎoshì nán bù nán?", "en": "Was today's exam hard?" },
+          { "s": "B", "ko": "不太难。", "rom": "Bù tài nán.", "en": "Not too hard." }] }] }] },
+
+    { "unit": 19, "lemma": "干净", "pos": "adjective", "rom": "gānjìng",
+      "senses": [{ "gloss": ["clean"],
+        "examples": [
+          { "ko": "这家饭店很干净。", "rom": "Zhè jiā fàndiàn hěn gānjìng.", "en": "This restaurant is very clean.", "form": "干净" },
+          { "ko": "衣服洗干净了。", "rom": "Yīfu xǐ gānjìng le.", "en": "The clothes have been washed clean.", "form": "干净" }],
+        "dialogues": [{ "form": "干净", "lines": [
+          { "s": "A", "ko": "这个杯子干净吗？", "rom": "Zhège bēizi gānjìng ma?", "en": "Is this cup clean?" },
+          { "s": "B", "ko": "干净，我刚洗了。", "rom": "Gānjìng, wǒ gāng xǐ le.", "en": "Yes, I've just washed it." }] }] }] },
+
+    { "unit": 19, "lemma": "重", "pos": "adjective", "rom": "zhòng",
+      "senses": [{ "gloss": ["heavy"],
+        "examples": [
+          { "ko": "这个包很重。", "rom": "Zhège bāo hěn zhòng.", "en": "This bag is heavy.", "form": "重" },
+          { "ko": "你的书太重了，我帮你拿。", "rom": "Nǐ de shū tài zhòng le, wǒ bāng nǐ ná.", "en": "Your books are too heavy, let me carry them.", "form": "重" }],
+        "dialogues": [{ "form": "重", "lines": [
+          { "s": "A", "ko": "这个东西重不重？", "rom": "Zhège dōngxi zhòng bù zhòng?", "en": "Is this thing heavy?" },
+          { "s": "B", "ko": "不重，我一个人能拿。", "rom": "Bù zhòng, wǒ yī ge rén néng ná.", "en": "No, I can carry it by myself." }] }] }] },
+
+    { "unit": 19, "lemma": "有名", "pos": "adjective", "rom": "yǒumíng",
+      "senses": [{ "gloss": ["famous", "well-known"],
+        "examples": [
+          { "ko": "北京大学很有名。", "rom": "Běijīng Dàxué hěn yǒumíng.", "en": "Peking University is very famous.", "form": "有名" },
+          { "ko": "他是一个有名的医生。", "rom": "Tā shì yī ge yǒumíng de yīshēng.", "en": "He's a well-known doctor.", "form": "有名" }],
+        "dialogues": [{ "form": "有名", "lines": [
+          { "s": "A", "ko": "这个地方有名吗？", "rom": "Zhège dìfang yǒumíng ma?", "en": "Is this place well known?" },
+          { "s": "B", "ko": "很有名，每天有很多人来。", "rom": "Hěn yǒumíng, měitiān yǒu hěn duō rén lái.", "en": "Very. Lots of people come every day." }] }] }] },
+
+    { "unit": 19, "lemma": "真", "pos": "adverb", "rom": "zhēn",
+      "note": "Before an adjective it means \"really, so\" (真好); 真的 means \"real, true\".",
+      "senses": [{ "gloss": ["really", "truly", "real"],
+        "examples": [
+          { "ko": "今天真冷！", "rom": "Jīntiān zhēn lěng!", "en": "It's really cold today!", "form": "真" },
+          { "ko": "你说的是真的吗？", "rom": "Nǐ shuō de shì zhēn de ma?", "en": "Is what you said true?", "form": "真" }],
+        "dialogues": [{ "form": "真", "lines": [
+          { "s": "A", "ko": "我考了一百分。", "rom": "Wǒ kǎo le yībǎi fēn.", "en": "I got full marks." },
+          { "s": "B", "ko": "真的吗？太好了！", "rom": "Zhēn de ma? Tài hǎo le!", "en": "Really? That's great!" }] }] }] },
+
+    { "unit": 19, "lemma": "非常", "pos": "adverb", "rom": "fēicháng",
+      "senses": [{ "gloss": ["very", "extremely"],
+        "examples": [
+          { "ko": "这个电影非常好看。", "rom": "Zhège diànyǐng fēicháng hǎokàn.", "en": "This film is excellent.", "form": "非常" },
+          { "ko": "我今天非常累。", "rom": "Wǒ jīntiān fēicháng lèi.", "en": "I'm extremely tired today.", "form": "非常" }],
+        "dialogues": [{ "form": "非常", "lines": [
+          { "s": "A", "ko": "你喜欢上海吗？", "rom": "Nǐ xǐhuan Shànghǎi ma?", "en": "Do you like Shanghai?" },
+          { "s": "B", "ko": "非常喜欢！", "rom": "Fēicháng xǐhuan!", "en": "I love it!" }] }] }] },
+
+    { "unit": 19, "lemma": "太", "pos": "adverb", "rom": "tài",
+      "note": "Often with 了 at the end: 太贵了 \"too expensive\", 太好了 \"great!\".",
+      "senses": [{ "gloss": ["too", "so", "extremely"],
+        "examples": [
+          { "ko": "太好了，我们明天见！", "rom": "Tài hǎo le, wǒmen míngtiān jiàn!", "en": "Great, see you tomorrow!", "form": "太" },
+          { "ko": "这件衣服太小了。", "rom": "Zhè jiàn yīfu tài xiǎo le.", "en": "This top is too small.", "form": "太" }],
+        "dialogues": [{ "form": "太", "lines": [
+          { "s": "A", "ko": "一百块，怎么样？", "rom": "Yībǎi kuài, zěnmeyàng?", "en": "A hundred kuai, how about that?" },
+          { "s": "B", "ko": "太贵了，便宜一点儿吧。", "rom": "Tài guì le, piányi yīdiǎnr ba.", "en": "That's too expensive. Can you go a bit lower?" }] }] }] },
+
+    { "unit": 19, "lemma": "很", "pos": "adverb", "rom": "hěn",
+      "note": "An adjective on its own after the subject usually takes 很 (我很好), even when \"very\" is not meant.",
+      "senses": [{ "gloss": ["very", "quite"],
+        "examples": [
+          { "ko": "这里的人很多。", "rom": "Zhèlǐ de rén hěn duō.", "en": "There are a lot of people here.", "form": "很" },
+          { "ko": "他很喜欢中国。", "rom": "Tā hěn xǐhuan Zhōngguó.", "en": "He likes China a lot.", "form": "很" }],
+        "dialogues": [{ "form": "很", "lines": [
+          { "s": "A", "ko": "你的新房子怎么样？", "rom": "Nǐ de xīn fángzi zěnmeyàng?", "en": "How's your new place?" },
+          { "s": "B", "ko": "很好，也很大。", "rom": "Hěn hǎo, yě hěn dà.", "en": "Really nice, and big too." }] }] }] },
+
+    { "unit": 19, "lemma": "最", "pos": "adverb", "rom": "zuì",
+      "senses": [{ "gloss": ["most", "-est"],
+        "examples": [
+          { "ko": "他是我们班最高的。", "rom": "Tā shì wǒmen bān zuì gāo de.", "en": "He's the tallest in our class.", "form": "最" },
+          { "ko": "我最喜欢星期六。", "rom": "Wǒ zuì xǐhuan xīngqīliù.", "en": "Saturday is my favourite day.", "form": "最" }],
+        "dialogues": [{ "form": "最", "lines": [
+          { "s": "A", "ko": "这里哪个菜最好吃？", "rom": "Zhèlǐ nǎge cài zuì hǎochī?", "en": "Which dish is the best here?" },
+          { "s": "B", "ko": "这个，大家都喜欢。", "rom": "Zhège, dàjiā dōu xǐhuan.", "en": "This one. Everyone loves it." }] }] }] },
+
+    { "unit": 19, "lemma": "一点儿", "pos": "expression", "rom": "yīdiǎnr", "forms": ["一点"],
+      "note": "Goes after a verb or adjective (快一点儿 \"a bit faster\"). Before an adjective, for something you don't like, use 有一点儿: 有一点儿冷.",
+      "senses": [{ "gloss": ["a little", "a bit", "some"],
+        "examples": [
+          { "ko": "我会说一点儿中文。", "rom": "Wǒ huì shuō yīdiǎnr Zhōngwén.", "en": "I can speak a little Chinese.", "form": "一点儿" },
+          { "ko": "请说慢一点儿。", "rom": "Qǐng shuō màn yīdiǎnr.", "en": "Please speak a bit more slowly.", "form": "一点儿" }],
+        "dialogues": [{ "form": "一点儿", "lines": [
+          { "s": "A", "ko": "要不要再吃一点儿？", "rom": "Yào bù yào zài chī yīdiǎnr?", "en": "Would you like a bit more?" },
+          { "s": "B", "ko": "不用了，谢谢。", "rom": "Bù yòng le, xièxie.", "en": "No thanks." }] }] }] },
+
+    { "unit": 19, "lemma": "一样", "pos": "adjective", "rom": "yīyàng",
+      "note": "A 跟 B 一样 means \"A is the same as B\"; add an adjective for \"as … as\": 跟他一样高.",
+      "senses": [{ "gloss": ["the same", "alike"],
+        "examples": [
+          { "ko": "我们两个人的衣服一样。", "rom": "Wǒmen liǎng ge rén de yīfu yīyàng.", "en": "The two of us are wearing the same clothes.", "form": "一样" },
+          { "ko": "他跟他爸爸一样高。", "rom": "Tā gēn tā bàba yīyàng gāo.", "en": "He's as tall as his dad.", "form": "一样" }],
+        "dialogues": [{ "form": "一样", "lines": [
+          { "s": "A", "ko": "这两个有什么不一样？", "rom": "Zhè liǎng ge yǒu shénme bù yīyàng?", "en": "What's the difference between these two?" },
+          { "s": "B", "ko": "这个大一点儿，别的都一样。", "rom": "Zhège dà yīdiǎnr, bié de dōu yīyàng.", "en": "This one is a bit bigger. Otherwise they're the same." }] }] }] }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "tier": "hsk1",
+  "units": [{ "id": 1, "title": "Hello and thank you", "goal": "Greet people, say please, thank you, sorry and goodbye, and say your name." }],
+  "entries": [
+    { "unit": 1, "lemma": "你", "pos": "pronoun", "rom": "nǐ", "note": "The everyday word for 'you' when talking to one person.",
+      "senses": [{ "gloss": ["you"],
+        "examples": [
+          { "ko": "你也去吗？", "rom": "Nǐ yě qù ma?", "en": "Are you going too?", "form": "你" },
+          { "ko": "你去哪儿？", "rom": "Nǐ qù nǎr?", "en": "Where are you going?", "form": "你" }],
+        "dialogues": [{ "form": "你", "lines": [
+          { "s": "A", "ko": "你是李明吗？", "rom": "Nǐ shì Lǐ Míng ma?", "en": "Are you Li Ming?" },
+          { "s": "B", "ko": "不是，我是王东。", "rom": "Bù shì, wǒ shì Wáng Dōng.", "en": "No, I'm Wang Dong." }] }] }] },
+
+    { "unit": 1, "lemma": "您", "pos": "pronoun", "rom": "nín", "note": "Polite 'you' for older people, teachers and customers.",
+      "senses": [{ "gloss": ["you (polite)"],
+        "examples": [
+          { "ko": "您是张老师吗？", "rom": "Nín shì Zhāng lǎoshī ma?", "en": "Are you Teacher Zhang?", "form": "您" },
+          { "ko": "您要喝什么？", "rom": "Nín yào hē shénme?", "en": "What would you like to drink?", "form": "您" }],
+        "dialogues": [{ "form": "您", "lines": [
+          { "s": "A", "ko": "您好！您叫什么名字？", "rom": "Nín hǎo! Nín jiào shénme míngzi?", "en": "Hello! What's your name?" },
+          { "s": "B", "ko": "我叫王大海。", "rom": "Wǒ jiào Wáng Dàhǎi.", "en": "My name is Wang Dahai." }] }] }] },
+
+    { "unit": 1, "lemma": "我", "pos": "pronoun", "rom": "wǒ",
+      "senses": [{ "gloss": ["I", "me"],
+        "examples": [
+          { "ko": "我也是学生。", "rom": "Wǒ yě shì xuésheng.", "en": "I'm a student too.", "form": "我" },
+          { "ko": "他认识我。", "rom": "Tā rènshi wǒ.", "en": "He knows me.", "form": "我" }],
+        "dialogues": [{ "form": "我", "lines": [
+          { "s": "A", "ko": "谁是小李？", "rom": "Shéi shì Xiǎo Lǐ?", "en": "Who's Xiao Li?" },
+          { "s": "B", "ko": "我是小李。", "rom": "Wǒ shì Xiǎo Lǐ.", "en": "I am." }] }] }] },
+
+    { "unit": 1, "lemma": "你们", "pos": "pronoun", "rom": "nǐmen",
+      "senses": [{ "gloss": ["you (plural)", "you all"],
+        "examples": [
+          { "ko": "你们好！", "rom": "Nǐmen hǎo!", "en": "Hello, everyone!", "form": "你们" },
+          { "ko": "你们是同学吗？", "rom": "Nǐmen shì tóngxué ma?", "en": "Are you classmates?", "form": "你们" }],
+        "dialogues": [{ "form": "你们", "lines": [
+          { "s": "A", "ko": "你们去哪儿？", "rom": "Nǐmen qù nǎr?", "en": "Where are you all going?" },
+          { "s": "B", "ko": "我们去北京。", "rom": "Wǒmen qù Běijīng.", "en": "We're going to Beijing." }] }] }] },
+
+    { "unit": 1, "lemma": "我们", "pos": "pronoun", "rom": "wǒmen",
+      "senses": [{ "gloss": ["we", "us"],
+        "examples": [
+          { "ko": "我们是朋友。", "rom": "Wǒmen shì péngyou.", "en": "We're friends.", "form": "我们" },
+          { "ko": "老师认识我们。", "rom": "Lǎoshī rènshi wǒmen.", "en": "The teacher knows us.", "form": "我们" }],
+        "dialogues": [{ "form": "我们", "lines": [
+          { "s": "A", "ko": "我们走吧！", "rom": "Wǒmen zǒu ba!", "en": "Let's go!" },
+          { "s": "B", "ko": "好，再见，老师！", "rom": "Hǎo, zàijiàn, lǎoshī!", "en": "OK. Goodbye, teacher!" }] }] }] },
+
+    { "unit": 1, "lemma": "他", "pos": "pronoun", "rom": "tā", "note": "他 'he' and 她 'she' sound the same: tā.",
+      "senses": [{ "gloss": ["he", "him"],
+        "examples": [
+          { "ko": "他是我哥哥。", "rom": "Tā shì wǒ gēge.", "en": "He's my older brother.", "form": "他" },
+          { "ko": "我不认识他。", "rom": "Wǒ bù rènshi tā.", "en": "I don't know him.", "form": "他" }],
+        "dialogues": [{ "form": "他", "lines": [
+          { "s": "A", "ko": "他是谁？", "rom": "Tā shì shéi?", "en": "Who is he?" },
+          { "s": "B", "ko": "他是我的老师，张老师。", "rom": "Tā shì wǒ de lǎoshī, Zhāng lǎoshī.", "en": "He's my teacher, Teacher Zhang." }] }] }] },
+
+    { "unit": 1, "lemma": "她", "pos": "pronoun", "rom": "tā",
+      "senses": [{ "gloss": ["she", "her"],
+        "examples": [
+          { "ko": "她是我妈妈。", "rom": "Tā shì wǒ māma.", "en": "She's my mom.", "form": "她" },
+          { "ko": "她叫王小红。", "rom": "Tā jiào Wáng Xiǎohóng.", "en": "Her name is Wang Xiaohong.", "form": "她" }],
+        "dialogues": [{ "form": "她", "lines": [
+          { "s": "A", "ko": "她是你姐姐吗？", "rom": "Tā shì nǐ jiějie ma?", "en": "Is she your older sister?" },
+          { "s": "B", "ko": "不是，她是我的同学。", "rom": "Bù shì, tā shì wǒ de tóngxué.", "en": "No, she's my classmate." }] }] }] },
+
+    { "unit": 1, "lemma": "他们", "pos": "pronoun", "rom": "tāmen", "note": "Used for a group of men or a mixed group.",
+      "senses": [{ "gloss": ["they", "them"],
+        "examples": [
+          { "ko": "他们是学生。", "rom": "Tāmen shì xuésheng.", "en": "They're students.", "form": "他们" },
+          { "ko": "他们在家。", "rom": "Tāmen zài jiā.", "en": "They're at home.", "form": "他们" }],
+        "dialogues": [{ "form": "他们", "lines": [
+          { "s": "A", "ko": "他们是谁？", "rom": "Tāmen shì shéi?", "en": "Who are they?" },
+          { "s": "B", "ko": "他们是我的朋友。", "rom": "Tāmen shì wǒ de péngyou.", "en": "They're my friends." }] }] }] },
+
+    { "unit": 1, "lemma": "她们", "pos": "pronoun", "rom": "tāmen", "note": "Used when everyone in the group is female.",
+      "senses": [{ "gloss": ["they (female)", "them (female)"],
+        "examples": [
+          { "ko": "她们是我的同学。", "rom": "Tāmen shì wǒ de tóngxué.", "en": "They're my classmates.", "form": "她们" },
+          { "ko": "她们都是老师。", "rom": "Tāmen dōu shì lǎoshī.", "en": "They're all teachers.", "form": "她们" }],
+        "dialogues": [{ "form": "她们", "lines": [
+          { "s": "A", "ko": "她们是你的女儿吗？", "rom": "Tāmen shì nǐ de nǚ'ér ma?", "en": "Are they your daughters?" },
+          { "s": "B", "ko": "对，她们是我的女儿。", "rom": "Duì, tāmen shì wǒ de nǚ'ér.", "en": "Yes, they're my daughters." }] }] }] },
+
+    { "unit": 1, "lemma": "好", "pos": "adjective", "rom": "hǎo", "note": "On its own, 好！ also means 'OK!'.",
+      "senses": [{ "gloss": ["good", "well", "fine"],
+        "examples": [
+          { "ko": "这个很好。", "rom": "Zhège hěn hǎo.", "en": "This one is very good.", "form": "好" },
+          { "ko": "我妈妈很好。", "rom": "Wǒ māma hěn hǎo.", "en": "My mom is well.", "form": "好" }],
+        "dialogues": [{ "form": "好", "lines": [
+          { "s": "A", "ko": "你好吗？", "rom": "Nǐ hǎo ma?", "en": "How are you?" },
+          { "s": "B", "ko": "我很好，谢谢！你呢？", "rom": "Wǒ hěn hǎo, xièxie! Nǐ ne?", "en": "I'm fine, thanks! And you?" },
+          { "s": "A", "ko": "我也很好。", "rom": "Wǒ yě hěn hǎo.", "en": "I'm fine too." }] }] }] },
+
+    { "unit": 1, "lemma": "谢谢", "pos": "verb", "rom": "xièxie",
+      "senses": [{ "gloss": ["thank you", "to thank"],
+        "examples": [
+          { "ko": "谢谢你！", "rom": "Xièxie nǐ!", "en": "Thank you!", "form": "谢谢" },
+          { "ko": "谢谢老师！", "rom": "Xièxie lǎoshī!", "en": "Thank you, teacher!", "form": "谢谢" }],
+        "dialogues": [{ "form": "谢谢", "lines": [
+          { "s": "A", "ko": "这是你的书。", "rom": "Zhè shì nǐ de shū.", "en": "This is your book." },
+          { "s": "B", "ko": "谢谢！", "rom": "Xièxie!", "en": "Thanks!" },
+          { "s": "A", "ko": "不客气。", "rom": "Bù kèqi.", "en": "You're welcome." }] }] }] },
+
+    { "unit": 1, "lemma": "不客气", "pos": "expression", "rom": "bù kèqi",
+      "senses": [{ "gloss": ["you're welcome", "don't mention it"],
+        "examples": [
+          { "ko": "不客气，我们是朋友。", "rom": "Bù kèqi, wǒmen shì péngyou.", "en": "You're welcome, we're friends.", "form": "不客气" },
+          { "ko": "不客气，再见！", "rom": "Bù kèqi, zàijiàn!", "en": "You're welcome. Bye!", "form": "不客气" }],
+        "dialogues": [{ "form": "不客气", "lines": [
+          { "s": "A", "ko": "谢谢您，张老师！", "rom": "Xièxie nín, Zhāng lǎoshī!", "en": "Thank you, Teacher Zhang!" },
+          { "s": "B", "ko": "不客气，明天见！", "rom": "Bù kèqi, míngtiān jiàn!", "en": "You're welcome. See you tomorrow!" }] }] }] },
+
+    { "unit": 1, "lemma": "对不起", "pos": "expression", "rom": "duìbuqǐ",
+      "senses": [{ "gloss": ["sorry", "excuse me"],
+        "examples": [
+          { "ko": "对不起，我不认识他。", "rom": "Duìbuqǐ, wǒ bù rènshi tā.", "en": "Sorry, I don't know him.", "form": "对不起" },
+          { "ko": "对不起，我来晚了。", "rom": "Duìbuqǐ, wǒ lái wǎn le.", "en": "Sorry, I'm late.", "form": "对不起" }],
+        "dialogues": [{ "form": "对不起", "lines": [
+          { "s": "A", "ko": "对不起！", "rom": "Duìbuqǐ!", "en": "Sorry!" },
+          { "s": "B", "ko": "没关系。", "rom": "Méi guānxi.", "en": "That's OK." }] }] }] },
+
+    { "unit": 1, "lemma": "没关系", "pos": "expression", "rom": "méi guānxi", "note": "The usual answer to 对不起.",
+      "senses": [{ "gloss": ["it doesn't matter", "that's OK", "never mind"],
+        "examples": [
+          { "ko": "没关系，我们明天去。", "rom": "Méi guānxi, wǒmen míngtiān qù.", "en": "That's OK, we'll go tomorrow.", "form": "没关系" },
+          { "ko": "没关系，你坐吧。", "rom": "Méi guānxi, nǐ zuò ba.", "en": "It's fine, have a seat.", "form": "没关系" }],
+        "dialogues": [{ "form": "没关系", "lines": [
+          { "s": "A", "ko": "对不起，我不会说汉语。", "rom": "Duìbuqǐ, wǒ bù huì shuō Hànyǔ.", "en": "Sorry, I can't speak Chinese." },
+          { "s": "B", "ko": "没关系，我说慢一点儿。", "rom": "Méi guānxi, wǒ shuō màn yīdiǎnr.", "en": "That's OK, I'll speak a bit slower." }] }] }] },
+
+    { "unit": 1, "lemma": "再见", "pos": "expression", "rom": "zàijiàn",
+      "senses": [{ "gloss": ["goodbye", "see you"],
+        "examples": [
+          { "ko": "老师，再见！", "rom": "Lǎoshī, zàijiàn!", "en": "Goodbye, teacher!", "form": "再见" },
+          { "ko": "再见，明天见！", "rom": "Zàijiàn, míngtiān jiàn!", "en": "Bye, see you tomorrow!", "form": "再见" }],
+        "dialogues": [{ "form": "再见", "lines": [
+          { "s": "A", "ko": "我回家了，再见！", "rom": "Wǒ huí jiā le, zàijiàn!", "en": "I'm going home now. Bye!" },
+          { "s": "B", "ko": "好，再见！", "rom": "Hǎo, zàijiàn!", "en": "OK, bye!" }] }] }] },
+
+    { "unit": 1, "lemma": "请", "pos": "verb", "rom": "qǐng",
+      "senses": [
+        { "gloss": ["please"], "note": "Put 请 before a request to make it polite: 请坐 'please sit down'.",
+          "examples": [
+            { "ko": "请喝茶。", "rom": "Qǐng hē chá.", "en": "Please have some tea.", "form": "请" },
+            { "ko": "请说汉语。", "rom": "Qǐng shuō Hànyǔ.", "en": "Please speak Chinese.", "form": "请" }],
+          "dialogues": [{ "form": "请", "lines": [
+            { "s": "A", "ko": "请给我一杯水。", "rom": "Qǐng gěi wǒ yī bēi shuǐ.", "en": "A glass of water, please." },
+            { "s": "B", "ko": "好的，请等一下。", "rom": "Hǎo de, qǐng děng yīxià.", "en": "Sure, please wait a moment." }] }] },
+        { "gloss": ["to invite", "to treat (pay for someone)"],
+          "examples": [
+            { "ko": "我请你吃饭。", "rom": "Wǒ qǐng nǐ chī fàn.", "en": "I'll treat you to a meal.", "form": "请" },
+            { "ko": "他请我去他家。", "rom": "Tā qǐng wǒ qù tā jiā.", "en": "He invited me to his home.", "form": "请" }],
+          "dialogues": [{ "form": "请", "lines": [
+            { "s": "A", "ko": "今天我请客！", "rom": "Jīntiān wǒ qǐngkè!", "en": "Today it's my treat!" },
+            { "s": "B", "ko": "太好了，谢谢！", "rom": "Tài hǎo le, xièxie!", "en": "Great, thanks!" }] }] }] },
+
+    { "unit": 1, "lemma": "请进", "pos": "expression", "rom": "qǐng jìn",
+      "senses": [{ "gloss": ["please come in"],
+        "examples": [
+          { "ko": "请进，请进！", "rom": "Qǐng jìn, qǐng jìn!", "en": "Come in, come in!", "form": "请进" },
+          { "ko": "老师，请进。", "rom": "Lǎoshī, qǐng jìn.", "en": "Please come in, teacher.", "form": "请进" }],
+        "dialogues": [{ "form": "请进", "lines": [
+          { "s": "A", "ko": "我可以进来吗？", "rom": "Wǒ kěyǐ jìnlai ma?", "en": "May I come in?" },
+          { "s": "B", "ko": "请进！", "rom": "Qǐng jìn!", "en": "Please come in!" }] }] }] },
+
+    { "unit": 1, "lemma": "请坐", "pos": "expression", "rom": "qǐng zuò",
+      "senses": [{ "gloss": ["please sit down", "have a seat"],
+        "examples": [
+          { "ko": "请坐，请喝水。", "rom": "Qǐng zuò, qǐng hē shuǐ.", "en": "Have a seat, and have some water.", "form": "请坐" },
+          { "ko": "您好，请坐。", "rom": "Nín hǎo, qǐng zuò.", "en": "Hello, please have a seat.", "form": "请坐" }],
+        "dialogues": [{ "form": "请坐", "lines": [
+          { "s": "A", "ko": "请进，请坐！", "rom": "Qǐng jìn, qǐng zuò!", "en": "Come in and sit down!" },
+          { "s": "B", "ko": "谢谢，您家很大。", "rom": "Xièxie, nín jiā hěn dà.", "en": "Thank you. Your home is big." }] }] }] },
+
+    { "unit": 1, "lemma": "请问", "pos": "expression", "rom": "qǐngwèn", "note": "Starts a polite question, often to a stranger.",
+      "senses": [{ "gloss": ["excuse me (may I ask)"],
+        "examples": [
+          { "ko": "请问，您是王老师吗？", "rom": "Qǐngwèn, nín shì Wáng lǎoshī ma?", "en": "Excuse me, are you Teacher Wang?", "form": "请问" },
+          { "ko": "请问，现在几点？", "rom": "Qǐngwèn, xiànzài jǐ diǎn?", "en": "Excuse me, what time is it?", "form": "请问" }],
+        "dialogues": [{ "form": "请问", "lines": [
+          { "s": "A", "ko": "请问，北京饭店在哪儿？", "rom": "Qǐngwèn, Běijīng Fàndiàn zài nǎr?", "en": "Excuse me, where is the Beijing Hotel?" },
+          { "s": "B", "ko": "在前面。", "rom": "Zài qiánmiàn.", "en": "It's just ahead." }] }] }] },
+
+    { "unit": 1, "lemma": "叫", "pos": "verb", "rom": "jiào",
+      "senses": [{ "gloss": ["to be called", "to call"],
+        "examples": [
+          { "ko": "我叫李明。", "rom": "Wǒ jiào Lǐ Míng.", "en": "My name is Li Ming.", "form": "叫" },
+          { "ko": "妈妈叫我回家。", "rom": "Māma jiào wǒ huí jiā.", "en": "Mom is calling me home.", "form": "叫" }],
+        "dialogues": [{ "form": "叫", "lines": [
+          { "s": "A", "ko": "你叫什么？", "rom": "Nǐ jiào shénme?", "en": "What's your name?" },
+          { "s": "B", "ko": "我叫张文。", "rom": "Wǒ jiào Zhāng Wén.", "en": "I'm Zhang Wen." }] }] }] },
+
+    { "unit": 1, "lemma": "名字", "pos": "noun", "rom": "míngzi",
+      "senses": [{ "gloss": ["name"],
+        "examples": [
+          { "ko": "你的名字很好听。", "rom": "Nǐ de míngzi hěn hǎotīng.", "en": "Your name sounds nice.", "form": "名字" },
+          { "ko": "我不知道他的名字。", "rom": "Wǒ bù zhīdào tā de míngzi.", "en": "I don't know his name.", "form": "名字" }],
+        "dialogues": [{ "form": "名字", "lines": [
+          { "s": "A", "ko": "你叫什么名字？", "rom": "Nǐ jiào shénme míngzi?", "en": "What's your name?" },
+          { "s": "B", "ko": "我的名字叫王小红。", "rom": "Wǒ de míngzi jiào Wáng Xiǎohóng.", "en": "My name is Wang Xiaohong." }] }] }] }
+  ]
+}

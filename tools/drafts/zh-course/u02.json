@@ -1,0 +1,194 @@
+{
+  "tier": "hsk1",
+  "units": [{ "id": 2, "title": "Who are you?", "goal": "Say who you are and where you are from, and ask simple questions." }],
+  "entries": [
+    { "unit": 2, "lemma": "是", "pos": "verb", "rom": "shì", "note": "Links two nouns (我是老师); it is not used before adjectives: say 我很好, not 我是好.",
+      "senses": [{ "gloss": ["to be (am, is, are)", "yes"],
+        "examples": [
+          { "ko": "我是老师。", "rom": "Wǒ shì lǎoshī.", "en": "I'm a teacher.", "form": "是" },
+          { "ko": "这是我的书。", "rom": "Zhè shì wǒ de shū.", "en": "This is my book.", "form": "是" }],
+        "dialogues": [{ "form": "是", "lines": [
+          { "s": "A", "ko": "你是北京人吗？", "rom": "Nǐ shì Běijīngrén ma?", "en": "Are you from Beijing?" },
+          { "s": "B", "ko": "是，我是北京人。", "rom": "Shì, wǒ shì Běijīngrén.", "en": "Yes, I'm from Beijing." }] }] }] },
+
+    { "unit": 2, "lemma": "不", "pos": "adverb", "rom": "bù", "note": "不 is for now, habits and the future, and the only way to negate 是; for things that did not happen, use 没.",
+      "senses": [{ "gloss": ["not", "no"],
+        "examples": [
+          { "ko": "我不是学生。", "rom": "Wǒ bù shì xuésheng.", "en": "I'm not a student.", "form": "不" },
+          { "ko": "我今天不去。", "rom": "Wǒ jīntiān bù qù.", "en": "I'm not going today.", "form": "不" }],
+        "dialogues": [{ "form": "不", "lines": [
+          { "s": "A", "ko": "你喝咖啡吗？", "rom": "Nǐ hē kāfēi ma?", "en": "Do you drink coffee?" },
+          { "s": "B", "ko": "不喝，我喝茶。", "rom": "Bù hē, wǒ hē chá.", "en": "No, I drink tea." }] }] }] },
+
+    { "unit": 2, "lemma": "吗", "pos": "particle", "rom": "ma", "note": "Put 吗 at the end of a statement to make a yes/no question.",
+      "senses": [{ "gloss": ["question particle (yes/no questions)"],
+        "examples": [
+          { "ko": "你是老师吗？", "rom": "Nǐ shì lǎoshī ma?", "en": "Are you a teacher?", "form": "吗" },
+          { "ko": "你认识他吗？", "rom": "Nǐ rènshi tā ma?", "en": "Do you know him?", "form": "吗" }],
+        "dialogues": [{ "form": "吗", "lines": [
+          { "s": "A", "ko": "你是中国人吗？", "rom": "Nǐ shì Zhōngguórén ma?", "en": "Are you Chinese?" },
+          { "s": "B", "ko": "是，我是上海人。", "rom": "Shì, wǒ shì Shànghǎirén.", "en": "Yes, I'm from Shanghai." }] }] }] },
+
+    { "unit": 2, "lemma": "呢", "pos": "particle", "rom": "ne", "note": "After a noun, 呢 asks 'what about…?' or 'where is…?'.",
+      "senses": [{ "gloss": ["question particle: and you?, what about…?", "where is…?"],
+        "examples": [
+          { "ko": "我很好，你呢？", "rom": "Wǒ hěn hǎo, nǐ ne?", "en": "I'm fine, and you?", "form": "呢" },
+          { "ko": "我的手机呢？", "rom": "Wǒ de shǒujī ne?", "en": "Where's my phone?", "form": "呢" }],
+        "dialogues": [{ "form": "呢", "lines": [
+          { "s": "A", "ko": "我是北京人，你呢？", "rom": "Wǒ shì Běijīngrén, nǐ ne?", "en": "I'm from Beijing. What about you?" },
+          { "s": "B", "ko": "我也是。", "rom": "Wǒ yě shì.", "en": "Me too." }] }] }] },
+
+    { "unit": 2, "lemma": "什么", "pos": "pronoun", "rom": "shénme",
+      "senses": [{ "gloss": ["what"],
+        "examples": [
+          { "ko": "这是什么？", "rom": "Zhè shì shénme?", "en": "What's this?", "form": "什么" },
+          { "ko": "你想吃什么？", "rom": "Nǐ xiǎng chī shénme?", "en": "What do you want to eat?", "form": "什么" }],
+        "dialogues": [{ "form": "什么", "lines": [
+          { "s": "A", "ko": "你在看什么？", "rom": "Nǐ zài kàn shénme?", "en": "What are you reading?" },
+          { "s": "B", "ko": "我在看中文书。", "rom": "Wǒ zài kàn Zhōngwén shū.", "en": "I'm reading a Chinese book." }] }] }] },
+
+    { "unit": 2, "lemma": "谁", "pos": "pronoun", "rom": "shéi", "note": "Also pronounced shuí.",
+      "senses": [{ "gloss": ["who", "whom"],
+        "examples": [
+          { "ko": "你找谁？", "rom": "Nǐ zhǎo shéi?", "en": "Who are you looking for?", "form": "谁" },
+          { "ko": "这是谁的书？", "rom": "Zhè shì shéi de shū?", "en": "Whose book is this?", "form": "谁" }],
+        "dialogues": [{ "form": "谁", "lines": [
+          { "s": "A", "ko": "那个人是谁？", "rom": "Nàge rén shì shéi?", "en": "Who's that person?" },
+          { "s": "B", "ko": "是我们的新老师。", "rom": "Shì wǒmen de xīn lǎoshī.", "en": "That's our new teacher." }] }] }] },
+
+    { "unit": 2, "lemma": "哪", "pos": "pronoun", "rom": "nǎ", "note": "Used with a measure word or noun: 哪个 'which one', 哪国 'which country'. 哪儿 means 'where'.",
+      "senses": [{ "gloss": ["which"],
+        "examples": [
+          { "ko": "哪个是你的？", "rom": "Nǎge shì nǐ de?", "en": "Which one is yours?", "form": "哪" },
+          { "ko": "你要哪个？", "rom": "Nǐ yào nǎge?", "en": "Which one do you want?", "form": "哪" }],
+        "dialogues": [{ "form": "哪", "lines": [
+          { "s": "A", "ko": "你哪天去上海？", "rom": "Nǐ nǎ tiān qù Shànghǎi?", "en": "Which day are you going to Shanghai?" },
+          { "s": "B", "ko": "星期五。", "rom": "Xīngqīwǔ.", "en": "Friday." }] }] }] },
+
+    { "unit": 2, "lemma": "国", "pos": "noun", "rom": "guó",
+      "senses": [{ "gloss": ["country", "nation"],
+        "examples": [
+          { "ko": "他是哪国人？", "rom": "Tā shì nǎ guó rén?", "en": "What country is he from?", "form": "国" },
+          { "ko": "他明天回国。", "rom": "Tā míngtiān huí guó.", "en": "He's going back to his country tomorrow.", "form": "国" }],
+        "dialogues": [{ "form": "国", "lines": [
+          { "s": "A", "ko": "你是哪国人？", "rom": "Nǐ shì nǎ guó rén?", "en": "What country are you from?" },
+          { "s": "B", "ko": "我是中国人。", "rom": "Wǒ shì Zhōngguórén.", "en": "I'm Chinese." }] }] }] },
+
+    { "unit": 2, "lemma": "中国", "pos": "noun", "rom": "Zhōngguó",
+      "senses": [{ "gloss": ["China"],
+        "examples": [
+          { "ko": "我爱中国。", "rom": "Wǒ ài Zhōngguó.", "en": "I love China.", "form": "中国" },
+          { "ko": "中国很大。", "rom": "Zhōngguó hěn dà.", "en": "China is very big.", "form": "中国" }],
+        "dialogues": [{ "form": "中国", "lines": [
+          { "s": "A", "ko": "你在中国做什么？", "rom": "Nǐ zài Zhōngguó zuò shénme?", "en": "What do you do in China?" },
+          { "s": "B", "ko": "我在这儿学汉语。", "rom": "Wǒ zài zhèr xué Hànyǔ.", "en": "I study Chinese here." }] }] }] },
+
+    { "unit": 2, "lemma": "北京", "pos": "noun", "rom": "Běijīng",
+      "senses": [{ "gloss": ["Beijing"],
+        "examples": [
+          { "ko": "我住在北京。", "rom": "Wǒ zhù zài Běijīng.", "en": "I live in Beijing.", "form": "北京" },
+          { "ko": "北京今天很冷。", "rom": "Běijīng jīntiān hěn lěng.", "en": "It's cold in Beijing today.", "form": "北京" }],
+        "dialogues": [{ "form": "北京", "lines": [
+          { "s": "A", "ko": "你去过北京吗？", "rom": "Nǐ qùguo Běijīng ma?", "en": "Have you been to Beijing?" },
+          { "s": "B", "ko": "去过，北京很大。", "rom": "Qùguo, Běijīng hěn dà.", "en": "Yes, I have. Beijing is huge." }] }] }] },
+
+    { "unit": 2, "lemma": "人", "pos": "noun", "rom": "rén", "note": "Place + 人 says where someone is from: 北京人 'a person from Beijing'.",
+      "senses": [{ "gloss": ["person", "people"],
+        "examples": [
+          { "ko": "他是好人。", "rom": "Tā shì hǎorén.", "en": "He's a good person.", "form": "人" },
+          { "ko": "这儿人很多。", "rom": "Zhèr rén hěn duō.", "en": "There are lots of people here.", "form": "人" }],
+        "dialogues": [{ "form": "人", "lines": [
+          { "s": "A", "ko": "那儿有人吗？", "rom": "Nàr yǒu rén ma?", "en": "Is anyone there?" },
+          { "s": "B", "ko": "没有人。", "rom": "Méiyǒu rén.", "en": "Nobody." }] }] }] },
+
+    { "unit": 2, "lemma": "老师", "pos": "noun", "rom": "lǎoshī", "note": "Also used as a title after a surname: 王老师 'Teacher Wang'.",
+      "senses": [{ "gloss": ["teacher"],
+        "examples": [
+          { "ko": "我妈妈是老师。", "rom": "Wǒ māma shì lǎoshī.", "en": "My mom is a teacher.", "form": "老师" },
+          { "ko": "李老师，您好！", "rom": "Lǐ lǎoshī, nín hǎo!", "en": "Hello, Teacher Li!", "form": "老师" }],
+        "dialogues": [{ "form": "老师", "lines": [
+          { "s": "A", "ko": "你们的汉语老师是谁？", "rom": "Nǐmen de Hànyǔ lǎoshī shì shéi?", "en": "Who's your Chinese teacher?" },
+          { "s": "B", "ko": "是王老师。", "rom": "Shì Wáng lǎoshī.", "en": "Teacher Wang." }] }] }] },
+
+    { "unit": 2, "lemma": "学生", "pos": "noun", "rom": "xuésheng",
+      "senses": [{ "gloss": ["student"],
+        "examples": [
+          { "ko": "我们班有二十个学生。", "rom": "Wǒmen bān yǒu èrshí ge xuésheng.", "en": "There are twenty students in our class.", "form": "学生" },
+          { "ko": "她是北京大学的学生。", "rom": "Tā shì Běijīng Dàxué de xuésheng.", "en": "She's a student at Peking University.", "form": "学生" }],
+        "dialogues": [{ "form": "学生", "lines": [
+          { "s": "A", "ko": "你是学生吗？", "rom": "Nǐ shì xuésheng ma?", "en": "Are you a student?" },
+          { "s": "B", "ko": "不是，我是老师。", "rom": "Bù shì, wǒ shì lǎoshī.", "en": "No, I'm a teacher." }] }] }] },
+
+    { "unit": 2, "lemma": "同学", "pos": "noun", "rom": "tóngxué", "note": "Teachers also use it to address students: 同学们 'everyone (in class)'.",
+      "senses": [{ "gloss": ["classmate", "schoolmate"],
+        "examples": [
+          { "ko": "他是我的大学同学。", "rom": "Tā shì wǒ de dàxué tóngxué.", "en": "He was my classmate at university.", "form": "同学" },
+          { "ko": "同学们，你们好！", "rom": "Tóngxuémen, nǐmen hǎo!", "en": "Hello, everyone!", "form": "同学" }],
+        "dialogues": [{ "form": "同学", "lines": [
+          { "s": "A", "ko": "她是谁？", "rom": "Tā shì shéi?", "en": "Who is she?" },
+          { "s": "B", "ko": "她是我同学，叫小红。", "rom": "Tā shì wǒ tóngxué, jiào Xiǎohóng.", "en": "She's my classmate. Her name is Xiaohong." }] }] }] },
+
+    { "unit": 2, "lemma": "朋友", "pos": "noun", "rom": "péngyou",
+      "senses": [{ "gloss": ["friend"],
+        "examples": [
+          { "ko": "他是我的好朋友。", "rom": "Tā shì wǒ de hǎo péngyou.", "en": "He's a good friend of mine.", "form": "朋友" },
+          { "ko": "我在北京有很多朋友。", "rom": "Wǒ zài Běijīng yǒu hěn duō péngyou.", "en": "I have lots of friends in Beijing.", "form": "朋友" }],
+        "dialogues": [{ "form": "朋友", "lines": [
+          { "s": "A", "ko": "这是我朋友小张。", "rom": "Zhè shì wǒ péngyou Xiǎo Zhāng.", "en": "This is my friend Xiao Zhang." },
+          { "s": "B", "ko": "你好，小张！", "rom": "Nǐ hǎo, Xiǎo Zhāng!", "en": "Hi, Xiao Zhang!" }] }] }] },
+
+    { "unit": 2, "lemma": "认识", "pos": "verb", "rom": "rènshi",
+      "senses": [{ "gloss": ["to know (a person)", "to meet", "to recognize"],
+        "examples": [
+          { "ko": "很高兴认识你！", "rom": "Hěn gāoxìng rènshi nǐ!", "en": "Nice to meet you!", "form": "认识" },
+          { "ko": "你认识这个字吗？", "rom": "Nǐ rènshi zhège zì ma?", "en": "Do you know this character?", "form": "认识" }],
+        "dialogues": [{ "form": "认识", "lines": [
+          { "s": "A", "ko": "你认识王先生吗？", "rom": "Nǐ rènshi Wáng xiānsheng ma?", "en": "Do you know Mr. Wang?" },
+          { "s": "B", "ko": "认识，他是我朋友。", "rom": "Rènshi, tā shì wǒ péngyou.", "en": "Yes, he's my friend." }] }] }] },
+
+    { "unit": 2, "lemma": "先生", "pos": "noun", "rom": "xiānsheng", "note": "After a surname it means 'Mr.'; 我先生 means 'my husband'.",
+      "senses": [{ "gloss": ["Mr.", "sir", "husband"],
+        "examples": [
+          { "ko": "李先生，请坐。", "rom": "Lǐ xiānsheng, qǐng zuò.", "en": "Please have a seat, Mr. Li.", "form": "先生" },
+          { "ko": "先生，您要什么？", "rom": "Xiānsheng, nín yào shénme?", "en": "What would you like, sir?", "form": "先生" }],
+        "dialogues": [{ "form": "先生", "lines": [
+          { "s": "A", "ko": "这是我先生。", "rom": "Zhè shì wǒ xiānsheng.", "en": "This is my husband." },
+          { "s": "B", "ko": "您好，很高兴认识您！", "rom": "Nín hǎo, hěn gāoxìng rènshi nín!", "en": "Hello, very nice to meet you!" }] }] }] },
+
+    { "unit": 2, "lemma": "小姐", "pos": "noun", "rom": "xiǎojiě", "note": "Fine after a surname (王小姐). To call a waitress, say 服务员 instead.",
+      "senses": [{ "gloss": ["Miss", "young lady"],
+        "examples": [
+          { "ko": "王小姐在吗？", "rom": "Wáng xiǎojiě zài ma?", "en": "Is Miss Wang in?", "form": "小姐" },
+          { "ko": "张小姐，这是您的茶。", "rom": "Zhāng xiǎojiě, zhè shì nín de chá.", "en": "Miss Zhang, here's your tea.", "form": "小姐" }],
+        "dialogues": [{ "form": "小姐", "lines": [
+          { "s": "A", "ko": "请问，您是李小姐吗？", "rom": "Qǐngwèn, nín shì Lǐ xiǎojiě ma?", "en": "Excuse me, are you Miss Li?" },
+          { "s": "B", "ko": "是，我是。", "rom": "Shì, wǒ shì.", "en": "Yes, I am." }] }] }] },
+
+    { "unit": 2, "lemma": "外国", "pos": "noun", "rom": "wàiguó",
+      "senses": [{ "gloss": ["foreign country", "foreign"],
+        "examples": [
+          { "ko": "他是外国人。", "rom": "Tā shì wàiguórén.", "en": "He's a foreigner.", "form": "外国" },
+          { "ko": "我没去过外国。", "rom": "Wǒ méi qùguo wàiguó.", "en": "I've never been abroad.", "form": "外国" }],
+        "dialogues": [{ "form": "外国", "lines": [
+          { "s": "A", "ko": "你有外国朋友吗？", "rom": "Nǐ yǒu wàiguó péngyou ma?", "en": "Do you have any foreign friends?" },
+          { "s": "B", "ko": "有，他们都会说汉语。", "rom": "Yǒu, tāmen dōu huì shuō Hànyǔ.", "en": "Yes, and they all speak Chinese." }] }] }] },
+
+    { "unit": 2, "lemma": "汉语", "pos": "noun", "rom": "Hànyǔ", "note": "汉语 and 中文 both mean Chinese; 中文 is used more for written Chinese.",
+      "senses": [{ "gloss": ["Chinese (language)", "Mandarin"],
+        "examples": [
+          { "ko": "我学汉语。", "rom": "Wǒ xué Hànyǔ.", "en": "I study Chinese.", "form": "汉语" },
+          { "ko": "你的汉语很好！", "rom": "Nǐ de Hànyǔ hěn hǎo!", "en": "Your Chinese is very good!", "form": "汉语" }],
+        "dialogues": [{ "form": "汉语", "lines": [
+          { "s": "A", "ko": "你会说汉语吗？", "rom": "Nǐ huì shuō Hànyǔ ma?", "en": "Can you speak Chinese?" },
+          { "s": "B", "ko": "会一点儿。", "rom": "Huì yīdiǎnr.", "en": "A little." }] }] }] },
+
+    { "unit": 2, "lemma": "中文", "pos": "noun", "rom": "Zhōngwén",
+      "senses": [{ "gloss": ["Chinese (language)", "Chinese writing"],
+        "examples": [
+          { "ko": "这本中文书很好。", "rom": "Zhè běn Zhōngwén shū hěn hǎo.", "en": "This Chinese book is good.", "form": "中文" },
+          { "ko": "我看不懂中文。", "rom": "Wǒ kàn bu dǒng Zhōngwén.", "en": "I can't read Chinese.", "form": "中文" }],
+        "dialogues": [{ "form": "中文", "lines": [
+          { "s": "A", "ko": "你会写中文吗？", "rom": "Nǐ huì xiě Zhōngwén ma?", "en": "Can you write Chinese?" },
+          { "s": "B", "ko": "会写一些。", "rom": "Huì xiě yīxiē.", "en": "I can write some." }] }] }] }
+  ]
+}

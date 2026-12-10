@@ -1,0 +1,201 @@
+{
+  "tier": "hsk1",
+  "units": [{ "id": 9, "title": "Directions", "goal": "Say north, south, east and west, left and right, in front and behind." }],
+  "entries": [
+    { "unit": 9, "lemma": "东", "pos": "noun", "rom": "dōng",
+      "senses": [{ "gloss": ["east"],
+        "examples": [
+          { "ko": "一直往东走。", "rom": "Yīzhí wǎng dōng zǒu.", "en": "Keep going east.", "form": "东" },
+          { "ko": "我家在城东。", "rom": "Wǒ jiā zài chéng dōng.", "en": "I live in the east of the city.", "form": "东" }],
+        "dialogues": [{ "form": "东", "lines": [
+          { "s": "A", "ko": "火车站在哪儿？", "rom": "Huǒchēzhàn zài nǎr?", "en": "Where's the train station?" },
+          { "s": "B", "ko": "往东走五分钟。", "rom": "Wǎng dōng zǒu wǔ fēnzhōng.", "en": "Walk east for five minutes." }] }] }] },
+
+    { "unit": 9, "lemma": "南", "pos": "noun", "rom": "nán",
+      "senses": [{ "gloss": ["south"],
+        "examples": [
+          { "ko": "我们往南开。", "rom": "Wǒmen wǎng nán kāi.", "en": "We're driving south.", "form": "南" },
+          { "ko": "学校的南门在这儿。", "rom": "Xuéxiào de nánmén zài zhèr.", "en": "The school's south gate is here.", "form": "南" }],
+        "dialogues": [{ "form": "南", "lines": [
+          { "s": "A", "ko": "我们在南门见吧。", "rom": "Wǒmen zài nánmén jiàn ba.", "en": "Let's meet at the south gate." },
+          { "s": "B", "ko": "好，几点见？", "rom": "Hǎo, jǐ diǎn jiàn?", "en": "OK, what time?" }] }] }] },
+
+    { "unit": 9, "lemma": "西", "pos": "noun", "rom": "xī",
+      "senses": [{ "gloss": ["west"],
+        "examples": [
+          { "ko": "往西走就是公园。", "rom": "Wǎng xī zǒu jiù shì gōngyuán.", "en": "Head west and you'll come to the park.", "form": "西" },
+          { "ko": "地铁站在路西。", "rom": "Dìtiězhàn zài lù xī.", "en": "The subway station is on the west side of the road.", "form": "西" }],
+        "dialogues": [{ "form": "西", "lines": [
+          { "s": "A", "ko": "东门还是西门？", "rom": "Dōngmén háishi xīmén?", "en": "The east gate or the west gate?" },
+          { "s": "B", "ko": "西门，那儿人少。", "rom": "Xīmén, nàr rén shǎo.", "en": "The west gate, it's less crowded." }] }] }] },
+
+    { "unit": 9, "lemma": "北", "pos": "noun", "rom": "běi",
+      "senses": [{ "gloss": ["north"],
+        "examples": [
+          { "ko": "北京在中国的北方。", "rom": "Běijīng zài Zhōngguó de běifāng.", "en": "Beijing is in the north of China.", "form": "北" },
+          { "ko": "出门往北走。", "rom": "Chū mén wǎng běi zǒu.", "en": "Go out of the door and head north.", "form": "北" }],
+        "dialogues": [{ "form": "北", "lines": [
+          { "s": "A", "ko": "冬天北方冷吗？", "rom": "Dōngtiān běifāng lěng ma?", "en": "Is the north cold in winter?" },
+          { "s": "B", "ko": "很冷，常常下雪。", "rom": "Hěn lěng, chángcháng xià xuě.", "en": "Very cold, it often snows." }] }] }] },
+
+    { "unit": 9, "lemma": "东边", "pos": "noun", "rom": "dōngbian",
+      "senses": [{ "gloss": ["east", "the east side"],
+        "examples": [
+          { "ko": "银行在学校东边。", "rom": "Yínháng zài xuéxiào dōngbian.", "en": "The bank is east of the school.", "form": "东边" },
+          { "ko": "东边的楼是医院。", "rom": "Dōngbian de lóu shì yīyuàn.", "en": "The building on the east side is the hospital.", "form": "东边" }],
+        "dialogues": [{ "form": "东边", "lines": [
+          { "s": "A", "ko": "你的房间在东边吗？", "rom": "Nǐ de fángjiān zài dōngbian ma?", "en": "Is your room on the east side?" },
+          { "s": "B", "ko": "对，早上很亮。", "rom": "Duì, zǎoshang hěn liàng.", "en": "Yes, it's bright in the mornings." }] }] }] },
+
+    { "unit": 9, "lemma": "南边", "pos": "noun", "rom": "nánbian",
+      "senses": [{ "gloss": ["south", "the south side"],
+        "examples": [
+          { "ko": "公园南边有一个饭店。", "rom": "Gōngyuán nánbian yǒu yī ge fàndiàn.", "en": "There's a restaurant south of the park.", "form": "南边" },
+          { "ko": "南边比北边热。", "rom": "Nánbian bǐ běibian rè.", "en": "The south is hotter than the north.", "form": "南边" }],
+        "dialogues": [{ "form": "南边", "lines": [
+          { "s": "A", "ko": "地铁站在哪边？", "rom": "Dìtiězhàn zài nǎbiān?", "en": "Which side is the subway station on?" },
+          { "s": "B", "ko": "在南边，不远。", "rom": "Zài nánbian, bù yuǎn.", "en": "On the south side, not far." }] }] }] },
+
+    { "unit": 9, "lemma": "西边", "pos": "noun", "rom": "xībian",
+      "senses": [{ "gloss": ["west", "the west side"],
+        "examples": [
+          { "ko": "太阳从西边下去了。", "rom": "Tàiyáng cóng xībian xiàqu le.", "en": "The sun has gone down in the west.", "form": "西边" },
+          { "ko": "我家西边是一个公园。", "rom": "Wǒ jiā xībian shì yī ge gōngyuán.", "en": "West of my home is a park.", "form": "西边" }],
+        "dialogues": [{ "form": "西边", "lines": [
+          { "s": "A", "ko": "你在哪儿等我？", "rom": "Nǐ zài nǎr děng wǒ?", "en": "Where will you wait for me?" },
+          { "s": "B", "ko": "在商场西边的门口。", "rom": "Zài shāngchǎng xībian de ménkǒu.", "en": "At the mall's west entrance." }] }] }] },
+
+    { "unit": 9, "lemma": "北边", "pos": "noun", "rom": "běibian",
+      "senses": [{ "gloss": ["north", "the north side"],
+        "examples": [
+          { "ko": "学校北边有很多商店。", "rom": "Xuéxiào běibian yǒu hěn duō shāngdiàn.", "en": "There are lots of shops north of the school.", "form": "北边" },
+          { "ko": "北边的房间有点儿冷。", "rom": "Běibian de fángjiān yǒudiǎnr lěng.", "en": "The rooms on the north side are a bit cold.", "form": "北边" }],
+        "dialogues": [{ "form": "北边", "lines": [
+          { "s": "A", "ko": "火车站在北边还是南边？", "rom": "Huǒchēzhàn zài běibian háishi nánbian?", "en": "Is the train station to the north or the south?" },
+          { "s": "B", "ko": "在北边。", "rom": "Zài běibian.", "en": "To the north." }] }] }] },
+
+    { "unit": 9, "lemma": "左", "pos": "noun", "rom": "zuǒ",
+      "senses": [{ "gloss": ["left"],
+        "examples": [
+          { "ko": "到了路口往左走。", "rom": "Dào le lùkǒu wǎng zuǒ zǒu.", "en": "Turn left at the crossing.", "form": "左" },
+          { "ko": "我用左手写字。", "rom": "Wǒ yòng zuǒshǒu xiě zì.", "en": "I write with my left hand.", "form": "左" }],
+        "dialogues": [{ "form": "左", "lines": [
+          { "s": "A", "ko": "往左还是往右？", "rom": "Wǎng zuǒ háishi wǎng yòu?", "en": "Left or right?" },
+          { "s": "B", "ko": "往左。", "rom": "Wǎng zuǒ.", "en": "Left." }] }] }] },
+
+    { "unit": 9, "lemma": "右", "pos": "noun", "rom": "yòu",
+      "senses": [{ "gloss": ["right"],
+        "examples": [
+          { "ko": "请往右看。", "rom": "Qǐng wǎng yòu kàn.", "en": "Please look to the right.", "form": "右" },
+          { "ko": "我的右手很疼。", "rom": "Wǒ de yòushǒu hěn téng.", "en": "My right hand hurts.", "form": "右" }],
+        "dialogues": [{ "form": "右", "lines": [
+          { "s": "A", "ko": "师傅，前边往右开。", "rom": "Shīfu, qiánbian wǎng yòu kāi.", "en": "Driver, turn right up ahead." },
+          { "s": "B", "ko": "好的。", "rom": "Hǎo de.", "en": "OK." }] }] }] },
+
+    { "unit": 9, "lemma": "左边", "pos": "noun", "rom": "zuǒbian",
+      "senses": [{ "gloss": ["left", "the left side"],
+        "examples": [
+          { "ko": "我左边的人是李明。", "rom": "Wǒ zuǒbian de rén shì Lǐ Míng.", "en": "The person on my left is Li Ming.", "form": "左边" },
+          { "ko": "洗手间在左边。", "rom": "Xǐshǒujiān zài zuǒbian.", "en": "The toilets are on the left.", "form": "左边" }],
+        "dialogues": [{ "form": "左边", "lines": [
+          { "s": "A", "ko": "你的车是哪辆？", "rom": "Nǐ de chē shì nǎ liàng?", "en": "Which car is yours?" },
+          { "s": "B", "ko": "左边那辆白的。", "rom": "Zuǒbian nà liàng bái de.", "en": "The white one on the left." }] }] }] },
+
+    { "unit": 9, "lemma": "右边", "pos": "noun", "rom": "yòubian",
+      "senses": [{ "gloss": ["right", "the right side"],
+        "examples": [
+          { "ko": "商店在银行右边。", "rom": "Shāngdiàn zài yínháng yòubian.", "en": "The shop is to the right of the bank.", "form": "右边" },
+          { "ko": "你坐我右边吧。", "rom": "Nǐ zuò wǒ yòubian ba.", "en": "Sit on my right.", "form": "右边" }],
+        "dialogues": [{ "form": "右边", "lines": [
+          { "s": "A", "ko": "请问，电梯在哪儿？", "rom": "Qǐngwèn, diàntī zài nǎr?", "en": "Excuse me, where's the lift?" },
+          { "s": "B", "ko": "就在你右边。", "rom": "Jiù zài nǐ yòubian.", "en": "Right there on your right." }] }] }] },
+
+    { "unit": 9, "lemma": "前", "pos": "noun", "rom": "qián",
+      "senses": [
+        { "gloss": ["front", "forward", "ahead"],
+          "examples": [
+            { "ko": "一直往前走。", "rom": "Yīzhí wǎng qián zǒu.", "en": "Go straight ahead.", "form": "前" },
+            { "ko": "门前有一辆车。", "rom": "Mén qián yǒu yī liàng chē.", "en": "There's a car in front of the door.", "form": "前" }],
+          "dialogues": [{ "form": "前", "lines": [
+            { "s": "A", "ko": "还要走多远？", "rom": "Hái yào zǒu duō yuǎn?", "en": "How much farther is it?" },
+            { "s": "B", "ko": "再往前走一点儿。", "rom": "Zài wǎng qián zǒu yīdiǎnr.", "en": "Just a little further ahead." }] }] },
+        { "gloss": ["before", "ago"], "note": "Comes after a time or an action: 三天前 'three days ago', 吃饭前 'before eating'.",
+          "examples": [
+            { "ko": "三天前我去了上海。", "rom": "Sān tiān qián wǒ qù le Shànghǎi.", "en": "I went to Shanghai three days ago.", "form": "前" },
+            { "ko": "吃饭前要洗手。", "rom": "Chīfàn qián yào xǐ shǒu.", "en": "Wash your hands before you eat.", "form": "前" }],
+          "dialogues": [{ "form": "前", "lines": [
+            { "s": "A", "ko": "你什么时候来北京的？", "rom": "Nǐ shénme shíhou lái Běijīng de?", "en": "When did you come to Beijing?" },
+            { "s": "B", "ko": "两年前。", "rom": "Liǎng nián qián.", "en": "Two years ago." }] }] }] },
+
+    { "unit": 9, "lemma": "后", "pos": "noun", "rom": "hòu",
+      "senses": [
+        { "gloss": ["back", "behind"],
+          "examples": [
+            { "ko": "请往后站。", "rom": "Qǐng wǎng hòu zhàn.", "en": "Please stand back.", "form": "后" },
+            { "ko": "房子后有一个小花园。", "rom": "Fángzi hòu yǒu yī ge xiǎo huāyuán.", "en": "There's a little garden behind the house.", "form": "后" }],
+          "dialogues": [{ "form": "后", "lines": [
+            { "s": "A", "ko": "后门开着吗？", "rom": "Hòumén kāi zhe ma?", "en": "Is the back door open?" },
+            { "s": "B", "ko": "开着，你从后门进来吧。", "rom": "Kāi zhe, nǐ cóng hòumén jìnlai ba.", "en": "Yes, come in the back way." }] }] },
+        { "gloss": ["after", "later", "in (time)"], "note": "Comes after a time or an action: 下课后 'after class', 十分钟后 'in ten minutes'.",
+          "examples": [
+            { "ko": "下课后我去打球。", "rom": "Xiàkè hòu wǒ qù dǎ qiú.", "en": "After class I'm going to play ball.", "form": "后" },
+            { "ko": "十分钟后见。", "rom": "Shí fēnzhōng hòu jiàn.", "en": "See you in ten minutes.", "form": "后" }],
+          "dialogues": [{ "form": "后", "lines": [
+            { "s": "A", "ko": "我们什么时候走？", "rom": "Wǒmen shénme shíhou zǒu?", "en": "When are we leaving?" },
+            { "s": "B", "ko": "一个小时后。", "rom": "Yī ge xiǎoshí hòu.", "en": "In an hour." }] }] }] },
+
+    { "unit": 9, "lemma": "前边", "pos": "noun", "rom": "qiánbian",
+      "senses": [{ "gloss": ["front", "ahead", "in front of"],
+        "examples": [
+          { "ko": "前边有一个商店。", "rom": "Qiánbian yǒu yī ge shāngdiàn.", "en": "There's a shop up ahead.", "form": "前边" },
+          { "ko": "我坐在王小红前边。", "rom": "Wǒ zuò zài Wáng Xiǎohóng qiánbian.", "en": "I sit in front of Wang Xiaohong.", "form": "前边" }],
+        "dialogues": [{ "form": "前边", "lines": [
+          { "s": "A", "ko": "师傅，在前边停吧。", "rom": "Shīfu, zài qiánbian tíng ba.", "en": "Driver, please stop up ahead." },
+          { "s": "B", "ko": "好，到了。", "rom": "Hǎo, dào le.", "en": "OK, here we are." }] }] }] },
+
+    { "unit": 9, "lemma": "后边", "pos": "noun", "rom": "hòubian",
+      "senses": [{ "gloss": ["back", "behind", "at the back"],
+        "examples": [
+          { "ko": "我家后边有一条河。", "rom": "Wǒ jiā hòubian yǒu yī tiáo hé.", "en": "There's a river behind my home.", "form": "后边" },
+          { "ko": "后边的同学听得见吗？", "rom": "Hòubian de tóngxué tīng de jiàn ma?", "en": "Can the students at the back hear?", "form": "后边" }],
+        "dialogues": [{ "form": "后边", "lines": [
+          { "s": "A", "ko": "我坐前边还是后边？", "rom": "Wǒ zuò qiánbian háishi hòubian?", "en": "Shall I sit in the front or the back?" },
+          { "s": "B", "ko": "你坐后边吧。", "rom": "Nǐ zuò hòubian ba.", "en": "Sit in the back." }] }] }] },
+
+    { "unit": 9, "lemma": "上边", "pos": "noun", "rom": "shàngbian",
+      "senses": [{ "gloss": ["on top", "above", "up there"],
+        "examples": [
+          { "ko": "书在桌子上边。", "rom": "Shū zài zhuōzi shàngbian.", "en": "The book is on the table.", "form": "上边" },
+          { "ko": "上边写着什么？", "rom": "Shàngbian xiě zhe shénme?", "en": "What does it say on it?", "form": "上边" }],
+        "dialogues": [{ "form": "上边", "lines": [
+          { "s": "A", "ko": "我的帽子呢？", "rom": "Wǒ de màozi ne?", "en": "Where's my hat?" },
+          { "s": "B", "ko": "在椅子上边。", "rom": "Zài yǐzi shàngbian.", "en": "On the chair." }] }] }] },
+
+    { "unit": 9, "lemma": "下边", "pos": "noun", "rom": "xiàbian",
+      "senses": [{ "gloss": ["under", "below", "underneath"],
+        "examples": [
+          { "ko": "猫在桌子下边。", "rom": "Māo zài zhuōzi xiàbian.", "en": "The cat is under the table.", "form": "下边" },
+          { "ko": "下边是我的名字。", "rom": "Xiàbian shì wǒ de míngzi.", "en": "My name is underneath.", "form": "下边" }],
+        "dialogues": [{ "form": "下边", "lines": [
+          { "s": "A", "ko": "我的鞋在哪儿？", "rom": "Wǒ de xié zài nǎr?", "en": "Where are my shoes?" },
+          { "s": "B", "ko": "在床下边。", "rom": "Zài chuáng xiàbian.", "en": "Under the bed." }] }] }] },
+
+    { "unit": 9, "lemma": "里边", "pos": "noun", "rom": "lǐbian",
+      "senses": [{ "gloss": ["inside", "in"],
+        "examples": [
+          { "ko": "外边冷，我们去里边坐。", "rom": "Wàibian lěng, wǒmen qù lǐbian zuò.", "en": "It's cold out here, let's go and sit inside.", "form": "里边" },
+          { "ko": "包里边有什么？", "rom": "Bāo lǐbian yǒu shénme?", "en": "What's in the bag?", "form": "里边" }],
+        "dialogues": [{ "form": "里边", "lines": [
+          { "s": "A", "ko": "请问，可以进去吗？", "rom": "Qǐngwèn, kěyǐ jìnqu ma?", "en": "Excuse me, may I go in?" },
+          { "s": "B", "ko": "可以，里边请。", "rom": "Kěyǐ, lǐbian qǐng.", "en": "Of course, come on in." }] }] }] },
+
+    { "unit": 9, "lemma": "外边", "pos": "noun", "rom": "wàibian",
+      "senses": [{ "gloss": ["outside", "out"],
+        "examples": [
+          { "ko": "外边下雨了。", "rom": "Wàibian xiàyǔ le.", "en": "It's raining outside.", "form": "外边" },
+          { "ko": "孩子们在外边玩儿。", "rom": "Háizimen zài wàibian wánr.", "en": "The children are playing outside.", "form": "外边" }],
+        "dialogues": [{ "form": "外边", "lines": [
+          { "s": "A", "ko": "你在哪儿？", "rom": "Nǐ zài nǎr?", "en": "Where are you?" },
+          { "s": "B", "ko": "我在外边，马上回来。", "rom": "Wǒ zài wàibian, mǎshàng huílai.", "en": "I'm out, I'll be back soon." }] }] }] }
+  ]
+}

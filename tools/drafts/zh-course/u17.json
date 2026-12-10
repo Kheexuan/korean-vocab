@@ -1,0 +1,187 @@
+{
+  "tier": "hsk1",
+  "units": [{ "id": 17, "title": "Free time", "goal": "Talk about hobbies, music, films, games and the internet." }],
+  "entries": [
+    { "unit": 17, "lemma": "爱好", "pos": "noun", "rom": "àihào",
+      "senses": [{ "gloss": ["hobby", "interest"],
+        "examples": [
+          { "ko": "我的爱好是看书。", "rom": "Wǒ de àihào shì kàn shū.", "en": "My hobby is reading.", "form": "爱好" },
+          { "ko": "我们有一样的爱好。", "rom": "Wǒmen yǒu yīyàng de àihào.", "en": "We have the same hobby.", "form": "爱好" }],
+        "dialogues": [{ "form": "爱好", "lines": [
+          { "s": "A", "ko": "你的爱好是什么？", "rom": "Nǐ de àihào shì shénme?", "en": "What are your hobbies?" },
+          { "s": "B", "ko": "我喜欢打球和唱歌。", "rom": "Wǒ xǐhuan dǎqiú hé chànggē.", "en": "I like playing ball games and singing." }] }] }] },
+
+    { "unit": 17, "lemma": "喜欢", "pos": "verb", "rom": "xǐhuan", "related": ["爱"],
+      "senses": [{ "gloss": ["to like", "to enjoy"],
+        "examples": [
+          { "ko": "我很喜欢吃米饭。", "rom": "Wǒ hěn xǐhuan chī mǐfàn.", "en": "I really like rice.", "form": "喜欢" },
+          { "ko": "你喜欢哪个？", "rom": "Nǐ xǐhuan nǎge?", "en": "Which one do you like?", "form": "喜欢" }],
+        "dialogues": [{ "form": "喜欢", "lines": [
+          { "s": "A", "ko": "你喜欢北京吗？", "rom": "Nǐ xǐhuan Běijīng ma?", "en": "Do you like Beijing?" },
+          { "s": "B", "ko": "喜欢，北京很好玩儿。", "rom": "Xǐhuan, Běijīng hěn hǎowánr.", "en": "Yes, Beijing is great fun." }] }] }] },
+
+    { "unit": 17, "lemma": "爱", "pos": "verb", "rom": "ài", "related": ["喜欢"],
+      "note": "爱 is stronger than 喜欢 for people. Before another verb it means \"love doing\": 爱看书.",
+      "senses": [{ "gloss": ["to love", "to love doing", "to be fond of"],
+        "examples": [
+          { "ko": "妈妈很爱我们。", "rom": "Māma hěn ài wǒmen.", "en": "Mom loves us very much.", "form": "爱" },
+          { "ko": "她爱看书，不爱看电视。", "rom": "Tā ài kàn shū, bù ài kàn diànshì.", "en": "She loves reading but doesn't like watching TV.", "form": "爱" }],
+        "dialogues": [{ "form": "爱", "lines": [
+          { "s": "A", "ko": "你爱吃什么？", "rom": "Nǐ ài chī shénme?", "en": "What do you love to eat?" },
+          { "s": "B", "ko": "我最爱吃水果。", "rom": "Wǒ zuì ài chī shuǐguǒ.", "en": "Fruit is my favourite." }] }] }] },
+
+    { "unit": 17, "lemma": "玩儿", "pos": "verb", "rom": "wánr", "forms": ["玩"],
+      "note": "玩儿 is common in speech in the north; 玩 means the same.",
+      "senses": [{ "gloss": ["to play", "to have fun", "to go out (for fun)"],
+        "examples": [
+          { "ko": "孩子们都喜欢玩儿。", "rom": "Háizimen dōu xǐhuan wánr.", "en": "Kids all love to play.", "form": "玩儿" },
+          { "ko": "周末我们去上海玩儿吧。", "rom": "Zhōumò wǒmen qù Shànghǎi wánr ba.", "en": "Let's take a trip to Shanghai at the weekend.", "form": "玩儿" }],
+        "dialogues": [{ "form": "玩儿", "lines": [
+          { "s": "A", "ko": "明天来我家玩儿吧！", "rom": "Míngtiān lái wǒ jiā wánr ba!", "en": "Come over to my place tomorrow!" },
+          { "s": "B", "ko": "好啊，我几点去？", "rom": "Hǎo a, wǒ jǐ diǎn qù?", "en": "Sure, what time should I come?" }] }] }] },
+
+    { "unit": 17, "lemma": "好玩儿", "pos": "adjective", "rom": "hǎowánr", "forms": ["好玩"],
+      "senses": [{ "gloss": ["fun", "interesting"],
+        "examples": [
+          { "ko": "这个地方很好玩儿。", "rom": "Zhège dìfang hěn hǎowánr.", "en": "This place is a lot of fun.", "form": "好玩儿" },
+          { "ko": "上海好玩儿吗？", "rom": "Shànghǎi hǎowánr ma?", "en": "Is Shanghai fun?", "form": "好玩儿" }],
+        "dialogues": [{ "form": "好玩儿", "lines": [
+          { "s": "A", "ko": "你们昨天去哪儿了？", "rom": "Nǐmen zuótiān qù nǎr le?", "en": "Where did you all go yesterday?" },
+          { "s": "B", "ko": "去山上了，非常好玩儿。", "rom": "Qù shān shang le, fēicháng hǎowánr.", "en": "Up the mountain. It was great fun." }] }] }] },
+
+    { "unit": 17, "lemma": "唱", "pos": "verb", "rom": "chàng", "related": ["唱歌"],
+      "senses": [{ "gloss": ["to sing"],
+        "examples": [
+          { "ko": "你唱得真好！", "rom": "Nǐ chàng de zhēn hǎo!", "en": "You sing really well!", "form": "唱" },
+          { "ko": "他会唱很多中国歌。", "rom": "Tā huì chàng hěn duō Zhōngguó gē.", "en": "He can sing lots of Chinese songs.", "form": "唱" }],
+        "dialogues": [{ "form": "唱", "lines": [
+          { "s": "A", "ko": "你也唱一个吧！", "rom": "Nǐ yě chàng yī ge ba!", "en": "You sing one too!" },
+          { "s": "B", "ko": "我不会唱。", "rom": "Wǒ bù huì chàng.", "en": "I can't sing." }] }] }] },
+
+    { "unit": 17, "lemma": "唱歌", "pos": "verb", "rom": "chànggē", "related": ["唱", "歌"],
+      "senses": [{ "gloss": ["to sing (songs)", "to go to karaoke"],
+        "examples": [
+          { "ko": "我妹妹很喜欢唱歌。", "rom": "Wǒ mèimei hěn xǐhuan chànggē.", "en": "My younger sister loves singing.", "form": "唱歌" },
+          { "ko": "晚上我们去唱歌吧。", "rom": "Wǎnshang wǒmen qù chànggē ba.", "en": "Let's go to karaoke tonight.", "form": "唱歌" }],
+        "dialogues": [{ "form": "唱歌", "lines": [
+          { "s": "A", "ko": "你听什么呢？", "rom": "Nǐ tīng shénme ne?", "en": "What are you listening to?" },
+          { "s": "B", "ko": "我在听他们唱歌。", "rom": "Wǒ zài tīng tāmen chànggē.", "en": "I'm listening to them sing." }] }] }] },
+
+    { "unit": 17, "lemma": "歌", "pos": "noun", "rom": "gē",
+      "senses": [{ "gloss": ["song"],
+        "examples": [
+          { "ko": "这是我最喜欢的歌。", "rom": "Zhè shì wǒ zuì xǐhuan de gē.", "en": "This is my favourite song.", "form": "歌" },
+          { "ko": "他在听中国歌。", "rom": "Tā zài tīng Zhōngguó gē.", "en": "He's listening to Chinese songs.", "form": "歌" }],
+        "dialogues": [{ "form": "歌", "lines": [
+          { "s": "A", "ko": "这是什么歌？", "rom": "Zhè shì shénme gē?", "en": "What song is this?" },
+          { "s": "B", "ko": "一个老歌，我爸爸很喜欢。", "rom": "Yī ge lǎo gē, wǒ bàba hěn xǐhuan.", "en": "An old song. My dad loves it." }] }] }] },
+
+    { "unit": 17, "lemma": "打球", "pos": "verb", "rom": "dǎqiú", "related": ["球"],
+      "senses": [{ "gloss": ["to play ball (basketball, table tennis, etc.)"],
+        "examples": [
+          { "ko": "下午我们去打球吧。", "rom": "Xiàwǔ wǒmen qù dǎqiú ba.", "en": "Let's go and play ball this afternoon.", "form": "打球" },
+          { "ko": "他每天都打球。", "rom": "Tā měitiān dōu dǎqiú.", "en": "He plays ball every day.", "form": "打球" }],
+        "dialogues": [{ "form": "打球", "lines": [
+          { "s": "A", "ko": "你喜欢打球吗？", "rom": "Nǐ xǐhuan dǎqiú ma?", "en": "Do you like playing ball games?" },
+          { "s": "B", "ko": "喜欢，可是我打得不好。", "rom": "Xǐhuan, kěshì wǒ dǎ de bù hǎo.", "en": "Yes, but I'm not very good." }] }] }] },
+
+    { "unit": 17, "lemma": "球", "pos": "noun", "rom": "qiú",
+      "senses": [{ "gloss": ["ball", "ball game"],
+        "examples": [
+          { "ko": "这个球是我的。", "rom": "Zhège qiú shì wǒ de.", "en": "This ball is mine.", "form": "球" },
+          { "ko": "你喜欢看球吗？", "rom": "Nǐ xǐhuan kàn qiú ma?", "en": "Do you like watching sports?", "form": "球" }],
+        "dialogues": [{ "form": "球", "lines": [
+          { "s": "A", "ko": "我的球呢？", "rom": "Wǒ de qiú ne?", "en": "Where's my ball?" },
+          { "s": "B", "ko": "在床下面。", "rom": "Zài chuáng xiàmiàn.", "en": "Under the bed." }] }] }] },
+
+    { "unit": 17, "lemma": "看", "pos": "verb", "rom": "kàn", "related": ["看见", "看到"],
+      "senses": [{ "gloss": ["to look at", "to watch", "to read"],
+        "examples": [
+          { "ko": "你看，那是我们的学校。", "rom": "Nǐ kàn, nà shì wǒmen de xuéxiào.", "en": "Look, that's our school.", "form": "看" },
+          { "ko": "我喜欢晚上看书。", "rom": "Wǒ xǐhuan wǎnshang kàn shū.", "en": "I like reading in the evening.", "form": "看" }],
+        "dialogues": [{ "form": "看", "lines": [
+          { "s": "A", "ko": "你看什么呢？", "rom": "Nǐ kàn shénme ne?", "en": "What are you looking at?" },
+          { "s": "B", "ko": "我在看明天的天气。", "rom": "Wǒ zài kàn míngtiān de tiānqì.", "en": "I'm checking tomorrow's weather." }] }] }] },
+
+    { "unit": 17, "lemma": "电影", "pos": "noun", "rom": "diànyǐng",
+      "senses": [{ "gloss": ["film", "movie"],
+        "examples": [
+          { "ko": "我们晚上去看电影吧。", "rom": "Wǒmen wǎnshang qù kàn diànyǐng ba.", "en": "Let's go and see a film tonight.", "form": "电影" },
+          { "ko": "这个电影很有名。", "rom": "Zhège diànyǐng hěn yǒumíng.", "en": "This film is very famous.", "form": "电影" }],
+        "dialogues": [{ "form": "电影", "lines": [
+          { "s": "A", "ko": "你喜欢看什么电影？", "rom": "Nǐ xǐhuan kàn shénme diànyǐng?", "en": "What kind of films do you like?" },
+          { "s": "B", "ko": "我喜欢看中国电影。", "rom": "Wǒ xǐhuan kàn Zhōngguó diànyǐng.", "en": "I like Chinese films." }] }] }] },
+
+    { "unit": 17, "lemma": "电影院", "pos": "noun", "rom": "diànyǐngyuàn",
+      "senses": [{ "gloss": ["cinema", "movie theater"],
+        "examples": [
+          { "ko": "学校旁边有一个电影院。", "rom": "Xuéxiào pángbiān yǒu yī ge diànyǐngyuàn.", "en": "There's a cinema next to the school.", "form": "电影院" },
+          { "ko": "我们在电影院门口见吧。", "rom": "Wǒmen zài diànyǐngyuàn ménkǒu jiàn ba.", "en": "Let's meet at the cinema entrance.", "form": "电影院" }],
+        "dialogues": [{ "form": "电影院", "lines": [
+          { "s": "A", "ko": "你到哪儿了？", "rom": "Nǐ dào nǎr le?", "en": "Where are you now?" },
+          { "s": "B", "ko": "我在电影院里面。", "rom": "Wǒ zài diànyǐngyuàn lǐmiàn.", "en": "I'm inside the cinema." }] }] }] },
+
+    { "unit": 17, "lemma": "好看", "pos": "adjective", "rom": "hǎokàn",
+      "senses": [{ "gloss": ["good-looking", "nice", "good (to watch or read)"],
+        "examples": [
+          { "ko": "这个电影真好看！", "rom": "Zhège diànyǐng zhēn hǎokàn!", "en": "This movie is really good!", "form": "好看" },
+          { "ko": "你的衣服很好看。", "rom": "Nǐ de yīfu hěn hǎokàn.", "en": "Your clothes look nice.", "form": "好看" }],
+        "dialogues": [{ "form": "好看", "lines": [
+          { "s": "A", "ko": "这本书好看吗？", "rom": "Zhè běn shū hǎokàn ma?", "en": "Is this book any good?" },
+          { "s": "B", "ko": "很好看，我看了两次。", "rom": "Hěn hǎokàn, wǒ kàn le liǎng cì.", "en": "It's great, I've read it twice." }] }] }] },
+
+    { "unit": 17, "lemma": "好听", "pos": "adjective", "rom": "hǎotīng",
+      "senses": [{ "gloss": ["nice (to listen to)", "lovely (sound)"],
+        "examples": [
+          { "ko": "这个歌真好听。", "rom": "Zhège gē zhēn hǎotīng.", "en": "This song is really nice.", "form": "好听" },
+          { "ko": "她的名字很好听。", "rom": "Tā de míngzi hěn hǎotīng.", "en": "Her name sounds lovely.", "form": "好听" }],
+        "dialogues": [{ "form": "好听", "lines": [
+          { "s": "A", "ko": "你听过这个歌吗？", "rom": "Nǐ tīng guo zhège gē ma?", "en": "Have you heard this song?" },
+          { "s": "B", "ko": "听过，很好听。", "rom": "Tīng guo, hěn hǎotīng.", "en": "Yes, it's lovely." }] }] }] },
+
+    { "unit": 17, "lemma": "听", "pos": "verb", "rom": "tīng", "related": ["听见", "听到"],
+      "senses": [{ "gloss": ["to listen", "to hear"],
+        "examples": [
+          { "ko": "我每天早上听中文。", "rom": "Wǒ měitiān zǎoshang tīng Zhōngwén.", "en": "I listen to Chinese every morning.", "form": "听" },
+          { "ko": "请听我说。", "rom": "Qǐng tīng wǒ shuō.", "en": "Please listen to me.", "form": "听" }],
+        "dialogues": [{ "form": "听", "lines": [
+          { "s": "A", "ko": "你在听什么？", "rom": "Nǐ zài tīng shénme?", "en": "What are you listening to?" },
+          { "s": "B", "ko": "在听歌。", "rom": "Zài tīng gē.", "en": "Some music." }] }] }] },
+
+    { "unit": 17, "lemma": "上网", "pos": "verb", "rom": "shàngwǎng", "related": ["网上"],
+      "senses": [{ "gloss": ["to go online", "to use the internet"],
+        "examples": [
+          { "ko": "我每天晚上上网。", "rom": "Wǒ měitiān wǎnshang shàngwǎng.", "en": "I go online every evening.", "form": "上网" },
+          { "ko": "这里不能上网。", "rom": "Zhèlǐ bù néng shàngwǎng.", "en": "You can't get online here.", "form": "上网" }],
+        "dialogues": [{ "form": "上网", "lines": [
+          { "s": "A", "ko": "你上网做什么？", "rom": "Nǐ shàngwǎng zuò shénme?", "en": "What do you do online?" },
+          { "s": "B", "ko": "看电影，也学中文。", "rom": "Kàn diànyǐng, yě xué Zhōngwén.", "en": "Watch films, and study Chinese too." }] }] }] },
+
+    { "unit": 17, "lemma": "网上", "pos": "noun", "rom": "wǎngshàng", "related": ["上网"],
+      "senses": [{ "gloss": ["online", "on the internet"],
+        "examples": [
+          { "ko": "我常在网上买东西。", "rom": "Wǒ cháng zài wǎngshàng mǎi dōngxi.", "en": "I often shop online.", "form": "网上" },
+          { "ko": "网上有很多好看的电影。", "rom": "Wǎngshàng yǒu hěn duō hǎokàn de diànyǐng.", "en": "There are lots of good films online.", "form": "网上" }],
+        "dialogues": [{ "form": "网上", "lines": [
+          { "s": "A", "ko": "这本书在哪儿买的？", "rom": "Zhè běn shū zài nǎr mǎi de?", "en": "Where did you buy this book?" },
+          { "s": "B", "ko": "网上，很便宜。", "rom": "Wǎngshàng, hěn piányi.", "en": "Online, it was cheap." }] }] }] },
+
+    { "unit": 17, "lemma": "网友", "pos": "noun", "rom": "wǎngyǒu",
+      "senses": [{ "gloss": ["online friend", "internet user"],
+        "examples": [
+          { "ko": "他是我的网友，住在上海。", "rom": "Tā shì wǒ de wǎngyǒu, zhù zài Shànghǎi.", "en": "He's a friend I made online; he lives in Shanghai.", "form": "网友" },
+          { "ko": "很多网友喜欢这个电影。", "rom": "Hěn duō wǎngyǒu xǐhuan zhège diànyǐng.", "en": "Lots of people online like this film.", "form": "网友" }],
+        "dialogues": [{ "form": "网友", "lines": [
+          { "s": "A", "ko": "你见过你的网友吗？", "rom": "Nǐ jiàn guo nǐ de wǎngyǒu ma?", "en": "Have you met your online friend?" },
+          { "s": "B", "ko": "没有，我们只在网上说话。", "rom": "Méiyǒu, wǒmen zhǐ zài wǎngshàng shuōhuà.", "en": "No, we only talk online." }] }] }] },
+
+    { "unit": 17, "lemma": "门票", "pos": "noun", "rom": "ménpiào",
+      "senses": [{ "gloss": ["admission ticket", "entrance ticket"],
+        "examples": [
+          { "ko": "门票多少钱？", "rom": "Ménpiào duōshao qián?", "en": "How much is a ticket?", "form": "门票" },
+          { "ko": "孩子的门票是二十块。", "rom": "Háizi de ménpiào shì èrshí kuài.", "en": "Children's tickets are 20 kuai.", "form": "门票" }],
+        "dialogues": [{ "form": "门票", "lines": [
+          { "s": "A", "ko": "你买门票了吗？", "rom": "Nǐ mǎi ménpiào le ma?", "en": "Have you bought the tickets?" },
+          { "s": "B", "ko": "买了，在我手机上。", "rom": "Mǎi le, zài wǒ shǒujī shang.", "en": "Yes, they're on my phone." }] }] }] }
+  ]
+}

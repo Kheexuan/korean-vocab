@@ -1,0 +1,193 @@
+{
+  "tier": "hsk1",
+  "units": [{ "id": 3, "title": "Numbers", "goal": "Count, say your age and the date, and ask how many." }],
+  "entries": [
+    { "unit": 3, "lemma": "一", "pos": "numeral", "rom": "yī", "note": "Its tone changes in speech (yí ge, yì tiān), but the pinyin here always writes yī.",
+      "senses": [{ "gloss": ["one"],
+        "examples": [
+          { "ko": "我有一个哥哥。", "rom": "Wǒ yǒu yī ge gēge.", "en": "I have one older brother.", "form": "一" },
+          { "ko": "我要一杯茶。", "rom": "Wǒ yào yī bēi chá.", "en": "I'd like a cup of tea.", "form": "一" }],
+        "dialogues": [{ "form": "一", "lines": [
+          { "s": "A", "ko": "你有几个孩子？", "rom": "Nǐ yǒu jǐ ge háizi?", "en": "How many children do you have?" },
+          { "s": "B", "ko": "一个，是女儿。", "rom": "Yī ge, shì nǚ'ér.", "en": "One, a daughter." }] }] }] },
+
+    { "unit": 3, "lemma": "二", "pos": "numeral", "rom": "èr", "note": "Used when counting and in numbers (十二, 二月). Before a measure word, use 两.",
+      "senses": [{ "gloss": ["two"],
+        "examples": [
+          { "ko": "今天是二月一号。", "rom": "Jīntiān shì èr yuè yī hào.", "en": "Today is February 1st.", "form": "二" },
+          { "ko": "他十二岁。", "rom": "Tā shí'èr suì.", "en": "He's twelve.", "form": "二" }],
+        "dialogues": [{ "form": "二", "lines": [
+          { "s": "A", "ko": "你住几楼？", "rom": "Nǐ zhù jǐ lóu?", "en": "Which floor do you live on?" },
+          { "s": "B", "ko": "二楼。", "rom": "Èr lóu.", "en": "The second floor." }] }] }] },
+
+    { "unit": 3, "lemma": "三", "pos": "numeral", "rom": "sān",
+      "senses": [{ "gloss": ["three"],
+        "examples": [
+          { "ko": "我们家有三个人。", "rom": "Wǒmen jiā yǒu sān ge rén.", "en": "There are three people in our family.", "form": "三" },
+          { "ko": "我学了三年汉语。", "rom": "Wǒ xuéle sān nián Hànyǔ.", "en": "I've studied Chinese for three years.", "form": "三" }],
+        "dialogues": [{ "form": "三", "lines": [
+          { "s": "A", "ko": "苹果怎么卖？", "rom": "Píngguǒ zěnme mài?", "en": "How much are the apples?" },
+          { "s": "B", "ko": "三块钱一个。", "rom": "Sān kuài qián yī ge.", "en": "Three yuan each." }] }] }] },
+
+    { "unit": 3, "lemma": "四", "pos": "numeral", "rom": "sì",
+      "senses": [{ "gloss": ["four"],
+        "examples": [
+          { "ko": "我四点下课。", "rom": "Wǒ sì diǎn xiàkè.", "en": "I finish class at four.", "form": "四" },
+          { "ko": "桌子上有四本书。", "rom": "Zhuōzi shang yǒu sì běn shū.", "en": "There are four books on the table.", "form": "四" }],
+        "dialogues": [{ "form": "四", "lines": [
+          { "s": "A", "ko": "你们几个人？", "rom": "Nǐmen jǐ ge rén?", "en": "How many of you are there?" },
+          { "s": "B", "ko": "四个。", "rom": "Sì ge.", "en": "Four." }] }] }] },
+
+    { "unit": 3, "lemma": "五", "pos": "numeral", "rom": "wǔ",
+      "senses": [{ "gloss": ["five"],
+        "examples": [
+          { "ko": "我儿子五岁了。", "rom": "Wǒ érzi wǔ suì le.", "en": "My son is five.", "form": "五" },
+          { "ko": "我有五本中文书。", "rom": "Wǒ yǒu wǔ běn Zhōngwén shū.", "en": "I have five Chinese books.", "form": "五" }],
+        "dialogues": [{ "form": "五", "lines": [
+          { "s": "A", "ko": "你几点下班？", "rom": "Nǐ jǐ diǎn xiàbān?", "en": "What time do you finish work?" },
+          { "s": "B", "ko": "五点半。", "rom": "Wǔ diǎn bàn.", "en": "Half past five." }] }] }] },
+
+    { "unit": 3, "lemma": "六", "pos": "numeral", "rom": "liù",
+      "senses": [{ "gloss": ["six"],
+        "examples": [
+          { "ko": "我早上六点起床。", "rom": "Wǒ zǎoshang liù diǎn qǐchuáng.", "en": "I get up at six in the morning.", "form": "六" },
+          { "ko": "这儿有六个人。", "rom": "Zhèr yǒu liù ge rén.", "en": "There are six people here.", "form": "六" }],
+        "dialogues": [{ "form": "六", "lines": [
+          { "s": "A", "ko": "你的生日是几月？", "rom": "Nǐ de shēngrì shì jǐ yuè?", "en": "What month is your birthday?" },
+          { "s": "B", "ko": "六月。", "rom": "Liù yuè.", "en": "June." }] }] }] },
+
+    { "unit": 3, "lemma": "七", "pos": "numeral", "rom": "qī",
+      "senses": [{ "gloss": ["seven"],
+        "examples": [
+          { "ko": "一个星期有七天。", "rom": "Yī ge xīngqī yǒu qī tiān.", "en": "A week has seven days.", "form": "七" },
+          { "ko": "七点吃饭。", "rom": "Qī diǎn chī fàn.", "en": "We eat at seven.", "form": "七" }],
+        "dialogues": [{ "form": "七", "lines": [
+          { "s": "A", "ko": "我们几点见？", "rom": "Wǒmen jǐ diǎn jiàn?", "en": "What time shall we meet?" },
+          { "s": "B", "ko": "晚上七点吧。", "rom": "Wǎnshang qī diǎn ba.", "en": "How about seven in the evening?" }] }] }] },
+
+    { "unit": 3, "lemma": "八", "pos": "numeral", "rom": "bā",
+      "senses": [{ "gloss": ["eight"],
+        "examples": [
+          { "ko": "我八点上课。", "rom": "Wǒ bā diǎn shàngkè.", "en": "My class starts at eight.", "form": "八" },
+          { "ko": "她女儿八岁。", "rom": "Tā nǚ'ér bā suì.", "en": "Her daughter is eight.", "form": "八" }],
+        "dialogues": [{ "form": "八", "lines": [
+          { "s": "A", "ko": "你住在几号？", "rom": "Nǐ zhù zài jǐ hào?", "en": "What number do you live at?" },
+          { "s": "B", "ko": "八号。", "rom": "Bā hào.", "en": "Number eight." }] }] }] },
+
+    { "unit": 3, "lemma": "九", "pos": "numeral", "rom": "jiǔ",
+      "senses": [{ "gloss": ["nine"],
+        "examples": [
+          { "ko": "现在九点。", "rom": "Xiànzài jiǔ diǎn.", "en": "It's nine o'clock now.", "form": "九" },
+          { "ko": "我九月去北京。", "rom": "Wǒ jiǔ yuè qù Běijīng.", "en": "I'm going to Beijing in September.", "form": "九" }],
+        "dialogues": [{ "form": "九", "lines": [
+          { "s": "A", "ko": "这本书多少钱？", "rom": "Zhè běn shū duōshao qián?", "en": "How much is this book?" },
+          { "s": "B", "ko": "九块。", "rom": "Jiǔ kuài.", "en": "Nine yuan." }] }] }] },
+
+    { "unit": 3, "lemma": "十", "pos": "numeral", "rom": "shí",
+      "senses": [{ "gloss": ["ten"],
+        "examples": [
+          { "ko": "我有十块钱。", "rom": "Wǒ yǒu shí kuài qián.", "en": "I have ten yuan.", "form": "十" },
+          { "ko": "我们十点见。", "rom": "Wǒmen shí diǎn jiàn.", "en": "Let's meet at ten.", "form": "十" }],
+        "dialogues": [{ "form": "十", "lines": [
+          { "s": "A", "ko": "你几岁了？", "rom": "Nǐ jǐ suì le?", "en": "How old are you?" },
+          { "s": "B", "ko": "我十岁了。", "rom": "Wǒ shí suì le.", "en": "I'm ten." }] }] }] },
+
+    { "unit": 3, "lemma": "零", "pos": "numeral", "rom": "líng", "note": "Years are read digit by digit: 二零二六年 '2026'.",
+      "senses": [{ "gloss": ["zero"],
+        "examples": [
+          { "ko": "今天零度。", "rom": "Jīntiān líng dù.", "en": "It's zero degrees today.", "form": "零" },
+          { "ko": "我是二零零五年生的。", "rom": "Wǒ shì èr líng líng wǔ nián shēng de.", "en": "I was born in 2005.", "form": "零" }],
+        "dialogues": [{ "form": "零", "lines": [
+          { "s": "A", "ko": "今年是哪一年？", "rom": "Jīnnián shì nǎ yī nián?", "en": "What year is it?" },
+          { "s": "B", "ko": "二零二六年。", "rom": "Èr líng èr liù nián.", "en": "2026." }] }] }] },
+
+    { "unit": 3, "lemma": "百", "pos": "numeral", "rom": "bǎi",
+      "senses": [{ "gloss": ["hundred"],
+        "examples": [
+          { "ko": "这个一百块。", "rom": "Zhège yībǎi kuài.", "en": "This one is a hundred yuan.", "form": "百" },
+          { "ko": "我们学校有五百个学生。", "rom": "Wǒmen xuéxiào yǒu wǔbǎi ge xuésheng.", "en": "Our school has five hundred students.", "form": "百" }],
+        "dialogues": [{ "form": "百", "lines": [
+          { "s": "A", "ko": "这件衣服多少钱？", "rom": "Zhè jiàn yīfu duōshao qián?", "en": "How much is this piece of clothing?" },
+          { "s": "B", "ko": "两百块。", "rom": "Liǎngbǎi kuài.", "en": "Two hundred yuan." }] }] }] },
+
+    { "unit": 3, "lemma": "两", "pos": "numeral", "rom": "liǎng", "note": "Use 两, not 二, before a measure word: 两个人 'two people'.",
+      "senses": [{ "gloss": ["two (before a measure word)"],
+        "examples": [
+          { "ko": "我有两个妹妹。", "rom": "Wǒ yǒu liǎng ge mèimei.", "en": "I have two younger sisters.", "form": "两" },
+          { "ko": "给我两杯咖啡。", "rom": "Gěi wǒ liǎng bēi kāfēi.", "en": "Two coffees, please.", "form": "两" }],
+        "dialogues": [{ "form": "两", "lines": [
+          { "s": "A", "ko": "你们要几碗米饭？", "rom": "Nǐmen yào jǐ wǎn mǐfàn?", "en": "How many bowls of rice would you like?" },
+          { "s": "B", "ko": "两碗。", "rom": "Liǎng wǎn.", "en": "Two." }] }] }] },
+
+    { "unit": 3, "lemma": "几", "pos": "pronoun", "rom": "jǐ", "note": "Asks 'how many' when the answer is probably under ten, and needs a measure word (几个). For bigger numbers use 多少.",
+      "senses": [{ "gloss": ["how many", "what (number)"],
+        "examples": [
+          { "ko": "你家有几口人？", "rom": "Nǐ jiā yǒu jǐ kǒu rén?", "en": "How many people are in your family?", "form": "几" },
+          { "ko": "今天几号？", "rom": "Jīntiān jǐ hào?", "en": "What's the date today?", "form": "几" }],
+        "dialogues": [{ "form": "几", "lines": [
+          { "s": "A", "ko": "现在几点？", "rom": "Xiànzài jǐ diǎn?", "en": "What time is it?" },
+          { "s": "B", "ko": "三点半。", "rom": "Sān diǎn bàn.", "en": "Half past three." }] }] }] },
+
+    { "unit": 3, "lemma": "多少", "pos": "pronoun", "rom": "duōshao", "note": "Asks about any number, often a large one. 多少钱 means 'how much (money)'.",
+      "senses": [{ "gloss": ["how many", "how much"],
+        "examples": [
+          { "ko": "这个多少钱？", "rom": "Zhège duōshao qián?", "en": "How much is this?", "form": "多少" },
+          { "ko": "你们班有多少学生？", "rom": "Nǐmen bān yǒu duōshao xuésheng?", "en": "How many students are in your class?", "form": "多少" }],
+        "dialogues": [{ "form": "多少", "lines": [
+          { "s": "A", "ko": "一共多少钱？", "rom": "Yīgòng duōshao qián?", "en": "How much is it altogether?" },
+          { "s": "B", "ko": "八十五块。", "rom": "Bāshíwǔ kuài.", "en": "85 yuan." }] }] }] },
+
+    { "unit": 3, "lemma": "个", "pos": "measure word", "rom": "gè", "note": "The most common measure word; it is usually said in the neutral tone (ge).",
+      "senses": [{ "gloss": ["(general measure word for people and things)"],
+        "examples": [
+          { "ko": "我要这个。", "rom": "Wǒ yào zhège.", "en": "I want this one.", "form": "个" },
+          { "ko": "那个人是我老师。", "rom": "Nàge rén shì wǒ lǎoshī.", "en": "That person is my teacher.", "form": "个" }],
+        "dialogues": [{ "form": "个", "lines": [
+          { "s": "A", "ko": "你要几个包子？", "rom": "Nǐ yào jǐ ge bāozi?", "en": "How many steamed buns do you want?" },
+          { "s": "B", "ko": "我要三个。", "rom": "Wǒ yào sān ge.", "en": "Three, please." }] }] }] },
+
+    { "unit": 3, "lemma": "岁", "pos": "measure word", "rom": "suì", "note": "No 是 is needed: 我二十岁 'I'm twenty'.",
+      "senses": [{ "gloss": ["years old", "(measure word for age)"],
+        "examples": [
+          { "ko": "我今年二十岁。", "rom": "Wǒ jīnnián èrshí suì.", "en": "I'm twenty this year.", "form": "岁" },
+          { "ko": "我爷爷八十岁了。", "rom": "Wǒ yéye bāshí suì le.", "en": "My grandpa is eighty.", "form": "岁" }],
+        "dialogues": [{ "form": "岁", "lines": [
+          { "s": "A", "ko": "你女儿几岁了？", "rom": "Nǐ nǚ'ér jǐ suì le?", "en": "How old is your daughter?" },
+          { "s": "B", "ko": "她六岁了。", "rom": "Tā liù suì le.", "en": "She's six." }] }] }] },
+
+    { "unit": 3, "lemma": "号", "pos": "noun", "rom": "hào",
+      "senses": [
+        { "gloss": ["day of the month", "date"], "note": "In speech, dates use 号; 日 is used in writing.",
+          "examples": [
+            { "ko": "今天是五号。", "rom": "Jīntiān shì wǔ hào.", "en": "Today is the 5th.", "form": "号" },
+            { "ko": "我十号回来。", "rom": "Wǒ shí hào huílai.", "en": "I'll be back on the 10th.", "form": "号" }],
+          "dialogues": [{ "form": "号", "lines": [
+            { "s": "A", "ko": "你的生日是几月几号？", "rom": "Nǐ de shēngrì shì jǐ yuè jǐ hào?", "en": "When is your birthday?" },
+            { "s": "B", "ko": "三月八号。", "rom": "Sān yuè bā hào.", "en": "March 8th." }] }] },
+        { "gloss": ["number (of a room, seat, building)", "size"],
+          "examples": [
+            { "ko": "我住在三号楼。", "rom": "Wǒ zhù zài sān hào lóu.", "en": "I live in Building 3.", "form": "号" },
+            { "ko": "您的座位是十二号。", "rom": "Nín de zuòwèi shì shí'èr hào.", "en": "Your seat is number 12.", "form": "号" }],
+          "dialogues": [{ "form": "号", "lines": [
+            { "s": "A", "ko": "我们在几号门？", "rom": "Wǒmen zài jǐ hào mén?", "en": "Which gate are we at?" },
+            { "s": "B", "ko": "五号门。", "rom": "Wǔ hào mén.", "en": "Gate 5." }] }] }] },
+
+    { "unit": 3, "lemma": "第", "pos": "numeral", "rom": "dì", "note": "第 + number makes an order word: 第一 'first', 第二 'second'.",
+      "senses": [{ "gloss": ["(before a number) -th", "No. (first, second, ...)"],
+        "examples": [
+          { "ko": "我是第一次来北京。", "rom": "Wǒ shì dì yī cì lái Běijīng.", "en": "It's my first time in Beijing.", "form": "第" },
+          { "ko": "他是第三个。", "rom": "Tā shì dì sān ge.", "en": "He's the third one.", "form": "第" }],
+        "dialogues": [{ "form": "第", "lines": [
+          { "s": "A", "ko": "这是第几课？", "rom": "Zhè shì dì jǐ kè?", "en": "Which lesson is this?" },
+          { "s": "B", "ko": "第五课。", "rom": "Dì wǔ kè.", "en": "Lesson five." }] }] }] },
+
+    { "unit": 3, "lemma": "半", "pos": "numeral", "rom": "bàn", "note": "半 goes before a measure word (半个小时 'half an hour') or after the hour (八点半 'half past eight').",
+      "senses": [{ "gloss": ["half", "half past (the hour)"],
+        "examples": [
+          { "ko": "我等了半个小时。", "rom": "Wǒ děngle bàn ge xiǎoshí.", "en": "I waited half an hour.", "form": "半" },
+          { "ko": "现在八点半。", "rom": "Xiànzài bā diǎn bàn.", "en": "It's half past eight now.", "form": "半" }],
+        "dialogues": [{ "form": "半", "lines": [
+          { "s": "A", "ko": "你要一个苹果吗？", "rom": "Nǐ yào yī ge píngguǒ ma?", "en": "Would you like an apple?" },
+          { "s": "B", "ko": "半个就好，谢谢。", "rom": "Bàn ge jiù hǎo, xièxie.", "en": "Just half, thanks." }] }] }] }
+  ]
+}

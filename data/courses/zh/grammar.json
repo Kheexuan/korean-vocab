@@ -1,0 +1,1068 @@
+{
+ "version": 1,
+ "sets": [
+  { "name": "Set 1 · First sentences", "from": 0, "to": 10 }
+ ],
+ "points": [
+  {
+   "id": "shi",
+   "title": "是 (to be)",
+   "pattern": "A + 是 + B",
+   "meaning": "是 joins two nouns: A is B. It is not used before describing words like 好 (good) or 大 (big).",
+   "explain": [
+    "是 links two nouns: 我是学生 = \"I'm a student.\" It never changes: 我是, 他是, 我们是 all use the same 是.",
+    "Don't put 是 before describing words: say 我很好 (I'm well), not 我是好. 很 (very) usually goes there instead.",
+    "For \"is not\", put 不 in front: 不是. For a yes/no question, add 吗 at the end: 你是老师吗？"
+   ],
+   "forms": [
+    { "when": "Statement", "add": "是", "eg": "我是学生。" },
+    { "when": "Not", "add": "不是", "eg": "他不是老师。" },
+    { "when": "Yes/no question", "add": "是 … 吗？", "eg": "你是中国人吗？" }
+   ],
+   "examples": [
+    { "ko": "我是学生。", "en": "I'm a student." },
+    { "ko": "她是我妈妈。", "en": "She's my mom." },
+    { "ko": "这不是我的书。", "en": "This isn't my book." },
+    { "ko": "您是李老师吗？", "en": "Are you Teacher Li?" }
+   ],
+   "tags": [{ "f": "是", "id": "z022" }],
+   "understand": [
+    {
+     "ko": "他是医生。",
+     "q": "What does it mean?",
+     "options": ["He's a doctor.", "He isn't a doctor.", "Is he a doctor?", "He wants to be a doctor."],
+     "answer": 0,
+     "why": "是 joins 他 (he) and 医生 (doctor): he is a doctor."
+    },
+    {
+     "ko": "我不是中国人。",
+     "q": "What does 不是 mean?",
+     "options": ["am not / is not", "am also", "was", "am very"],
+     "answer": 0,
+     "why": "不 before 是 makes it negative: \"I'm not Chinese.\""
+    },
+    {
+     "ko": "我很好。",
+     "q": "Why is there no 是 here?",
+     "options": [
+      "是 isn't used before describing words like 好; 很 goes there instead",
+      "是 is left out of every short sentence",
+      "好 is a noun",
+      "The sentence is a question"
+     ],
+     "answer": 0,
+     "why": "是 only joins nouns. Before a describing word, Chinese uses 很: 我很好 = \"I'm well.\""
+    },
+    {
+     "ko": "你是老师吗？",
+     "q": "What kind of sentence is it?",
+     "options": [
+      "A yes/no question: Are you a teacher?",
+      "A statement: You're a teacher.",
+      "An order: Be a teacher!",
+      "A negative: You aren't a teacher."
+     ],
+     "answer": 0,
+     "why": "吗 at the end turns 你是老师 into a yes/no question."
+    },
+    {
+     "ko": "这是我朋友。",
+     "q": "What does it mean?",
+     "options": ["This is my friend.", "This isn't my friend.", "My friend is here.", "Is this my friend?"],
+     "answer": 0,
+     "why": "这 (this) 是 (is) 我朋友 (my friend)."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "我___学生。",
+     "en": "I'm a student.",
+     "options": ["是", "很", "在", "吗"],
+     "answer": 0,
+     "why": "Two nouns, 我 and 学生, are joined by 是."
+    },
+    {
+     "kind": "choose",
+     "ko": "她___是老师。",
+     "en": "She isn't a teacher.",
+     "options": ["不", "没", "很", "吗"],
+     "answer": 0,
+     "why": "是 is always made negative with 不: 不是. Never 没是."
+    },
+    {
+     "kind": "choose",
+     "ko": "我妈妈___好。",
+     "en": "My mom is well.",
+     "options": ["很", "是", "吗", "的"],
+     "answer": 0,
+     "why": "好 is a describing word, so it takes 很, not 是."
+    },
+    {
+     "kind": "build",
+     "en": "Are you Chinese?",
+     "answer": ["你", "是", "中国人", "吗？"],
+     "extra": ["很"],
+     "why": "你是中国人 (you are Chinese) + 吗 makes a yes/no question. 很 doesn't go with a noun like 中国人."
+    },
+    {
+     "kind": "build",
+     "en": "This is my book.",
+     "answer": ["这", "是", "我的", "书。"],
+     "extra": ["很"],
+     "why": "这 (this) 是 (is) 我的书 (my book). 是 joins the two nouns."
+    }
+   ]
+  },
+  {
+   "id": "ma-ne",
+   "title": "吗 and 呢 (questions)",
+   "pattern": "Sentence + 吗？ · Noun + 呢？",
+   "meaning": "吗 at the end turns a statement into a yes/no question. 呢 after a noun asks \"and what about …?\" or \"where is …?\"",
+   "explain": [
+    "Add 吗 to the end of a statement to make a yes/no question: 你忙 → 你忙吗？ (Are you busy?). The word order doesn't change.",
+    "Chinese has no single word for \"yes\". Answer by repeating the verb: 你是学生吗？ → 是 (yes) or 不是 (no).",
+    "呢 after a noun asks \"and …?\": 我很好，你呢？ = \"I'm fine, and you?\" Don't add 吗 to a question that already has a question word like 什么 (what)."
+   ],
+   "forms": [
+    { "when": "Yes/no question", "add": "Sentence + 吗", "eg": "你忙吗？" },
+    { "when": "And you? / What about …?", "add": "Noun + 呢", "eg": "我很好，你呢？" },
+    { "when": "Where is …?", "add": "Noun + 呢", "eg": "我的书呢？" }
+   ],
+   "examples": [
+    { "ko": "你好吗？", "en": "How are you?" },
+    { "ko": "你喝茶吗？", "en": "Do you drink tea?" },
+    { "ko": "我是北京人，你呢？", "en": "I'm from Beijing. And you?" },
+    { "ko": "妈妈呢？", "en": "Where's Mom?" }
+   ],
+   "tags": [{ "f": "吗", "id": "z024" }, { "f": "呢", "id": "z025" }],
+   "understand": [
+    {
+     "ko": "你是学生吗？",
+     "q": "What does 吗 do?",
+     "options": ["Makes it a yes/no question", "Means \"not\"", "Means \"also\"", "Shows the action is finished"],
+     "answer": 0,
+     "why": "吗 at the end turns \"You're a student\" into \"Are you a student?\""
+    },
+    {
+     "ko": "我喝茶，你呢？",
+     "q": "What does 你呢 mean here?",
+     "options": ["And you? (Do you drink tea?)", "You drink tea.", "You don't drink tea.", "Where are you?"],
+     "answer": 0,
+     "why": "呢 after 你 asks the same question back: \"And you?\""
+    },
+    {
+     "ko": "你喜欢喝咖啡吗？——喜欢。",
+     "q": "What does the answer mean?",
+     "options": ["Yes, I do.", "No, I don't.", "Coffee likes me.", "I don't know."],
+     "answer": 0,
+     "why": "To say yes, repeat the verb: 喜欢 (like). \"No\" would be 不喜欢."
+    },
+    {
+     "ko": "我的手机呢？",
+     "q": "What does it mean?",
+     "options": ["Where's my phone?", "This is my phone.", "Is this my phone?", "I don't have a phone."],
+     "answer": 0,
+     "why": "A noun + 呢 on its own asks where it is."
+    },
+    {
+     "ko": "你叫什么名字？",
+     "q": "Why is there no 吗 here?",
+     "options": [
+      "It already has a question word, 什么 (what)",
+      "名字 can never take 吗",
+      "吗 only goes after 是",
+      "It isn't a question"
+     ],
+     "answer": 0,
+     "why": "A question with a question word like 什么 doesn't take 吗."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "你忙___？",
+     "en": "Are you busy?",
+     "options": ["吗", "呢", "不", "的"],
+     "answer": 0,
+     "why": "A yes/no question ends in 吗."
+    },
+    {
+     "kind": "choose",
+     "ko": "我很好，你___？",
+     "en": "I'm fine, and you?",
+     "options": ["呢", "吗", "是", "了"],
+     "answer": 0,
+     "why": "\"And you?\" is 你呢."
+    },
+    {
+     "kind": "choose",
+     "ko": "你去哪儿___？",
+     "en": "Where are you going?",
+     "options": ["呢", "吗", "不", "是"],
+     "answer": 0,
+     "why": "哪儿 (where) is already a question word, so 吗 can't be added. 呢 can soften the question."
+    },
+    {
+     "kind": "build",
+     "en": "Do you drink coffee?",
+     "answer": ["你", "喝", "咖啡", "吗？"],
+     "extra": ["呢？"],
+     "why": "你喝咖啡 (you drink coffee) + 吗 makes a yes/no question."
+    },
+    {
+     "kind": "build",
+     "en": "I'm a teacher. And you?",
+     "answer": ["我是", "老师，", "你", "呢？"],
+     "extra": ["吗？"],
+     "why": "你呢 asks the same thing back: \"And you?\""
+    }
+   ]
+  },
+  {
+   "id": "bu-mei",
+   "title": "不 and 没 (not)",
+   "pattern": "不 + verb / describing word · 没(有) + verb / noun",
+   "meaning": "不 says \"not\" for now, habits, the future and wishes. 没 or 没有 says something didn't happen, or that you don't have something.",
+   "explain": [
+    "不 goes before a verb or describing word for now, habits and the future: 我不喝咖啡 (I don't drink coffee), 明天我不去 (I'm not going tomorrow).",
+    "没 or 没有 says something didn't happen: 我没去 (I didn't go). Don't add 了 after it.",
+    "有 (to have) only takes 没: 我没有钱 (I don't have money), never 不有. 是 only takes 不: 不是."
+   ],
+   "forms": [
+    { "when": "Now, habits, future", "add": "不 + verb", "eg": "我不喝茶。" },
+    { "when": "Didn't happen", "add": "没(有) + verb", "eg": "他没来。" },
+    { "when": "Don't have / there isn't", "add": "没有 + noun", "eg": "我没有车。" }
+   ],
+   "examples": [
+    { "ko": "我不喝咖啡。", "en": "I don't drink coffee." },
+    { "ko": "他今天不来。", "en": "He isn't coming today." },
+    { "ko": "我昨天没去学校。", "en": "I didn't go to school yesterday." },
+    { "ko": "我没有时间。", "en": "I don't have time." }
+   ],
+   "tags": [{ "f": "不", "id": "z023" }, { "f": "没", "id": "z480" }, { "f": "没有", "id": "z479" }],
+   "understand": [
+    {
+     "ko": "我不吃米饭。",
+     "q": "What does it mean?",
+     "options": ["I don't eat rice.", "I didn't eat rice.", "I don't have rice.", "Do I eat rice?"],
+     "answer": 0,
+     "why": "不 is for habits and now: \"I don't eat rice.\""
+    },
+    {
+     "ko": "我没吃米饭。",
+     "q": "What does it mean?",
+     "options": ["I didn't eat rice.", "I never eat rice.", "I want to eat rice.", "I ate rice."],
+     "answer": 0,
+     "why": "没 says it didn't happen: \"I didn't eat rice.\""
+    },
+    {
+     "ko": "他没有哥哥。",
+     "q": "What does it mean?",
+     "options": ["He doesn't have an older brother.", "He isn't an older brother.", "His older brother didn't come.", "He has an older brother."],
+     "answer": 0,
+     "why": "没有 + noun = don't have: he has no older brother."
+    },
+    {
+     "ko": "明天我不去。",
+     "q": "Why 不 and not 没?",
+     "options": [
+      "It's about the future; 没 is for things that didn't happen",
+      "不 is only used in questions",
+      "去 can never take 没",
+      "明天 means \"yesterday\""
+     ],
+     "answer": 0,
+     "why": "明天 is tomorrow. For the future, \"not\" is 不."
+    },
+    {
+     "ko": "这不是我的。",
+     "q": "Why 不是 and not 没是?",
+     "options": [
+      "是 is always made negative with 不",
+      "没是 is the past form",
+      "没是 is more polite",
+      "不 means \"this\""
+     ],
+     "answer": 0,
+     "why": "是 only ever takes 不: 不是. 没是 doesn't exist."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "我___有钱。",
+     "en": "I don't have money.",
+     "options": ["没", "不", "很", "也"],
+     "answer": 0,
+     "why": "有 only takes 没: 没有. 不有 is wrong."
+    },
+    {
+     "kind": "choose",
+     "ko": "我___喜欢喝茶。",
+     "en": "I don't like drinking tea.",
+     "options": ["不", "没", "是", "吗"],
+     "answer": 0,
+     "why": "Likes and habits take 不."
+    },
+    {
+     "kind": "choose",
+     "ko": "他昨天___来。",
+     "en": "He didn't come yesterday.",
+     "options": ["没", "不", "了", "吗"],
+     "answer": 0,
+     "why": "It didn't happen, so it's 没."
+    },
+    {
+     "kind": "build",
+     "en": "I didn't go.",
+     "answer": ["我", "没", "去。"],
+     "extra": ["不"],
+     "why": "Something that didn't happen takes 没, with no 了."
+    },
+    {
+     "kind": "build",
+     "en": "I'm not going tomorrow.",
+     "answer": ["明天", "我", "不", "去。"],
+     "alt": [["我", "明天", "不", "去。"]],
+     "extra": ["没"],
+     "why": "The future takes 不. 明天 (tomorrow) can go before or after 我."
+    }
+   ]
+  },
+  {
+   "id": "de",
+   "title": "的 (possession and describing)",
+   "pattern": "A + 的 + B (A's B) · description + 的 + noun",
+   "meaning": "的 links an owner or a description to a noun: 我的书 = my book, 很好的朋友 = a very good friend.",
+   "explain": [
+    "的 works like English 's: 老师的书 = the teacher's book. 我的 = my or mine, 你的 = your or yours.",
+    "With close family and friends, 的 is often dropped: 我妈妈 (my mom), 我朋友 (my friend).",
+    "的 also joins a description to a noun: 很好的朋友 (a very good friend). A one-syllable describing word often skips it: 好人 (a good person)."
+   ],
+   "forms": [
+    { "when": "Owner", "add": "Noun / pronoun + 的", "eg": "我的手机" },
+    { "when": "Mine, yours …", "add": "Pronoun + 的 (at the end)", "eg": "这是我的。" },
+    { "when": "Describing", "add": "Description + 的 + noun", "eg": "很好的朋友" }
+   ],
+   "examples": [
+    { "ko": "这是我的书。", "en": "This is my book." },
+    { "ko": "你的手机在哪儿？", "en": "Where's your phone?" },
+    { "ko": "那是老师的。", "en": "That's the teacher's." },
+    { "ko": "他是很好的人。", "en": "He's a very good person." }
+   ],
+   "tags": [{ "f": "的", "id": "z446" }],
+   "understand": [
+    {
+     "ko": "这是我的。",
+     "q": "What does it mean?",
+     "options": ["This is mine.", "This is me.", "Is this mine?", "This isn't mine."],
+     "answer": 0,
+     "why": "我的 at the end means \"mine\"."
+    },
+    {
+     "ko": "王老师的学生",
+     "q": "What does it mean?",
+     "options": ["Teacher Wang's student", "Teacher Wang is a student", "A student called Teacher Wang", "Teacher Wang and the student"],
+     "answer": 0,
+     "why": "A 的 B = A's B: the owner comes first."
+    },
+    {
+     "ko": "我妈妈是医生。",
+     "q": "Why is there no 的 after 我?",
+     "options": [
+      "的 is often dropped before close family",
+      "妈妈 can never take 的",
+      "的 is only for things you buy",
+      "The sentence is in the past"
+     ],
+     "answer": 0,
+     "why": "With family and close friends, 我妈妈 is more natural than 我的妈妈, though both are fine."
+    },
+    {
+     "ko": "很好的朋友",
+     "q": "What does 的 join here?",
+     "options": [
+      "The description 很好 to 朋友: a very good friend",
+      "Two people: a good one and a friend",
+      "It makes it a question",
+      "It shows the past"
+     ],
+     "answer": 0,
+     "why": "Description + 的 + noun: 很好的朋友 = a very good friend."
+    },
+    {
+     "ko": "你的老师是谁？",
+     "q": "What does it mean?",
+     "options": ["Who is your teacher?", "Are you a teacher?", "Who are you?", "Is that your teacher?"],
+     "answer": 0,
+     "why": "你的老师 = your teacher, 是谁 = is who."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "这是我___手机。",
+     "en": "This is my phone.",
+     "options": ["的", "是", "吗", "呢"],
+     "answer": 0,
+     "why": "我的 = my."
+    },
+    {
+     "kind": "choose",
+     "ko": "那本书是老师___。",
+     "en": "That book is the teacher's.",
+     "options": ["的", "吗", "了", "不"],
+     "answer": 0,
+     "why": "老师的 at the end = the teacher's."
+    },
+    {
+     "kind": "choose",
+     "ko": "他是很好___人。",
+     "en": "He's a very good person.",
+     "options": ["的", "了", "吗", "是"],
+     "answer": 0,
+     "why": "A description with 很 needs 的 before the noun: 很好的人."
+    },
+    {
+     "kind": "build",
+     "en": "Where's your phone?",
+     "answer": ["你的", "手机", "在", "哪儿？"],
+     "extra": ["你是"],
+     "why": "你的手机 = your phone; 在哪儿 = is where."
+    },
+    {
+     "kind": "build",
+     "en": "This is my friend's book.",
+     "answer": ["这", "是", "我朋友", "的", "书。"],
+     "extra": ["呢"],
+     "why": "我朋友的书 = my friend's book: owner + 的 + thing."
+    }
+   ]
+  },
+  {
+   "id": "le",
+   "title": "了 (completed action and change)",
+   "pattern": "Verb + 了 (done) · Sentence + 了 (change)",
+   "meaning": "了 after a verb shows the action is done. 了 at the end of a sentence shows something has changed: now it is so.",
+   "explain": [
+    "After a verb, 了 says the action happened: 我买了一本书 (I bought a book). Chinese verbs don't change form; 了 does the work.",
+    "At the end of a sentence, 了 shows a change or a new situation: 下雨了 (It's started raining), 他二十岁了 (He's twenty now).",
+    "For something that didn't happen, use 没 and drop 了: 我没去, not 我没去了. 了 isn't a past tense: 我昨天很忙 (I was busy yesterday) has no 了."
+   ],
+   "forms": [
+    { "when": "Action done", "add": "Verb + 了", "eg": "他来了。" },
+    { "when": "Change, new situation", "add": "Sentence + 了", "eg": "下雨了。" },
+    { "when": "Didn't happen", "add": "没 + verb (no 了)", "eg": "我没去。" }
+   ],
+   "examples": [
+    { "ko": "我买了两本书。", "en": "I bought two books." },
+    { "ko": "他来了。", "en": "He's here." },
+    { "ko": "下雨了。", "en": "It's started raining." },
+    { "ko": "我女儿六岁了。", "en": "My daughter is six now." }
+   ],
+   "tags": [{ "f": "了", "id": "z435" }],
+   "understand": [
+    {
+     "ko": "我喝了一杯茶。",
+     "q": "What does it mean?",
+     "options": ["I drank a cup of tea.", "I'll drink a cup of tea.", "I didn't drink tea.", "Would you like a cup of tea?"],
+     "answer": 0,
+     "why": "喝了 = drank: 了 after the verb shows it's done."
+    },
+    {
+     "ko": "下雨了。",
+     "q": "What does 了 add?",
+     "options": ["A change: it has started raining", "That it's a question", "That it isn't raining", "That it rains every day"],
+     "answer": 0,
+     "why": "了 at the end shows a new situation: now it's raining."
+    },
+    {
+     "ko": "我没去学校。",
+     "q": "Why is there no 了?",
+     "options": [
+      "没 already says it didn't happen and doesn't take 了",
+      "学校 can't take 了",
+      "了 only goes in questions",
+      "The sentence is about the future"
+     ],
+     "answer": 0,
+     "why": "没 + verb is the negative of verb + 了. They don't go together."
+    },
+    {
+     "ko": "他二十岁了。",
+     "q": "What does it mean?",
+     "options": ["He's twenty now.", "He'll never be twenty.", "Is he twenty?", "He isn't twenty."],
+     "answer": 0,
+     "why": "了 at the end shows a change: he has turned twenty."
+    },
+    {
+     "ko": "你吃饭了吗？",
+     "q": "What does it mean?",
+     "options": ["Have you eaten?", "Do you want to eat?", "You haven't eaten.", "What did you eat?"],
+     "answer": 0,
+     "why": "吃饭了 = have eaten, and 吗 makes it a question."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "我昨天买___一本书。",
+     "en": "I bought a book yesterday.",
+     "options": ["了", "的", "吗", "不"],
+     "answer": 0,
+     "why": "买了 = bought: 了 right after the verb shows the action is done."
+    },
+    {
+     "kind": "choose",
+     "ko": "他___来。",
+     "en": "He didn't come.",
+     "options": ["没", "了", "很", "吗"],
+     "answer": 0,
+     "why": "\"Didn't\" is 没 + verb, with no 了."
+    },
+    {
+     "kind": "choose",
+     "ko": "我女儿八岁___。",
+     "en": "My daughter is eight now.",
+     "options": ["了", "吗", "的", "不"],
+     "answer": 0,
+     "why": "了 at the end shows a change: she has turned eight."
+    },
+    {
+     "kind": "build",
+     "en": "Have you eaten?",
+     "answer": ["你", "吃饭", "了", "吗？"],
+     "extra": ["不"],
+     "why": "吃饭了 = have eaten; 吗 makes it a yes/no question."
+    },
+    {
+     "kind": "build",
+     "en": "I bought three cups of tea.",
+     "answer": ["我", "买", "了", "三杯", "茶。"],
+     "extra": ["没"],
+     "why": "买了 = bought. 没 can't go with 了."
+    }
+   ]
+  },
+  {
+   "id": "zai",
+   "title": "在 (where something is, and doing now)",
+   "pattern": "在 + place · 在 + place + verb · (正)在 + verb",
+   "meaning": "在 says where someone or something is: 他在家 (He's at home). Before a verb, (正)在 says an action is happening right now.",
+   "explain": [
+    "On its own, 在 means \"to be at\": 我在学校 (I'm at school). Don't use 是 for places: 我是学校 would mean \"I am a school\".",
+    "To say where something happens, 在 + place comes before the verb: 我在家吃饭 (I eat at home), not 我吃饭在家.",
+    "正在 or 在 just before a verb says it's going on now: 他在看书 (He's reading). 呢 is often added at the end: 我正在吃饭呢."
+   ],
+   "forms": [
+    { "when": "Where someone is", "add": "在 + place", "eg": "妈妈在家。" },
+    { "when": "Where it happens", "add": "在 + place + verb", "eg": "我在学校吃饭。" },
+    { "when": "Happening now", "add": "(正)在 + verb", "eg": "他正在睡觉。" }
+   ],
+   "examples": [
+    { "ko": "我在北京。", "en": "I'm in Beijing." },
+    { "ko": "你的书在桌子上。", "en": "Your book is on the table." },
+    { "ko": "我在家看电视。", "en": "I watch TV at home." },
+    { "ko": "他正在打电话。", "en": "He's on the phone right now." }
+   ],
+   "tags": [{ "f": "在", "id": "z183" }, { "f": "正在", "id": "z439" }],
+   "understand": [
+    {
+     "ko": "爸爸在家。",
+     "q": "What does it mean?",
+     "options": ["Dad is at home.", "Dad isn't at home.", "Is Dad at home?", "Dad is going home."],
+     "answer": 0,
+     "why": "在 + place = is at: Dad is at home."
+    },
+    {
+     "ko": "我在学校吃饭。",
+     "q": "What does 在学校 tell you?",
+     "options": ["Where the eating happens: at school", "When the eating happens", "Who is eating", "That the eating is finished"],
+     "answer": 0,
+     "why": "在 + place before the verb says where it happens."
+    },
+    {
+     "ko": "他正在看书。",
+     "q": "What does it mean?",
+     "options": ["He's reading right now.", "He read a book.", "He wants to read.", "He isn't reading."],
+     "answer": 0,
+     "why": "正在 + verb = doing it right now."
+    },
+    {
+     "ko": "你在哪儿？",
+     "q": "What does it mean?",
+     "options": ["Where are you?", "Who are you?", "Where are you going?", "What are you doing?"],
+     "answer": 0,
+     "why": "在 = to be at, 哪儿 = where."
+    },
+    {
+     "ko": "我们在吃饭呢。",
+     "q": "What does 在 do here?",
+     "options": ["Shows the action is happening now", "Says where we are", "Says the meal is over", "Makes it a question"],
+     "answer": 0,
+     "why": "在 right before a verb (often with 呢 at the end) means it's going on now: \"We're eating.\""
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "我妈妈___医院。",
+     "en": "My mom is at the hospital.",
+     "options": ["在", "是", "有", "了"],
+     "answer": 0,
+     "why": "Being at a place is 在. 是医院 would mean \"is a hospital\"."
+    },
+    {
+     "kind": "choose",
+     "ko": "他___看电视呢。",
+     "en": "He's watching TV.",
+     "options": ["在", "了", "是", "吗"],
+     "answer": 0,
+     "why": "在 before the verb (with 呢 at the end) = happening now."
+    },
+    {
+     "kind": "choose",
+     "ko": "你的手机___桌子上。",
+     "en": "Your phone is on the table.",
+     "options": ["在", "是", "有", "的"],
+     "answer": 0,
+     "why": "Where something is takes 在, not 是."
+    },
+    {
+     "kind": "build",
+     "en": "I eat at home.",
+     "answer": ["我", "在", "家", "吃饭。"],
+     "extra": ["是"],
+     "why": "在 + place goes before the verb: 在家吃饭."
+    },
+    {
+     "kind": "build",
+     "en": "What are you doing?",
+     "answer": ["你", "在", "做", "什么？"],
+     "extra": ["吗"],
+     "why": "在 + verb = doing now; 什么 (what) is already a question word, so no 吗."
+    }
+   ]
+  },
+  {
+   "id": "measure",
+   "title": "Measure words (个, 本, 杯 …)",
+   "pattern": "Number / 这 / 那 + measure word + noun",
+   "meaning": "Between a number (or 这 this, 那 that) and a noun, Chinese needs a measure word: 一个人 (one person), 三本书 (three books).",
+   "explain": [
+    "You can't say 三书. A measure word goes in the middle: 三本书 (three books). 这 and 那 take one too: 这个 (this one), 那本书 (that book).",
+    "个 is the most common: it fits people and many things. Others go with kinds of things: 本 for books, 杯 for cups and glasses of drinks, 块 for money (yuan).",
+    "For \"two\" before a measure word, use 两, not 二: 两个人 (two people). 几 (how many) takes one too: 几个?"
+   ],
+   "forms": [
+    { "when": "People, many things", "add": "个", "eg": "一个朋友 · 这个" },
+    { "when": "Books", "add": "本", "eg": "两本书" },
+    { "when": "Cups, glasses", "add": "杯", "eg": "一杯茶" },
+    { "when": "Money (yuan)", "add": "块", "eg": "十块钱" }
+   ],
+   "examples": [
+    { "ko": "我有两个哥哥。", "en": "I have two older brothers." },
+    { "ko": "我买了三本书。", "en": "I bought three books." },
+    { "ko": "我要一杯水。", "en": "I'd like a glass of water." },
+    { "ko": "这个多少钱？", "en": "How much is this one?" }
+   ],
+   "tags": [{ "f": "个", "id": "z058" }, { "f": "本", "id": "z319" }, { "f": "杯", "id": "z152" }, { "f": "块", "id": "z146" }],
+   "understand": [
+    {
+     "ko": "一杯咖啡",
+     "q": "What does it mean?",
+     "options": ["a cup of coffee", "a coffee shop", "one coffee bean", "coffee and a cup"],
+     "answer": 0,
+     "why": "一 (one) + 杯 (cup, the measure word) + 咖啡 (coffee)."
+    },
+    {
+     "ko": "两本书",
+     "q": "What does 本 do here?",
+     "options": ["It's the measure word that books take", "It means \"big\"", "It means \"my\"", "It shows the past"],
+     "answer": 0,
+     "why": "Books are counted with 本: 两本书 = two books."
+    },
+    {
+     "ko": "我有两个弟弟。",
+     "q": "Why 两 and not 二?",
+     "options": [
+      "Before a measure word, \"two\" is 两",
+      "二 is only used for money",
+      "两 means \"younger\"",
+      "二 is impolite"
+     ],
+     "answer": 0,
+     "why": "二 is for counting (一, 二, 三) and in bigger numbers; before a measure word it's 两."
+    },
+    {
+     "ko": "这个多少钱？",
+     "q": "What does it mean?",
+     "options": ["How much is this one?", "Is this money?", "Whose money is this?", "Do you have money?"],
+     "answer": 0,
+     "why": "这个 = this one, 多少钱 = how much money."
+    },
+    {
+     "ko": "十块钱",
+     "q": "What does it mean?",
+     "options": ["ten yuan", "ten banks", "the tenth yuan", "ten pieces of bread"],
+     "answer": 0,
+     "why": "块 is the everyday measure word for yuan: 十块钱 = ten yuan."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "我要一___茶。",
+     "en": "I'd like a cup of tea.",
+     "options": ["杯", "本", "块", "岁"],
+     "answer": 0,
+     "why": "A cup of a drink is 一杯."
+    },
+    {
+     "kind": "choose",
+     "ko": "他有三___书。",
+     "en": "He has three books.",
+     "options": ["本", "杯", "块", "岁"],
+     "answer": 0,
+     "why": "Books take 本."
+    },
+    {
+     "kind": "choose",
+     "ko": "我有两___姐姐。",
+     "en": "I have two older sisters.",
+     "options": ["个", "本", "杯", "块"],
+     "answer": 0,
+     "why": "People take 个."
+    },
+    {
+     "kind": "build",
+     "en": "This book is mine.",
+     "answer": ["这", "本", "书", "是", "我的。"],
+     "extra": ["杯"],
+     "why": "这 + 本 + 书 = this book. 杯 is for drinks."
+    },
+    {
+     "kind": "build",
+     "en": "I bought two cups of coffee.",
+     "answer": ["我", "买了", "两", "杯", "咖啡。"],
+     "extra": ["二"],
+     "why": "Before a measure word, \"two\" is 两: 两杯咖啡."
+    }
+   ]
+  },
+  {
+   "id": "question-words",
+   "title": "Question words (什么, 谁, 哪儿, 几, 多少)",
+   "pattern": "Question word in the place of the answer",
+   "meaning": "A Chinese question word sits where the answer would go, and the word order doesn't change. 什么 what, 谁 who, 哪儿 where, 几 how many (small numbers), 多少 how many / how much.",
+   "explain": [
+    "Put the question word where the answer goes: 你叫什么？ → 我叫李明. 他是谁？ → 他是我哥哥. It doesn't move to the front as in English.",
+    "A question with a question word doesn't take 吗: 你去哪儿？, not 你去哪儿吗？",
+    "几 asks about small numbers (up to about ten) and needs a measure word: 几个人？ 多少 is for any number, and for prices: 多少钱？"
+   ],
+   "forms": [
+    { "when": "What", "add": "什么", "eg": "这是什么？" },
+    { "when": "Who", "add": "谁", "eg": "他是谁？" },
+    { "when": "Where", "add": "哪儿", "eg": "你去哪儿？" },
+    { "when": "How many / how much", "add": "几 + measure word · 多少", "eg": "几个？ · 多少钱？" }
+   ],
+   "examples": [
+    { "ko": "你叫什么名字？", "en": "What's your name?" },
+    { "ko": "那个人是谁？", "en": "Who is that person?" },
+    { "ko": "你在哪儿工作？", "en": "Where do you work?" },
+    { "ko": "你有几个孩子？", "en": "How many children do you have?" }
+   ],
+   "tags": [{ "f": "什么", "id": "z026" }, { "f": "谁", "id": "z027" }, { "f": "哪儿", "id": "z186" }, { "f": "几", "id": "z056" }, { "f": "多少", "id": "z057" }],
+   "understand": [
+    {
+     "ko": "你喝什么？",
+     "q": "What does it mean?",
+     "options": ["What would you like to drink?", "Do you drink?", "Who is drinking?", "Where do you drink?"],
+     "answer": 0,
+     "why": "什么 (what) sits where the drink would go."
+    },
+    {
+     "ko": "这是谁的手机？",
+     "q": "What does it mean?",
+     "options": ["Whose phone is this?", "Who is on the phone?", "Is this your phone?", "Where's the phone?"],
+     "answer": 0,
+     "why": "谁的 = whose, like 我的 = my."
+    },
+    {
+     "ko": "他去哪儿？",
+     "q": "What does it mean?",
+     "options": ["Where is he going?", "Who is he?", "Is he going?", "When is he going?"],
+     "answer": 0,
+     "why": "哪儿 = where, in the place of the answer: 他去北京."
+    },
+    {
+     "ko": "苹果多少钱？",
+     "q": "What does it mean?",
+     "options": ["How much are the apples?", "Do you have apples?", "Whose apples are these?", "Where are the apples?"],
+     "answer": 0,
+     "why": "多少钱 = how much money."
+    },
+    {
+     "ko": "你有几个孩子？",
+     "q": "Why is there a 个 after 几?",
+     "options": [
+      "几 needs a measure word, just like a number",
+      "个 means \"what\"",
+      "个 shows the past",
+      "个 means \"you\""
+     ],
+     "answer": 0,
+     "why": "几 stands in for a number, so it takes a measure word: 几个孩子 = how many children."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "你叫___名字？",
+     "en": "What's your name?",
+     "options": ["什么", "谁", "哪儿", "几"],
+     "answer": 0,
+     "why": "\"What\" is 什么."
+    },
+    {
+     "kind": "choose",
+     "ko": "你在___？",
+     "en": "Where are you?",
+     "options": ["哪儿", "什么", "几", "多少"],
+     "answer": 0,
+     "why": "\"Where\" is 哪儿."
+    },
+    {
+     "kind": "choose",
+     "ko": "这本书___钱？",
+     "en": "How much is this book?",
+     "options": ["多少", "几", "什么", "谁"],
+     "answer": 0,
+     "why": "Prices are asked with 多少钱."
+    },
+    {
+     "kind": "build",
+     "en": "Where do you work?",
+     "answer": ["你", "在", "哪儿", "工作？"],
+     "extra": ["吗"],
+     "why": "在哪儿 (at where) goes before the verb. A question word means no 吗."
+    },
+    {
+     "kind": "build",
+     "en": "What work does your mom do?",
+     "answer": ["你妈妈", "做", "什么", "工作？"],
+     "extra": ["谁"],
+     "why": "什么工作 (what work) sits where the answer would go, after the verb 做. 谁 would mean \"who\"."
+    }
+   ]
+  },
+  {
+   "id": "ye-dou",
+   "title": "也 and 都 (also, all)",
+   "pattern": "Subject + 也 / 都 + verb",
+   "meaning": "也 means \"also, too\". 都 means \"all\" or \"both\". Both go after the subject and before the verb.",
+   "explain": [
+    "也 and 都 always come before the verb, never at the end like English \"too\": 我也是学生 (I'm a student too).",
+    "都 points back to a group named before it: 我们都喝茶 (We all drink tea). For two people or things it means \"both\".",
+    "With 不, 也 means \"not either\": 我也不去 (I'm not going either). When 也 and 都 are used together, 也 comes first: 他们也都来了."
+   ],
+   "forms": [
+    { "when": "Also, too", "add": "也 + verb", "eg": "我也去。" },
+    { "when": "All, both", "add": "都 + verb", "eg": "我们都是学生。" },
+    { "when": "Not either", "add": "也不 / 也没", "eg": "他也不喝。" }
+   ],
+   "examples": [
+    { "ko": "我也是老师。", "en": "I'm a teacher too." },
+    { "ko": "我们都喜欢吃米饭。", "en": "We all like eating rice." },
+    { "ko": "我爸爸妈妈都在北京。", "en": "My mom and dad are both in Beijing." },
+    { "ko": "他不喝咖啡，我也不喝。", "en": "He doesn't drink coffee, and I don't either." }
+   ],
+   "tags": [{ "f": "也", "id": "z449" }, { "f": "都", "id": "z450" }],
+   "understand": [
+    {
+     "ko": "我也喜欢。",
+     "q": "What does it mean?",
+     "options": ["I like it too.", "I don't like it.", "Do I like it?", "I liked it."],
+     "answer": 0,
+     "why": "也 = too, placed before the verb 喜欢."
+    },
+    {
+     "ko": "他们都是中国人。",
+     "q": "What does it mean?",
+     "options": ["They're all Chinese.", "They aren't Chinese.", "Are they Chinese?", "Who is Chinese?"],
+     "answer": 0,
+     "why": "都 = all: it points back to 他们 (they)."
+    },
+    {
+     "ko": "我也不去。",
+     "q": "What does it mean?",
+     "options": ["I'm not going either.", "I'm going too.", "We're all going.", "Are you going?"],
+     "answer": 0,
+     "why": "也不 = not either."
+    },
+    {
+     "ko": "我和他都是学生。",
+     "q": "What does 都 mean here?",
+     "options": ["both", "not", "very", "who"],
+     "answer": 0,
+     "why": "With two people, 都 means \"both\": he and I are both students."
+    },
+    {
+     "ko": "我们也都喝茶。",
+     "q": "What is the order of 也 and 都?",
+     "options": [
+      "也 comes first, then 都, then the verb",
+      "都 comes first, then 也",
+      "They go at the end of the sentence",
+      "They can't be used together"
+     ],
+     "answer": 0,
+     "why": "When both are used, it's 也都 + verb: \"We all drink tea too.\""
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "我___是学生。",
+     "en": "I'm a student too.",
+     "options": ["也", "都", "不", "很"],
+     "answer": 0,
+     "why": "\"Too\" is 也, before the verb."
+    },
+    {
+     "kind": "choose",
+     "ko": "我们___喜欢喝茶。",
+     "en": "We all like drinking tea.",
+     "options": ["都", "也", "吗", "没"],
+     "answer": 0,
+     "why": "\"All\" is 都, pointing back to 我们."
+    },
+    {
+     "kind": "choose",
+     "ko": "他不去，我___不去。",
+     "en": "He isn't going, and I'm not going either.",
+     "options": ["也", "吗", "很", "了"],
+     "answer": 0,
+     "why": "\"Not either\" is 也不."
+    },
+    {
+     "kind": "build",
+     "en": "I drink coffee too.",
+     "answer": ["我", "也", "喝", "咖啡。"],
+     "extra": ["都"],
+     "why": "也 (too) goes before the verb, not at the end."
+    },
+    {
+     "kind": "build",
+     "en": "My older brother and I are both teachers.",
+     "answer": ["我", "和", "哥哥", "都", "是", "老师。"],
+     "alt": [["哥哥", "和", "我", "都", "是", "老师。"]],
+     "extra": ["也"],
+     "why": "都 (both) comes after the two people and before the verb."
+    }
+   ]
+  },
+  {
+   "id": "modal",
+   "title": "想, 要, 会, 能 (want, will, can)",
+   "pattern": "想 / 要 / 会 / 能 + verb",
+   "meaning": "These go before a verb. 想 = would like to, 要 = want to / going to, 会 = can (a learned skill) or will, 能 = can (able or allowed).",
+   "explain": [
+    "想 is a soft wish: 我想喝茶 (I'd like some tea). 要 is stronger, or a plan: 我要去北京 (I'm going to Beijing).",
+    "会 is for skills you have learned: 我会说汉语 (I can speak Chinese). It can also mean \"will (probably)\": 明天会下雨 (It'll rain tomorrow).",
+    "能 is for being able or allowed: 我今天不能来 (I can't come today). For \"don't want to\", say 不想; 不要 means \"don't!\""
+   ],
+   "forms": [
+    { "when": "Would like to", "add": "想 + verb", "eg": "我想去。" },
+    { "when": "Want to, going to", "add": "要 + verb", "eg": "我要买这个。" },
+    { "when": "Can (learned skill), will", "add": "会 + verb", "eg": "他会说汉语。" },
+    { "when": "Can (able, allowed)", "add": "能 + verb", "eg": "你能来吗？" }
+   ],
+   "examples": [
+    { "ko": "我想喝水。", "en": "I'd like some water." },
+    { "ko": "我要去商店。", "en": "I'm going to the shop." },
+    { "ko": "你会说汉语吗？", "en": "Can you speak Chinese?" },
+    { "ko": "明天我不能来。", "en": "I can't come tomorrow." }
+   ],
+   "tags": [{ "f": "想", "id": "z397" }, { "f": "要", "id": "z154" }, { "f": "会", "id": "z472" }, { "f": "能", "id": "z471" }],
+   "understand": [
+    {
+     "ko": "我会说汉语。",
+     "q": "What does it mean?",
+     "options": ["I can speak Chinese.", "I'm speaking Chinese now.", "I'd like to learn Chinese.", "I spoke Chinese."],
+     "answer": 0,
+     "why": "会 + verb = can, a skill you have learned."
+    },
+    {
+     "ko": "你能来吗？",
+     "q": "What does it mean?",
+     "options": ["Can you come?", "Did you come?", "Who is coming?", "You're not coming."],
+     "answer": 0,
+     "why": "能 = can (be able to), and 吗 makes a question."
+    },
+    {
+     "ko": "我想买这个。",
+     "q": "What does 想 add?",
+     "options": ["A wish: I'd like to buy this", "That I bought it", "That I can't buy it", "That it's a question"],
+     "answer": 0,
+     "why": "想 + verb = would like to."
+    },
+    {
+     "ko": "明天会下雨。",
+     "q": "What does 会 mean here?",
+     "options": ["will (probably)", "would like to", "not", "is now"],
+     "answer": 0,
+     "why": "Rain isn't a skill, so here 会 means \"will\": it'll rain tomorrow."
+    },
+    {
+     "ko": "我不想去。",
+     "q": "What does it mean?",
+     "options": ["I don't want to go.", "I didn't go.", "Don't go!", "I'm going too."],
+     "answer": 0,
+     "why": "不想 = don't want to."
+    }
+   ],
+   "make": [
+    {
+     "kind": "choose",
+     "ko": "我___说一点儿汉语。",
+     "en": "I can speak a little Chinese.",
+     "options": ["会", "想", "是", "在"],
+     "answer": 0,
+     "why": "Speaking a language is a learned skill, so it's 会."
+    },
+    {
+     "kind": "choose",
+     "ko": "我___喝水。",
+     "en": "I'd like some water.",
+     "options": ["想", "会", "是", "很"],
+     "answer": 0,
+     "why": "\"Would like to\" is 想."
+    },
+    {
+     "kind": "choose",
+     "ko": "今天我不___来。",
+     "en": "I can't come today.",
+     "options": ["能", "想", "是", "很"],
+     "answer": 0,
+     "why": "Not being able to is 不能. 不想 would be \"don't want to\"."
+    },
+    {
+     "kind": "build",
+     "en": "I'm going to Beijing.",
+     "answer": ["我", "要", "去", "北京。"],
+     "extra": ["很"],
+     "why": "要 + verb = going to (a plan)."
+    },
+    {
+     "kind": "build",
+     "en": "Can you speak Chinese?",
+     "answer": ["你", "会", "说", "汉语", "吗？"],
+     "extra": ["想"],
+     "why": "A language is a learned skill: 会说汉语. 想 would be \"would you like to\"."
+    }
+   ]
+  }
+ ]
+}

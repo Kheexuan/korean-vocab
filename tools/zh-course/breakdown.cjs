@@ -43,25 +43,40 @@ for (const s of sentences(vocab.entries)) {
   const pieces = lexicon.context[s.key] ?? splitZh(s.ko, known);
   // An override lists only the Chinese words, in order.
   if (lexicon.context[s.key] && pieces.join('') !== [...s.ko].filter(isHan).join('')) problems.push(`${s.key}: context split does not spell the sentence`);
+  // An erhua 儿 (read as r on the syllable before it) joins the word before it: 点 + 儿 → 点儿.
+  const joined = [];
+  let k = 0;
+  for (const piece of pieces) {
+    const n = isHan(piece) ? [...piece].length : 0;
+    if (piece === '儿' && syl[k] === '' && joined.length && isHan(joined[joined.length - 1])) joined[joined.length - 1] += '儿';
+    else joined.push(piece);
+    k += n;
+  }
   let at = 0;
   const words = [];
-  for (const piece of pieces) {
-    if (!isHan(piece)) continue;
-    const n = [...piece].length;
+  for (const whole of joined) {
+    if (!isHan(whole)) continue;
+    const n = [...whole].length;
     const r = syl.slice(at, at + n).join('');
     at += n;
+    // A word with erhua is looked up as itself first, then without the 儿.
+    const known1 = (w) => readings(w).length || byLemma.has(w) || byForm.has(w) || w === s.form || w === s.entry.lemma;
+    const piece = whole.length > 1 && whole.endsWith('儿') && !known1(whole) ? whole.slice(0, -1) : whole;
+    const rm = piece !== whole ? r.replace(/r$/, '') : r;
     const own = piece === s.form || piece === s.entry.lemma || (s.entry.forms ?? []).includes(piece);
+    // The word's own spelling of its pinyin (capitals for names, spaces) when it is the same reading.
+    const nice = (written) => (sameSound(written, rm) && sameTones(written, rm) ? written.replace(/\s+/g, ' ') + (piece !== whole ? 'r' : '') : r);
     let part;
-    if (own && !s.compound) part = { f: piece, g: s.sense.gloss[0], r, id: s.entry.id };
+    if (own && !s.compound) part = { f: whole, g: s.sense.gloss[0], r: piece === s.entry.lemma ? nice(s.entry.rom) : r, id: s.entry.id };
     else {
       const alts = readings(piece);
-      const fit = alts.filter((a) => sameSound(a.r, r));
-      const pick = fit.find((a) => sameTones(a.r, r)) ?? fit[0] ?? (alts.length === 1 ? alts[0] : undefined);
+      const fit = alts.filter((a) => sameSound(a.r, rm));
+      const pick = fit.find((a) => sameTones(a.r, rm)) ?? fit[0] ?? (alts.length === 1 ? alts[0] : undefined);
       const course = byLemma.get(piece) ?? byForm.get(piece);
-      if (pick) part = { f: piece, g: pick.g, r, ...(pick.id || course ? { id: pick.id ?? course[0].id } : {}) };
+      if (pick) part = { f: whole, g: pick.g, r: nice(pick.r), ...(pick.id || course ? { id: pick.id ?? course[0].id } : {}) };
       else if (course) {
-        const e = course.find((x) => sameSound(x.rom, r)) ?? course[0];
-        part = { f: piece, g: e.senses[0].gloss[0], r, id: e.id };
+        const e = course.find((x) => sameSound(x.rom, rm)) ?? course[0];
+        part = { f: whole, g: e.senses[0].gloss[0], r: nice(e.rom), id: e.id };
       }
     }
     if (!part) {
@@ -70,7 +85,7 @@ for (const s of sentences(vocab.entries)) {
       missing.set(piece, m);
       continue;
     }
-    words.push({ w: piece, p: [part] });
+    words.push({ w: whole, p: [part] });
   }
   out[s.key] = words;
 }

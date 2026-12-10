@@ -343,4 +343,5 @@ export const ZH: Record<string, string> = {
   'particle': '助词',
   'preposition': '介词',
   'conjunction': '连词',
+  'Chinese words never change their form: word order and little words like 了, 吗 and 的 do the work. Start at the top: each one builds on the last.': '中文的词不会变形：靠词序和“了”“吗”“的”这样的小词来表达意思。请从上往下学：每一项都建立在前一项的基础上。',
 };

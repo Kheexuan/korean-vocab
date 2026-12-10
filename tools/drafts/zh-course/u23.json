@@ -1,0 +1,257 @@
+{ "tier": "hsk1",
+  "units": [{ "id": 23, "title": "Little words", "goal": "Use the small words that join a sentence together: also, all, then, still, how, these and those." }],
+  "entries": [
+    { "unit": 23, "lemma": "吧", "pos": "particle", "rom": "ba",
+      "senses": [
+        { "gloss": ["let's (suggestion)", "softens a request"],
+          "note": "吧 at the end turns a sentence into a suggestion or a friendly request.",
+          "examples": [
+            { "ko": "我们走吧。", "rom": "Wǒmen zǒu ba.", "en": "Let's go.", "form": "吧" },
+            { "ko": "你先吃吧。", "rom": "Nǐ xiān chī ba.", "en": "You go ahead and eat.", "form": "吧" }],
+          "dialogues": [{ "form": "吧", "lines": [
+            { "s": "A", "ko": "外面下雨了。", "rom": "Wàimiàn xià yǔ le.", "en": "It's raining outside." },
+            { "s": "B", "ko": "那我们坐出租车去吧。", "rom": "Nà wǒmen zuò chūzūchē qù ba.", "en": "Then let's take a taxi." }] }] },
+        { "gloss": ["...right? (checking a guess)"],
+          "note": "吧 at the end of a question means you think the answer is yes.",
+          "examples": [
+            { "ko": "你是李老师吧？", "rom": "Nǐ shì Lǐ lǎoshī ba?", "en": "You're Teacher Li, aren't you?", "form": "吧" },
+            { "ko": "他今天不来了吧？", "rom": "Tā jīntiān bù lái le ba?", "en": "He's not coming today, is he?", "form": "吧" }],
+          "dialogues": [{ "form": "吧", "lines": [
+            { "s": "A", "ko": "你是北京人吧？", "rom": "Nǐ shì Běijīng rén ba?", "en": "You're from Beijing, right?" },
+            { "s": "B", "ko": "对，你怎么知道？", "rom": "Duì, nǐ zěnme zhīdào?", "en": "Yes, how did you know?" }] }] }] },
+
+    { "unit": 23, "lemma": "的", "pos": "particle", "rom": "de",
+      "note": "的 goes between a describing word and a noun: 我的书 'my book', 新的手机 'a new phone'. With family and close people it's often left out: 我妈妈.",
+      "senses": [{ "gloss": ["'s (shows who owns something)", "links a describing word to a noun"],
+        "examples": [
+          { "ko": "这是我的手机。", "rom": "Zhè shì wǒ de shǒujī.", "en": "This is my phone.", "form": "的" },
+          { "ko": "我想要大的那个。", "rom": "Wǒ xiǎng yào dà de nàge.", "en": "I'd like the big one.", "form": "的" }],
+        "dialogues": [{ "form": "的", "lines": [
+          { "s": "A", "ko": "这本书是谁的？", "rom": "Zhè běn shū shì shéi de?", "en": "Whose book is this?" },
+          { "s": "B", "ko": "是王老师的。", "rom": "Shì Wáng lǎoshī de.", "en": "It's Teacher Wang's." }] }] }] },
+
+    { "unit": 23, "lemma": "地", "pos": "particle", "rom": "de",
+      "note": "地 comes after a describing word and before a verb: 慢慢地走 'walk slowly'. It sounds the same as 的 (de).",
+      "senses": [{ "gloss": ["-ly (links a describing word to a verb)"],
+        "examples": [
+          { "ko": "他高兴地笑了。", "rom": "Tā gāoxìng de xiào le.", "en": "He laughed happily.", "form": "地" },
+          { "ko": "请慢慢地说。", "rom": "Qǐng mànmàn de shuō.", "en": "Please speak slowly.", "form": "地" }],
+        "dialogues": [{ "form": "地", "lines": [
+          { "s": "A", "ko": "小明呢？", "rom": "Xiǎo Míng ne?", "en": "Where's Xiao Ming?" },
+          { "s": "B", "ko": "他很开心地跑出去了。", "rom": "Tā hěn kāixīn de pǎo chūqu le.", "en": "He ran outside happily." }] }] }] },
+
+    { "unit": 23, "lemma": "地", "pos": "noun", "rom": "dì",
+      "senses": [{ "gloss": ["ground", "floor"],
+        "examples": [
+          { "ko": "地上有一本书。", "rom": "Dìshang yǒu yī běn shū.", "en": "There's a book on the floor.", "form": "地" },
+          { "ko": "地很干净。", "rom": "Dì hěn gānjìng.", "en": "The floor is clean.", "form": "地" }],
+        "dialogues": [{ "form": "地", "lines": [
+          { "s": "A", "ko": "小心，地上有水！", "rom": "Xiǎoxīn, dìshang yǒu shuǐ!", "en": "Careful, there's water on the floor!" },
+          { "s": "B", "ko": "谢谢，我看到了。", "rom": "Xièxie, wǒ kàndào le.", "en": "Thanks, I see it." }] }] }] },
+
+    { "unit": 23, "lemma": "也", "pos": "adverb", "rom": "yě",
+      "note": "也 goes before the verb, never at the start of a sentence: 我也去, not 也我去.",
+      "senses": [{ "gloss": ["also", "too"],
+        "examples": [
+          { "ko": "我妈妈也是老师。", "rom": "Wǒ māma yě shì lǎoshī.", "en": "My mom is a teacher too.", "form": "也" },
+          { "ko": "他会说中文，也会说英文。", "rom": "Tā huì shuō Zhōngwén, yě huì shuō Yīngwén.", "en": "He speaks Chinese, and English too.", "form": "也" }],
+        "dialogues": [{ "form": "也", "lines": [
+          { "s": "A", "ko": "我很喜欢吃饺子。", "rom": "Wǒ hěn xǐhuan chī jiǎozi.", "en": "I really like dumplings." },
+          { "s": "B", "ko": "我也喜欢！", "rom": "Wǒ yě xǐhuan!", "en": "Me too!" }] }] }] },
+
+    { "unit": 23, "lemma": "都", "pos": "adverb", "rom": "dōu",
+      "note": "都 goes before the verb and refers back to the people or things before it: 我们都去 'we're all going'.",
+      "senses": [{ "gloss": ["all", "both"],
+        "examples": [
+          { "ko": "我们都是中国人。", "rom": "Wǒmen dōu shì Zhōngguó rén.", "en": "We're all Chinese.", "form": "都" },
+          { "ko": "这些菜我都喜欢。", "rom": "Zhèxiē cài wǒ dōu xǐhuan.", "en": "I like all of these dishes.", "form": "都" }],
+        "dialogues": [{ "form": "都", "lines": [
+          { "s": "A", "ko": "你家人都在北京吗？", "rom": "Nǐ jiārén dōu zài Běijīng ma?", "en": "Is all your family in Beijing?" },
+          { "s": "B", "ko": "不，我爸妈都在上海。", "rom": "Bù, wǒ bà mā dōu zài Shànghǎi.", "en": "No, my mom and dad are both in Shanghai." }] }] }] },
+
+    { "unit": 23, "lemma": "就", "pos": "adverb", "rom": "jiù",
+      "senses": [
+        { "gloss": ["then", "right away", "as early as"],
+          "examples": [
+            { "ko": "我吃了饭就去。", "rom": "Wǒ chī le fàn jiù qù.", "en": "I'll go right after I eat.", "form": "就" },
+            { "ko": "他七点就来了。", "rom": "Tā qī diǎn jiù lái le.", "en": "He was here by seven.", "form": "就" }],
+          "dialogues": [{ "form": "就", "lines": [
+            { "s": "A", "ko": "你什么时候到？", "rom": "Nǐ shénme shíhou dào?", "en": "When will you get here?" },
+            { "s": "B", "ko": "我马上就到。", "rom": "Wǒ mǎshàng jiù dào.", "en": "I'll be there in a minute." }] }] },
+        { "gloss": ["just", "exactly", "only"],
+          "examples": [
+            { "ko": "我家就在前面。", "rom": "Wǒ jiā jiù zài qiánmiàn.", "en": "My place is just up ahead.", "form": "就" },
+            { "ko": "我就有十块钱。", "rom": "Wǒ jiù yǒu shí kuài qián.", "en": "I only have ten kuai.", "form": "就" }],
+          "dialogues": [{ "form": "就", "lines": [
+            { "s": "A", "ko": "请问，哪位是张老师？", "rom": "Qǐngwèn, nǎ wèi shì Zhāng lǎoshī?", "en": "Excuse me, which one is Teacher Zhang?" },
+            { "s": "B", "ko": "我就是。", "rom": "Wǒ jiù shì.", "en": "That's me." }] }] }] },
+
+    { "unit": 23, "lemma": "还是", "pos": "conjunction", "rom": "háishi",
+      "related": ["还"],
+      "senses": [
+        { "gloss": ["or (in questions)"],
+          "note": "Use 还是 for 'or' in questions that offer a choice.",
+          "examples": [
+            { "ko": "你喝茶还是咖啡？", "rom": "Nǐ hē chá háishi kāfēi?", "en": "Would you like tea or coffee?", "form": "还是" },
+            { "ko": "我们今天去还是明天去？", "rom": "Wǒmen jīntiān qù háishi míngtiān qù?", "en": "Shall we go today or tomorrow?", "form": "还是" }],
+          "dialogues": [{ "form": "还是", "lines": [
+            { "s": "A", "ko": "你要大杯还是小杯？", "rom": "Nǐ yào dà bēi háishi xiǎo bēi?", "en": "Large or small?" },
+            { "s": "B", "ko": "小杯，谢谢。", "rom": "Xiǎo bēi, xièxie.", "en": "Small, thanks." }] }] },
+        { "gloss": ["still", "had better"],
+          "examples": [
+            { "ko": "他还是没来。", "rom": "Tā háishi méi lái.", "en": "He still hasn't come.", "form": "还是" },
+            { "ko": "下雨了，我们还是坐车吧。", "rom": "Xià yǔ le, wǒmen háishi zuò chē ba.", "en": "It's raining. We'd better take the bus.", "form": "还是" }],
+          "dialogues": [{ "form": "还是", "lines": [
+            { "s": "A", "ko": "我们走路去吧？", "rom": "Wǒmen zǒulù qù ba?", "en": "Shall we walk?" },
+            { "s": "B", "ko": "太远了，还是打车吧。", "rom": "Tài yuǎn le, háishi dǎchē ba.", "en": "It's too far. Let's get a taxi." }] }] }] },
+
+    { "unit": 23, "lemma": "还有", "pos": "conjunction", "rom": "háiyǒu",
+      "senses": [{ "gloss": ["and also", "there is still", "left"],
+        "examples": [
+          { "ko": "我要一碗面，还有一杯水。", "rom": "Wǒ yào yī wǎn miàn, háiyǒu yī bēi shuǐ.", "en": "I'd like a bowl of noodles, and a glass of water.", "form": "还有" },
+          { "ko": "还有五分钟。", "rom": "Háiyǒu wǔ fēnzhōng.", "en": "There are five minutes left.", "form": "还有" }],
+        "dialogues": [{ "form": "还有", "lines": [
+          { "s": "A", "ko": "还有别的吗？", "rom": "Háiyǒu bié de ma?", "en": "Anything else?" },
+          { "s": "B", "ko": "没有了，就这些。", "rom": "Méiyǒu le, jiù zhèxiē.", "en": "No, that's all." }] }] }] },
+
+    { "unit": 23, "lemma": "还", "pos": "adverb", "rom": "hái",
+      "related": ["还是", "还有"],
+      "senses": [
+        { "gloss": ["still", "yet"],
+          "examples": [
+            { "ko": "他还在睡觉。", "rom": "Tā hái zài shuìjiào.", "en": "He's still asleep.", "form": "还" },
+            { "ko": "我还没吃饭。", "rom": "Wǒ hái méi chī fàn.", "en": "I haven't eaten yet.", "form": "还" }],
+          "dialogues": [{ "form": "还", "lines": [
+            { "s": "A", "ko": "你还在公司吗？", "rom": "Nǐ hái zài gōngsī ma?", "en": "Are you still at the office?" },
+            { "s": "B", "ko": "是啊，我还很忙。", "rom": "Shì a, wǒ hái hěn máng.", "en": "Yes, I'm still busy." }] }] },
+        { "gloss": ["also", "in addition", "even (more)"],
+          "examples": [
+            { "ko": "他买了水果，还买了牛奶。", "rom": "Tā mǎi le shuǐguǒ, hái mǎi le niúnǎi.", "en": "He bought fruit, and milk as well.", "form": "还" },
+            { "ko": "今天比昨天还冷。", "rom": "Jīntiān bǐ zuótiān hái lěng.", "en": "Today is even colder than yesterday.", "form": "还" }],
+          "dialogues": [{ "form": "还", "lines": [
+            { "s": "A", "ko": "你还要什么？", "rom": "Nǐ hái yào shénme?", "en": "What else would you like?" },
+            { "s": "B", "ko": "再来一个包子。", "rom": "Zài lái yī ge bāozi.", "en": "One more steamed bun." }] }] }] },
+
+    { "unit": 23, "lemma": "还", "pos": "verb", "rom": "huán",
+      "note": "As a verb 还 is read huán: 还书 'return a book'.",
+      "senses": [{ "gloss": ["to give back", "to return"],
+        "examples": [
+          { "ko": "明天我还你钱。", "rom": "Míngtiān wǒ huán nǐ qián.", "en": "I'll pay you back tomorrow.", "form": "还" },
+          { "ko": "我去图书馆还书。", "rom": "Wǒ qù túshūguǎn huán shū.", "en": "I'm going to the library to return a book.", "form": "还" }],
+        "dialogues": [{ "form": "还", "lines": [
+          { "s": "A", "ko": "你什么时候还我的书？", "rom": "Nǐ shénme shíhou huán wǒ de shū?", "en": "When are you giving my book back?" },
+          { "s": "B", "ko": "我看完就还你。", "rom": "Wǒ kàn wán jiù huán nǐ.", "en": "As soon as I finish it." }] }] }] },
+
+    { "unit": 23, "lemma": "怎么", "pos": "pronoun", "rom": "zěnme",
+      "senses": [
+        { "gloss": ["how"],
+          "examples": [
+            { "ko": "这个汉字怎么写？", "rom": "Zhège Hànzì zěnme xiě?", "en": "How do you write this character?", "form": "怎么" },
+            { "ko": "去火车站怎么走？", "rom": "Qù huǒchēzhàn zěnme zǒu?", "en": "How do I get to the train station?", "form": "怎么" }],
+          "dialogues": [{ "form": "怎么", "lines": [
+            { "s": "A", "ko": "这个菜怎么做？", "rom": "Zhège cài zěnme zuò?", "en": "How do you make this dish?" },
+            { "s": "B", "ko": "很容易，我教你。", "rom": "Hěn róngyì, wǒ jiāo nǐ.", "en": "It's easy, I'll show you." }] }] },
+        { "gloss": ["why", "how come"],
+          "examples": [
+            { "ko": "你怎么不高兴？", "rom": "Nǐ zěnme bù gāoxìng?", "en": "Why are you unhappy?", "form": "怎么" },
+            { "ko": "他怎么还没来？", "rom": "Tā zěnme hái méi lái?", "en": "How come he isn't here yet?", "form": "怎么" }],
+          "dialogues": [{ "form": "怎么", "lines": [
+            { "s": "A", "ko": "你怎么来了？", "rom": "Nǐ zěnme lái le?", "en": "What are you doing here?" },
+            { "s": "B", "ko": "我来看看你。", "rom": "Wǒ lái kànkan nǐ.", "en": "I came to see you." }] }] }] },
+
+    { "unit": 23, "lemma": "哪些", "pos": "pronoun", "rom": "nǎxiē",
+      "senses": [{ "gloss": ["which (ones)"],
+        "examples": [
+          { "ko": "你去过哪些地方？", "rom": "Nǐ qù guo nǎxiē dìfang?", "en": "Which places have you been to?", "form": "哪些" },
+          { "ko": "哪些是你的？", "rom": "Nǎxiē shì nǐ de?", "en": "Which ones are yours?", "form": "哪些" }],
+        "dialogues": [{ "form": "哪些", "lines": [
+          { "s": "A", "ko": "你喜欢哪些水果？", "rom": "Nǐ xǐhuan nǎxiē shuǐguǒ?", "en": "Which fruits do you like?" },
+          { "s": "B", "ko": "苹果和西瓜。", "rom": "Píngguǒ hé xīguā.", "en": "Apples and watermelon." }] }] }] },
+
+    { "unit": 23, "lemma": "那些", "pos": "pronoun", "rom": "nàxiē",
+      "senses": [{ "gloss": ["those"],
+        "examples": [
+          { "ko": "那些人是谁？", "rom": "Nàxiē rén shì shéi?", "en": "Who are those people?", "form": "那些" },
+          { "ko": "那些书都是我的。", "rom": "Nàxiē shū dōu shì wǒ de.", "en": "Those books are all mine.", "form": "那些" }],
+        "dialogues": [{ "form": "那些", "lines": [
+          { "s": "A", "ko": "那些衣服怎么卖？", "rom": "Nàxiē yīfu zěnme mài?", "en": "How much are those clothes?" },
+          { "s": "B", "ko": "一百块一件。", "rom": "Yī bǎi kuài yī jiàn.", "en": "A hundred kuai each." }] }] }] },
+
+    { "unit": 23, "lemma": "这些", "pos": "pronoun", "rom": "zhèxiē",
+      "senses": [{ "gloss": ["these"],
+        "examples": [
+          { "ko": "这些是我的朋友。", "rom": "Zhèxiē shì wǒ de péngyou.", "en": "These are my friends.", "form": "这些" },
+          { "ko": "这些苹果多少钱？", "rom": "Zhèxiē píngguǒ duōshao qián?", "en": "How much are these apples?", "form": "这些" }],
+        "dialogues": [{ "form": "这些", "lines": [
+          { "s": "A", "ko": "这些东西你都要吗？", "rom": "Zhèxiē dōngxi nǐ dōu yào ma?", "en": "Do you want all of these things?" },
+          { "s": "B", "ko": "不，我只要这个。", "rom": "Bù, wǒ zhǐ yào zhège.", "en": "No, I just want this one." }] }] }] },
+
+    { "unit": 23, "lemma": "有的", "pos": "pronoun", "rom": "yǒude",
+      "note": "有的…有的… means 'some …, others …'.",
+      "senses": [{ "gloss": ["some"],
+        "examples": [
+          { "ko": "有的人喜欢喝茶。", "rom": "Yǒude rén xǐhuan hē chá.", "en": "Some people like tea.", "form": "有的" },
+          { "ko": "这些字有的我不认识。", "rom": "Zhèxiē zì yǒude wǒ bù rènshi.", "en": "I don't know some of these characters.", "form": "有的" }],
+        "dialogues": [{ "form": "有的", "lines": [
+          { "s": "A", "ko": "你的同学都是北京人吗？", "rom": "Nǐ de tóngxué dōu shì Běijīng rén ma?", "en": "Are your classmates all from Beijing?" },
+          { "s": "B", "ko": "有的是，有的不是。", "rom": "Yǒude shì, yǒude bù shì.", "en": "Some are, some aren't." }] }] }] },
+
+    { "unit": 23, "lemma": "一下儿", "pos": "expression", "rom": "yīxiàr", "forms": ["一下"],
+      "note": "After a verb, 一下 (or 一下儿) makes the action short or the request softer: 看一下 'take a look'.",
+      "senses": [{ "gloss": ["a moment", "a bit (after a verb)"],
+        "examples": [
+          { "ko": "你看一下儿这个。", "rom": "Nǐ kàn yīxiàr zhège.", "en": "Take a look at this.", "form": "一下儿" },
+          { "ko": "我想问一下，洗手间在哪儿？", "rom": "Wǒ xiǎng wèn yīxià, xǐshǒujiān zài nǎr?", "en": "Can I ask, where's the restroom?", "form": "一下" }],
+        "dialogues": [{ "form": "一下", "lines": [
+          { "s": "A", "ko": "我能用一下你的笔吗？", "rom": "Wǒ néng yòng yīxià nǐ de bǐ ma?", "en": "Can I borrow your pen for a second?" },
+          { "s": "B", "ko": "可以，给你。", "rom": "Kěyǐ, gěi nǐ.", "en": "Sure, here you go." }] }] }] },
+
+    { "unit": 23, "lemma": "一边", "pos": "adverb", "rom": "yībiān",
+      "note": "一边…一边… joins two actions done at the same time.",
+      "senses": [{ "gloss": ["while (doing two things at once)"],
+        "examples": [
+          { "ko": "他一边吃饭一边看手机。", "rom": "Tā yībiān chī fàn yībiān kàn shǒujī.", "en": "He looks at his phone while he eats.", "form": "一边" },
+          { "ko": "我们一边走一边说。", "rom": "Wǒmen yībiān zǒu yībiān shuō.", "en": "Let's talk as we walk.", "form": "一边" }],
+        "dialogues": [{ "form": "一边", "lines": [
+          { "s": "A", "ko": "别一边开车一边打电话。", "rom": "Bié yībiān kāi chē yībiān dǎ diànhuà.", "en": "Don't talk on the phone while you drive." },
+          { "s": "B", "ko": "好，我知道了。", "rom": "Hǎo, wǒ zhīdào le.", "en": "OK, got it." }] }] }] },
+
+    { "unit": 23, "lemma": "一半", "pos": "numeral", "rom": "yībàn",
+      "senses": [{ "gloss": ["half"],
+        "examples": [
+          { "ko": "我吃了一半。", "rom": "Wǒ chī le yībàn.", "en": "I ate half of it.", "form": "一半" },
+          { "ko": "班上一半是女生。", "rom": "Bān shang yībàn shì nǚshēng.", "en": "Half the class are girls.", "form": "一半" }],
+        "dialogues": [{ "form": "一半", "lines": [
+          { "s": "A", "ko": "这个西瓜太大了。", "rom": "Zhège xīguā tài dà le.", "en": "This watermelon is too big." },
+          { "s": "B", "ko": "我们一人一半吧。", "rom": "Wǒmen yī rén yībàn ba.", "en": "Let's have half each." }] }] }] },
+
+    { "unit": 23, "lemma": "次", "pos": "measure word", "rom": "cì",
+      "senses": [{ "gloss": ["(measure word for times / occurrences)", "time"],
+        "examples": [
+          { "ko": "我去过两次北京。", "rom": "Wǒ qù guo liǎng cì Běijīng.", "en": "I've been to Beijing twice.", "form": "次" },
+          { "ko": "请再说一次。", "rom": "Qǐng zài shuō yī cì.", "en": "Please say it again.", "form": "次" }],
+        "dialogues": [{ "form": "次", "lines": [
+          { "s": "A", "ko": "你一个星期打几次球？", "rom": "Nǐ yī ge xīngqī dǎ jǐ cì qiú?", "en": "How many times a week do you play ball?" },
+          { "s": "B", "ko": "三次。", "rom": "Sān cì.", "en": "Three times." }] }] }] },
+
+    { "unit": 23, "lemma": "上次", "pos": "noun", "rom": "shàngcì",
+      "related": ["下次"],
+      "senses": [{ "gloss": ["last time"],
+        "examples": [
+          { "ko": "上次的电影很好看。", "rom": "Shàngcì de diànyǐng hěn hǎokàn.", "en": "The movie last time was really good.", "form": "上次" },
+          { "ko": "我上次来是去年。", "rom": "Wǒ shàngcì lái shì qùnián.", "en": "The last time I came was last year.", "form": "上次" }],
+        "dialogues": [{ "form": "上次", "lines": [
+          { "s": "A", "ko": "上次谢谢你帮我。", "rom": "Shàngcì xièxie nǐ bāng wǒ.", "en": "Thanks for helping me last time." },
+          { "s": "B", "ko": "没事儿，不客气。", "rom": "Méishìr, bù kèqi.", "en": "No problem, you're welcome." }] }] }] },
+
+    { "unit": 23, "lemma": "下次", "pos": "noun", "rom": "xiàcì",
+      "related": ["上次"],
+      "senses": [{ "gloss": ["next time"],
+        "examples": [
+          { "ko": "下次见！", "rom": "Xiàcì jiàn!", "en": "See you next time!", "form": "下次" },
+          { "ko": "下次我请你吃饭。", "rom": "Xiàcì wǒ qǐng nǐ chī fàn.", "en": "Next time dinner's on me.", "form": "下次" }],
+        "dialogues": [{ "form": "下次", "lines": [
+          { "s": "A", "ko": "今天我没时间，下次吧。", "rom": "Jīntiān wǒ méi shíjiān, xiàcì ba.", "en": "I don't have time today. Maybe next time." },
+          { "s": "B", "ko": "好，下次一定来。", "rom": "Hǎo, xiàcì yīdìng lái.", "en": "OK, but make sure you come next time." }] }] }] }
+  ]
+}

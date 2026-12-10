@@ -1,0 +1,222 @@
+{
+  "tier": "hsk1",
+  "units": [{ "id": 8, "title": "Shopping and money", "goal": "Ask prices, pay, and buy things in a shop." }],
+  "entries": [
+    { "unit": 8, "lemma": "买", "pos": "verb", "rom": "mǎi",
+      "senses": [{ "gloss": ["to buy"],
+        "examples": [
+          { "ko": "我想买一本书。", "rom": "Wǒ xiǎng mǎi yī běn shū.", "en": "I want to buy a book.", "form": "买" },
+          { "ko": "你在哪儿买的？", "rom": "Nǐ zài nǎr mǎi de?", "en": "Where did you buy it?", "form": "买" }],
+        "dialogues": [{ "form": "买", "lines": [
+          { "s": "A", "ko": "你买什么？", "rom": "Nǐ mǎi shénme?", "en": "What are you buying?" },
+          { "s": "B", "ko": "我买两个面包。", "rom": "Wǒ mǎi liǎng ge miànbāo.", "en": "Two bread rolls." }] }] }] },
+
+    { "unit": 8, "lemma": "钱", "pos": "noun", "rom": "qián",
+      "senses": [{ "gloss": ["money"],
+        "examples": [
+          { "ko": "我没带钱。", "rom": "Wǒ méi dài qián.", "en": "I didn't bring any money.", "form": "钱" },
+          { "ko": "这个月我花了很多钱。", "rom": "Zhège yuè wǒ huā le hěn duō qián.", "en": "I spent a lot of money this month.", "form": "钱" }],
+        "dialogues": [{ "form": "钱", "lines": [
+          { "s": "A", "ko": "这些水果多少钱？", "rom": "Zhèxiē shuǐguǒ duōshao qián?", "en": "How much is this fruit?" },
+          { "s": "B", "ko": "三十五块。", "rom": "Sānshíwǔ kuài.", "en": "Thirty-five yuan." }] }] }] },
+
+    { "unit": 8, "lemma": "钱包", "pos": "noun", "rom": "qiánbāo",
+      "senses": [{ "gloss": ["wallet", "purse"],
+        "examples": [
+          { "ko": "我的钱包不见了！", "rom": "Wǒ de qiánbāo bù jiàn le!", "en": "My wallet's gone!", "form": "钱包" },
+          { "ko": "这个钱包是新买的。", "rom": "Zhège qiánbāo shì xīn mǎi de.", "en": "This wallet is new.", "form": "钱包" }],
+        "dialogues": [{ "form": "钱包", "lines": [
+          { "s": "A", "ko": "你的钱包在桌子上。", "rom": "Nǐ de qiánbāo zài zhuōzi shang.", "en": "Your wallet's on the table." },
+          { "s": "B", "ko": "是吗？谢谢你！", "rom": "Shì ma? Xièxie nǐ!", "en": "Oh, is it? Thank you!" }] }] }] },
+
+    { "unit": 8, "lemma": "块", "pos": "measure word", "rom": "kuài",
+      "senses": [
+        { "gloss": ["yuan (spoken)"], "note": "块 is the everyday word for 元 when you talk about prices.",
+          "examples": [
+            { "ko": "这本书二十块。", "rom": "Zhè běn shū èrshí kuài.", "en": "This book is twenty yuan.", "form": "块" },
+            { "ko": "一杯咖啡三十块钱。", "rom": "Yī bēi kāfēi sānshí kuài qián.", "en": "A coffee costs thirty yuan.", "form": "块" }],
+          "dialogues": [{ "form": "块", "lines": [
+            { "s": "A", "ko": "这个苹果多少钱？", "rom": "Zhège píngguǒ duōshao qián?", "en": "How much is this apple?" },
+            { "s": "B", "ko": "三块。", "rom": "Sān kuài.", "en": "Three yuan." }] }] },
+        { "gloss": ["piece", "(measure word for pieces and lumps)"],
+          "examples": [
+            { "ko": "你吃一块蛋糕吧。", "rom": "Nǐ chī yī kuài dàngāo ba.", "en": "Have a piece of cake.", "form": "块" },
+            { "ko": "我拿了两块面包。", "rom": "Wǒ ná le liǎng kuài miànbāo.", "en": "I took two pieces of bread.", "form": "块" }],
+          "dialogues": [{ "form": "块", "lines": [
+            { "s": "A", "ko": "西瓜甜吗？", "rom": "Xīguā tián ma?", "en": "Is the watermelon sweet?" },
+            { "s": "B", "ko": "很甜，给你一块。", "rom": "Hěn tián, gěi nǐ yī kuài.", "en": "Very, here's a piece for you." }] }] }] },
+
+    { "unit": 8, "lemma": "元", "pos": "measure word", "rom": "yuán",
+      "note": "元 is used on price tags and in formal speech; in conversation people usually say 块.",
+      "senses": [{ "gloss": ["yuan", "(unit of Chinese money)"],
+        "examples": [
+          { "ko": "门票五十元。", "rom": "Ménpiào wǔshí yuán.", "en": "Tickets are fifty yuan.", "form": "元" },
+          { "ko": "这件衣服一百元。", "rom": "Zhè jiàn yīfu yī bǎi yuán.", "en": "This top is 100 yuan.", "form": "元" }],
+        "dialogues": [{ "form": "元", "lines": [
+          { "s": "A", "ko": "请问，一共多少钱？", "rom": "Qǐngwèn, yīgòng duōshao qián?", "en": "Excuse me, how much is it in total?" },
+          { "s": "B", "ko": "一共八十元。", "rom": "Yīgòng bāshí yuán.", "en": "Eighty yuan altogether." }] }] }] },
+
+    { "unit": 8, "lemma": "毛", "pos": "measure word", "rom": "máo",
+      "note": "Spoken word for a tenth of a yuan: 一块五毛 is 1.50 yuan.",
+      "senses": [{ "gloss": ["mao (a tenth of a yuan)", "ten cents"],
+        "examples": [
+          { "ko": "一个鸡蛋八毛钱。", "rom": "Yī ge jīdàn bā máo qián.", "en": "An egg costs 80 cents.", "form": "毛" },
+          { "ko": "一共三块五毛。", "rom": "Yīgòng sān kuài wǔ máo.", "en": "That's 3.50 yuan altogether.", "form": "毛" }],
+        "dialogues": [{ "form": "毛", "lines": [
+          { "s": "A", "ko": "这个包子多少钱？", "rom": "Zhège bāozi duōshao qián?", "en": "How much is this bun?" },
+          { "s": "B", "ko": "一块五毛。", "rom": "Yī kuài wǔ máo.", "en": "1.50 yuan." }] }] }] },
+
+    { "unit": 8, "lemma": "贵", "pos": "adjective", "rom": "guì",
+      "senses": [{ "gloss": ["expensive"],
+        "examples": [
+          { "ko": "这个太贵了！", "rom": "Zhège tài guì le!", "en": "This is too expensive!", "form": "贵" },
+          { "ko": "北京的房子很贵。", "rom": "Běijīng de fángzi hěn guì.", "en": "Housing in Beijing is expensive.", "form": "贵" }],
+        "dialogues": [{ "form": "贵", "lines": [
+          { "s": "A", "ko": "这个手机贵不贵？", "rom": "Zhège shǒujī guì bu guì?", "en": "Is this phone expensive?" },
+          { "s": "B", "ko": "不贵，一千块。", "rom": "Bù guì, yī qiān kuài.", "en": "No, it's a thousand yuan." }] }] }] },
+
+    { "unit": 8, "lemma": "多", "pos": "adjective", "rom": "duō",
+      "senses": [
+        { "gloss": ["many", "much", "a lot"], "note": "Usually 很多 before a noun: 很多人 'a lot of people'.",
+          "examples": [
+            { "ko": "今天路上车很多。", "rom": "Jīntiān lù shang chē hěn duō.", "en": "There's a lot of traffic today.", "form": "多" },
+            { "ko": "我有很多中国朋友。", "rom": "Wǒ yǒu hěn duō Zhōngguó péngyou.", "en": "I have lots of Chinese friends.", "form": "多" }],
+          "dialogues": [{ "form": "多", "lines": [
+            { "s": "A", "ko": "你买了这么多东西！", "rom": "Nǐ mǎi le zhème duō dōngxi!", "en": "You bought so much stuff!" },
+            { "s": "B", "ko": "都是吃的。", "rom": "Dōu shì chī de.", "en": "It's all food." }] }] },
+        { "gloss": ["how (+ adjective)"], "note": "多 before an adjective asks 'how ...': 多大 'how old, how big', 多远 'how far'.",
+          "examples": [
+            { "ko": "你孩子多大了？", "rom": "Nǐ háizi duō dà le?", "en": "How old is your child?", "form": "多" },
+            { "ko": "你家离这儿多远？", "rom": "Nǐ jiā lí zhèr duō yuǎn?", "en": "How far is your home from here?", "form": "多" }],
+          "dialogues": [{ "form": "多", "lines": [
+            { "s": "A", "ko": "你多高？", "rom": "Nǐ duō gāo?", "en": "How tall are you?" },
+            { "s": "B", "ko": "一米七五。", "rom": "Yī mǐ qī wǔ.", "en": "1.75 metres." }] }] }] },
+
+    { "unit": 8, "lemma": "少", "pos": "adjective", "rom": "shǎo",
+      "senses": [{ "gloss": ["few", "little", "not much"],
+        "examples": [
+          { "ko": "今天人很少。", "rom": "Jīntiān rén hěn shǎo.", "en": "There aren't many people today.", "form": "少" },
+          { "ko": "你要少喝酒。", "rom": "Nǐ yào shǎo hē jiǔ.", "en": "You should drink less.", "form": "少" }],
+        "dialogues": [{ "form": "少", "lines": [
+          { "s": "A", "ko": "钱是不是少了？", "rom": "Qián shì bu shì shǎo le?", "en": "Is some of the money missing?" },
+          { "s": "B", "ko": "没有，一块也不少。", "rom": "Méiyǒu, yī kuài yě bù shǎo.", "en": "No, not a single yuan is missing." }] }] }] },
+
+    { "unit": 8, "lemma": "杯", "pos": "measure word", "rom": "bēi",
+      "senses": [{ "gloss": ["cup (of)", "glass (of)"],
+        "examples": [
+          { "ko": "我喝了两杯咖啡。", "rom": "Wǒ hē le liǎng bēi kāfēi.", "en": "I drank two cups of coffee.", "form": "杯" },
+          { "ko": "来一杯茶吧。", "rom": "Lái yī bēi chá ba.", "en": "Have a cup of tea.", "form": "杯" }],
+        "dialogues": [{ "form": "杯", "lines": [
+          { "s": "A", "ko": "您要几杯？", "rom": "Nín yào jǐ bēi?", "en": "How many cups would you like?" },
+          { "s": "B", "ko": "三杯，谢谢。", "rom": "Sān bēi, xièxie.", "en": "Three, thanks." }] }] }] },
+
+    { "unit": 8, "lemma": "杯子", "pos": "noun", "rom": "bēizi",
+      "senses": [{ "gloss": ["cup", "glass"],
+        "examples": [
+          { "ko": "这是谁的杯子？", "rom": "Zhè shì shéi de bēizi?", "en": "Whose cup is this?", "form": "杯子" },
+          { "ko": "杯子里没有水了。", "rom": "Bēizi li méiyǒu shuǐ le.", "en": "There's no water left in the glass.", "form": "杯子" }],
+        "dialogues": [{ "form": "杯子", "lines": [
+          { "s": "A", "ko": "我能用这个杯子吗？", "rom": "Wǒ néng yòng zhège bēizi ma?", "en": "Can I use this cup?" },
+          { "s": "B", "ko": "可以，那是新的。", "rom": "Kěyǐ, nà shì xīn de.", "en": "Sure, it's a new one." }] }] }] },
+
+    { "unit": 8, "lemma": "要", "pos": "verb", "rom": "yào",
+      "senses": [
+        { "gloss": ["to want", "would like"],
+          "examples": [
+            { "ko": "我要一个包子。", "rom": "Wǒ yào yī ge bāozi.", "en": "I'd like a bun.", "form": "要" },
+            { "ko": "你要这个还是那个？", "rom": "Nǐ yào zhège háishi nàge?", "en": "Do you want this one or that one?", "form": "要" }],
+          "dialogues": [{ "form": "要", "lines": [
+            { "s": "A", "ko": "您要什么？", "rom": "Nín yào shénme?", "en": "What would you like?" },
+            { "s": "B", "ko": "我要一杯咖啡。", "rom": "Wǒ yào yī bēi kāfēi.", "en": "A coffee, please." }] }] },
+        { "gloss": ["to need to", "to have to", "to be going to"], "note": "要……了 means something is about to happen: 要下雨了 'it's going to rain'.",
+          "examples": [
+            { "ko": "明天我要上班。", "rom": "Míngtiān wǒ yào shàngbān.", "en": "I have to work tomorrow.", "form": "要" },
+            { "ko": "要下雨了。", "rom": "Yào xiàyǔ le.", "en": "It's going to rain.", "form": "要" }],
+          "dialogues": [{ "form": "要", "lines": [
+            { "s": "A", "ko": "你要走了吗？", "rom": "Nǐ yào zǒu le ma?", "en": "Are you leaving?" },
+            { "s": "B", "ko": "是，我要去接孩子。", "rom": "Shì, wǒ yào qù jiē háizi.", "en": "Yes, I need to pick up my child." }] }] }] },
+
+    { "unit": 8, "lemma": "给", "pos": "verb", "rom": "gěi",
+      "senses": [
+        { "gloss": ["to give"],
+          "examples": [
+            { "ko": "给你一个苹果。", "rom": "Gěi nǐ yī ge píngguǒ.", "en": "Here's an apple for you.", "form": "给" },
+            { "ko": "妈妈给了我一百块。", "rom": "Māma gěi le wǒ yī bǎi kuài.", "en": "Mum gave me 100 yuan.", "form": "给" }],
+          "dialogues": [{ "form": "给", "lines": [
+            { "s": "A", "ko": "请给我一张纸。", "rom": "Qǐng gěi wǒ yī zhāng zhǐ.", "en": "Could I have a sheet of paper?" },
+            { "s": "B", "ko": "给，你用吧。", "rom": "Gěi, nǐ yòng ba.", "en": "Here you go." }] }] },
+        { "gloss": ["for", "to"], "note": "Before a person and a verb: 给妈妈打电话 'call Mum'.",
+          "examples": [
+            { "ko": "我给你打电话。", "rom": "Wǒ gěi nǐ dǎ diànhuà.", "en": "I'll call you.", "form": "给" },
+            { "ko": "爸爸给我买了一个钱包。", "rom": "Bàba gěi wǒ mǎi le yī ge qiánbāo.", "en": "Dad bought me a wallet.", "form": "给" }],
+          "dialogues": [{ "form": "给", "lines": [
+            { "s": "A", "ko": "这是给谁买的？", "rom": "Zhè shì gěi shéi mǎi de?", "en": "Who did you buy this for?" },
+            { "s": "B", "ko": "给我妹妹。", "rom": "Gěi wǒ mèimei.", "en": "For my little sister." }] }] }] },
+
+    { "unit": 8, "lemma": "商店", "pos": "noun", "rom": "shāngdiàn",
+      "senses": [{ "gloss": ["shop", "store"],
+        "examples": [
+          { "ko": "我家旁边有一个商店。", "rom": "Wǒ jiā pángbiān yǒu yī ge shāngdiàn.", "en": "There's a shop next to my home.", "form": "商店" },
+          { "ko": "商店几点关门？", "rom": "Shāngdiàn jǐ diǎn guānmén?", "en": "What time does the shop close?", "form": "商店" }],
+        "dialogues": [{ "form": "商店", "lines": [
+          { "s": "A", "ko": "这儿有商店吗？", "rom": "Zhèr yǒu shāngdiàn ma?", "en": "Is there a shop around here?" },
+          { "s": "B", "ko": "有，前边就有一个。", "rom": "Yǒu, qiánbian jiù yǒu yī ge.", "en": "Yes, there's one just up ahead." }] }] }] },
+
+    { "unit": 8, "lemma": "商场", "pos": "noun", "rom": "shāngchǎng",
+      "senses": [{ "gloss": ["shopping mall", "department store"],
+        "examples": [
+          { "ko": "周末商场里人很多。", "rom": "Zhōumò shāngchǎng li rén hěn duō.", "en": "The mall is crowded at the weekend.", "form": "商场" },
+          { "ko": "这个商场很大。", "rom": "Zhège shāngchǎng hěn dà.", "en": "This mall is very big.", "form": "商场" }],
+        "dialogues": [{ "form": "商场", "lines": [
+          { "s": "A", "ko": "我们去商场买衣服吧。", "rom": "Wǒmen qù shāngchǎng mǎi yīfu ba.", "en": "Let's go to the mall to buy clothes." },
+          { "s": "B", "ko": "好，坐地铁去。", "rom": "Hǎo, zuò dìtiě qù.", "en": "OK, let's take the subway." }] }] }] },
+
+    { "unit": 8, "lemma": "饭店", "pos": "noun", "rom": "fàndiàn",
+      "note": "Usually a restaurant; some big hotels are also called 饭店, like 北京饭店.",
+      "senses": [{ "gloss": ["restaurant", "hotel"],
+        "examples": [
+          { "ko": "学校旁边有很多饭店。", "rom": "Xuéxiào pángbiān yǒu hěn duō fàndiàn.", "en": "There are lots of restaurants near the school.", "form": "饭店" },
+          { "ko": "我们在饭店门口见吧。", "rom": "Wǒmen zài fàndiàn ménkǒu jiàn ba.", "en": "Let's meet at the restaurant entrance.", "form": "饭店" }],
+        "dialogues": [{ "form": "饭店", "lines": [
+          { "s": "A", "ko": "今天晚上在家吃吗？", "rom": "Jīntiān wǎnshang zài jiā chī ma?", "en": "Are we eating at home tonight?" },
+          { "s": "B", "ko": "不，去饭店吃吧。", "rom": "Bù, qù fàndiàn chī ba.", "en": "No, let's go to a restaurant." }] }] }] },
+
+    { "unit": 8, "lemma": "东西", "pos": "noun", "rom": "dōngxi",
+      "note": "With the second syllable in the neutral tone, 东西 means 'thing'; said dōngxī it means 'east and west'.",
+      "senses": [{ "gloss": ["thing", "stuff"],
+        "examples": [
+          { "ko": "我去超市买东西。", "rom": "Wǒ qù chāoshì mǎi dōngxi.", "en": "I'm going to the supermarket to get a few things.", "form": "东西" },
+          { "ko": "你的东西都在这儿。", "rom": "Nǐ de dōngxi dōu zài zhèr.", "en": "Your things are all here.", "form": "东西" }],
+        "dialogues": [{ "form": "东西", "lines": [
+          { "s": "A", "ko": "你在吃什么东西？", "rom": "Nǐ zài chī shénme dōngxi?", "en": "What are you eating?" },
+          { "s": "B", "ko": "一块面包。", "rom": "Yī kuài miànbāo.", "en": "A piece of bread." }] }] }] },
+
+    { "unit": 8, "lemma": "别的", "pos": "pronoun", "rom": "biéde",
+      "senses": [{ "gloss": ["other", "something else"],
+        "examples": [
+          { "ko": "还要别的吗？", "rom": "Hái yào biéde ma?", "en": "Anything else?", "form": "别的" },
+          { "ko": "我没有别的事。", "rom": "Wǒ méiyǒu biéde shì.", "en": "I've got nothing else on.", "form": "别的" }],
+        "dialogues": [{ "form": "别的", "lines": [
+          { "s": "A", "ko": "这个颜色不好看。", "rom": "Zhège yánsè bù hǎokàn.", "en": "This colour doesn't look good." },
+          { "s": "B", "ko": "那看看别的吧。", "rom": "Nà kànkan biéde ba.", "en": "Let's look at something else, then." }] }] }] },
+
+    { "unit": 8, "lemma": "一些", "pos": "numeral", "rom": "yīxiē", "forms": ["有一些"],
+      "senses": [{ "gloss": ["some", "a few", "a little"],
+        "examples": [
+          { "ko": "我买了一些水果。", "rom": "Wǒ mǎi le yīxiē shuǐguǒ.", "en": "I bought some fruit.", "form": "一些" },
+          { "ko": "教室里有一些学生。", "rom": "Jiàoshì li yǒu yīxiē xuésheng.", "en": "There are a few students in the classroom.", "form": "一些" }],
+        "dialogues": [{ "form": "一些", "lines": [
+          { "s": "A", "ko": "你会说中文吗？", "rom": "Nǐ huì shuō Zhōngwén ma?", "en": "Can you speak Chinese?" },
+          { "s": "B", "ko": "会说一些。", "rom": "Huì shuō yīxiē.", "en": "A little." }] }] }] },
+
+    { "unit": 8, "lemma": "有些", "pos": "pronoun", "rom": "yǒuxiē",
+      "note": "At the start of a sentence 有些 means 'some': 有些人 'some people'. Before an adjective it means 'a bit': 有些累 'a bit tired'.",
+      "senses": [{ "gloss": ["some", "a bit"],
+        "examples": [
+          { "ko": "有些人不吃肉。", "rom": "Yǒuxiē rén bù chī ròu.", "en": "Some people don't eat meat.", "form": "有些" },
+          { "ko": "今天我有些累。", "rom": "Jīntiān wǒ yǒuxiē lèi.", "en": "I'm a bit tired today.", "form": "有些" }],
+        "dialogues": [{ "form": "有些", "lines": [
+          { "s": "A", "ko": "这些书你都看过吗？", "rom": "Zhèxiē shū nǐ dōu kàn guo ma?", "en": "Have you read all these books?" },
+          { "s": "B", "ko": "有些看过，有些没看过。", "rom": "Yǒuxiē kàn guo, yǒuxiē méi kàn guo.", "en": "Some of them, not all." }] }] }] }
+  ]
+}
