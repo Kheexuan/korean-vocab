@@ -499,3 +499,11 @@ button.row-item, label.row-item { cursor: pointer; }
 .radio-dot { flex: none; width: 20px; height: 20px; border-radius: 50%; border: 2px solid var(--line); }
 .scope[aria-checked='true'] .radio-dot { border: 6px solid var(--accent); }
 .lt-start { margin-top: 16px; }
+
+/* First-launch language picker */
+.lang-pick { text-align: center; margin-top: 18vh; padding: 28px 22px; }
+.lang-pick h1 { font-size: 2.4rem; margin: 0 0 8px; }
+.lang-pick p { margin: 0 0 18px; line-height: 1.6; }
+.lang-options { display: grid; gap: 10px; margin: 0 0 16px; }
+.lang-options .btn { font-size: 1.05rem; padding: 14px; }
+.chip.hanja { font-weight: 600; }

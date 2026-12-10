@@ -30,7 +30,10 @@ export interface Dialogue {
 export interface Sense {
   id: string;
   gloss: string[];
+  /** The English glosses, kept when another meaning language replaces `gloss`. */
+  glossEn?: string[];
   note?: string;
+  noteEn?: string;
   /** Basic one-sentence examples. */
   examples: Example[];
   /** Conversation examples, shown under the basic examples. */

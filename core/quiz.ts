@@ -55,7 +55,7 @@ export function conflicts(card: CardRef, other: CardRef): boolean {
   if (other.entry.id === card.entry.id) return true;
   if (other.entry.lemma === card.entry.lemma) return true;
   if (card.entry.related?.includes(other.entry.id) || other.entry.related?.includes(card.entry.id)) return true;
-  return overlaps(cachedGlossWords(card.sense.gloss), cachedGlossWords(other.sense.gloss));
+  return overlaps(cachedGlossWords(card.sense.glossEn ?? card.sense.gloss), cachedGlossWords(other.sense.glossEn ?? other.sense.gloss));
 }
 
 /**
@@ -161,7 +161,7 @@ export function buildSentenceQuestion(card: CardRef, pool: CardRef[], context: E
     // Match the kind of sentence: a conversation line gets conversation lines as wrong options.
     const lines = fromDialogue && c.sense.dialogues?.length ? c.sense.dialogues.map((d) => dialogueExample(d)) : c.sense.examples;
     const pick = lines[Math.floor(rng() * lines.length)];
-    if (!pick || pick.en === answer || distractors.includes(pick.en)) continue;
+    if (!pick || !pick.en || pick.en === answer || distractors.includes(pick.en)) continue;
     distractors.push(pick.en);
     usedEntries.add(c.entry.id);
     if (distractors.length === optionCount - 1) break;

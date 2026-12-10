@@ -2,6 +2,7 @@
 // uses the FSRS-6 model. Desired retention 0.90.
 import { createEmptyCard, fsrs, generatorParameters, Rating, State, type Card, type Grade } from "ts-fsrs";
 import type { CardRef, Entry } from './types';
+import type { Lang } from './lang';
 import { cardKey } from './types';
 
 export { Rating, State };
@@ -30,7 +31,7 @@ export interface Progress {
   /** Words the learner has checked off as learned: entry id → date checked (ISO). The quiz only uses these. */
   learned: Record<string, string>;
   /** `listening` and `writing` (typed answers) are on unless set to false. */
-  settings: { quizSize: number; voice?: string; rate?: number; listening?: boolean; writing?: boolean; dailyGoal?: number; listenScope?: string; writeScope?: string };
+  settings: { quizSize: number; lang?: Lang; voice?: string; rate?: number; listening?: boolean; writing?: boolean; dailyGoal?: number; listenScope?: string; writeScope?: string };
   /** Grammar practice: point id → best score (out of 10) and when it was last practised (ISO). */
   grammar?: Record<string, { best: number; last: string; due?: string; step?: number }>;
   /** Listening test: best and last score (out of the number of questions), tests taken, last taken (ISO). */

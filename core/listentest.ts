@@ -119,8 +119,10 @@ export function buildWordItem(card: CardRef, bank: WordBank, rng: Rng): ListenIt
   };
 }
 
-export function buildSentenceItem(card: CardRef, pool: CardRef[], rng: Rng, topics?: Topics): ListenItem {
+export function buildSentenceItem(card: CardRef, pool: CardRef[], rng: Rng, topics?: Topics): ListenItem | null {
   const ex = card.sense.examples[Math.floor(rng() * card.sense.examples.length)];
+  // No translation yet in the chosen language: this card can't be a sentence question.
+  if (!ex?.en) return null;
   const q = buildSentenceQuestion(card, pool, ex, rng, 4, topics);
   return { kind: 'sentence', card, audio: [ex.ko], options: q.options, answerIndex: q.answerIndex, reveal: [{ s: 'A', ko: ex.ko, en: ex.en }] };
 }
@@ -130,6 +132,7 @@ export function buildDialogueItem(card: CardRef, pool: CardRef[], rng: Rng, topi
   const ds = (card.sense.dialogues ?? []).filter((d) => d.lines.length >= 2);
   if (!ds.length) return null;
   const [a, b] = ds[Math.floor(rng() * ds.length)].lines;
+  if (!b.en) return null;
   const q = buildSentenceQuestion(card, pool, { ko: b.ko, en: b.en, form: '', level: 'haeyo' }, rng, 4, topics, true);
   return { kind: 'dialogue', card, audio: [a.ko, b.ko], options: q.options, answerIndex: q.answerIndex, reveal: [a, b] };
 }
@@ -142,7 +145,7 @@ export function buildSpellItem(card: CardRef): ListenItem {
     kind: 'spell',
     card,
     target: word,
-    clue: { gloss: card.sense.gloss.join(', '), en: ex?.en },
+    clue: { gloss: card.sense.gloss.join(', '), en: ex?.en || undefined },
     audio: [],
     options: [],
     answerIndex: -1,
@@ -269,7 +272,11 @@ export function buildListenTest(source: CardRef[], pool: CardRef[], rng: Rng = M
   const order = shuffle(source, rng);
   const used = new Set<string>();
   const items: ListenItem[] = [];
-  for (const kind of plan) {
+  for (const planned of plan) {
+    // Sentence and conversation questions need translations; where none can be built (a language
+    // whose sentences aren't translated yet), ask a word question instead.
+    const kinds: ListenKind[] = planned === 'sentence' || planned === 'dialogue' ? [planned, 'word'] : [planned];
+    kinds.some((kind) => {
     for (const card of order) {
       if (used.has(card.entry.id)) continue;
       if ((kind === 'word' || kind === 'dictation' || kind === 'spell') && card.entry.lemma.includes(' ')) continue;
@@ -288,8 +295,10 @@ export function buildListenTest(source: CardRef[], pool: CardRef[], rng: Rng = M
       if (!item || (item.answerIndex >= 0 && item.options.length < 4)) continue;
       used.add(card.entry.id);
       items.push(item);
-      break;
+      return true;
     }
+    return false;
+    });
   }
   return items;
 }

@@ -12,8 +12,12 @@ import { exportReview, nextToReview, reviewSentences, type Reviews } from '../..
 import { isSaved, removeText, saveText } from '../../core/texts';
 import { dailyGoal, dayCount, DAILY_GOALS, lastWeek, logPractice } from '../../core/daily';
 import { loadProgress, normalise, requestPersistence, saveProgress } from './store';
+import { dateText, lang, setLang, t, tk, tn } from './i18n';
+import { applyGrammarOverlay, applyLevelsOverlay, applyVocabOverlay, vocabCoverage, type Lang } from '../../core/lang';
 
 const app = document.getElementById('app')!;
+/** `t` under another name, for code where `t` is a local variable. */
+const translate = t;
 
 let vocab: Vocab;
 let levels: Levels;
@@ -32,16 +36,21 @@ function highlight(ex: Example): string {
   return esc(ex.ko.slice(0, i)) + `<mark>${esc(ex.form)}</mark>` + esc(ex.ko.slice(i + ex.form.length));
 }
 
-const POS_LABEL: Record<string, string> = {
-  noun: 'noun', pronoun: 'pronoun', numeral: 'number', verb: 'verb', adjective: 'adjective',
-  adverb: 'adverb', determiner: 'determiner', interjection: 'interjection', expression: 'phrase',
+const POS_KEY: Record<string, string> = {
+  noun: tk('noun'), pronoun: tk('pronoun'), numeral: tk('number'), verb: tk('verb'), adjective: tk('adjective'),
+  adverb: tk('adverb'), determiner: tk('determiner'), interjection: tk('interjection'), expression: tk('phrase'),
 };
+const posLabel = (pos: string) => (POS_KEY[pos] ? t(POS_KEY[pos]) : pos);
 
-const LEVEL_LABEL: Record<string, string> = { haeyo: 'polite', hapsyo: 'formal', banmal: 'casual' };
+const LEVEL_KEY: Record<string, string> = { haeyo: tk('polite'), hapsyo: tk('formal'), banmal: tk('casual') };
+const levelLabel = (l: string) => (LEVEL_KEY[l] ? t(LEVEL_KEY[l]) : l);
+
+/** A sentence's translation, or nothing when the chosen language doesn't have it yet. */
+const transl = (en: string, extra = '') => (en || extra ? `<p class="en">${esc(en)}${extra ? ` ${extra}` : ''}</p>` : '');
 
 function speakButton(text: string, big = false): string {
   return 'speechSynthesis' in window
-    ? `<button class="speak ${big ? 'big' : ''}" data-say="${esc(text)}" aria-label="Play pronunciation">${icon.speaker()}</button>`
+    ? `<button class="speak ${big ? 'big' : ''}" data-say="${esc(text)}" aria-label="${t('Play pronunciation')}">${icon.speaker()}</button>`
     : '';
 }
 
@@ -50,15 +59,15 @@ function speak(text: string) {
 }
 
 function homographTag(e: Entry): string {
-  return e.homograph ? `<sup class="hom" title="One of several words spelled ${esc(e.lemma)}">${e.homograph}</sup>` : '';
+  return e.homograph ? `<sup class="hom" title="${esc(t('One of several words spelled {w}', { w: e.lemma }))}">${e.homograph}</sup>` : '';
 }
 
 function metaChips(e: Entry): string {
   return `<div class="chips">
-    <span class="chip pos">${POS_LABEL[e.pos] ?? e.pos}</span>
+    <span class="chip pos">${posLabel(e.pos)}</span>
     <span class="chip">${esc(e.rom)}</span>
-    ${e.pron ? `<span class="chip" title="Pronounced">[${esc(e.pron)}]</span>` : ''}
-    ${e.hanja ? `<span class="chip" lang="zh" title="Chinese characters">${esc(e.hanja)}</span>` : ''}
+    ${e.pron ? `<span class="chip" title="${t('Pronounced')}">[${esc(e.pron)}]</span>` : ''}
+    ${e.hanja ? `<span class="chip${lang() === 'zh' ? ' hanja' : ''}" lang="zh" title="${t('Chinese characters')}">${esc(e.hanja)}</span>` : ''}
   </div>`;
 }
 
@@ -84,20 +93,22 @@ function grammarGloss(p: { f: string; g: string; id?: string }, cls = 'bd-g'): s
   if (!p.g) return '';
   const gp = pointForPart(p, grammar.points);
   return gp
-    ? `<a class="${cls} g-link" href="#grammar=${gp.id}" title="Grammar: ${esc(gp.title)}">${esc(p.g)}</a>`
+    ? `<a class="${cls} g-link" href="#grammar=${gp.id}" title="${esc(t('Grammar: {x}', { x: gp.title }))}">${esc(p.g)}</a>`
     : `<span class="${cls}">${esc(p.g)}</span>`;
 }
 
 function breakdownHtml(ex: object): string {
   const words = breakdown[exampleKeys.get(ex) ?? ''];
   if (!words?.length) return '';
+  // A language without breakdown glosses yet shows the parts alone.
+  const glossed = lang() === 'en';
   const part = (p: Part) => {
     const ko = `<span class="bd-ko" lang="ko">${esc(p.f)}</span>`;
-    return `<span class="bd-part">${p.id ? `<a href="#word=${p.id}">${ko}</a>` : ko} ${grammarGloss(p)}</span>`;
+    return `<span class="bd-part">${p.id ? `<a href="#word=${p.id}">${ko}</a>` : ko} ${glossed ? grammarGloss(p) : ''}</span>`;
   };
   return `
     <details class="bd">
-      <summary>Word by word ${icon.chevron()}</summary>
+      <summary>${t('Word by word')} ${icon.chevron()}</summary>
       <ul>${words
         .map((w) => `<li><span class="bd-w" lang="ko">${esc(w.w)}</span><span class="bd-parts">${w.p.map(part).join('<span class="bd-plus">+</span>')}</span></li>`)
         .join('')}</ul>
@@ -108,7 +119,7 @@ function exampleHtml(ex: Example): string {
   return `
     <li class="example">
       <div class="ko-line"><p class="ko" lang="ko">${highlight(ex)}</p>${speakButton(ex.ko)}</div>
-      <p class="en">${esc(ex.en)} <span class="lvl">${LEVEL_LABEL[ex.level] ?? ex.level}</span></p>
+      ${transl(ex.en, `<span class="lvl">${levelLabel(ex.level)}</span>`)}
       ${breakdownHtml(ex)}
     </li>`;
 }
@@ -120,7 +131,7 @@ function talkButton(d: Dialogue): string {
   if (!('speechSynthesis' in window)) return '';
   const id = `t${talkRegistry.size}`;
   talkRegistry.set(id, d);
-  return `<button class="talk-play" data-talk="${id}" aria-label="Play the whole conversation">${icon.speaker()} Play conversation</button>`;
+  return `<button class="talk-play" data-talk="${id}" aria-label="${t('Play the whole conversation')}">${icon.speaker()} ${t('Play conversation')}</button>`;
 }
 
 /** Plays a conversation and highlights each line as it is spoken. */
@@ -139,19 +150,19 @@ function dialogueHtml(d: Dialogue): string {
           <span class="who who-${l.s}">${l.s}</span>
           <div>
             <div class="ko-line"><p class="ko" lang="ko">${l.ko.includes(d.form) ? highlight({ ko: l.ko, en: l.en, form: d.form, level: d.level }) : esc(l.ko)}</p>${speakButton(l.ko)}</div>
-            <p class="en">${esc(l.en)}</p>
+            ${transl(l.en)}
             ${breakdownHtml(l)}
           </div>
         </div>`,
       )
       .join('')}
-      <span class="lvl">${LEVEL_LABEL[d.level] ?? d.level}</span>
+      <span class="lvl">${levelLabel(d.level)}</span>
     </li>`;
 }
 
 function checkButton(e: Entry): string {
   const on = isChecked(e, progress);
-  return `<button class="check ${on ? 'on' : ''}" data-check="${e.id}" aria-pressed="${on}">${on ? icon.check() + ' Learned' : icon.circle() + ' Mark as learned'}</button>`;
+  return `<button class="check ${on ? 'on' : ''}" data-check="${e.id}" aria-pressed="${on}">${on ? icon.check() + ' ' + t('Learned') : icon.circle() + ' ' + t('Mark as learned')}</button>`;
 }
 
 /** One card per meaning: gloss, examples, and its conversations. */
@@ -167,11 +178,11 @@ function senseCard(e: Entry, si: number): string {
           ${s.note ? `<p class="sense-note">${esc(s.note)}</p>` : ''}
         </div>
       </div>
-      <p class="block-label">Examples</p>
+      <p class="block-label">${t('Examples')}</p>
       <ul class="examples">${s.examples.map(exampleHtml).join('')}</ul>
       ${
         s.dialogues?.length
-          ? `<p class="block-label conv">${icon.bubbles()} In conversation</p><ul class="dialogues">${s.dialogues.map(dialogueHtml).join('')}</ul>`
+          ? `<p class="block-label conv">${icon.bubbles()} ${t('In conversation')}</p><ul class="dialogues">${s.dialogues.map(dialogueHtml).join('')}</ul>`
           : ''
       }
     </section>`;
@@ -180,7 +191,7 @@ function senseCard(e: Entry, si: number): string {
 function relatedHtml(e: Entry): string {
   const rel = (e.related ?? []).map((id) => vocab.entries.find((x) => x.id === id)).filter(Boolean) as Entry[];
   if (!rel.length) return '';
-  return `<div><h3>See also</h3><div class="chips">${rel
+  return `<div><h3>${t('See also')}</h3><div class="chips">${rel
     .map((r) => `<a class="chip" href="#word=${r.id}"><span lang="ko">${esc(r.lemma)}${r.homograph ? `<sup>${r.homograph}</sup>` : ''}</span> <small>${esc(r.senses[0].gloss[0])}</small></a>`)
     .join('')}</div></div>`;
 }
@@ -197,7 +208,15 @@ async function commit(next: Progress) {
 
 // ---------- screens ----------
 
-const DATE_FMT = new Intl.DateTimeFormat('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
+const WEEKDAY_ZH = '日一二三四五六';
+
+/** When a grammar point is next due, in words. */
+function dueText(r: Parameters<typeof dueLabel>[0]): string {
+  const s = dueLabel(r, new Date());
+  if (s === 'today') return t('today');
+  if (s === 'tomorrow') return t('tomorrow');
+  return t('in {n} days', { n: Number(s.replace(/\D/g, '')) });
+}
 
 function renderHome() {
   const now = new Date();
@@ -235,16 +254,16 @@ function renderHome() {
   const gDue = grammar.points.length ? grammarDue() : [];
   // One clear next step: reviews first, then grammar that's due, then new words.
   const nextStep = !checkedTotal
-    ? { href: unit ? `#words=${unit.id}` : '#words', label: 'Choose words to learn' }
+    ? { href: unit ? `#words=${unit.id}` : '#words', label: t('Choose words to learn') }
     : total
-      ? { href: '#quiz', label: `Start quiz · ${total} question${total === 1 ? '' : 's'}` }
+      ? { href: '#quiz', label: tn(total, 'Start quiz · {n} question', 'Start quiz · {n} questions') }
       : gDue.length
-        ? { href: '#greview', label: `Grammar review · ${gDue.length} due` }
+        ? { href: '#greview', label: t('Grammar review · {n} due', { n: gDue.length }) }
         : unit
-          ? { href: `#words=${unit.id}`, label: `Learn new words · Unit ${unit.id}` }
-          : { href: '#quiz=extra', label: 'Extra practice' };
+          ? { href: `#words=${unit.id}`, label: t('Learn new words · Unit {n}', { n: unit.id }) }
+          : { href: '#quiz=extra', label: t('Extra practice') };
   const week = lastWeek(progress, now)
-    .map((d) => `<li class="${d.met ? 'met' : d.count ? 'some' : ''}${d.today ? ' today' : ''}" title="${d.key}: ${d.count}"><span></span>${d.label}</li>`)
+    .map((d) => `<li class="${d.met ? 'met' : d.count ? 'some' : ''}${d.today ? ' today' : ''}" title="${d.key}: ${d.count}"><span></span>${lang() === 'zh' ? WEEKDAY_ZH[new Date(`${d.key}T12:00:00`).getDay()] : d.label}</li>`)
     .join('');
   const practiceRow = (href: string, ic: string, title: string, sub: string) =>
     `<a class="row-item" href="${href}"><span class="row-icon">${ic}</span><span class="row-text"><b>${title}</b><span>${sub}</span></span>${icon.chevron()}</a>`;
@@ -254,64 +273,64 @@ function renderHome() {
   app.innerHTML = `
     <header class="page-head">
       <div>
-        <p class="sub">${esc(DATE_FMT.format(now))}</p>
+        <p class="sub">${esc(dateText(now, { weekday: 'long', day: 'numeric', month: 'long' }))}</p>
         <h1>오늘의 한국어</h1>
       </div>
     </header>
 
     <section class="card today">
       <div class="today-top">
-        <div class="goal-ring${today >= goal ? ' met' : ''}" style="--p:${goalPct}" role="img" aria-label="${today} of ${goal} answers today">
+        <div class="goal-ring${today >= goal ? ' met' : ''}" style="--p:${goalPct}" role="img" aria-label="${esc(t('{a} of {b} answers today', { a: today, b: goal }))}">
           <div>${today >= goal ? icon.check() : `<b>${today}</b><small>/${goal}</small>`}</div>
         </div>
         <div class="today-text">
-          <p class="eyebrow">Today</p>
-          <h3>${today >= goal ? 'Daily goal reached' : today ? `${goal - today} more answer${goal - today === 1 ? '' : 's'} to go` : `Goal: ${goal} answers`}</h3>
-          <p class="streak">${icon.flame()} ${days ? `${days}-day streak` : 'Start a streak today'}</p>
+          <p class="eyebrow">${t('Today')}</p>
+          <h3>${today >= goal ? t('Daily goal reached') : today ? tn(goal - today, '{n} more answer to go', '{n} more answers to go') : t('Goal: {n} answers', { n: goal })}</h3>
+          <p class="streak">${icon.flame()} ${days ? t('{n}-day streak', { n: days }) : t('Start a streak today')}</p>
         </div>
       </div>
-      <ol class="week" aria-label="Last 7 days">${week}</ol>
+      <ol class="week" aria-label="${t('Last 7 days')}">${week}</ol>
       <a class="btn primary block" href="${nextStep.href}">${esc(nextStep.label)}</a>
     </section>
 
     <section class="card word-card">
-      <div class="wc-top"><p class="eyebrow">Word right now</p>${isChecked(word, progress) ? '<span class="badge ok">Learned</span>' : ''}</div>
+      <div class="wc-top"><p class="eyebrow">${t('Word right now')}</p>${isChecked(word, progress) ? `<span class="badge ok">${t('Learned')}</span>` : ''}</div>
       ${wordHeader(word)}
-      <p class="meta">${esc(word.rom)} · ${POS_LABEL[word.pos] ?? word.pos}</p>
+      <p class="meta">${esc(word.rom)} · ${posLabel(word.pos)}</p>
       <ol class="wc-glosses">${word.senses
         .map((s, i) => `<li class="wc-gloss">${word.senses.length > 1 ? `<small>${i + 1}</small>` : ''}${esc(glossText(s.gloss))}</li>`)
         .join('')}</ol>
       <div class="wc-example">
         <div class="ko-line"><p class="ko" lang="ko">${highlight(firstEx)}</p>${speakButton(firstEx.ko)}</div>
-        <p class="en">${esc(firstEx.en)}</p>
+        ${transl(firstEx.en)}
       </div>
       <div class="wc-actions">
-        <a class="btn" href="#word=${word.id}">All examples</a>
+        <a class="btn" href="#word=${word.id}">${t('All examples')}</a>
         ${checkButton(word)}
       </div>
     </section>
 
-    <p class="section-label">Practise</p>
+    <p class="section-label">${t('Practise')}</p>
     <nav class="group practice-list">
       ${practiceRow(
         checkedTotal ? (total ? '#quiz' : '#quiz=extra') : '#words',
         icon.layers(),
-        'Word quiz',
+        t('Word quiz'),
         !checkedTotal
-          ? 'Mark words as learned to build your quiz'
+          ? t('Mark words as learned to build your quiz')
           : total
-            ? `${session.due.length} due · ${total} question${total === 1 ? '' : 's'} ready`
-            : 'All caught up · extra practice',
+            ? tn(total, '{d} due · {n} question ready', '{d} due · {n} questions ready', { d: session.due.length })
+            : t('All caught up · extra practice'),
       )}
       ${practiceRow(
         gDue.length ? '#greview' : '#grammar',
         icon.grammar(),
-        'Grammar',
-        gDue.length ? `${gDue.length} pattern${gDue.length === 1 ? '' : 's'} due: <span lang="ko">${gDue.slice(0, 2).map((p) => esc(p.title)).join(', ')}${gDue.length > 2 ? ' …' : ''}</span>` : `${grammar.points.length} patterns · nothing due`,
+        t('Grammar'),
+        gDue.length ? `${tn(gDue.length, '{n} pattern due:', '{n} patterns due:')} <span lang="ko">${gDue.slice(0, 2).map((p) => esc(p.title)).join(', ')}${gDue.length > 2 ? ' …' : ''}</span>` : t('{n} patterns · nothing due', { n: grammar.points.length }),
       )}
-      ${practiceRow('#listen', icon.speaker(), 'Listening test', lt ? `Last ${lt.last}/${lt.of} · best ${lt.best}/${lt.of}` : '10 questions by ear')}
-      ${practiceRow('#write', icon.pen(), 'Writing practice', wt ? `Last ${wt.last}/${wt.of} · best ${wt.best}/${wt.of}` : '10 questions typed in Korean')}
-      ${practiceRow('#talks', icon.bubbles(), 'Conversations', 'Just listen, text hidden')}
+      ${practiceRow('#listen', icon.speaker(), t('Listening test'), lt ? t('Last {a}/{n} · best {b}/{n}', { a: lt.last, b: lt.best, n: lt.of }) : t('10 questions by ear'))}
+      ${practiceRow('#write', icon.pen(), t('Writing practice'), wt ? t('Last {a}/{n} · best {b}/{n}', { a: wt.last, b: wt.best, n: wt.of }) : t('10 questions typed in Korean'))}
+      ${practiceRow('#talks', icon.bubbles(), t('Conversations'), t('Just listen, text hidden'))}
     </nav>
 
     <section class="card path">
@@ -319,14 +338,14 @@ function renderHome() {
         <span class="eyebrow">${esc(tier.name)} · ${esc(tier.topik)}</span>
         <b>${learned.toLocaleString()}<small> / ${tier.targetWords.toLocaleString()}</small></b>
       </div>
-      ${bar(learned, tier.targetWords, `${tier.name} progress`)}
-      <p class="milestone"><b>Next: ${next.words.toLocaleString()} words.</b> ${esc(next.goal)}</p>
+      ${bar(learned, tier.targetWords, t('{x} progress', { x: tier.name }))}
+      <p class="milestone"><b>${t('Next: {n} words.', { n: next.words })}</b> ${esc(next.goal)}</p>
       ${levelRows}
       ${
         unit
           ? `<a class="unit-link" href="#words=${unit.id}">
               <span class="unit-num">${unit.id}</span>
-              <span class="ul-text"><b>${esc(unit.title)}</b><span>${unitLeft} of ${unitWords.length} words left · continue</span></span>
+              <span class="ul-text"><b>${esc(unit.title)}</b><span>${t('{a} of {b} words left · continue', { a: unitLeft, b: unitWords.length })}</span></span>
               ${icon.chevron()}
             </a>`
           : ''
@@ -340,11 +359,11 @@ function renderWord(id: string) {
   if (!e) return renderNotFound();
   const unit = levels.units.find((u) => u.id === e.unit);
   const checked = isChecked(e, progress);
-  const status = isMastered(e, progress) ? 'Mastered in quizzes' : checked ? 'Learned · in your quiz' : 'Not learned yet';
+  const status = isMastered(e, progress) ? t('Mastered in quizzes') : checked ? t('Learned · in your quiz') : t('Not learned yet');
   app.innerHTML = `
     <header class="sub-top">
-      ${testHash ? `<a class="back-link" href="${testHash}">${icon.back()} Back to test</a>` : `<a class="back-link" href="#words=${e.unit}">${icon.back()} Words</a>`}
-      ${unit ? `<span class="crumb">Unit ${unit.id} · ${esc(unit.title)}</span>` : ''}
+      ${testHash ? `<a class="back-link" href="${testHash}">${icon.back()} ${t('Back to test')}</a>` : `<a class="back-link" href="#words=${e.unit}">${icon.back()} ${t('Words')}</a>`}
+      ${unit ? `<span class="crumb">${t('Unit {n}', { n: unit.id })} · ${esc(unit.title)}</span>` : ''}
     </header>
 
     <section class="card word-hero">
@@ -359,9 +378,9 @@ function renderWord(id: string) {
     ${e.senses.map((_, i) => senseCard(e, i)).join('')}
 
     <section class="card extras">
-      ${e.forms?.length ? `<div><h3>Forms you'll hear</h3><div class="chips">${e.forms.map((f) => `<span class="chip" lang="ko">${esc(f)}</span>`).join('')}</div></div>` : ''}
+      ${e.forms?.length ? `<div><h3>${t("Forms you'll hear")}</h3><div class="chips">${e.forms.map((f) => `<span class="chip" lang="ko">${esc(f)}</span>`).join('')}</div></div>` : ''}
       ${relatedHtml(e)}
-      <div class="status-line"><span>${status}</span>${e.review !== 'approved' ? '<span class="badge" title="Not yet checked by a native speaker">Draft</span>' : '<span class="badge ok">Reviewed</span>'}</div>
+      <div class="status-line"><span>${status}</span>${e.review !== 'approved' ? `<span class="badge" title="${t('Not yet checked by a native speaker')}">${t('Draft')}</span>` : `<span class="badge ok">${t('Reviewed')}</span>`}</div>
     </section>`;
 }
 
@@ -408,19 +427,19 @@ function wordRow(e: Entry): string {
       <span class="wl-ko" lang="ko">${esc(e.lemma)}${e.homograph ? `<sup>${e.homograph}</sup>` : ''}</span>
       <span class="wl-en">${esc(e.senses.map((s) => s.gloss[0]).join(' · '))}</span>
     </a>
-    <button class="tick ${on ? 'on' : ''}" data-check="${e.id}" aria-pressed="${on}" aria-label="${on ? 'Unmark' : 'Mark'} ${esc(e.lemma)} as learned">${on ? icon.check() : ''}</button>
+    <button class="tick ${on ? 'on' : ''}" data-check="${e.id}" aria-pressed="${on}" aria-label="${esc(on ? t('Unmark {w} as learned', { w: e.lemma }) : t('Mark {w} as learned', { w: e.lemma }))}">${on ? icon.check() : ''}</button>
   </li>`;
 }
 
 /** Counter text that follows the filter: "To learn" counts what's left, the others count what's learned. */
 function countText(done: number, total: number, long = false): string {
-  if (wordsView.filter === 'todo') return long ? `${total - done} of ${total} left to learn` : `${total - done} to learn`;
-  return long ? `${done} of ${total} learned` : `${done} / ${total} learned`;
+  if (wordsView.filter === 'todo') return long ? t('{a} of {b} left to learn', { a: total - done, b: total }) : t('{n} to learn', { n: total - done });
+  return long ? t('{a} of {b} learned', { a: done, b: total }) : t('{a} / {b} learned', { a: done, b: total });
 }
 
 function wordsSubText(): string {
   const learned = vocab.entries.filter((e) => isChecked(e, progress)).length;
-  return `${countText(learned, vocab.entries.length, true)} · tap the circle to mark one`;
+  return `${countText(learned, vocab.entries.length, true)} · ${t('tap the circle to mark one')}`;
 }
 
 function matchesWord(e: Entry): boolean {
@@ -436,7 +455,7 @@ function matchesWord(e: Entry): boolean {
     e.lemma.includes(q) ||
     e.rom.startsWith(q) ||
     (e.forms ?? []).some((f) => f.includes(q)) ||
-    e.senses.some((s) => s.gloss.some((g) => wordStart.test(g.toLowerCase())))
+    e.senses.some((s) => s.gloss.some((g) => wordStart.test(g.toLowerCase())) || !!s.glossEn?.some((g) => wordStart.test(g.toLowerCase())))
   );
 }
 
@@ -445,8 +464,8 @@ function wordsBodyHtml(): string {
   if (searching) {
     const hits = vocab.entries.filter(matchesWord);
     return hits.length
-      ? `<p class="muted result-count">${hits.length} word${hits.length === 1 ? '' : 's'} found</p><ul class="word-list">${hits.map(wordRow).join('')}</ul>`
-      : `<p class="empty">No words match “${esc(wordsView.query)}”.</p>`;
+      ? `<p class="muted result-count">${tn(hits.length, '{n} word found', '{n} words found')}</p><ul class="word-list">${hits.map(wordRow).join('')}</ul>`
+      : `<p class="empty">${esc(t('No words match “{q}”.', { q: wordsView.query }))}</p>`;
   }
   const unitHtml = (u: (typeof levels.units)[number]) => {
       const all = vocab.entries.filter((e) => e.unit === u.id);
@@ -470,8 +489,8 @@ function wordsBodyHtml(): string {
           open
             ? `<div class="unit-body">
                 <p class="unit-goal">${esc(u.goal)}</p>
-                ${shown.length ? `<ul class="word-list">${shown.map(wordRow).join('')}</ul>` : `<p class="empty">Nothing here for this filter.</p>`}
-                <button class="btn small block" data-markall="${u.id}">${complete ? 'Unmark all in this unit' : 'Mark all in this unit as learned'}</button>
+                ${shown.length ? `<ul class="word-list">${shown.map(wordRow).join('')}</ul>` : `<p class="empty">${t('Nothing here for this filter.')}</p>`}
+                <button class="btn small block" data-markall="${u.id}">${complete ? t('Unmark all in this unit') : t('Mark all in this unit as learned')}</button>
               </div>`
             : ''
         }
@@ -482,7 +501,7 @@ function wordsBodyHtml(): string {
   if (!tier) return '';
   const tabs =
     tiers.length > 1
-      ? `<div class="segmented level-tabs" role="tablist" aria-label="Level">${tiers
+      ? `<div class="segmented level-tabs" role="tablist" aria-label="${t('Level')}">${tiers
           .map((t) => `<button role="tab" aria-selected="${t === tier}" data-tier="${t.id}">${esc(t.name)}</button>`)
           .join('')}</div>`
       : '';
@@ -495,17 +514,17 @@ function wordsBodyHtml(): string {
     const all = vocab.entries.filter((e) => units.some((u) => u.id === e.unit));
     const sDone = all.filter((e) => isChecked(e, progress)).length;
     const complete = sDone === all.length;
-    const range = units.length > 1 ? `Units ${units[0].id}–${units[units.length - 1].id}` : `Unit ${units[0].id}`;
+    const range = units.length > 1 ? t('Units {a}–{b}', { a: units[0].id, b: units[units.length - 1].id }) : t('Unit {n}', { n: units[0].id });
     const topics = units.map((u) => u.title).join(' · ');
     return `
       <section class="stage ${open ? 'open' : ''}">
         <button class="stage-head" data-stage="${key}" aria-expanded="${open}">
           <span class="stage-num ${complete ? 'done' : ''}">${complete ? icon.check() : i + 1}</span>
           <span class="stage-info">
-            <span class="stage-title">Stage ${i + 1} <small>${range}</small></span>
+            <span class="stage-title">${t('Stage {n}', { n: i + 1 })} <small>${range}</small></span>
             <span class="stage-topics">${esc(topics)}</span>
             <span class="stage-meta">${countText(sDone, all.length)}</span>
-            ${bar(sDone, all.length, `Stage ${i + 1}`)}
+            ${bar(sDone, all.length, t('Stage {n}', { n: i + 1 }))}
           </span>
           ${icon.chevron()}
         </button>
@@ -529,15 +548,15 @@ function renderWords(unitId?: number) {
   app.innerHTML = `
     <header class="page-head">
       <div>
-        <h1>Words</h1>
+        <h1>${t('Words')}</h1>
         <p class="sub" id="words-sub">${esc(wordsSubText())}</p>
       </div>
     </header>
     <div class="words-tools">
-      <label class="search">${icon.search()}<input type="search" id="word-search" placeholder="Search Korean or English" value="${esc(wordsView.query)}" autocomplete="off" aria-label="Search words" /></label>
-      <div class="segmented small" role="radiogroup" aria-label="Show">
+      <label class="search">${icon.search()}<input type="search" id="word-search" placeholder="${t('Search Korean or English')}" value="${esc(wordsView.query)}" autocomplete="off" aria-label="${t('Search words')}" /></label>
+      <div class="segmented small" role="radiogroup" aria-label="${t('Show')}">
         ${(['all', 'todo', 'learned'] as const)
-          .map((f) => `<button role="radio" aria-checked="${wordsView.filter === f}" data-filter="${f}">${{ all: 'All', todo: 'To learn', learned: 'Learned' }[f]}</button>`)
+          .map((f) => `<button role="radio" aria-checked="${wordsView.filter === f}" data-filter="${f}">${{ all: t('All'), todo: t('To learn'), learned: t('Learned') }[f]}</button>`)
           .join('')}
       </div>
     </div>
@@ -600,10 +619,10 @@ function renderWords(unitId?: number) {
   if (followUnit) document.getElementById(`unit-${unitId}`)?.scrollIntoView({ block: 'start' });
 }
 
-const RATES: [string, number][] = [['Slow', 0.7], ['Normal', 0.9], ['Fast', 1.05]];
+const RATES: [string, number][] = [[tk('Slow'), 0.7], [tk('Normal'), 0.9], [tk('Fast'), 1.05]];
 
 function voiceSettingsHtml(): string {
-  if (!voicesSupported()) return '<div class="row-stack"><p>This browser cannot speak Korean.</p></div>';
+  if (!voicesSupported()) return `<div class="row-stack"><p>${t('This browser cannot speak Korean.')}</p></div>`;
   const voices = koreanVoices();
   const current = voices.find((v) => v.voiceURI === progress.settings.voice) ?? voices[0];
   const label = (v: SpeechSynthesisVoice) => `${v.name}${quality(v) === 'best' ? ' ★' : ''}`;
@@ -611,12 +630,12 @@ function voiceSettingsHtml(): string {
   const hasGood = voices.some((v) => quality(v) === 'best');
   return `
     <div class="row-stack">
-      <div class="row-text"><b>Voice</b><span>${voices.length ? `${voices.length} Korean voice${voices.length === 1 ? '' : 's'} on this phone · ★ = most natural` : 'No Korean voice found yet.'}</span></div>
+      <div class="row-text"><b>${t('Voice')}</b><span>${voices.length ? tn(voices.length, '{n} Korean voice on this phone · ★ = most natural', '{n} Korean voices on this phone · ★ = most natural') : t('No Korean voice found yet.')}</span></div>
       ${voices.length ? `<select id="voice-pick" class="select">${voices.map((v) => `<option value="${esc(v.voiceURI)}" ${v === current ? 'selected' : ''}>${esc(label(v))}</option>`).join('')}</select>` : ''}
-      <div class="segmented" role="radiogroup" aria-label="Speed">${RATES.map(([n, r]) => `<button role="radio" aria-checked="${Math.abs(rate - r) < 0.01}" data-rate="${r}">${n}</button>`).join('')}</div>
-      <button class="btn block" id="voice-test">${icon.speaker()} Test voice</button>
+      <div class="segmented" role="radiogroup" aria-label="${t('Speed')}">${RATES.map(([n, r]) => `<button role="radio" aria-checked="${Math.abs(rate - r) < 0.01}" data-rate="${r}">${t(n)}</button>`).join('')}</div>
+      <button class="btn block" id="voice-test">${icon.speaker()} ${t('Test voice')}</button>
     </div>
-    ${hasGood ? '' : `<div class="row-stack"><p><b>Get a more natural voice (free):</b> on your iPhone open <b>Settings → Accessibility → Spoken Content → Voices → Korean</b>, download a voice marked <b>Enhanced</b> or <b>Premium</b> (for example Yuna), then reopen this app and pick it above.</p></div>`}`;
+    ${hasGood ? '' : `<div class="row-stack"><p>${t('<b>Get a more natural voice (free):</b> on your iPhone open <b>Settings → Accessibility → Spoken Content → Voices → Korean</b>, download a voice marked <b>Enhanced</b> or <b>Premium</b> (for example Yuna), then reopen this app and pick it above.')}</p></div>`}`;
 }
 
 function renderSettings() {
@@ -626,59 +645,65 @@ function renderSettings() {
   const row = (ic: string, title: string, sub: string, tail = '') =>
     `<span class="row-icon">${ic}</span><span class="row-text"><b>${title}</b><span>${sub}</span></span>${tail}`;
   app.innerHTML = `
-    <header class="page-head"><h1>Settings</h1></header>
+    <header class="page-head"><h1>${t('Settings')}</h1></header>
 
-    <p class="section-label">Quiz</p>
+    ${langRowHtml()}
+
+    <p class="section-label">${t('Quiz')}</p>
     <div class="group">
       <div class="row-stack">
-        <div class="row-text"><b>Daily goal</b><span>Answers a day: word quiz, grammar and listening all count.</span></div>
-        <div class="segmented" role="radiogroup" aria-label="Daily goal">${DAILY_GOALS
+        <div class="row-text"><b>${t('Daily goal')}</b><span>${t('Answers a day: word quiz, grammar and listening all count.')}</span></div>
+        <div class="segmented" role="radiogroup" aria-label="${t('Daily goal')}">${DAILY_GOALS
           .map((n) => `<button role="radio" aria-checked="${dailyGoal(progress) === n}" data-goal="${n}">${n}</button>`)
           .join('')}</div>
       </div>
       <div class="row-stack">
-        <div class="row-text"><b>Questions per quiz</b><span>Each meaning of a learned word is one question.</span></div>
-        <div class="segmented" role="radiogroup" aria-label="Questions per quiz">${[10, 20, 30, 50]
+        <div class="row-text"><b>${t('Questions per quiz')}</b><span>${t('Each meaning of a learned word is one question.')}</span></div>
+        <div class="segmented" role="radiogroup" aria-label="${t('Questions per quiz')}">${[10, 20, 30, 50]
           .map((n) => `<button role="radio" aria-checked="${progress.settings.quizSize === n}" data-size="${n}">${n}</button>`)
           .join('')}</div>
       </div>
       <div class="row-stack">
-        <div class="row-text"><b>Listening questions</b><span>About 1 in 4 questions plays a sentence for you to understand by ear. Turn off when you can't play sound.</span></div>
-        <div class="segmented" role="radiogroup" aria-label="Listening questions">${[true, false]
-          .map((on) => `<button role="radio" aria-checked="${(progress.settings.listening !== false) === on}" data-listen="${on}">${on ? 'On' : 'Off'}</button>`)
+        <div class="row-text"><b>${t('Listening questions')}</b><span>${t("About 1 in 4 questions plays a sentence for you to understand by ear. Turn off when you can't play sound.")}</span></div>
+        <div class="segmented" role="radiogroup" aria-label="${t('Listening questions')}">${[true, false]
+          .map((on) => `<button role="radio" aria-checked="${(progress.settings.listening !== false) === on}" data-listen="${on}">${on ? t('On') : t('Off')}</button>`)
           .join('')}</div>
       </div>
       <div class="row-stack">
-        <div class="row-text"><b>Typing questions</b><span>About 1 in 5 review questions shows the English and asks you to type the Korean word. Needs a Korean keyboard.</span></div>
-        <div class="segmented" role="radiogroup" aria-label="Typing questions">${[true, false]
-          .map((on) => `<button role="radio" aria-checked="${(progress.settings.writing !== false) === on}" data-write="${on}">${on ? 'On' : 'Off'}</button>`)
+        <div class="row-text"><b>${t('Typing questions')}</b><span>${t('About 1 in 5 review questions shows the meaning and asks you to type the Korean word. Needs a Korean keyboard.')}</span></div>
+        <div class="segmented" role="radiogroup" aria-label="${t('Typing questions')}">${[true, false]
+          .map((on) => `<button role="radio" aria-checked="${(progress.settings.writing !== false) === on}" data-write="${on}">${on ? t('On') : t('Off')}</button>`)
           .join('')}</div>
       </div>
     </div>
 
-    <p class="section-label">Pronunciation</p>
+    <p class="section-label">${t('Pronunciation')}</p>
     <div class="group">${voiceSettingsHtml()}</div>
 
-    <p class="section-label">Home-screen widget</p>
+    <p class="section-label">${t('Home-screen widget')}</p>
     <div class="group">
-      <div class="row-item">${row(icon.layers(), 'Word list address', esc(dataUrl), `<button class="copy-btn" data-copy="${esc(dataUrl)}">${icon.copy()} Copy</button>`)}</div>
-      <div class="row-item">${row(icon.home(), 'App address', esc(appUrl), `<button class="copy-btn" data-copy="${esc(appUrl)}">${icon.copy()} Copy</button>`)}</div>
+      <div class="row-item">${row(icon.layers(), t('Word list address'), esc(dataUrl), `<button class="copy-btn" data-copy="${esc(dataUrl)}">${icon.copy()} ${t('Copy')}</button>`)}</div>
+      <div class="row-item">${row(icon.home(), t('App address'), esc(appUrl), `<button class="copy-btn" data-copy="${esc(appUrl)}">${icon.copy()} ${t('Copy')}</button>`)}</div>
     </div>
 
-    <p class="section-label">Your progress</p>
+    <p class="section-label">${t('Your progress')}</p>
     <div class="group">
-      <button class="row-item" id="export">${row(icon.download(), 'Export backup', 'Save your progress as a file', icon.chevron())}</button>
-      <label class="row-item">${row(icon.upload(), 'Import backup', 'Restore from a saved file', icon.chevron())}<input type="file" id="import" accept="application/json,.json" hidden /></label>
-      <button class="row-item danger" id="reset">${row(icon.trash(), 'Reset progress', 'Delete everything on this phone')}</button>
+      <button class="row-item" id="export">${row(icon.download(), t('Export backup'), t('Save your progress as a file'), icon.chevron())}</button>
+      <label class="row-item">${row(icon.upload(), t('Import backup'), t('Restore from a saved file'), icon.chevron())}<input type="file" id="import" accept="application/json,.json" hidden /></label>
+      <button class="row-item danger" id="reset">${row(icon.trash(), t('Reset progress'), t('Delete everything on this phone'))}</button>
     </div>
 
-    <p class="section-label">About the words</p>
+    <p class="section-label">${t('About the words')}</p>
     <div class="group">
-      <div class="row-item">${row(icon.book(), 'Words', 'Ordered by how often they come up in conversation', `<span class="value">${vocab.entries.length}</span>`)}</div>
-      <div class="row-item">${row(icon.check(), 'Checked by a native speaker', 'Unreviewed entries are marked Draft', `<span class="value">${approved}/${vocab.entries.length}</span>`)}</div>
-      <a class="row-item" href="#review">${row(icon.bubbles(), 'Review sentences', 'For a Korean speaker: check the sentences and send back a file', `<span class="value">${Object.keys(progress.reviews ?? {}).length} done</span>${icon.chevron()}`)}</a>
+      <div class="row-item">${row(icon.book(), t('Words'), t('Ordered by how often they come up in conversation'), `<span class="value">${vocab.entries.length}</span>`)}</div>
+      <div class="row-item">${row(icon.check(), t('Checked by a native speaker'), t('Unreviewed entries are marked Draft'), `<span class="value">${approved}/${vocab.entries.length}</span>`)}</div>
+      <a class="row-item" href="#review">${row(icon.bubbles(), t('Review sentences'), t('For a Korean speaker: check the sentences and send back a file'), `<span class="value">${t('{n} done', { n: Object.keys(progress.reviews ?? {}).length })}</span>${icon.chevron()}`)}</a>
     </div>
-    <p class="foot-note">Saved on this phone${persisted ? ' · protected storage' : ''} · data v${esc(vocab.meta.version)}</p>`;
+    <p class="foot-note">${t('Saved on this phone')}${persisted ? ` · ${t('protected storage')}` : ''} · ${t('data v{v}', { v: vocab.meta.version })}</p>`;
+
+  app.querySelectorAll<HTMLButtonElement>('[data-lang]').forEach((b) =>
+    b.addEventListener('click', () => chooseLang(b.dataset.lang as Lang)),
+  );
 
   app.querySelector<HTMLSelectElement>('#voice-pick')?.addEventListener('change', async (ev) => {
     await commit({ ...progress, settings: { ...progress.settings, voice: (ev.target as HTMLSelectElement).value } });
@@ -696,9 +721,9 @@ function renderSettings() {
     b.addEventListener('click', async () => {
       try {
         await navigator.clipboard.writeText(b.dataset.copy!);
-        b.innerHTML = `${icon.check()} Copied`;
+        b.innerHTML = `${icon.check()} ${t('Copied')}`;
       } catch {
-        prompt('Copy this address:', b.dataset.copy!);
+        prompt(t('Copy this address:'), b.dataset.copy!);
       }
     }),
   );
@@ -738,16 +763,17 @@ function renderSettings() {
     if (!file) return;
     try {
       const next = normalise(JSON.parse(await file.text()));
-      if (!confirm(`Replace your current progress with this file (${Object.keys(next.cards).length} cards)?`)) return;
-      await commit(next);
-      alert('Progress imported.');
+      if (!confirm(t('Replace your current progress with this file ({n} cards)?', { n: Object.keys(next.cards).length }))) return;
+      await commit({ ...next, settings: { ...next.settings, lang: next.settings.lang ?? progress.settings.lang } });
+      alert(t('Progress imported.'));
+      if (lang() !== (progress.settings.lang ?? 'en')) return location.reload();
       renderSettings();
     } catch (e) {
-      alert(`Could not import: ${(e as Error).message}`);
+      alert(t('Could not import: {e}', { e: (e as Error).message }));
     }
   });
   app.querySelector('#reset')!.addEventListener('click', async () => {
-    if (!confirm('Delete all your progress on this phone? This cannot be undone unless you exported a backup.')) return;
+    if (!confirm(t('Delete all your progress on this phone? This cannot be undone unless you exported a backup.'))) return;
     await commit({ version: 1, cards: {}, days: {}, learned: {}, settings: progress.settings, ...(progress.reviews ? { reviews: progress.reviews } : {}) });
     renderSettings();
   });
@@ -787,43 +813,45 @@ function tokenStatus(t: Token): WordStatus {
 }
 
 function readerSheet(t: Token): string {
+  // `t` is the token here, so the translator is `tr`.
+  const tr = translate;
   const status = tokenStatus(t);
-  const label = { known: 'Learned', todo: 'In the app · not learned yet', unknown: 'Not in the app yet' }[status];
+  const label = { known: tr('Learned'), todo: tr('In the app · not learned yet'), unknown: tr('Not in the app yet') }[status];
   const entries = t.ids.map((id) => entryById!.get(id)).filter(Boolean) as Entry[];
   const parts = t.parts && t.parts.length > 1
     ? `<p class="rs-parts"><span lang="ko">${esc(t.text)}</span> = ${t.parts
-        .map((p) => `<span class="rs-part"><b lang="ko">${esc(p.f)}</b>${p.g ? ` <small>${grammarGloss(p, 'rs-g')}</small>` : ''}</span>`)
+        .map((p) => `<span class="rs-part"><b lang="ko">${esc(p.f)}</b>${p.g && lang() === 'en' ? ` <small>${grammarGloss(p, 'rs-g')}</small>` : ''}</span>`)
         .join(' + ')}</p>`
     : '';
   return `
     <div class="reader-sheet" role="dialog" aria-label="${esc(t.text)}">
       <div class="rs-head">
         <div><h2 lang="ko">${esc(t.text)}</h2><span class="rs-status s-${status}">${label}</span></div>
-        <button class="icon-btn" id="rs-close" aria-label="Close">${icon.close()}</button>
+        <button class="icon-btn" id="rs-close" aria-label="${tr('Close')}">${icon.close()}</button>
       </div>
       ${parts}
-      ${!t.sure && entries.length ? '<p class="rs-note">Best guess from the word ending, so it may be a different word.</p>' : ''}
+      ${!t.sure && entries.length ? `<p class="rs-note">${tr('Best guess from the word ending, so it may be a different word.')}</p>` : ''}
       ${
         entries.length > 1
-          ? `<p class="rs-note">${t.byContext ? 'This spelling has more than one meaning. The first one fits the words around it best.' : 'This spelling has more than one meaning. Pick the one that fits.'}</p>`
+          ? `<p class="rs-note">${t.byContext ? tr('This spelling has more than one meaning. The first one fits the words around it best.') : tr('This spelling has more than one meaning. Pick the one that fits.')}</p>`
           : ''
       }
       ${entries
         .map(
           (e, ei) => `
         <div class="rs-entry ${t.byContext && ei === 0 ? 'rs-best' : ''}">
-          ${t.byContext && ei === 0 ? '<span class="badge ok rs-best-tag">Best fit here</span>' : ''}
+          ${t.byContext && ei === 0 ? `<span class="badge ok rs-best-tag">${tr('Best fit here')}</span>` : ''}
           <div class="rs-entry-top">
             <a href="#word=${e.id}" class="rs-lemma" lang="ko">${esc(e.lemma)}${homographTag(e)}</a>
-            <span class="chip pos">${esc(POS_LABEL[e.pos] ?? e.pos)}</span>
+            <span class="chip pos">${esc(posLabel(e.pos))}</span>
             ${speakButton(e.lemma)}
           </div>
           <p class="rs-gloss">${esc(e.senses.map((s) => glossText(s.gloss)).join(' · '))}</p>
-          <div class="rs-actions">${checkButton(e)}<a class="btn small" href="#word=${e.id}">Open word</a></div>
+          <div class="rs-actions">${checkButton(e)}<a class="btn small" href="#word=${e.id}">${tr('Open word')}</a></div>
         </div>`,
         )
         .join('')}
-      ${!entries.length ? `<p class="rs-note">This word isn't in the app's list yet. It may be a name, a harder word, or a form the Reader can't take apart.</p>${speakButton(t.text, true)}` : ''}
+      ${!entries.length ? `<p class="rs-note">${tr("This word isn't in the app's list yet. It may be a name, a harder word, or a form the Reader can't take apart.")}</p>${speakButton(t.text, true)}` : ''}
     </div>`;
 }
 
@@ -833,12 +861,11 @@ function knownShare(text: string): number {
   return words.length ? Math.round((words.filter((t) => tokenStatus(t) === 'known').length / words.length) * 100) : 0;
 }
 
-const SHORT_DATE = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short' });
 
 function savedTextsHtml(): string {
   const list = progress.texts ?? [];
   if (!list.length) return '';
-  return `<p class="section-label">Saved texts · ${list.length}</p>
+  return `<p class="section-label">${t('Saved texts · {n}', { n: list.length })}</p>
     <section class="card saved-texts"><ul>${list
       .map((t) => {
         const now = knownShare(t.text);
@@ -846,9 +873,9 @@ function savedTextsHtml(): string {
         return `<li class="${t.text === readerView.text.trim() ? 'on' : ''}">
           <button class="st-open" data-text-open="${t.id}">
             <b lang="ko">${esc(t.title)}</b>
-            <span>${SHORT_DATE.format(new Date(t.at))} · you know ${now}%${up > 0 ? ` <em class="st-up">+${up} since saved</em>` : ''}</span>
+            <span>${dateText(new Date(t.at), { day: 'numeric', month: 'short' })} · ${translate('you know {n}%', { n: now })}${up > 0 ? ` <em class="st-up">${translate('+{n} since saved', { n: up })}</em>` : ''}</span>
           </button>
-          <button class="icon-btn st-del" data-text-del="${t.id}" aria-label="Delete saved text">${icon.close()}</button>
+          <button class="icon-btn st-del" data-text-del="${t.id}" aria-label="${translate('Delete saved text')}">${icon.close()}</button>
         </li>`;
       })
       .join('')}</ul></section>`;
@@ -882,21 +909,21 @@ function renderReader() {
   app.innerHTML = `
     <header class="page-head">
       <div>
-        <h1>Read</h1>
-        <p class="sub">Paste Korean text to see which words you know.</p>
+        <h1>${t('Read')}</h1>
+        <p class="sub">${t('Paste Korean text to see which words you know.')}</p>
       </div>
     </header>
     <section class="card reader-input">
-      <textarea id="reader-text" lang="ko" rows="4" placeholder="여기에 붙여 넣으세요 · Paste Korean text here" aria-label="Korean text">${esc(readerView.text)}</textarea>
+      <textarea id="reader-text" lang="ko" rows="4" placeholder="여기에 붙여 넣으세요 · ${t('Paste Korean text here')}" aria-label="${t('Korean text')}">${esc(readerView.text)}</textarea>
       <div class="reader-actions">
-        ${'clipboard' in navigator && typeof navigator.clipboard?.readText === 'function' ? `<button class="btn small" id="reader-paste">${icon.copy()} Paste</button>` : ''}
-        <button class="btn small" id="reader-sample">Try an example</button>
-        ${readerView.text ? `<button class="btn small" id="reader-clear">${icon.trash()} Clear</button>` : ''}
+        ${'clipboard' in navigator && typeof navigator.clipboard?.readText === 'function' ? `<button class="btn small" id="reader-paste">${icon.copy()} ${t('Paste')}</button>` : ''}
+        <button class="btn small" id="reader-sample">${t('Try an example')}</button>
+        ${readerView.text ? `<button class="btn small" id="reader-clear">${icon.trash()} ${t('Clear')}</button>` : ''}
         ${
           readerView.text.trim()
             ? isSaved(progress.texts ?? [], readerView.text)
-              ? `<span class="btn small saved-badge">${icon.check()} Saved</span>`
-              : `<button class="btn small" id="reader-save">${icon.download()} Save</button>`
+              ? `<span class="btn small saved-badge">${icon.check()} ${t('Saved')}</span>`
+              : `<button class="btn small" id="reader-save">${icon.download()} ${t('Save')}</button>`
             : ''
         }
       </div>
@@ -904,27 +931,27 @@ function renderReader() {
     ${
       wordTokens.length
         ? `<section class="card reader-stats">
-            <div class="rs-score"><b>${pct}%</b><span>You know ${count.known} of ${wordTokens.length} word${wordTokens.length === 1 ? '' : 's'}</span></div>
-            ${bar(count.known, wordTokens.length, 'Words you know in this text')}
+            <div class="rs-score"><b>${pct}%</b><span>${tn(wordTokens.length, 'You know {k} of {n} word', 'You know {k} of {n} words', { k: count.known })}</span></div>
+            ${bar(count.known, wordTokens.length, t('Words you know in this text'))}
             <div class="reader-legend">
-              <span><i class="dot s-known"></i>Learned ${count.known}</span>
-              <span><i class="dot s-todo"></i>To learn ${count.todo}</span>
-              <span><i class="dot s-unknown"></i>Not in app ${count.unknown}</span>
+              <span><i class="dot s-known"></i>${t('Learned')} ${count.known}</span>
+              <span><i class="dot s-todo"></i>${t('To learn')} ${count.todo}</span>
+              <span><i class="dot s-unknown"></i>${t('Not in app')} ${count.unknown}</span>
             </div>
           </section>
           <section class="card reader-out" lang="ko">${textHtml}</section>
-          <p class="muted reader-hint">Tap a word to see its meaning. A dotted line means the match is a guess.</p>
+          <p class="muted reader-hint">${t('Tap a word to see its meaning. A dotted line means the match is a guess.')}</p>
           ${
             toLearn.length
-              ? `<p class="section-label">Words to learn in this text · ${toLearn.length}</p>
+              ? `<p class="section-label">${t('Words to learn in this text · {n}', { n: toLearn.length })}</p>
                  <section class="card reader-list">
                    <ul class="word-list">${toLearn.map(wordRow).join('')}</ul>
-                   <button class="btn small block" id="reader-markall">Mark all ${toLearn.length} as learned</button>
+                   <button class="btn small block" id="reader-markall">${t('Mark all {n} as learned', { n: toLearn.length })}</button>
                  </section>`
               : ''
           }`
         : readerView.text.trim()
-          ? '<p class="empty">No Korean words found in this text.</p>'
+          ? `<p class="empty">${t('No Korean words found in this text.')}</p>`
           : ''
     }
     ${savedTextsHtml()}
@@ -966,7 +993,7 @@ function renderReader() {
   app.querySelectorAll<HTMLButtonElement>('[data-text-del]').forEach((b) =>
     b.addEventListener('click', async () => {
       const t = progress.texts?.find((x) => x.id === b.dataset.textDel);
-      if (!t || !confirm(`Delete the saved text "${t.title}"?`)) return;
+      if (!t || !confirm(translate('Delete the saved text "{x}"?', { x: t.title }))) return;
       await commit({ ...progress, texts: removeText(progress.texts ?? [], t.id) });
       const y = window.scrollY;
       renderReader();
@@ -1013,8 +1040,8 @@ function renderReader() {
 function grammarScore(id: string): string {
   const r = progress.grammar?.[id];
   return r
-    ? `<span class="badge ${r.best >= 8 ? 'ok' : ''}">Best ${r.best}/10</span><span class="g-due">Review ${dueLabel(r, new Date())}</span>`
-    : '<span class="badge">Not practised</span>';
+    ? `<span class="badge ${r.best >= 8 ? 'ok' : ''}">${t('Best {n}/10', { n: r.best })}</span><span class="g-due">${t('Review {when}', { when: dueText(r) })}</span>`
+    : `<span class="badge">${t('Not practised')}</span>`;
 }
 
 /** Practised grammar points due for review now. */
@@ -1028,18 +1055,18 @@ const REVIEW_POINTS = 5;
 
 /** The list is shown in sets of 10: name, first index, end index. */
 const GRAMMAR_SETS: [string, number, number][] = [
-  ['Set 1 · Building sentences', 0, 10],
-  ['Set 2 · Saying more', 10, 20],
-  ['Set 3 · Connecting and reacting', 20, 30],
-  ['Set 4 · Sounding natural', 30, 40],
-  ['Set 5 · Little words and more', 40, 50],
-  ['Set 6 · Speech styles and everyday patterns', 50, 60],
-  ['Set 7 · Experience, intention and nuance', 60, 70],
-  ['Set 8 · Linking, timing and reasons', 70, 80],
-  ['Set 9 · Tendencies, decisions and causes', 80, 90],
-  ['Set 10 · Plans, guesses and reactions', 90, 100],
-  ['Set 11 · States, changes and styles', 100, 110],
-  ['More patterns', 100, Infinity],
+  [tk('Set 1 · Building sentences'), 0, 10],
+  [tk('Set 2 · Saying more'), 10, 20],
+  [tk('Set 3 · Connecting and reacting'), 20, 30],
+  [tk('Set 4 · Sounding natural'), 30, 40],
+  [tk('Set 5 · Little words and more'), 40, 50],
+  [tk('Set 6 · Speech styles and everyday patterns'), 50, 60],
+  [tk('Set 7 · Experience, intention and nuance'), 60, 70],
+  [tk('Set 8 · Linking, timing and reasons'), 70, 80],
+  [tk('Set 9 · Tendencies, decisions and causes'), 80, 90],
+  [tk('Set 10 · Plans, guesses and reactions'), 90, 100],
+  [tk('Set 11 · States, changes and styles'), 100, 110],
+  [tk('More patterns'), 110, Infinity],
 ];
 
 function renderGrammarList() {
@@ -1047,24 +1074,24 @@ function renderGrammarList() {
   app.innerHTML = `
     <header class="page-head">
       <div>
-        <h1>Grammar</h1>
-        <p class="sub">${grammar.points.length} key patterns · ${done} practised · read a note, then practise it</p>
+        <h1>${t('Grammar')}</h1>
+        <p class="sub">${t('{n} key patterns · {d} practised · read a note, then practise it', { n: grammar.points.length, d: done })}</p>
       </div>
     </header>
     ${(() => {
       const due = grammarDue();
       return due.length
         ? `<section class="card cta g-review-cta">
-            <div class="cta-text"><h3>Review</h3><p>${due.length} pattern${due.length === 1 ? '' : 's'} to review: <span lang="ko">${due.slice(0, 3).map((p) => esc(p.title)).join(', ')}${due.length > 3 ? ' …' : ''}</span></p></div>
-            <a class="btn primary" href="#greview">Review</a>
+            <div class="cta-text"><h3>${t('Review')}</h3><p>${tn(due.length, '{n} pattern to review:', '{n} patterns to review:')} <span lang="ko">${due.slice(0, 3).map((p) => esc(p.title)).join(', ')}${due.length > 3 ? ' …' : ''}</span></p></div>
+            <a class="btn primary" href="#greview">${t('Review')}</a>
           </section>`
         : '';
     })()}
-    <p class="muted g-intro">Words carry meaning, but the endings and little words stuck to them tell you who did what, when, and why. Start at the top: each one builds on the last.</p>
+    <p class="muted g-intro">${t('Words carry meaning, but the endings and little words stuck to them tell you who did what, when, and why. Start at the top: each one builds on the last.')}</p>
     ${GRAMMAR_SETS.map(([name, from, to]) => {
       const set = grammar.points.slice(from, to);
       if (!set.length) return '';
-      return `<p class="section-label">${esc(name)} · ${set.filter((p) => progress.grammar?.[p.id]).length}/${set.length} practised</p>
+      return `<p class="section-label">${esc(t(name))} · ${t('{a}/{b} practised', { a: set.filter((p) => progress.grammar?.[p.id]).length, b: set.length })}</p>
         <ol class="g-list" start="${from + 1}">${set
           .map(
             (p, i) => `<li><a class="card g-item" href="#grammar=${p.id}">
@@ -1096,8 +1123,8 @@ function renderGrammarPoint(id: string) {
   };
   app.innerHTML = `
     <header class="sub-top">
-      ${testHash ? `<a class="back-link" href="${testHash}">${icon.back()} Back to test</a>` : `<a class="back-link" href="#grammar">${icon.back()} Grammar</a>`}
-      <span class="crumb">${i + 1} of ${grammar.points.length}</span>
+      ${testHash ? `<a class="back-link" href="${testHash}">${icon.back()} ${t('Back to test')}</a>` : `<a class="back-link" href="#grammar">${icon.back()} ${t('Grammar')}</a>`}
+      <span class="crumb">${t('{a} of {b}', { a: i + 1, b: grammar.points.length })}</span>
     </header>
 
     <section class="card word-hero">
@@ -1107,26 +1134,26 @@ function renderGrammarPoint(id: string) {
     </section>
 
     <section class="card">
-      <p class="block-label">How it works</p>
+      <p class="block-label">${t('How it works')}</p>
       <ul class="g-explain">${p.explain.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
-      <p class="block-label">How to form it</p>
+      <p class="block-label">${t('How to form it')}</p>
       <div class="g-forms">${p.forms
         .map((f) => `<div class="g-form"><span>${esc(f.when)}</span><b lang="ko">${esc(f.add)}</b><small lang="ko">${esc(f.eg)}</small></div>`)
         .join('')}</div>
     </section>
 
     <section class="card">
-      <p class="block-label">Examples</p>
+      <p class="block-label">${t('Examples')}</p>
       <ul class="examples">${p.examples
-        .map((x) => `<li class="example"><div class="ko-line"><p class="ko" lang="ko">${esc(x.ko)}</p>${speakButton(x.ko)}</div><p class="en">${esc(x.en)}</p></li>`)
+        .map((x) => `<li class="example"><div class="ko-line"><p class="ko" lang="ko">${esc(x.ko)}</p>${speakButton(x.ko)}</div>${transl(x.en)}</li>`)
         .join('')}</ul>
       ${
         real.length
-          ? `<p class="block-label">In sentences from the app</p>
+          ? `<p class="block-label">${t('In sentences from the app')}</p>
              <ul class="examples">${real
                .map(
                  (x) => `<li class="example"><div class="ko-line"><p class="ko" lang="ko">${markWord(x.ko, x.word)}</p>${speakButton(x.ko)}</div>
-                   <p class="en">${esc(x.en)} <a href="#word=${x.key.split(':')[0]}">word →</a></p></li>`,
+                   ${transl(x.en, `<a href="#word=${x.key.split(':')[0]}">${t('word →')}</a>`)}</li>`,
                )
                .join('')}</ul>`
           : ''
@@ -1135,10 +1162,10 @@ function renderGrammarPoint(id: string) {
 
     <section class="card cta">
       <div class="cta-text">
-        <h3>Practise</h3>
-        <p>5 questions to understand it, 5 to use it · ${grammarScore(p.id)}</p>
+        <h3>${t('Practise')}</h3>
+        <p>${t('5 questions to understand it, 5 to use it')} · ${grammarScore(p.id)}</p>
       </div>
-      <a class="btn primary" href="#gpractice=${p.id}">Start</a>
+      <a class="btn primary" href="#gpractice=${p.id}">${t('Start')}</a>
     </section>
 
     <nav class="g-nav">
@@ -1192,7 +1219,7 @@ function makeQ(point: GrammarPoint, q: GrammarPoint['make'][number]): GQ {
 function startGrammarReview() {
   const due = grammarDue().slice(0, REVIEW_POINTS);
   if (!due.length) {
-    app.innerHTML = `<section class="card done"><h1>Nothing to review</h1><p>Grammar you've practised comes back here when it's due.</p><a class="btn primary block" href="#grammar">All grammar</a></section>`;
+    app.innerHTML = `<section class="card done"><h1>${t('Nothing to review')}</h1><p>${t("Grammar you've practised comes back here when it's due.")}</p><a class="btn primary block" href="#grammar">${t('All grammar')}</a></section>`;
     return;
   }
   const pick = <T,>(xs: T[]) => xs[Math.floor(Math.random() * xs.length)];
@@ -1253,8 +1280,8 @@ function renderGrammarPractice() {
   if (!gp) return;
   const total = gp.items.length;
   const head = `<header class="quiz-top">
-      <a class="icon-btn" href="${gp.review ? '#grammar' : `#grammar=${gp.point.id}`}" aria-label="Close practice">${icon.close()}</a>
-      ${bar(gp.i + (gp.stage === 'ask' ? 0 : 1), total, 'Practice progress')}
+      <a class="icon-btn" href="${gp.review ? '#grammar' : `#grammar=${gp.point.id}`}" aria-label="${t('Close practice')}">${icon.close()}</a>
+      ${bar(gp.i + (gp.stage === 'ask' ? 0 : 1), total, t('Practice progress'))}
       <span class="count">${Math.min(gp.i + 1, total)}/${total}</span>
     </header>`;
 
@@ -1263,19 +1290,19 @@ function renderGrammarPractice() {
     const left = grammarDue().length;
     app.innerHTML = `${head}
       <section class="card done">
-        <p class="eyebrow">Grammar review</p>
-        <h1>${pct >= 80 ? 'Great job!' : pct >= 50 ? 'Nice work!' : 'Keep going!'}</h1>
+        <p class="eyebrow">${t('Grammar review')}</p>
+        <h1>${pct >= 80 ? t('Great job!') : pct >= 50 ? t('Nice work!') : t('Keep going!')}</h1>
         <div class="score-ring" style="--p:${pct}"><div><b>${gp.correct}/${total}</b></div></div>
         <ul class="g-review-list">${gp.review
           .map((p) => {
             const t = gp!.tally?.[p.id];
             const r = progress.grammar?.[p.id];
-            return `<li><a href="#grammar=${p.id}"><b lang="ko">${esc(p.title)}</b><span>${t ? `${t.right}/${t.asked} right` : ''} · next ${r ? dueLabel(r, new Date()) : ''}</span></a></li>`;
+            return `<li><a href="#grammar=${p.id}"><b lang="ko">${esc(p.title)}</b><span>${t ? translate('{a}/{b} right', { a: t.right, b: t.asked }) : ''} · ${translate('next {when}', { when: r ? dueText(r) : '' })}</span></a></li>`;
           })
           .join('')}</ul>
         <div class="g-done-actions">
-          ${left ? `<a class="btn primary block" href="#greview" id="g-more">Review ${left} more</a>` : ''}
-          <a class="btn block" href="#grammar">All grammar</a>
+          ${left ? `<a class="btn primary block" href="#greview" id="g-more">${t('Review {n} more', { n: left })}</a>` : ''}
+          <a class="btn block" href="#grammar">${t('All grammar')}</a>
         </div>
       </section>`;
     app.querySelector('#g-more')?.addEventListener('click', (ev) => {
@@ -1290,15 +1317,15 @@ function renderGrammarPractice() {
     app.innerHTML = `${head}
       <section class="card done">
         <p class="eyebrow" lang="ko">${esc(gp.point.title)}</p>
-        <h1>${pct >= 80 ? 'Great job!' : 'Nice work!'}</h1>
+        <h1>${pct >= 80 ? t('Great job!') : t('Nice work!')}</h1>
         <div class="score-ring" style="--p:${pct}"><div><b>${gp.correct}/${total}</b></div></div>
-        <p>${pct >= 80 ? 'You have this one. Try the next pattern.' : 'Read the note again, then have another go.'}</p>
+        <p>${pct >= 80 ? t('You have this one. Try the next pattern.') : t('Read the note again, then have another go.')}</p>
         <div class="g-done-actions">
-          <a class="btn block" href="#grammar=${gp.point.id}">Back to the note</a>
-          <button class="btn block" id="g-again">Practise again</button>
+          <a class="btn block" href="#grammar=${gp.point.id}">${t('Back to the note')}</a>
+          <button class="btn block" id="g-again">${t('Practise again')}</button>
           ${(() => {
             const n = grammar.points[grammar.points.indexOf(gp.point) + 1];
-            return n ? `<a class="btn primary block" href="#grammar=${n.id}">Next: <span lang="ko">${esc(n.title)}</span></a>` : '<a class="btn primary block" href="#grammar">All grammar</a>';
+            return n ? `<a class="btn primary block" href="#grammar=${n.id}">${t('Next:')} <span lang="ko">${esc(n.title)}</span></a>` : `<a class="btn primary block" href="#grammar">${t('All grammar')}</a>`;
           })()}
         </div>
       </section>`;
@@ -1316,10 +1343,10 @@ function renderGrammarPractice() {
     const koOptions = item.type === 'choose';
     const prompt =
       item.type === 'understand'
-        ? `<p class="eyebrow">Understand${reviewTag(item.pid)}</p>
+        ? `<p class="eyebrow">${t('Understand')}${reviewTag(item.pid)}</p>
            <div class="ko-line"><h2 class="prompt-sentence" lang="ko">${esc(item.ko)}</h2>${speakButton(item.ko.replace(/·/g, ','))}</div>
            <p class="g-q">${esc(item.q)}</p>`
-        : `<p class="eyebrow">Make · fill the gap${reviewTag(item.pid)}</p>
+        : `<p class="eyebrow">${t('Make · fill the gap')}${reviewTag(item.pid)}</p>
            <h2 class="prompt-sentence" lang="ko">${esc(item.ko).replace('___', `<span class="g-gap">${fb ? esc(item.options[item.answer]) : '&nbsp;?&nbsp;'}</span>`)}</h2>
            <p class="context">${esc(item.en)}</p>`;
     body = `${prompt}
@@ -1334,13 +1361,13 @@ function renderGrammarPractice() {
   } else {
     const { q, tiles, picked } = item;
     const answerLine = picked.map((ti) => `<button class="g-tile in" data-unpick="${ti}" ${fb ? 'disabled' : ''} lang="ko">${esc(tiles[ti])}</button>`).join('');
-    body = `<p class="eyebrow">Make · build the sentence${reviewTag(item.pid)}</p>
+    body = `<p class="eyebrow">${t('Make · build the sentence')}${reviewTag(item.pid)}</p>
       <h2 class="prompt-en">${esc(q.en)}</h2>
-      <div class="g-answer ${fb ? (gp.right ? 'ok' : 'no') : ''}" aria-label="Your sentence">${answerLine || '<span class="muted">Tap the tiles in order</span>'}</div>
+      <div class="g-answer ${fb ? (gp.right ? 'ok' : 'no') : ''}" aria-label="${t('Your sentence')}">${answerLine || `<span class="muted">${t('Tap the tiles in order')}</span>`}</div>
       <div class="g-tiles">${tiles
         .map((t, ti) => (picked.includes(ti) ? `<span class="g-tile ghost" aria-hidden="true">${esc(t)}</span>` : `<button class="g-tile" data-pick="${ti}" ${fb ? 'disabled' : ''} lang="ko">${esc(t)}</button>`))
         .join('')}</div>
-      ${fb ? '' : `<button class="btn primary block" id="g-check" ${picked.length ? '' : 'disabled'}>Check</button>`}`;
+      ${fb ? '' : `<button class="btn primary block" id="g-check" ${picked.length ? '' : 'disabled'}>${t('Check')}</button>`}`;
     rightText = q.answer.join(' ');
     fullKo = rightText;
   }
@@ -1351,15 +1378,15 @@ function renderGrammarPractice() {
       ${
         fb
           ? `<div class="feedback ${gp.right ? 'ok' : 'no'}">
-              <p class="verdict">${gp.right ? icon.check() + ' Correct' : icon.close() + ' Not quite'}</p>
-              ${!gp.right ? `<p class="g-right">Answer: <b ${item.type === 'understand' ? '' : 'lang="ko"'}>${esc(rightText)}</b></p>` : ''}
+              <p class="verdict">${gp.right ? icon.check() + ' ' + t('Correct') : icon.close() + ' ' + t('Not quite')}</p>
+              ${!gp.right ? `<p class="g-right">${t('Answer:')} <b ${item.type === 'understand' ? '' : 'lang="ko"'}>${esc(rightText)}</b></p>` : ''}
               ${fullKo ? `<div class="ko-line"><p class="ko" lang="ko">${esc(fullKo)}</p>${speakButton(fullKo)}</div>` : ''}
               <p class="g-why">${esc(item.type === 'build' ? item.q.why : item.why)}</p>
             </div>`
           : ''
       }
     </section>
-    ${fb ? `<div class="next-bar"><button class="btn primary block" id="g-next">${gp.i + 1 < total ? 'Next' : 'See score'}</button></div>` : ''}`;
+    ${fb ? `<div class="next-bar"><button class="btn primary block" id="g-next">${gp.i + 1 < total ? t('Next') : t('See score')}</button></div>` : ''}`;
 
   app.querySelectorAll<HTMLButtonElement>('[data-gi]').forEach((b) =>
     b.addEventListener('click', () => {
@@ -1387,7 +1414,7 @@ function renderGrammarPractice() {
 }
 
 function renderNotFound() {
-  app.innerHTML = `<section class="card done"><p>Page not found.</p><a class="btn primary" href="#home">Home</a></section>`;
+  app.innerHTML = `<section class="card done"><p>${t('Page not found.')}</p><a class="btn primary" href="#home">${t('Home')}</a></section>`;
 }
 
 // ---------- quiz ----------
@@ -1449,9 +1476,14 @@ function nextQuestion() {
   // Words you already know well are asked inside a real conversation line instead of a basic sentence.
   const dialogues = item.card.sense.dialogues ?? [];
   quiz.dialogue = isMature(item.card.key, progress) && dialogues.length ? dialogues[Math.floor(Math.random() * dialogues.length)] : undefined;
-  if (mode !== 'en-ko' && mode !== 'write') {
-    const examples = item.card.sense.examples;
-    const context = quiz.dialogue ? dialogueExample(quiz.dialogue) : examples[Math.floor(Math.random() * examples.length)];
+  const examples = item.card.sense.examples;
+  const context = quiz.dialogue ? dialogueExample(quiz.dialogue) : examples[Math.floor(Math.random() * examples.length)];
+  if ((mode === 'sentence' || mode === 'listen') && !context.en) {
+    // No translation of this sentence in the chosen language yet: ask what the word means in it.
+    quiz.listen = false;
+    quiz.question = buildQuestion(item.card, cards, 'ko-en', Math.random, 4, topics);
+    quiz.question.context = context;
+  } else if (mode !== 'en-ko' && mode !== 'write') {
     quiz.question = buildSentenceQuestion(item.card, cards, context, Math.random, 4, topics, !!quiz.dialogue);
   } else {
     quiz.question = buildQuestion(item.card, cards, 'en-ko', Math.random, 4, topics);
@@ -1505,8 +1537,8 @@ function renderQuiz() {
   const done = quiz.stage === 'feedback' ? quiz.answered : quiz.answered;
   const totalQ = quiz.answered + remaining - (quiz.stage === 'feedback' ? 1 : 0);
   const head = `<header class="quiz-top">
-      <a class="icon-btn" href="#home" aria-label="Close quiz">${icon.close()}</a>
-      ${bar(done, Math.max(totalQ, 1), 'Quiz progress')}
+      <a class="icon-btn" href="#home" aria-label="${t('Close quiz')}">${icon.close()}</a>
+      ${bar(done, Math.max(totalQ, 1), t('Quiz progress'))}
       <span class="count">${Math.min(done + (quiz.stage === 'ask' ? 1 : 0), totalQ)}/${totalQ}</span>
     </header>`;
 
@@ -1514,9 +1546,9 @@ function renderQuiz() {
     const pct = quiz.answered ? Math.round((quiz.correct / quiz.answered) * 100) : 0;
     app.innerHTML = `${head}
       <section class="card done">
-        <h1>${quiz.answered ? (pct >= 80 ? 'Great job!' : 'Nice work!') : 'Nothing to practise'}</h1>
-        ${quiz.answered ? `<div class="score-ring" style="--p:${pct}"><div><b>${pct}%</b></div></div><p>${quiz.correct} of ${quiz.answered} answers correct</p>` : '<p>Mark some words as learned first.</p>'}
-        <a class="btn primary block" href="#home">Back home</a>
+        <h1>${quiz.answered ? (pct >= 80 ? t('Great job!') : t('Nice work!')) : t('Nothing to practise')}</h1>
+        ${quiz.answered ? `<div class="score-ring" style="--p:${pct}"><div><b>${pct}%</b></div></div><p>${t('{a} of {b} answers correct', { a: quiz.correct, b: quiz.answered })}</p>` : `<p>${t('Mark some words as learned first.')}</p>`}
+        <a class="btn primary block" href="#home">${t('Back home')}</a>
       </section>`;
     return;
   }
@@ -1526,36 +1558,36 @@ function renderQuiz() {
   const koPrompt = q.direction !== 'en-ko';
   const fb = quiz.stage === 'feedback';
   const prompt = quiz.listen && !fb
-    ? `<p class="eyebrow">${quiz.dialogue ? 'Listen · what does this line mean?' : 'Listen · what does this sentence mean?'}</p>
+    ? `<p class="eyebrow">${quiz.dialogue ? t('Listen · what does this line mean?') : t('Listen · what does this sentence mean?')}</p>
        <div class="listen-box">
-         <button class="btn primary listen-play" id="listen-play">${icon.speaker()} Play</button>
-         <button class="btn listen-slow" id="listen-slow">Slower</button>
+         <button class="btn primary listen-play" id="listen-play">${icon.speaker()} ${t('Play')}</button>
+         <button class="btn listen-slow" id="listen-slow">${t('Slower')}</button>
        </div>`
     : q.direction === 'sentence'
-      ? `<p class="eyebrow">${quiz.dialogue ? 'In conversation · what does this line mean?' : 'What does this sentence mean?'}</p>
+      ? `<p class="eyebrow">${quiz.dialogue ? t('In conversation · what does this line mean?') : t('What does this sentence mean?')}</p>
        <h2 class="prompt-sentence" lang="ko">${highlight(q.context)}</h2>`
       : koPrompt
-    ? `<p class="eyebrow">${quiz.dialogue ? 'In conversation · what does it mean here?' : 'What does it mean here?'}</p>
+    ? `<p class="eyebrow">${quiz.dialogue ? t('In conversation · what does it mean here?') : t('What does it mean here?')}</p>
        <h2 class="lemma" lang="ko">${esc(entry.lemma)}</h2>
        <p class="context ko" lang="ko">${highlight(q.context)}</p>`
     : quiz.write
-      ? `<p class="eyebrow">Type the Korean word</p>
+      ? `<p class="eyebrow">${t('Type the Korean word')}</p>
        <h2 class="prompt-en">${esc(q.prompt)}</h2>
-       <p class="context">${esc(q.context.en)}</p>`
-    : `<p class="eyebrow">Which Korean word fits?</p>
+       ${q.context.en ? `<p class="context">${esc(q.context.en)}</p>` : ''}`
+    : `<p class="eyebrow">${t('Which Korean word fits?')}</p>
        <h2 class="prompt-en">${esc(q.prompt)}</h2>
-       <p class="context">${esc(q.context.en)}</p>`;
+       ${q.context.en ? `<p class="context">${esc(q.context.en)}</p>` : ''}`;
 
   const tr = quiz.typedResult;
   const right = fb && (quiz.write ? tr?.verdict !== 'wrong' : quiz.chosen === q.answerIndex);
   const answerArea = quiz.write
     ? `<form class="write-form" id="write-form" autocomplete="off">
-        <input class="write-input ${fb ? (right ? 'ok' : 'no') : ''}" id="write-input" lang="ko" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="한국어로" aria-label="Korean word" value="${esc(quiz.typed ?? '')}" ${fb ? 'disabled' : ''}>
-        ${quiz.hint ? `<p class="write-hint" lang="ko" aria-label="Hint">${esc(typedHint(entry.lemma))}</p>` : ''}
+        <input class="write-input ${fb ? (right ? 'ok' : 'no') : ''}" id="write-input" lang="ko" type="text" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="한국어로" aria-label="${t('Korean word')}" value="${esc(quiz.typed ?? '')}" ${fb ? 'disabled' : ''}>
+        ${quiz.hint ? `<p class="write-hint" lang="ko" aria-label="${t('Hint')}">${esc(typedHint(entry.lemma))}</p>` : ''}
         ${fb ? '' : `<div class="write-actions">
-            ${quiz.hint ? '' : '<button type="button" class="btn" id="write-hint">Hint</button>'}
-            <button type="button" class="btn" id="write-skip">I don't know</button>
-            <button type="submit" class="btn primary">Check</button>
+            ${quiz.hint ? '' : `<button type="button" class="btn" id="write-hint">${t('Hint')}</button>`}
+            <button type="button" class="btn" id="write-skip">${t("I don't know")}</button>
+            <button type="submit" class="btn primary">${t('Check')}</button>
           </div>`}
       </form>`
     : `<div class="options ${koPrompt ? '' : 'ko-options'}">${q.options
@@ -1564,8 +1596,8 @@ function renderQuiz() {
           return `<button class="option ${cls}" data-i="${i}" ${fb ? 'disabled' : ''} ${koPrompt ? '' : 'lang="ko"'}><span class="key">${'ABCD'[i]}</span><span>${esc(o)}</span></button>`;
         })
         .join('')}</div>`;
-  const alsoNote = tr?.verdict === 'also' ? `<p class="g-right"><span lang="ko">${esc(tr.lemma)}</span> also means this. The word here was <b lang="ko">${esc(entry.lemma)}</b>.</p>` : '';
-  const missNote = fb && quiz.write && !right ? `<p class="g-right">Answer: <b lang="ko">${esc(entry.lemma)}</b></p>` : '';
+  const alsoNote = tr?.verdict === 'also' ? `<p class="g-right">${t('{a} also means this. The word here was {b}.', { a: `<span lang="ko">${esc(tr.lemma)}</span>`, b: `<b lang="ko">${esc(entry.lemma)}</b>` })}</p>` : '';
+  const missNote = fb && quiz.write && !right ? `<p class="g-right">${t('Answer:')} <b lang="ko">${esc(entry.lemma)}</b></p>` : '';
   app.innerHTML = `${head}
     <section class="card q-card">
       ${prompt}
@@ -1573,17 +1605,17 @@ function renderQuiz() {
       ${
         fb
           ? `<div class="feedback ${right ? 'ok' : 'no'}">
-              <p class="verdict">${right ? icon.check() + ' Correct' : icon.close() + ' Not quite'}</p>
+              <p class="verdict">${right ? icon.check() + ' ' + t('Correct') : icon.close() + ' ' + t('Not quite')}</p>
               ${alsoNote}${missNote}
               ${wordHeader(entry, false)}
               <p class="gloss">${esc(glossText(sense.gloss))}</p>
               ${quiz.dialogue ? `<ul class="dialogues">${dialogueHtml(quiz.dialogue)}</ul>` : `<ul class="examples">${exampleHtml(q.context)}</ul>`}
-              ${entry.senses.length > 1 ? `<a class="more-link" href="#word=${entry.id}">All ${entry.senses.length} meanings of ${esc(entry.lemma)} →</a>` : ''}
+              ${entry.senses.length > 1 ? `<a class="more-link" href="#word=${entry.id}">${esc(t('All {n} meanings of {w} →', { n: entry.senses.length, w: entry.lemma }))}</a>` : ''}
             </div>`
           : ''
       }
     </section>
-    ${fb ? '<div class="next-bar"><button class="btn primary block" id="next">Next</button></div>' : ''}`;
+    ${fb ? `<div class="next-bar"><button class="btn primary block" id="next">${t('Next')}</button></div>` : ''}`;
 
   app.querySelectorAll<HTMLButtonElement>('.option').forEach((b) => b.addEventListener('click', () => answer(Number(b.dataset.i))));
   app.querySelector('#next')?.addEventListener('click', nextQuestion);
@@ -1636,17 +1668,17 @@ interface ListenTest {
 let lt: ListenTest | null = null;
 
 const TEST_PROMPT: Record<ListenItem['kind'], string> = {
-  word: 'Listen · Which word did you hear?',
-  sentence: 'Listen · What does the sentence mean?',
-  dialogue: 'Listen · Two people talk. What did the second one mean?',
-  spell: 'Type the Korean word',
-  dictation: 'Listen · Type the word you hear.',
-  phrase: 'Listen · Type the sentence you hear.',
+  word: tk('Listen · Which word did you hear?'),
+  sentence: tk('Listen · What does the sentence mean?'),
+  dialogue: tk('Listen · Two people talk. What did the second one mean?'),
+  spell: tk('Type the Korean word'),
+  dictation: tk('Listen · Type the word you hear.'),
+  phrase: tk('Listen · Type the sentence you hear.'),
 };
 
 const TEST_INFO: Record<TestMode, { title: string; sub: string; hash: string }> = {
-  listen: { title: 'Listening test', sub: '10 questions by ear: pick the word, the sentence meaning or the reply in a short conversation.', hash: '#listen' },
-  write: { title: 'Writing practice', sub: '10 questions typed in Korean: words from their meaning, then words and short sentences you hear. Needs a Korean keyboard.', hash: '#write' },
+  listen: { title: tk('Listening test'), sub: tk('10 questions by ear: pick the word, the sentence meaning or the reply in a short conversation.'), hash: '#listen' },
+  write: { title: tk('Writing practice'), sub: tk('10 questions typed in Korean: words from their meaning, then words and short sentences you hear. Needs a Korean keyboard.'), hash: '#write' },
 };
 
 const testRecord = (mode: TestMode) => (mode === 'write' ? progress.writeTest : progress.listenTest);
@@ -1665,11 +1697,11 @@ function listenScopes(): { id: string; title: string; sub: string; ok: boolean }
   const hi = currentUnitId();
   const lo = Math.max(levels.units[0].id, hi - 2);
   return [
-    { id: 'learned', title: 'My learned words', sub: learnedWords >= 20 ? `${learnedWords.toLocaleString()} words` : `Learn ${20 - learnedWords} more words first`, ok: learnedWords >= 20 },
-    { id: 'unit', title: 'Where I am now', sub: lo === hi ? `Unit ${hi}` : `Units ${lo}–${hi}`, ok: true },
+    { id: 'learned', title: t('My learned words'), sub: learnedWords >= 20 ? t('{n} words', { n: learnedWords }) : t('Learn {n} more words first', { n: 20 - learnedWords }), ok: learnedWords >= 20 },
+    { id: 'unit', title: t('Where I am now'), sub: lo === hi ? t('Unit {n}', { n: hi }) : t('Units {a}–{b}', { a: lo, b: hi }), ok: true },
     ...levels.tiers
       .filter((t) => vocab.entries.some((e) => e.tier === t.id))
-      .map((t) => ({ id: `tier:${t.id}`, title: `${t.name} level`, sub: `Any of its ${vocab.entries.filter((e) => e.tier === t.id).length.toLocaleString()} words`, ok: true })),
+      .map((t) => ({ id: `tier:${t.id}`, title: translate('{x} level', { x: t.name }), sub: translate('Any of its {n} words', { n: vocab.entries.filter((e) => e.tier === t.id).length }), ok: true })),
   ];
 }
 
@@ -1691,18 +1723,18 @@ function renderListenSetup(mode: TestMode = 'listen') {
   const scopes = listenScopes();
   const chosen = scopes.find((s) => s.id === testScope(mode) && s.ok) ?? scopes.find((s) => s.ok)!;
   const rec = testRecord(mode);
-  const lastLine = rec ? `Last score ${rec.last}/${rec.of}, best ${rec.best}/${rec.of}.` : '';
+  const lastLine = rec ? t('Last score {a}/{n}, best {b}/{n}.', { a: rec.last, b: rec.best, n: rec.of }) : '';
   const noVoice =
     mode === 'write' && !hasKoreanVoice()
-      ? `<p class="callout">No Korean voice on this device, so every question will be a word from its meaning. Add a Korean voice to hear words and sentences too.</p>`
+      ? `<p class="callout">${t('No Korean voice on this device, so every question will be a word from its meaning. Add a Korean voice to hear words and sentences too.')}</p>`
       : '';
   app.innerHTML = `
-    <div class="sub-top"><a class="back-link" href="#home">${icon.back()} Home</a></div>
-    <header class="page-head"><div><h1>${info.title}</h1><p class="sub">${info.sub} ${lastLine}</p></div></header>
+    <div class="sub-top"><a class="back-link" href="#home">${icon.back()} ${t('Home')}</a></div>
+    <header class="page-head"><div><h1>${t(info.title)}</h1><p class="sub">${t(info.sub)} ${lastLine}</p></div></header>
     ${noVoice}
 
-    <p class="section-label">Words to test</p>
-    <div class="group" role="radiogroup" aria-label="Words to test">${scopes
+    <p class="section-label">${t('Words to test')}</p>
+    <div class="group" role="radiogroup" aria-label="${t('Words to test')}">${scopes
       .map(
         (s) => `<button class="row-item scope${s.ok ? '' : ' off'}" role="radio" aria-checked="${s.id === chosen.id}" data-scope="${s.id}" ${s.ok ? '' : 'disabled'}>
           <span class="radio-dot"></span><span class="row-text"><b>${esc(s.title)}</b><span>${esc(s.sub)}</span></span>
@@ -1710,7 +1742,7 @@ function renderListenSetup(mode: TestMode = 'listen') {
       )
       .join('')}</div>
 
-    <a class="btn primary block lt-start" href="${info.hash}=go">Start ${mode === 'write' ? 'practice' : 'test'}</a>`;
+    <a class="btn primary block lt-start" href="${info.hash}=go">${mode === 'write' ? t('Start practice') : t('Start test')}</a>`;
   app.querySelectorAll<HTMLButtonElement>('[data-scope]').forEach((b) =>
     b.addEventListener('click', async () => {
       const key = mode === 'write' ? 'writeScope' : 'listenScope';
@@ -1724,9 +1756,9 @@ function startListenTest(mode: TestMode = 'listen') {
   const voice = hasKoreanVoice();
   if (mode === 'listen' && !voice) {
     app.innerHTML = `<section class="card done">
-        <h1>Listening test</h1>
-        <p>This test needs a Korean voice on this device. On iPhone, add one in Settings → Accessibility → Spoken Content → Voices → Korean, then choose it under Voice in this app's Settings.</p>
-        <a class="btn primary block" href="#settings">Open Settings</a>
+        <h1>${t('Listening test')}</h1>
+        <p>${t("This test needs a Korean voice on this device. On iPhone, add one in Settings → Accessibility → Spoken Content → Voices → Korean, then choose it under Voice in this app's Settings.")}</p>
+        <a class="btn primary block" href="#settings">${t('Open Settings')}</a>
       </section>`;
     return;
   }
@@ -1795,22 +1827,22 @@ function renderListenTest() {
   const total = lt.items.length;
   const fb = lt.chosen !== undefined;
   const head = `<header class="quiz-top">
-      <a class="icon-btn" href="#home" aria-label="Close test">${icon.close()}</a>
-      ${bar(lt.i + (fb || lt.done ? 1 : 0), Math.max(total, 1), 'Test progress')}
+      <a class="icon-btn" href="#home" aria-label="${t('Close test')}">${icon.close()}</a>
+      ${bar(lt.i + (fb || lt.done ? 1 : 0), Math.max(total, 1), t('Test progress'))}
       <span class="count">${Math.min(lt.i + 1, total)}/${total}</span>
     </header>`;
 
   if (lt.done || !total) {
     const pct = total ? Math.round((lt.score / total) * 100) : 0;
-    const word = lt.mode === 'write' ? 'writing' : 'listening';
+    const w = lt.mode === 'write';
     app.innerHTML = `${head}
       <section class="card done">
-        <h1>${!total ? 'Not enough words yet' : pct >= 80 ? `Great ${word}!` : pct >= 50 ? 'Good effort!' : `Keep ${word}!`}</h1>
-        ${total ? `<div class="score-ring" style="--p:${pct}"><div><b>${lt.score}/${total}</b></div></div><p>Best so far: ${testRecord(lt.mode)?.best ?? lt.score}/${total}</p>` : '<p>Learn a few more words first.</p>'}
+        <h1>${!total ? t('Not enough words yet') : pct >= 80 ? (w ? t('Great writing!') : t('Great listening!')) : pct >= 50 ? t('Good effort!') : w ? t('Keep writing!') : t('Keep listening!')}</h1>
+        ${total ? `<div class="score-ring" style="--p:${pct}"><div><b>${lt.score}/${total}</b></div></div><p>${t('Best so far: {b}/{n}', { b: testRecord(lt.mode)?.best ?? lt.score, n: total })}</p>` : `<p>${t('Learn a few more words first.')}</p>`}
         <div class="g-done-actions">
-          <button class="btn primary block" id="lt-again">${lt.mode === 'write' ? 'Practise again' : 'Take another test'}</button>
-          <a class="btn block" href="${info.hash}">Change what's tested</a>
-          <a class="btn block" href="#home">Back home</a>
+          <button class="btn primary block" id="lt-again">${w ? t('Practise again') : t('Take another test')}</button>
+          <a class="btn block" href="${info.hash}">${t("Change what's tested")}</a>
+          <a class="btn block" href="#home">${t('Back home')}</a>
         </div>
       </section>`;
     const mode = lt.mode;
@@ -1825,31 +1857,31 @@ function renderListenTest() {
   const right = fb && lt.chosen === item.answerIndex;
   const verdict = !typedQ
     ? right
-      ? `${icon.check()} Correct`
-      : `${icon.close()} Not quite`
+      ? `${icon.check()} ${t('Correct')}`
+      : `${icon.close()} ${t('Not quite')}`
     : lt.verdict === 'right'
       ? lt.also
-        ? `${icon.check()} Correct: <span lang="ko">${esc(lt.also)}</span> means the same. This one was <span lang="ko">${esc(item.card.entry.lemma)}</span>`
-        : `${icon.check()} Correct`
+        ? `${icon.check()} ${t('Correct: {a} means the same. This one was {b}', { a: `<span lang="ko">${esc(lt.also)}</span>`, b: `<span lang="ko">${esc(item.card.entry.lemma)}</span>` })}`
+        : `${icon.check()} ${t('Correct')}`
       : lt.verdict === 'sound'
         ? ph
-          ? `${icon.close()} Sounds right, but some spellings differ`
-          : `${icon.close()} Sounds right, but it's spelled <span lang="ko">${esc(item.card.entry.lemma)}</span>`
+          ? `${icon.close()} ${t('Sounds right, but some spellings differ')}`
+          : `${icon.close()} ${t("Sounds right, but it's spelled {w}", { w: `<span lang="ko">${esc(item.card.entry.lemma)}</span>` })}`
         : lt.verdict === 'close'
-          ? `${icon.close()} Nearly: ${ph?.right ?? 0} of ${ph?.of ?? 0} syllables right`
+          ? `${icon.close()} ${t('Nearly: {a} of {b} syllables right', { a: ph?.right ?? 0, b: ph?.of ?? 0 })}`
           : ph && lt.typed
-            ? `${icon.close()} Not quite: ${ph.right} of ${ph.of} syllables right`
-            : `${icon.close()} Not quite`;
+            ? `${icon.close()} ${t('Not quite: {a} of {b} syllables right', { a: ph.right, b: ph.of })}`
+            : `${icon.close()} ${t('Not quite')}`;
   // For a typed sentence, the sentence with the missed syllables marked.
   const marked =
     ph && lt.verdict !== 'right'
       ? `<p class="ko lt-marked" lang="ko">${ph.marks.map((m) => (m.ok ? esc(m.ch) : `<mark>${esc(m.ch)}</mark>`)).join('')}</p>
-         <p class="lt-yours">You typed: <span lang="ko">${lt.typed ? esc(lt.typed) : '(nothing)'}</span></p>`
+         <p class="lt-yours">${t('You typed:')} <span lang="ko">${lt.typed ? esc(lt.typed) : t('(nothing)')}</span></p>`
       : '';
   const answerArea = typedQ
     ? `<form class="write-form" id="lt-form" autocomplete="off">
         <input class="write-input${fb ? (right ? ' ok' : ' no') : ''}" id="lt-input" lang="ko" placeholder="한국어로 쓰세요" value="${esc(lt.typed ?? '')}" ${fb ? 'disabled' : ''} autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done" />
-        ${fb ? '' : `<div class="write-actions"><button type="button" class="btn" id="lt-skip">I don't know</button><button class="btn primary" type="submit">Check</button></div>`}
+        ${fb ? '' : `<div class="write-actions"><button type="button" class="btn" id="lt-skip">${t("I don't know")}</button><button class="btn primary" type="submit">${t('Check')}</button></div>`}
       </form>`
     : `<div class="options ${ko ? 'ko-options' : ''}">${item.options
         .map((o, i) => {
@@ -1860,12 +1892,12 @@ function renderListenTest() {
   const prompt = item.clue
     ? `<h2 class="prompt-en">${esc(item.clue.gloss)}</h2>${item.clue.en ? `<p class="context">${esc(item.clue.en)}</p>` : ''}`
     : `<div class="listen-box">
-        <button class="btn primary listen-play" id="lt-play">${icon.speaker()} ${fb ? 'Play again' : 'Play'}</button>
-        <button class="btn listen-slow" id="lt-slow">Slower</button>
+        <button class="btn primary listen-play" id="lt-play">${icon.speaker()} ${fb ? t('Play again') : t('Play')}</button>
+        <button class="btn listen-slow" id="lt-slow">${t('Slower')}</button>
       </div>`;
   app.innerHTML = `${head}
     <section class="card q-card">
-      <p class="eyebrow">${esc(TEST_PROMPT[item.kind])}</p>
+      <p class="eyebrow">${esc(t(TEST_PROMPT[item.kind]))}</p>
       ${prompt}
       ${answerArea}
       ${
@@ -1874,14 +1906,14 @@ function renderListenTest() {
               <p class="verdict">${verdict}</p>
               ${marked}
               <ul class="lt-reveal">${item.reveal
-                .map((l) => `<li><div class="ko-line"><p class="ko" lang="ko">${item.kind === 'dialogue' ? `<b>${l.s}</b> ` : ''}${esc(l.ko)}</p>${speakButton(l.ko)}</div><p class="en">${esc(l.en)}</p></li>`)
+                .map((l) => `<li><div class="ko-line"><p class="ko" lang="ko">${item.kind === 'dialogue' ? `<b>${l.s}</b> ` : ''}${esc(l.ko)}</p>${speakButton(l.ko)}</div>${transl(l.en)}</li>`)
                 .join('')}</ul>
-              <a class="more-link" href="#word=${item.card.entry.id}">${esc(item.card.entry.lemma)}: all examples →</a>
+              <a class="more-link" href="#word=${item.card.entry.id}">${esc(t('{w}: all examples →', { w: item.card.entry.lemma }))}</a>
             </div>`
           : ''
       }
     </section>
-    ${fb ? `<div class="next-bar"><button class="btn primary block" id="lt-next">${lt.i + 1 < total ? 'Next' : 'See score'}</button></div>` : ''}`;
+    ${fb ? `<div class="next-bar"><button class="btn primary block" id="lt-next">${lt.i + 1 < total ? t('Next') : t('See score')}</button></div>` : ''}`;
 
   app.querySelectorAll<HTMLButtonElement>('[data-li]').forEach((b) => b.addEventListener('click', () => answerListen(Number(b.dataset.li))));
   app.querySelector('#lt-form')?.addEventListener('submit', (ev) => {
@@ -1928,24 +1960,24 @@ function renderTalks() {
   if (!talks) return;
   const t = talks.list[talks.i];
   if (!t) {
-    app.innerHTML = `<section class="card done"><h1>No conversations yet</h1><p>Mark some words as learned to hear their conversations here.</p><a class="btn primary block" href="#words">Choose words</a></section>`;
+    app.innerHTML = `<section class="card done"><h1>${translate('No conversations yet')}</h1><p>${translate('Mark some words as learned to hear their conversations here.')}</p><a class="btn primary block" href="#words">${translate('Choose words')}</a></section>`;
     return;
   }
   talkRegistry.clear();
   const placeholder = t.d.lines
-    .map((l) => `<div class="line"><span class="who who-${l.s}">${l.s}</span><div><p class="talk-hidden" aria-label="Hidden line">${'·'.repeat(Math.min(12, Math.max(4, Math.round(l.ko.length / 2))))}</p></div></div>`)
+    .map((l) => `<div class="line"><span class="who who-${l.s}">${l.s}</span><div><p class="talk-hidden" aria-label="${translate('Hidden line')}">${'·'.repeat(Math.min(12, Math.max(4, Math.round(l.ko.length / 2))))}</p></div></div>`)
     .join('');
   app.innerHTML = `
     <header class="quiz-top">
-      <a class="icon-btn" href="#home" aria-label="Close">${icon.close()}</a>
-      ${bar(talks.i + 1, talks.list.length, 'Conversations heard')}
+      <a class="icon-btn" href="#home" aria-label="${translate('Close')}">${icon.close()}</a>
+      ${bar(talks.i + 1, talks.list.length, translate('Conversations heard'))}
       <span class="count">${talks.i + 1}/${talks.list.length}</span>
     </header>
     <section class="card q-card talk-card">
-      <p class="eyebrow">${talks.learned ? 'Listen · a conversation from your words' : 'Listen · sample conversation (learn words to hear yours)'}</p>
+      <p class="eyebrow">${talks.learned ? translate('Listen · a conversation from your words') : translate('Listen · sample conversation (learn words to hear yours)')}</p>
       <div class="listen-box">
-        <button class="btn primary listen-play" id="talk-play">${icon.speaker()} Play</button>
-        <button class="btn listen-slow" id="talk-slow">Slower</button>
+        <button class="btn primary listen-play" id="talk-play">${icon.speaker()} ${translate('Play')}</button>
+        <button class="btn listen-slow" id="talk-slow">${translate('Slower')}</button>
       </div>
       ${
         talks.show
@@ -1955,8 +1987,8 @@ function renderTalks() {
       }
     </section>
     <div class="next-bar talk-bar">
-      <button class="btn block" id="talk-show">${talks.show ? 'Hide text' : 'Show text'}</button>
-      <button class="btn primary block" id="talk-next">Next</button>
+      <button class="btn block" id="talk-show">${talks.show ? translate('Hide text') : translate('Show text')}</button>
+      <button class="btn primary block" id="talk-next">${translate('Next')}</button>
     </div>`;
   app.querySelector('#talk-play')!.addEventListener('click', () => playCurrentTalk());
   app.querySelector('#talk-slow')!.addEventListener('click', () => playCurrentTalk(0.6));
@@ -1997,15 +2029,15 @@ function renderReviewStart() {
   const bad = Object.keys(done).length - ok;
   const approved = vocab.entries.filter((e) => e.review === 'approved').length;
   app.innerHTML = `
-    <header class="sub-top"><a class="back-link" href="#settings">${icon.back()} Settings</a></header>
-    <header class="page-head"><div><h1>Review sentences</h1><p class="sub">For a Korean speaker · ${approved}/${vocab.entries.length} words checked so far</p></div></header>
+    <header class="sub-top"><a class="back-link" href="#settings">${icon.back()} ${t('Settings')}</a></header>
+    <header class="page-head"><div><h1>${t('Review sentences')}</h1><p class="sub">${t('For a Korean speaker · {a}/{b} words checked so far', { a: approved, b: vocab.entries.length })}</p></div></header>
     <section class="card">
       <p>이 앱의 예문은 아직 원어민 검토를 받지 않았어요. 단어마다 예문과 대화가 자연스러운지 봐 주세요.</p>
-      <p class="muted">These sentences haven't been checked by a native speaker yet. For each word, tap <b>All natural</b>, or tap any sentence that sounds wrong (grammar, word choice, politeness, or the English meaning), add a note if you like, and save. When you've done some, export the file and send it back.</p>
-      <p class="rv-count">This phone: <b>${ok}</b> natural · <b>${bad}</b> with problems</p>
+      <p class="muted">${t("These sentences haven't been checked by a native speaker yet. For each word, tap <b>All natural</b>, or tap any sentence that sounds wrong (grammar, word choice, politeness, or the English meaning), add a note if you like, and save. When you've done some, export the file and send it back.")}</p>
+      <p class="rv-count">${t('This phone: <b>{a}</b> natural · <b>{b}</b> with problems', { a: ok, b: bad })}</p>
       <div class="g-done-actions">
-        <a class="btn primary block" href="#review=next">${Object.keys(done).length ? 'Continue' : 'Start'}</a>
-        ${Object.keys(done).length ? '<button class="btn block" id="rv-export">Export review file</button>' : ''}
+        <a class="btn primary block" href="#review=next">${Object.keys(done).length ? t('Continue') : t('Start')}</a>
+        ${Object.keys(done).length ? `<button class="btn block" id="rv-export">${t('Export review file')}</button>` : ''}
       </div>
     </section>`;
   app.querySelector('#rv-export')?.addEventListener('click', () => {
@@ -2021,7 +2053,7 @@ function startReview(arg?: string) {
   if (!arg) return renderReviewStart();
   const e = nextToReview(vocab.entries, reviewsDone(), rv.skipped);
   if (!e) {
-    app.innerHTML = `<section class="card done"><h1>All done</h1><p>Every word on this phone has been checked. Export the file from the start page.</p><a class="btn primary block" href="#review">Back</a></section>`;
+    app.innerHTML = `<section class="card done"><h1>${t('All done')}</h1><p>${t('Every word on this phone has been checked. Export the file from the start page.')}</p><a class="btn primary block" href="#review">${t('Back')}</a></section>`;
     return;
   }
   rv = { ...rv, id: e.id, flagged: new Set(), note: '' };
@@ -2035,11 +2067,11 @@ function renderReviewEntry() {
   const left = vocab.entries.filter((x) => x.review !== 'approved' && !reviewsDone()[x.id]).length;
   app.innerHTML = `
     <header class="quiz-top">
-      <a class="icon-btn" href="#review" aria-label="Stop reviewing">${icon.close()}</a>
-      <span class="rv-left">${left.toLocaleString()} words left</span>
+      <a class="icon-btn" href="#review" aria-label="${t('Stop reviewing')}">${icon.close()}</a>
+      <span class="rv-left">${t('{n} words left', { n: left })}</span>
     </header>
     <section class="card">
-      <p class="eyebrow">Unit ${e.unit} · tap a sentence that sounds wrong</p>
+      <p class="eyebrow">${t('Unit {n}', { n: e.unit })} · ${t('tap a sentence that sounds wrong')}</p>
       ${wordHeader(e, false)}
       <p class="meta">${esc(e.rom)} · ${esc(e.senses.map((s) => glossText(s.gloss)).join(' / '))}</p>
       <ul class="rv-list">${sentences
@@ -2049,11 +2081,11 @@ function renderReviewEntry() {
           </button></li>`,
         )
         .join('')}</ul>
-      <label class="rv-note">Note (optional) · 메모<textarea id="rv-note" rows="2" placeholder="e.g. 더 자연스러운 표현: …">${esc(rv.note)}</textarea></label>
+      <label class="rv-note">${t('Note (optional)')} · 메모<textarea id="rv-note" rows="2" placeholder="${t('e.g.')} 더 자연스러운 표현: …">${esc(rv.note)}</textarea></label>
     </section>
     <div class="next-bar talk-bar">
-      <button class="btn block" id="rv-skip">Skip</button>
-      <button class="btn primary block" id="rv-save">${rv.flagged.size ? `Save ${rv.flagged.size} problem${rv.flagged.size === 1 ? '' : 's'}` : 'All natural'}</button>
+      <button class="btn block" id="rv-skip">${t('Skip')}</button>
+      <button class="btn primary block" id="rv-save">${rv.flagged.size ? tn(rv.flagged.size, 'Save {n} problem', 'Save {n} problems') : t('All natural')}</button>
     </div>`;
   app.querySelectorAll<HTMLButtonElement>('[data-rv]').forEach((b) =>
     b.addEventListener('click', () => {
@@ -2165,8 +2197,60 @@ document.addEventListener('click', async (ev) => {
   }
 });
 
+// ---------- language ----------
+
+/**
+ * Languages offered on the first-launch picker and in Settings. A language is added here once
+ * stage 1 of it is complete (app text, every meaning and note, unit titles, grammar). Until then
+ * it can be tried by opening the app with #lang=zh.
+ */
+const OFFERED: Lang[] = ['en'];
+const LANG_NAME: Record<Lang, string> = { en: 'English', zh: '简体中文' };
+
+async function chooseLang(l: Lang) {
+  await commit({ ...progress, settings: { ...progress.settings, lang: l } });
+  // The word data is loaded in the chosen language, so start again.
+  location.hash = '#home';
+  location.reload();
+}
+
+/** Settings row, shown once there is a choice (or when a language is being tried). */
+function langRowHtml(): string {
+  const langs = OFFERED.includes(lang()) ? OFFERED : [...OFFERED, lang()];
+  if (langs.length < 2) return '';
+  return `<p class="section-label">${t('Language')} · Language · 语言</p>
+    <div class="group"><div class="row-stack">
+      <div class="row-text"><b>${t('Meanings and app text in')}</b><span>${t('Korean is always shown. This is the language for meanings, notes and buttons.')}</span></div>
+      <div class="segmented" role="radiogroup" aria-label="${t('Language')}">${langs
+        .map((l) => `<button role="radio" aria-checked="${lang() === l}" data-lang="${l}">${LANG_NAME[l]}</button>`)
+        .join('')}</div>
+    </div></div>`;
+}
+
+/** First launch: choose the language before anything else. */
+function renderLangPicker() {
+  document.body.classList.add('in-quiz');
+  app.innerHTML = `
+    <section class="card lang-pick">
+      <h1 lang="ko">한국어</h1>
+      <p>Choose your language<br><span lang="zh-Hans">请选择你的语言</span></p>
+      <div class="lang-options">${OFFERED.map(
+        (l) => `<button class="btn block${l === 'en' ? '' : ' primary'}" data-pick-lang="${l}">${LANG_NAME[l]}</button>`,
+      ).join('')}</div>
+      <p class="muted">You can change this later in Settings · 之后可以在“设置”中更改</p>
+    </section>`;
+  app.querySelectorAll<HTMLButtonElement>('[data-pick-lang]').forEach((b) =>
+    b.addEventListener('click', () => {
+      document.body.classList.remove('in-quiz');
+      chooseLang(b.dataset.pickLang as Lang);
+    }),
+  );
+}
+
+const fetchJson = (url: string) => fetch(url).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+
 async function boot() {
-  app.innerHTML = '<p class="loading">불러오는 중… Loading…</p>';
+  app.innerHTML = '<p class="loading">불러오는 중… Loading… 加载中…</p>';
   const [v, l, p, b, g] = await Promise.all([
     fetch('./vocab.json').then((r) => r.json()),
     fetch('./levels.json').then((r) => r.json()),
@@ -2179,6 +2263,25 @@ async function boot() {
   levels = l;
   progress = p;
   breakdown = b;
+  // Trying a language that isn't offered yet: #lang=zh (or #lang=en to go back).
+  const asked = location.hash.match(/^#lang=(\w+)$/)?.[1] as Lang | undefined;
+  if (asked === 'en' || asked === 'zh') {
+    progress = { ...progress, settings: { ...progress.settings, lang: asked } };
+    await saveProgress(progress);
+    history.replaceState(null, '', '#home');
+  }
+  // Topic keywords come from the English unit titles, so take them before any translation.
+  topics = unitTopics(levels.units);
+  const chosen: Lang = progress.settings.lang ?? 'en';
+  await setLang(chosen);
+  if (chosen !== 'en') {
+    const [zv, zl, zg] = await Promise.all([fetchJson(`./${chosen}/vocab.json`), fetchJson(`./${chosen}/levels.json`), fetchJson(`./${chosen}/grammar.json`)]);
+    applyVocabOverlay(vocab.entries, zv ?? {});
+    if (zl) applyLevelsOverlay(levels, zl);
+    if (zg) applyGrammarOverlay(grammar, zg);
+    const cov = vocabCoverage(vocab.entries, zv ?? {});
+    if (cov.missing.length) console.info(`${chosen}: ${cov.missing.length} of ${cov.senses} meanings not translated yet`);
+  }
   for (const e of vocab.entries)
     for (const s of e.senses) {
       s.examples.forEach((ex, i) => {
@@ -2193,14 +2296,21 @@ async function boot() {
       );
     }
   cards = allCards(vocab.entries);
-  topics = unitTopics(levels.units);
-  // Tab bar icons.
+  // Tab bar labels and icons.
   const tabIcons: Record<string, () => string> = { home: icon.home, words: icon.book, grammar: icon.grammar, read: icon.reader, settings: icon.gear };
-  document.querySelectorAll<HTMLAnchorElement>('#tabs a').forEach((a) => a.insertAdjacentHTML('afterbegin', tabIcons[a.dataset.tab!]?.() ?? ''));
+  const tabNames: Record<string, string> = { home: tk('Home'), words: tk('Words'), grammar: tk('Grammar'), read: tk('Read'), settings: tk('Settings') };
+  document.querySelectorAll<HTMLAnchorElement>('#tabs a').forEach((a) => {
+    a.textContent = t(tabNames[a.dataset.tab!] ?? a.textContent ?? '');
+    a.insertAdjacentHTML('afterbegin', tabIcons[a.dataset.tab!]?.() ?? '');
+  });
+  window.addEventListener('hashchange', () => route());
+  if (!progress.settings.lang && OFFERED.length > 1) {
+    renderLangPicker();
+    return;
+  }
   onVoicesChanged(() => {
     if (location.hash === '#settings') route(false);
   });
-  window.addEventListener('hashchange', () => route());
   route();
   persisted = await requestPersistence();
   // Refresh the "word right now" when the app comes back to the foreground.
@@ -2216,7 +2326,7 @@ async function registerOffline() {
     await navigator.serviceWorker.ready;
     // Store everything this page loaded so the app opens in airplane mode.
     const urls = performance.getEntriesByType('resource').map((r) => r.name).filter((u) => u.startsWith(location.origin));
-    const cache = await caches.open('korean-vocab-v3');
+    const cache = await caches.open('korean-vocab-v5');
     await cache.addAll([...new Set([location.href.split('#')[0], ...urls])]);
   } catch (e) {
     console.warn('Offline support unavailable', e);
@@ -2224,5 +2334,5 @@ async function registerOffline() {
 }
 
 boot().then(registerOffline).catch((e) => {
-  app.innerHTML = `<section class="card"><p>Could not load the word list. ${esc(String(e))}</p></section>`;
+  app.innerHTML = `<section class="card"><p>${t('Could not load the word list.')} ${esc(String(e))}</p></section>`;
 });
