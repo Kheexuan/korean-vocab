@@ -7,7 +7,8 @@
 //   spell     – read the English meaning and example, type the Korean word;
 //   dictation – hear a word, type it;
 //   phrase    – hear a short sentence, type it all.
-import { buildSentenceQuestion, glossText, normaliseKo, type Rng, type Topics } from './quiz';
+import { buildSentenceQuestion, courseScript, glossText, normaliseTyped, type Rng, type Topics } from './quiz';
+import { checkTypedZh, hasHan, normaliseHan, pinyinPlain } from './pinyin';
 import type { CardRef, DialogueLine } from './types';
 
 export type ListenKind = 'word' | 'sentence' | 'dialogue' | 'spell' | 'dictation' | 'phrase';
@@ -35,6 +36,8 @@ const FINAL_SOUND = [0, 1, 1, 1, 4, 4, 4, 7, 8, 1, 16, 8, 8, 8, 17, 8, 16, 17, 1
 
 /** Syllables as [initial, vowel, final] jamo indexes; non-Hangul characters are skipped. */
 export function syllables(text: string): [number, number, number][] {
+  // Chinese: one character = one syllable; two characters differ by 1 when they are not the same.
+  if (courseScript() === 'zh') return [...normaliseHan(text)].map((c) => [c.codePointAt(0)!, 0, 0]);
   const out: [number, number, number][] = [];
   for (const ch of text) {
     const c = ch.charCodeAt(0) - BASE;
@@ -82,13 +85,16 @@ function shuffle<T>(items: T[], rng: Rng): T[] {
 /** Every single-word lemma, prepared once: syllables and sound key, grouped by length. */
 export type WordBank = Map<number, { l: string; syl: [number, number, number][]; key: string }[]>;
 
-export function wordBank(lemmas: string[]): WordBank {
+/** `roms` (pinyin, same order as `lemmas`) is needed in the Chinese course, where it gives the sound key. */
+export function wordBank(lemmas: string[], roms: string[] = []): WordBank {
   const bank: WordBank = new Map();
-  for (const l of new Set(lemmas)) {
-    if (l.includes(' ')) continue;
+  const seen = new Set<string>();
+  for (const [i, l] of lemmas.entries()) {
+    if (l.includes(' ') || seen.has(l)) continue;
+    seen.add(l);
     const syl = syllables(l);
     if (!bank.has(syl.length)) bank.set(syl.length, []);
-    bank.get(syl.length)!.push({ l, syl, key: soundKey(l) });
+    bank.get(syl.length)!.push({ l, syl, key: courseScript() === 'zh' ? pinyinPlain(roms[i] ?? '') : soundKey(l) });
   }
   return bank;
 }
@@ -97,7 +103,8 @@ export function wordBank(lemmas: string[]): WordBank {
 export function buildWordItem(card: CardRef, bank: WordBank, rng: Rng): ListenItem {
   const word = card.entry.lemma;
   const syl = syllables(word);
-  const key = soundKey(word);
+  // Chinese: words with the same pinyin (tones aside) could sound alike, so they are never options.
+  const key = courseScript() === 'zh' ? pinyinPlain(card.entry.rom) : soundKey(word);
   const pron = card.entry.pron ? soundKey(card.entry.pron) : key;
   // Same number of syllables first; fall back to one more or fewer for rare lengths.
   let same = (bank.get(syl.length) ?? []).filter((w) => w.l !== word && w.key !== key && w.key !== pron);
@@ -173,9 +180,11 @@ export function buildDictationItem(card: CardRef): ListenItem {
  * (낫다 for 낮다): not counted as right, but the learner is told their ear was right.
  */
 export function checkDictation(typed: string, word: string, pron?: string): 'right' | 'sound' | 'wrong' {
-  const t = normaliseKo(typed);
+  // Chinese: `pron` is the word's pinyin; the characters or the pinyin (tones optional) are right.
+  if (courseScript() === 'zh') return checkTypedZh(typed, { lemma: word, rom: pron ?? '' }) === 'wrong' ? 'wrong' : 'right';
+  const t = normaliseTyped(typed);
   if (!t) return 'wrong';
-  if (t === normaliseKo(word)) return 'right';
+  if (t === normaliseTyped(word)) return 'right';
   const key = soundKey(t);
   return key && (key === soundKey(word) || (pron && key === soundKey(pron))) ? 'sound' : 'wrong';
 }
@@ -186,6 +195,10 @@ export const PHRASE_MAX = 14;
 
 export function typeable(ko: string): boolean {
   if (/[0-9A-Za-z]/.test(ko)) return false;
+  if (courseScript() === 'zh') {
+    const n = normaliseHan(ko).length;
+    return n >= 3 && n <= 12;
+  }
   const n = syllables(ko).length;
   return n >= PHRASE_MIN && n <= PHRASE_MAX;
 }
@@ -224,9 +237,9 @@ export interface PhraseResult {
  * but the learner sees they nearly had it). `marks` shows which syllables of the sentence were missed.
  */
 export function checkPhrase(typed: string, target: string): PhraseResult {
-  const t = [...normaliseKo(typed)];
+  const t = [...normaliseTyped(typed)];
   const chars = [...target.normalize('NFC')];
-  const isSyl = (c: string) => /[가-힣]/.test(c);
+  const isSyl = (c: string) => (courseScript() === 'zh' ? hasHan(c) : /[가-힣]/.test(c));
   const goal = chars.filter(isSyl);
   // Longest common subsequence of syllables: the target syllables it keeps were heard right.
   const L: number[][] = Array.from({ length: goal.length + 1 }, () => new Array(t.length + 1).fill(0));
@@ -248,7 +261,7 @@ export function checkPhrase(typed: string, target: string): PhraseResult {
   const errors = Math.max(goal.length, t.length) - right;
   const verdict = exact
     ? 'right'
-    : t.length && soundKey(t.join('')) === soundKey(goal.join(''))
+    : courseScript() === 'ko' && t.length && soundKey(t.join('')) === soundKey(goal.join(''))
       ? 'sound'
       : t.length && errors * 5 <= goal.length
         ? 'close'
@@ -268,7 +281,7 @@ export const SPELL_PLAN: ListenKind[] = Array(10).fill('spell');
  * wrong options drawn from `pool` (every card in the app). A word is asked at most once.
  */
 export function buildListenTest(source: CardRef[], pool: CardRef[], rng: Rng = Math.random, topics?: Topics, plan: ListenKind[] = TEST_PLAN): ListenItem[] {
-  const bank = wordBank(pool.map((c) => c.entry.lemma));
+  const bank = wordBank(pool.map((c) => c.entry.lemma), pool.map((c) => c.entry.rom));
   const order = shuffle(source, rng);
   const used = new Set<string>();
   const items: ListenItem[] = [];

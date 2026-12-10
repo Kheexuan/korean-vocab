@@ -1,6 +1,8 @@
 // Builds multiple-choice questions. Wrong options are chosen so they can never also be
 // a correct answer: other meanings of the same spelling, linked words and synonyms are excluded.
 import { dialogueExample, type CardRef, type Example } from './types';
+import type { CourseId } from './course';
+import { checkTypedZh, normaliseHan } from './pinyin';
 
 /** ko-en: pick the word's meaning; en-ko: pick the Korean word; sentence: pick the sentence's translation. */
 export type Direction = 'ko-en' | 'en-ko' | 'sentence';
@@ -196,6 +198,18 @@ export function pickMode(isNew: boolean, listening: boolean, rng: Rng = Math.ran
   return rest < 0.35 ? 'sentence' : rest < 0.7 ? 'en-ko' : 'write';
 }
 
+/** Which course's script typed answers are in (set once at start). */
+let script: CourseId = 'ko';
+export function setCourseScript(c: CourseId): void {
+  script = c;
+}
+export const courseScript = (): CourseId => script;
+
+/** A typed answer reduced to the letters that count: Hangul in Korean, characters in Chinese. */
+export function normaliseTyped(text: string): string {
+  return script === 'zh' ? normaliseHan(text) : normaliseKo(text);
+}
+
 /** Hangul only: drops spaces, punctuation and anything typed in Latin letters. */
 export function normaliseKo(text: string): string {
   return text.normalize('NFC').replace(/[^가-힣ㄱ-ㆎ]/g, '');
@@ -211,11 +225,12 @@ const plainGloss = (g: string) => g.toLowerCase().replace(/\([^)]*\)/g, '').repl
  * and the learner is shown which word was wanted. `related` is not used: it also links opposites.
  */
 export function checkTyped(typed: string, card: CardRef, pool: CardRef[]): TypedResult {
-  const t = normaliseKo(typed);
+  if (script === 'zh' && checkTypedZh(typed, card.entry) !== 'wrong') return { verdict: 'right' };
+  const t = normaliseTyped(typed);
   if (!t) return { verdict: 'wrong' };
-  if (t === normaliseKo(card.entry.lemma)) return { verdict: 'right' };
+  if (t === normaliseTyped(card.entry.lemma)) return { verdict: 'right' };
   const wanted = new Set(card.sense.gloss.map(plainGloss));
-  const other = pool.find((o) => o.entry.id !== card.entry.id && normaliseKo(o.entry.lemma) === t && o.sense.gloss.some((g) => wanted.has(plainGloss(g))));
+  const other = pool.find((o) => o.entry.id !== card.entry.id && normaliseTyped(o.entry.lemma) === t && o.sense.gloss.some((g) => wanted.has(plainGloss(g))));
   return other ? { verdict: 'also', lemma: other.entry.lemma } : { verdict: 'wrong' };
 }
 

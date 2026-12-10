@@ -1,6 +1,7 @@
 // Saves learning progress on the phone in IndexedDB. Home-screen web apps on iOS keep
 // IndexedDB, but we also ask for persistent storage and offer a JSON export as a backup.
 import { emptyProgress, type Progress } from '../../core/srs';
+import type { CourseId } from '../../core/course';
 
 const DB = 'korean-vocab';
 const STORE = 'kv';
@@ -15,11 +16,11 @@ function open(): Promise<IDBDatabase> {
   });
 }
 
-export async function loadProgress(): Promise<Progress> {
+export async function loadProgress(key = KEY): Promise<Progress> {
   try {
     const db = await open();
     const value = await new Promise<Progress | undefined>((resolve, reject) => {
-      const req = db.transaction(STORE).objectStore(STORE).get(KEY);
+      const req = db.transaction(STORE).objectStore(STORE).get(key);
       req.onsuccess = () => resolve(req.result);
       req.onerror = () => reject(req.error);
     });
@@ -29,14 +30,37 @@ export async function loadProgress(): Promise<Progress> {
   }
 }
 
-export async function saveProgress(p: Progress): Promise<void> {
+export async function saveProgress(p: Progress, key = KEY): Promise<void> {
   const db = await open();
   await new Promise<void>((resolve, reject) => {
     const tx = db.transaction(STORE, 'readwrite');
-    tx.objectStore(STORE).put(p, KEY);
+    tx.objectStore(STORE).put(p, key);
     tx.oncomplete = () => resolve();
     tx.onerror = () => reject(tx.error);
   });
+}
+
+/** Settings about the person or device, shared by every course; they are kept in the Korean record. */
+export const APP_WIDE = ['lang', 'dailyGoal', 'pinyin'] as const;
+
+/** The app-wide settings of a progress record (only the ones that are set). */
+export function appWidePart(p: Progress): Partial<Progress['settings']> {
+  const out: Partial<Progress['settings']> = {};
+  for (const k of APP_WIDE) if (p.settings[k] !== undefined) (out as Record<string, unknown>)[k] = p.settings[k];
+  return out;
+}
+
+/** Another course's progress with the app-wide settings taken from the Korean record. */
+export function withAppWide(course: Progress, korean: Progress): Progress {
+  const settings = { ...course.settings };
+  for (const k of APP_WIDE) delete settings[k];
+  return { ...course, settings: { ...settings, ...appWidePart(korean) } };
+}
+
+/** 'ok' when a backup file belongs to the open course, otherwise the course it belongs to. Files from before courses existed are Korean. */
+export function importCheck(raw: unknown, course: CourseId): 'ok' | CourseId {
+  const from: CourseId = (raw as { course?: string } | null)?.course === 'zh' ? 'zh' : 'ko';
+  return from === course ? 'ok' : from;
 }
 
 /** Accepts older or imported files and fills in anything missing. */

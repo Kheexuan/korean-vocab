@@ -1,10 +1,14 @@
 // Shapes of data/vocab.json and data/levels.json. Shared by the web app, tests and
 // (later) a native app. No DOM code in core/.
 
-export type SpeechLevel = 'haeyo' | 'hapsyo' | 'banmal';
+/** Korean speech levels; 'neutral' for languages without them (Chinese). */
+export type SpeechLevel = 'haeyo' | 'hapsyo' | 'banmal' | 'neutral';
 
 export interface Example {
+  /** The sentence in the language being learned (Korean or Chinese). */
   ko: string;
+  /** Romanization of the sentence (pinyin in the Chinese course). */
+  rom?: string;
   en: string;
   /** The exact text of the headword as it appears in `ko` (used for highlighting). */
   form: string;
@@ -16,6 +20,7 @@ export interface Example {
 export interface DialogueLine {
   s: 'A' | 'B';
   ko: string;
+  rom?: string;
   en: string;
 }
 
@@ -43,7 +48,7 @@ export interface Sense {
 /** The dialogue line that contains the word, as an Example (for quizzes and highlighting). */
 export function dialogueExample(d: Dialogue): Example {
   const line = d.lines.find((l) => l.ko.includes(d.form)) ?? d.lines[0];
-  return { ko: line.ko, en: line.en, form: d.form, level: d.level };
+  return { ko: line.ko, en: line.en, form: d.form, level: d.level, ...(line.rom ? { rom: line.rom } : {}) };
 }
 
 export interface Entry {

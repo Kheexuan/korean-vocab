@@ -7,8 +7,10 @@
 //  3. Rules that undo common verb and adjective endings (갔어요 → 가다, 고마워 → 고맙다).
 //     These are guesses and are marked `sure: false`.
 import type { Entry } from './types';
+import { isHanPiece, splitZh } from './zhsplit';
 
-export interface Part { f: string; g: string; id?: string }
+/** One piece of a word: form, meaning, entry id, and pinyin (`r`) in the Chinese course. */
+export interface Part { f: string; g: string; id?: string; r?: string }
 export interface WordParts { w: string; p: Part[] }
 export type Breakdown = Record<string, WordParts[]>;
 
@@ -301,4 +303,13 @@ export function analyse(text: string, index: ReaderIndex): Token[] {
   }
   other(text.length);
   return rankByContext(tokens, index);
+}
+
+/** Chinese text: split by longest match over every word shape the app knows, then link each piece. */
+export function analyseZh(text: string, index: ReaderIndex): Token[] {
+  return splitZh(text, new Set(index.surfaces.keys())).map((piece) => {
+    if (!isHanPiece(piece)) return { text: piece, kind: 'other' as const, ids: [], sure: false };
+    const known = index.surfaces.get(piece);
+    return known?.ids.length ? { text: piece, kind: 'word' as const, ids: known.ids, parts: known.parts, sure: true } : { text: piece, kind: 'word' as const, ids: [], parts: known?.parts, sure: false };
+  });
 }
