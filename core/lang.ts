@@ -14,7 +14,7 @@ export interface SenseZh { g: string[]; n?: string; x?: string[]; d?: string[][]
 export type VocabZh = Record<string, SenseZh | { n: string }>;
 
 export interface LevelsZh {
-  tiers: Record<string, { name?: string; goal?: string; curriculum?: string; milestones?: string[] }>;
+  tiers: Record<string, { name?: string; goal?: string; curriculum?: string; topik?: string; milestones?: string[] }>;
   units: Record<string, { title?: string; goal?: string }>;
 }
 
@@ -46,6 +46,7 @@ export function applyLevelsOverlay(levels: Levels, zh: LevelsZh): void {
     if (o.name) t.name = o.name;
     if (o.goal) t.goal = o.goal;
     if (o.curriculum) t.curriculum = o.curriculum;
+    if (o.topik) t.topik = o.topik;
     o.milestones?.forEach((g, i) => t.milestones[i] && g && (t.milestones[i].goal = g));
   }
   for (const u of levels.units) {

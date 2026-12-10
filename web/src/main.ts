@@ -1,6 +1,6 @@
 import './style.css';
 import { pickWord } from '../../core/pick';
-import { buildQuestion, buildSentenceQuestion, checkTyped, glossText, pickMode, typedHint, unitTopics, type Question, type Topics, type TypedResult } from '../../core/quiz';
+import { buildQuestion, buildSentenceQuestion, checkTyped, glossText, setGlossSeparator, pickMode, typedHint, unitTopics, type Question, type Topics, type TypedResult } from '../../core/quiz';
 import { isChecked, isMastered, isMature, knownWordIds, planSession, Rating, review, setLearned, streak, type Progress } from '../../core/srs';
 import { analyse, buildIndex, type ReaderIndex, type Token } from '../../core/reader';
 import { allCards, dialogueExample, type CardRef, type Dialogue, type Entry, type Example, type Levels, type Vocab } from '../../core/types';
@@ -2204,7 +2204,7 @@ document.addEventListener('click', async (ev) => {
  * stage 1 of it is complete (app text, every meaning and note, unit titles, grammar). Until then
  * it can be tried by opening the app with #lang=zh.
  */
-const OFFERED: Lang[] = ['en'];
+const OFFERED: Lang[] = ['en', 'zh'];
 const LANG_NAME: Record<Lang, string> = { en: 'English', zh: '简体中文' };
 
 async function chooseLang(l: Lang) {
@@ -2218,7 +2218,7 @@ async function chooseLang(l: Lang) {
 function langRowHtml(): string {
   const langs = OFFERED.includes(lang()) ? OFFERED : [...OFFERED, lang()];
   if (langs.length < 2) return '';
-  return `<p class="section-label">${t('Language')} · Language · 语言</p>
+  return `<p class="section-label">${lang() === 'zh' ? '语言 · Language' : 'Language · 语言'}</p>
     <div class="group"><div class="row-stack">
       <div class="row-text"><b>${t('Meanings and app text in')}</b><span>${t('Korean is always shown. This is the language for meanings, notes and buttons.')}</span></div>
       <div class="segmented" role="radiogroup" aria-label="${t('Language')}">${langs
@@ -2274,6 +2274,7 @@ async function boot() {
   topics = unitTopics(levels.units);
   const chosen: Lang = progress.settings.lang ?? 'en';
   await setLang(chosen);
+  if (chosen === 'zh') setGlossSeparator('；');
   if (chosen !== 'en') {
     const [zv, zl, zg] = await Promise.all([fetchJson(`./${chosen}/vocab.json`), fetchJson(`./${chosen}/levels.json`), fetchJson(`./${chosen}/grammar.json`)]);
     applyVocabOverlay(vocab.entries, zv ?? {});

@@ -33,8 +33,14 @@ export function glossWords(glosses: string[]): Set<string> {
   return out;
 }
 
+let glossSep = ', ';
+/** How meanings are joined for display: ', ' in English, '；' in Chinese. */
+export function setGlossSeparator(sep: string): void {
+  glossSep = sep;
+}
+
 export function glossText(glosses: string[]): string {
-  return glosses.join(', ');
+  return glosses.join(glossSep);
 }
 
 function overlaps(a: Set<string>, b: Set<string>): boolean {

@@ -7,7 +7,7 @@
 //   spell     – read the English meaning and example, type the Korean word;
 //   dictation – hear a word, type it;
 //   phrase    – hear a short sentence, type it all.
-import { buildSentenceQuestion, normaliseKo, type Rng, type Topics } from './quiz';
+import { buildSentenceQuestion, glossText, normaliseKo, type Rng, type Topics } from './quiz';
 import type { CardRef, DialogueLine } from './types';
 
 export type ListenKind = 'word' | 'sentence' | 'dialogue' | 'spell' | 'dictation' | 'phrase';
@@ -115,7 +115,7 @@ export function buildWordItem(card: CardRef, bank: WordBank, rng: Rng): ListenIt
     audio: [word],
     options,
     answerIndex: options.indexOf(word),
-    reveal: [{ s: 'A', ko: word, en: card.sense.gloss.join(', ') }, ...(ex ? [{ s: 'A' as const, ko: ex.ko, en: ex.en }] : [])],
+    reveal: [{ s: 'A', ko: word, en: glossText(card.sense.gloss) }, ...(ex ? [{ s: 'A' as const, ko: ex.ko, en: ex.en }] : [])],
   };
 }
 
@@ -145,11 +145,11 @@ export function buildSpellItem(card: CardRef): ListenItem {
     kind: 'spell',
     card,
     target: word,
-    clue: { gloss: card.sense.gloss.join(', '), en: ex?.en || undefined },
+    clue: { gloss: glossText(card.sense.gloss), en: ex?.en || undefined },
     audio: [],
     options: [],
     answerIndex: -1,
-    reveal: [{ s: 'A', ko: word, en: card.sense.gloss.join(', ') }, ...(ex ? [{ s: 'A' as const, ko: ex.ko, en: ex.en }] : [])],
+    reveal: [{ s: 'A', ko: word, en: glossText(card.sense.gloss) }, ...(ex ? [{ s: 'A' as const, ko: ex.ko, en: ex.en }] : [])],
   };
 }
 
@@ -164,7 +164,7 @@ export function buildDictationItem(card: CardRef): ListenItem {
     audio: [word],
     options: [],
     answerIndex: -1,
-    reveal: [{ s: 'A', ko: word, en: card.sense.gloss.join(', ') }, ...(ex ? [{ s: 'A' as const, ko: ex.ko, en: ex.en }] : [])],
+    reveal: [{ s: 'A', ko: word, en: glossText(card.sense.gloss) }, ...(ex ? [{ s: 'A' as const, ko: ex.ko, en: ex.en }] : [])],
   };
 }
 

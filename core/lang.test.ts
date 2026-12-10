@@ -93,3 +93,17 @@ describe('levels and grammar overlays', () => {
     expect(p.examples[0].ko).toBe(ko);
   });
 });
+
+describe('Chinese data (stage 1: offered to learners, so it must be complete)', () => {
+  it('has every meaning and note, every unit title and every grammar point', () => {
+    const zhVocab = load<VocabZh>('../data/zh/vocab.json');
+    expect(vocabCoverage(fresh(), zhVocab).missing).toEqual([]);
+    const lv = load<Levels>('../data/levels.json');
+    const zhLevels = load<{ tiers: Record<string, unknown>; units: Record<string, { title: string; goal: string }> }>('../data/zh/levels.json');
+    expect(lv.units.filter((u) => !zhLevels.units[u.id]?.title || !zhLevels.units[u.id]?.goal).map((u) => u.id)).toEqual([]);
+    expect(lv.tiers.filter((t) => !zhLevels.tiers[t.id]).map((t) => t.id)).toEqual([]);
+    const g = load<Grammar>('../data/grammar.json');
+    const zhGrammar = load<Record<string, unknown>>('../data/zh/grammar.json');
+    expect(g.points.filter((p) => !zhGrammar[p.id]).map((p) => p.id)).toEqual([]);
+  });
+});
