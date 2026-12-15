@@ -153,10 +153,13 @@ describe('Scriptable widget', () => {
     const page = env.html();
     const entry = pickWord(vocab.entries, new Date());
     const plain = page.replace(/<\/?mark>/g, '');
+    // The page escapes HTML, so quotes in a sentence (할머니께 "먹어요" 대신 …) appear as &quot;. The word shown
+    // depends on the time, so an unescaped check only failed when such a word came up.
+    const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
     for (const s of entry.senses) {
-      expect(plain).toContain(s.gloss[0].replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'));
-      for (const ex of s.examples) expect(plain).toContain(ex.ko);
-      for (const d of s.dialogues ?? []) for (const l of d.lines) expect(plain).toContain(l.ko);
+      expect(plain).toContain(esc(s.gloss[0]));
+      for (const ex of s.examples) expect(plain).toContain(esc(ex.ko));
+      for (const d of s.dialogues ?? []) for (const l of d.lines) expect(plain).toContain(esc(l.ko));
     }
     expect(page).toContain(`#word=${entry.id}`);
   });
