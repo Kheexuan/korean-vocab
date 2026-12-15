@@ -51,10 +51,13 @@ describe('grammar data', () => {
       if (list) list.push(x);
       else byForm.set(x.f, [x]);
     }
+    // -긴 하다 is rare in the sentences: until 2026-12-15 most of its matches were the analyser reading -어야 하다 and
+    // the short topic ㄴ (건, 처음엔) as -긴 하다. Sentences are never written just to reach the bar, so it has a lower one.
+    const RARE: Record<string, number> = { 'gin-hada': 10 };
     for (const p of points) {
       const forms = new Set(p.tags.map((t) => t.f));
       const hits = [...forms].flatMap((f) => byForm.get(f) ?? []).filter((x) => p.tags.some((t) => tagMatches(t, x)));
-      expect(hits.length, p.id).toBeGreaterThanOrEqual(50);
+      expect(hits.length, p.id).toBeGreaterThanOrEqual(RARE[p.id] ?? 50);
     }
   });
 });

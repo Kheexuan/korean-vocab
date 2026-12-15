@@ -1,0 +1,1668 @@
+# Analyser mis-reads flagged in the 2026-12-15 gloss review (sentence key TAB note). Some are fixed by rules in tools/breakdown.py; see HANDOFF.md.
+w004:s1:d0:0	split wrong: 들어 here is 들다 (to carry), not 듣다 (to listen)
+w017:s1:d0:0	split wrong: 가는데 is 가다 + -는데 (background), not -는 + 데 (place)
+w035:s1:d0:1	split wrong: 세일해서 is 세일하다 (to have a sale), not 세 (three) + 일하다 (to work)
+w042:s1:d0:1	split wrong: 있는데 is 있다 + -는데 (background), not -는 + 데 (place)
+w064:s1:d0:0	split wrong: 가는데 is 가다 + -는데 (background), not -는 + 데 (place)
+w076:s2:d0:1	split wrong: 듣는데 is 듣다 + -는데 (background), not -는 + 데 (place)
+w132:s1:d0:1	split wrong: 가거나 is split as 가 + 이다 + -거나; it is 가다 + -거나 (go or)
+w133:s1:d0:1	split wrong: 버틸 만해요 is -ㄹ 만하다 (worth / bearable), but the starred parts are glossed as 만에 (for the first time in) and 뻔하다 (almost did)
+w140:s1:d0:1	split wrong: 사는데 here is 살다 (to live) + -는데, not 사다 (to buy) + -는 + 데 (place)
+w141:s1:d0:0	split wrong: 좋은데 is 좋다 + -은데 (background), not -은 + 데 (place)
+w151:s1:d0:0	split wrong: 없는데 is 없다 + -는데 (background), not -는 + 데 (place)
+w154:s1:0	ending: 찾으세요 is a polite question/statement here, but the starred -으세요 is glossed "please … (polite request)"
+w093:s2:1	ending: 좋으세요 is an honorific statement, but the starred -으세요 is glossed "please … (polite request)"
+w084:s1:d0:1	ending: 할 in 줄여야 할 것 같아요 is -어야 하다 (have to), but the starred 하다 is glossed "(-긴 하다) it is … (but)"
+w117:s1:d0:1	ending: 하는 in 끝내야 하는 is -어야 하다 (have to), but the starred 하다 is glossed "(-긴 하다) it is … (but)"
+w199:s1:d0:1	split wrong: 산 줄 알았어요 is -ㄴ 줄 알다 'thought (wrongly) that', not -ㄹ 줄 알다 'know how to' (the * gloss on 줄 is the wrong pattern)
+w205:s1:1	split wrong: 들었어요 here is 들다 'to be inside/contain', not 듣다 'to hear'
+w225:s1:d0:0	split wrong: 등산하는데 is -는데 (background), not -는 + 데 'place'
+w227:s1:d0:1	split wrong: 여름엔 = 여름에는 (에 + topic marker 는); the * gloss on ㄴ '(-긴 하다)' is wrong
+w275:s1:d0:1	split wrong: 좋은데 is -은데 (background), not -은 + 데 'place'
+w284:s1:d0:1	split wrong: 선생님이 — 이 is the subject marker, not 이 'this'
+w286:s2:d0:1	the * gloss on 알았어's -어 says 'joins two verbs'; it is the casual ending (반말)
+w288:s1:d0:1	split wrong: 좋아하실 is 좋아하다 'to like' + -시 + -ㄹ; 하다 here is not -긴 하다
+w290:s1:d0:1	아무 데나: the * gloss on 나 ('as much as, a whole …') is the wrong sense; here -나 = 'any … at all'
+w291:s1:d0:0	split wrong: 들어 here is 들다 'to lift', not 듣다 'to hear'
+w299:s1:d0:1	the * gloss on 알았어's -어 says 'joins two verbs'; it is the casual ending (반말)
+w303:s1:0	split wrong: 사세요 here is 살다 'to live' + -세요, not 사다 'to buy'
+w305:s1:d0:1	the * gloss on 당연하지's -지 ('I wonder') is the wrong sense; here it is the casual 'of course' -지
+w316:s1:d0:1	split wrong: 언제든지 is 언제 + -든지 'any time at all'; there is no 이다 in it
+w319:s1:d0:0	the * gloss on 어떠세요's -으세요 ('please … (polite request)') is wrong; it is the honorific question ending
+w344:s1:d0:1	split wrong: 맛있는데 is -는데 (background), not -는 + 데 'place'
+w347:s1:d0:1	split wrong: 이번엔 = 이번에는 (에 + topic marker 는); the * gloss on ㄴ '(-긴 하다)' is wrong
+w351:s1:0	split wrong: 갖다 here is short for 가져다 (가지다 + -어다) in 갖다 주다 'bring'; the * gloss on -다 '(갔다 오다)' is wrong
+w352:s1:d0:1	split wrong: 갖다 here is short for 가져다 (가지다 + -어다) in 갖다 드리다 'bring'; the * gloss on -다 '(갔다 오다)' is wrong
+w424:s1:d0:1	split wrong: 세일해서 is 세일하다 (to be on sale) + -어서, not 세 (three) + 일하다 (to work)
+w444:s1:d0:0	split wrong: 살까요 is 사다 (to buy) + -ㄹ까요, not 살다 (to live)
+w452:s1:d0:1	split wrong: 들어요 is 들다 (to lift) + -어요, not 듣다 (to listen)
+w469:s1:d0:0	split wrong: 저 here is 'I' (polite), not 'that (over there)'
+w487:s1:d0:0	split wrong: 집들이 is one noun (housewarming party), not 집 + plural 들 + subject 이
+w494:s1:d0:1	split wrong: 손님 is one word (guest), not 손 (hand) + 님
+w509:s1:d0:1	split wrong: 맞는데 is 맞다 + -는데 (but), not -는 + 데 (place)
+w519:s1:d0:1	split wrong: 아세요 is 알다 (to know) + -세요, not 아 (ah, oh)
+w526:s1:0	split wrong: 손님 is one word (customer), not 손 (hand) + 님
+w550:s1:d0:1	split wrong: 들어 is 들다 (to carry), not 듣다 (to listen)
+w559:s2:d0:1	split wrong: 걸었는데 is 걸다 (to make a call), not 걷다 (to walk)
+w569:s1:d0:0	split wrong: 개인적인 is 개인적 (personal) + 이다 + -ㄴ; the 적 is missing
+w583:s1:d0:1	split wrong: 좋아하게 됐어요 is -게 되다 (come to), so -게 is not '-ly' here
+w594:s1:d0:1	split wrong: first 알았어 ends in the casual ending -어, not the joining -어
+w607:s1:d0:1	split wrong: 갖다주면 is 갖다주다 (to take/bring to someone) + -면; the -다 is not the -다 of 갔다 오다
+w630:s1:d0:0	split wrong: 어떠세요 is 어떻다 + honorific -(으)시 + -어요, not the '-으세요 please' request ending
+w631:s1:d0:0	split wrong: 건 = 것은 (거 + topic marker ㄴ), not ㄴ of -긴 하다
+w635:s1:d0:0	split wrong: 살 is 사다 (to buy) + -ㄹ, not 살다 (to live)
+w638:s1:d0:0	split wrong: 편찮으세요 is honorific -(으)시 + -어요 (a question), not the '-으세요 please' request ending
+w668:s1:d0:1	split note: 년생 = 년 + 생 'born (in the year)', not 생 'student'
+w688:s1:d0:1	split wrong: second 들어요 (햇빛도 잘 들어요) is 들다 'to come in', not 듣다
+w689:s1:d0:1	split wrong: 건 = 것은 (거 + topic marker ㄴ), not ㄴ of -긴 하다
+w690:s1:d0:1	split wrong: 좋은데 is 좋다 + -은데 '… but', not -은 + 데 'place'
+w712:s1:d0:0	split wrong: 어제 is one word 'yesterday', not 어 'huh' + 저 'I' + 의 'possessive'
+w748:s1:d0:1	split wrong: 처음엔 = 처음에는 (에 + topic marker ㄴ), not ㄴ of -긴 하다
+w753:s1:d0:0	split wrong: 없는데 is 없다 + -는데 '… but', not -는 + 데 'place'
+w762:s1:d0:1	gloss of -ㄴ지 is off here: 그런지 = 'maybe because of that' (-아서 그런지), not '(무슨 … 인지) what …'
+w786:s1:d0:0	split wrong: 하는데요 here is -려고 하다 (to intend to), not -긴 하다
+w803:s1:d0:0	split wrong: 하는 here is -아야 하다 (have to), not -긴 하다
+w823:s1:d0:1	split wrong: 사는 is from 살다 'to live', not 사다 'to buy'
+w831:s1:d0:1	split wrong: 갖다줄게요 is 갖다주다 (= 가져다주다) 'to bring'; 갖다 is not 'to have' and -다 is not 갔다 오다
+w839:s1:d0:1	split wrong: 해 (깨끗하게 해 주다) is plain 하다 'to make', not -긴 하다
+w870:s1:d0:1	split wrong: 하나요 is 하나 'one' + 요 (polite), not 하다 + -나요
+w876:s1:1	split wrong: 손님 'customer' is one word, not 손 'hand' + 님
+w877:s1:d0:0	split wrong: 다 here is the adverb 'all' (다 하다 = to finish), not 이다 + -다
+w878:s1:d0:0	묻다 here is 'to be smeared/stained', a different word from 묻다 'to ask'
+w892:s1:0	split: 잘생기다 'to be good-looking' is one word, not 잘 + 생기다 'to happen'
+w892:s1:d0:1	split: 잘생기다 'to be good-looking' is one word, not 잘 + 생기다 'to happen'
+w893:s1:0	split wrong: 못생기다 'to be ugly' is one word; 못 here is not 'can't'
+w897:s1:d0:1	split wrong: ㄴ in 처음엔 is the topic marker (에는 → 엔), not -긴 하다
+w917:s1:d0:1	split wrong: 전 here is 前 'previous' (전 회사 = previous company), not 저 + ㄴ (-긴 하다)
+w922:s1:0	split wrong: 들어요 here is 듣다 'to take (a class)', not 들다
+w934:s1:d0:1	split wrong: 편한데 is 편하다 + -ㄴ데 'but', not -ㄴ + 데 'place'
+w941:s1:d0:1	split wrong: 세일해서 is 세일하다 'to have a sale' + -어서, not 세 'three' + 일하다 'to work'
+w950:s1:d0:0	split wrong: 없는데 is 없다 + -는데 'but', not -는 + 데 'place'
+w955:s1:d0:0	분 here is the honorific 'person' (어떤 분 = what kind of person), not 'minute(s)'
+w955:s1:d0:1	split wrong: 사셨어요 is from 살다 'to live', not 사다 'to buy'
+w962:s1:d0:1	split wrong: 세배하고 is 세배하다 'to do the New Year bow' + -고, not 세 'three' + 배 'belly' + 하고 'and'
+w974:s1:d0:0	split wrong: 만한 is -ㄹ 만하다 'worth doing', not 만 (… 만에) + 뻔하다
+w974:s1:d0:1	등 here is 'lantern' (진주 등 축제 = Jinju Lantern Festival), not 'place, rank'
+w990:s1:1	달렸어요 here is 달리다 'to be attached' (댓글이 달리다), not 'to run'
+w990:s1:d0:1	split wrong: 달았어요 is 달다 'to attach' (댓글을 달다 = to leave a comment), not 닫다 'to close'
+w991:s1:1	split wrong: 좋아요 here is the noun 'a like' (좋아요와 구독 = like and subscribe), not 좋다 + -어요
+w995:s1:d0:1	금 here is 'crack' (금이 가다 = to crack), not 'gold'
+w1001:s1:d0:1	*나 in 누구하고나 means 'any-' (누구하고나 = with anyone), not 'as much as'
+w1007:s1:d0:1	split wrong: 전 here is 前 'previous' (전 머리 = previous hairstyle), not 저 + ㄴ (-긴 하다)
+w1013:s1:d0:0	split wrong: 갖다줬어요 is 갖다주다 (= 가져다주다) 'to bring'; 갖다 is not 'to have' and -다 is not 갔다 오다
+w1020:s1:d0:1	split wrong: 했어요 after -어야 is plain 하다 (-어야 하다 = have to), not -긴 하다
+w1023:s1:0	split wrong: 어제 'yesterday' is one word, not 어 + 저 + 의
+w1024:s1:d0:0	split wrong: ㄴ in 건 is the topic marker (것은 → 건), not -긴 하다
+w1068:s1:d0:0	split wrong: 노선도 is one noun (route map), not 노선 + 도 'also'
+w1100:s1:d0:1	split wrong: 갖다줬어요 = 갖다주다 (to take/bring to someone) + -었 + -어요; the *-다 part is not 갔다 오다
+w1119:s1:0	split wrong: 사세요 is 살다 (to live) + -세요 (ㄹ drops), not 사다 'to buy'
+w1133:s1:d0:1	split wrong: 이 차 here is 2차 'second round (of a night out)' (이 = two, 차 = round), not 'this car'
+w1145:s1:d0:1	starred 가 in 사고가 has the 되다/아니다 gloss; here it is the plain subject marker
+w1155:s1:d0:1	starred 있다 in 있어요 is glossed as (-고 있다) be …ing; here it is plain 'it's there'
+w1160:s1:1	starred 이 in 할인이 has the 되다/아니다 gloss; here it is the plain subject marker (할인이 되다 = a discount applies)
+w1171:s1:d0:1	split wrong: 좋은데 = 좋다 + -은데 (… but), not -은 + 데 'place'
+w1182:s1:0	starred 되다 in 어떻게 되세요 is glossed (-게 되다) end up; here it is the polite 'what is your …?' pattern (same in w1182:s1:d0:0, w1183:s1:0, w1183:s1:d0:0)
+w1183:s1:1	starred -으세요 in 많으세요 is glossed 'please … (polite request)'; here it is honorific -(으)시 + -어요, not a request (same in 편찮으세요, w1195:s1:0, w1195:s1:1)
+w1196:s1:1	split wrong: 사세요 is 살다 (to live) + -세요 (ㄹ drops), not 사다 'to buy'
+w1200:s1:d0:1	split wrong: 분 here is the honorific counter for people (두 분 = two people), not 'minute(s)'
+w1215:s1:d0:0	split wrong: 직원분 = 직원 + 분 'person (honorific)', not 'minute(s)'
+w1218:s1:0	starred 되다 in 어떻게 돼요 is glossed (-게 되다) end up; here it is the polite 'what is …?' pattern (same in w1250:s1:0)
+w1221:s1:d0:0	starred 하다 in 챙겨야 할 is glossed (-긴 하다); here it is -어야 하다 'have to'
+w1222:s1:d0:1	starred 하다 in 써야 할지 is glossed (-긴 하다); here it is -어야 하다 'have to'
+w1232:s1:1	split wrong: 사셨어요 is 살다 (to live) + -시 + -었 + -어요, not 사다 'to buy'
+w1243:s1:d0:0	split wrong: 좋아하는 is 좋아하다 (to like) + -는, not 좋다 + -어 + 하다 (-긴 하다)
+w1252:s1:1	unnatural: 새 장난감을 질투했어요 is odd (one is jealous of a person, not the toy); e.g. 동생이 새 장난감을 부러워했어요 / 질투가 나서 …
+w1260:s1:1	split wrong: 차였어요 is 차이다 (to get dumped) + -었 + -어요, not 차 + 이다
+w1260:s1:d0:1	split wrong: 차였어 is 차이다 (to get dumped) + -었 + -어, not 차 + 이다
+w1265:s1:d0:1	split wrong: -나 in 있나 is the casual self-question ending (I wonder), not -나 보다
+w1266:s1:d0:1	split wrong: 갈 is 갈다 (to replace) + -ㄹ, not 가다
+w1270:s1:d0:1	split wrong: 갖다 is the short form of 가져다 (갖다 드리다 = bring), not 갖다 + -다
+w1293:s1:0	split wrong: 혼나서 is 혼나다 (to be told off) + -어서, not 혼 + 나다
+w1303:s1:0	split wrong: 싸요 is 싸다 'to wrap/pack (food)', not 싸다 'to be cheap'
+w1303:s1:d0:0	split wrong: 없는데 is 없다 + -는데 (background), not -는 + 데 'place'
+w1305:s1:1	split wrong: 싸서 is 싸다 'to wrap', not 싸다 'to be cheap'
+w1306:s1:d0:1	split wrong: 면 here is 면 'noodles', not 'cotton'
+w1310:s1:d0:1	split wrong: 공기 here is the counter 'bowl (of rice)', not 'air'
+w1312:s1:0	split wrong: 쪘어요 is 찌다 'to steam', not 살이 찌다
+w1313:s1:d0:1	split wrong: 전이 is 전 'jeon (Korean pancake)' + 이, not *전 'before, ago'
+w1315:s1:d0:1	split wrong: 사다 is 사다(가) 'buy and then' (사다 주다), not -다 as in 갔다 오다
+w1318:s1:d0:0	split wrong: 오는데 is 오다 + -는데 (background), not -는 + 데 'place'
+w1319:s1:d0:1	split wrong: 분 here is 분 'person (polite)', not 'minute'; 주셨어요 is 주다 'to give', not the helper -아/어 주다
+w1324:s1:1	split wrong: 이상 here is 이상 'beyond, more than' (더 이상 = any more), not 'ideal'
+w1328:s1:d0:1	split wrong: 깼어요 is 깨다 'to break', not 깨다 'to wake up'
+w1330:s1:1	split wrong: 처음엔 = 처음에는; ㄴ is the topic marker 는, not -긴 하다
+w1338:s1:d0:1	split wrong: 맛있는데 is 맛있다 + -는데 (but), not -는 + 데 'place'
+w1343:s1:d0:1	split wrong: 처음엔 = 처음에는; ㄴ is the topic marker 는, not -긴 하다; 그런데 here is 그렇다 + -ㄴ데 (it's like that, but)
+w1350:s1:d0:1	split wrong: 각졌으니까 is 각지다 (to be angular), not 각 + 지다 'to set (the sun)'
+w1352:s1:d0:1	split wrong: 해 is 하다 'to make' + -어 (해 주세요), not -긴 하다
+w1354:s1:0	split wrong: 면 here is 면 'noodles', not 'cotton'
+w1358:s1:d0:1	split wrong: 맛있는데 is 맛있다 + -는데 (but), not -는 + 데 'place'
+w1360:s1:0	split wrong: 면 here is 면 'noodles', not 'cotton'
+w1360:s1:d0:1	split wrong: 면 here is 면 'noodles', not 'cotton'
+w1369:s1:1	split wrong: 때 here is 때 'dirt (on skin)' (때를 밀다 = to scrub off dead skin), not 'time'
+w1379:s1:d0:0	split wrong: 이 차 here is 2차 'second round (of drinking)', not 이 'this' + 차 'car; tea'
+w1380:s1:0	split wrong: 맞았어요 is 맞다 'to receive (an injection/acupuncture)', not 'to be right'
+w1380:s1:d0:1	split wrong: 맞아 is 맞다 'to receive (acupuncture)', not 'to be right'
+w1382:s1:1	split wrong: 끼어요 is 끼다 'to be tight', not 'to wear (rings)'
+w1382:s1:d0:1	split wrong: 데이예요 is 데이 'day' (캐주얼 데이) + 이다, not 데 'place' + 이다
+w1383:s1:d0:1	split wrong: 좋은데 is 좋다 + -은데 (but), not -은 + 데 'place'
+w1384:s1:d0:1	split wrong: 세일해서 is 세일하다 (to have a sale) + -어서, not 세 'three' + 일하다
+w1386:s1:1	split wrong: 떠 is 뜨다 'to knit', not 'to rise'
+w1393:s1:1	split wrong: 떠 is 뜨다 'to knit', not 'to rise'
+w1393:s1:d0:1	split wrong: 해야 is 하다 (따뜻하게 하다 = to keep warm) + -어야, not -긴 하다
+w1397:s1:d0:0	split wrong: 살 is 사다 'to buy' + -ㄹ, not 살다 'to live'
+w1407:s1:1	split wrong: 들어요 is 들다 'to cut (of a knife)', not 듣다 'to hear'
+w1410:s1:0	split wrong: 떠요 is 뜨다 'to ladle, scoop', not 'to rise'
+w1418:s1:d0:1	split wrong: 선 here is 선 'line', not 'sun'
+w1421:s1:d0:0	split wrong: 그만두신다는 is 그만두다 (to quit), not 그만 + 두다
+w1424:s1:1	split wrong: 그건 = 그것은; ㄴ is the topic marker 는, not -긴 하다
+w1427:s1:d0:0	split wrong: 손님이 is 손님 'customer', not 손 'hand' + 님
+w1428:s1:1	split wrong: 사과드려요 is 사과 'apology' + 드리다, not 사과 'apple'
+w1437:s1:d0:0	split wrong: 화냈어요 is 화내다 (to get angry), not 화 + 내다 'to pay'
+w1439:s1:d0:1	split wrong: 줄 here is -는 줄 모르다 (didn't realise), not -ㄹ 줄 알다 'know how to'
+w1442:s1:d0:0	split wrong: 어떻게 됐어요 is 어떻게 + 되다 'to turn out' (how did it go), not the -게 되다 pattern
+w1452:s1:d0:0	split wrong: 어떻게 됐어요 is 어떻게 + 되다 'to turn out' (what happened), not the -게 되다 pattern
+w1458:s1:d0:0	split wrong: 작은데 is 작다 + -은데 (background), not -은 + 데 'place'
+w1459:s1:0	split wrong: 손님이 is 손님 'customer', not 손 'hand' + 님
+w1464:s1:1	split wrong: 캠핑장 is 캠핑 + 장 'place, ground' (campsite), not 장 'grocery shopping'
+w1489:s1:d0:1	split wrong: 쉬게 해 is -게 하다 (to let/make … rest); -게 is not '-ly' and 해 is not -긴 하다
+w1491:s1:d0:1	split wrong: 아세요 = 알다 (to know) + -세요, not 아 'ah'
+w1493:s1:d0:1	split wrong: 사 = 사다 (to buy) + -아 (casual), not 사 'four'
+w1494:s1:d0:1	split wrong: 건 = 거 + topic marker -ㄴ (short for 것은), not -긴 하다
+w1500:s1:d0:1	split wrong: 반가워하셨어요 = 반갑다 + -어하다 (shows feeling); 하다 is not -긴 하다
+w1511:s1:d0:1	split wrong: 처음엔 = 처음 + 에 + topic marker -ㄴ (에는), not -긴 하다
+w1522:s1:0	ending gloss: -으세요 here is an honorific statement (reads), not 'please …'
+w1530:s1:d0:1	split wrong: 해부터예요 — 해 is 'year' here, not 'sun'
+w1534:s1:0	split wrong: 손님 = customer (one word), not 손 'hand' + 님
+w1535:s1:d0:1	split wrong: 한국이요 = 한국 + 이요 (polite 'it's …'), not subject marker 이
+w1536:s1:d0:0	split wrong: 보내려고 하는데요 is -려고 하다 (to intend to); 하다 is not -긴 하다
+w1542:s1:0	split wrong: 건 = 거 + topic marker -ㄴ (것은), not -긴 하다
+w1544:s1:d0:0	split wrong: 이분 = this person (분 = person, honorific), not 분 'minute'
+w1545:s1:d0:0	split wrong: 어제 = yesterday (one word), not 어 'huh' + 제 'my'
+w1552:s1:d0:1	split wrong: 처음엔 = 처음 + 에 + topic marker -ㄴ (에는), not -긴 하다
+w1555:s1:d0:1	split wrong: 처음엔 = 처음 + 에 + topic marker -ㄴ (에는), not -긴 하다
+w1560:s1:d0:1	split wrong: 파파고요 = 파파고 (Papago, an app name) + 요, not 파 'green onion' ×2 + 이다 + -고
+w1564:s1:d0:1	split wrong: 향이요 = 향 + 이요 (polite 'it's …'), not subject marker 이
+w1569:s1:d0:1	split wrong: 다듬기만 해 is -기만 하다 (just do …); 하다 is not -긴 하다
+w1572:s1:d0:0	split wrong: 들어 = 들다 (to lift, pick up), not 듣다 'to hear'
+w1595:s1:0	split wrong: 손님 = customer (one word), not 손 'hand' + 님
+w1595:s1:d0:1	split wrong: 주세요 after 적게 is the main verb 주다 (to give), not -아/어 주다
+w1600:s1:d0:0	split wrong: 살까요 = 사다 (to buy) + -ㄹ까요, not 살다 'to live'
+w1605:s1:1	split wrong: 꿈이 = 꿈 + subject marker 이, not 이다
+w1610:s1:d0:1	split wrong: 한강 here is the author Han Kang (a name), not the Han River
+w1612:s1:0	split wrong: 사진작가 = photographer (one word); 작가 here is not 'writer'
+w1612:s1:d0:1	split wrong: 사진작가 = photographer (one word); 작가 here is not 'writer'
+w1627:s1:d0:0	split wrong: 조심해야 할 is -어야 하다 (have to); 할 is not -긴 하다
+w1642:s1:d0:1	split wrong: 아니라 here is -(이)라 'not X but Y', not -라 'because it is'
+w1660:s1:d0:1	split wrong: 선 here is 'cable, cord', not 선 'sun'
+w1664:s1:0	split wrong: 밴드 here is 'band (music)', not 'plaster'
+w1667:s1:1	split wrong: 만에 here means 'within (a time)', not 'for the first time in'
+w1672:s1:d0:1	split wrong: 처음엔 = 처음 + 에 + topic marker -ㄴ (에는), not -긴 하다
+w1690:s1:d0:1	split wrong: 넌 = 너 + topic marker -ㄴ (너는), not -긴 하다
+w1693:s1:0	split wrong: 허리야 = 허리 + exclamatory -야 ('ouch, my back!'), not 이다 + -야
+w1693:s1:d0:0	split wrong: 들어 = 들다 (to carry, lift), not 듣다 'to hear'
+w1693:s1:d0:1	split wrong: 착하기도 하지 is -기도 하다 (emphatic 'how … you are'); 하다 is not -긴 하다, and -지 here is exclamatory, not 'I wonder'
+w1694:s1:d0:0	split wrong: 저 here is 'I' (polite), not 'that (over there)'
+w1697:s1:d0:1	ending gloss: 배고프지 -지 here asks for agreement ('… right?'), not 'I wonder'
+w1698:s1:1	ending gloss: 자 here is the casual ending -어 ('sleep!'), not 'joins two verbs'
+w1698:s1:d0:0	split wrong: 잘게 = 자다 (to sleep) + -ㄹ게 (I'll …), not 잘 'fine' + 게 '-ly'
+w1716:s1:d0:1	split wrong: 가는데 is 가다 + -는데 (but), not 데 "place"
+w1731:s1:1	split wrong: 푸는 is 풀다 (to relieve), not 푸다
+w1770:s1:1	split wrong: 대해 here is 대하다 "to treat" (저를 대해 주다 = to treat me), not (N에 대해서) about
+w1787:s1:d0:1	split wrong: ‘-더라고요’는 is the quoted ending + 는 (topic marker); there is no 이다
+w1818:s1:d0:1	split wrong: 손님 is one word (guest), not 손 (hand) + 님
+w1847:s1:1	split wrong: 사는 here is 살다 (to live), not 사다 (to buy)
+w1852:s1:d0:0	split wrong: 사는 here is 살다 (to live), not 사다 (to buy)
+w1854:s1:d0:1	split wrong: 없는데 is 없다 + -는데 (but), not 데 "place"
+w1928:s1:1	split wrong: 피어서 = 피다 + -어서 (so), not 피다 + 서다 'to stand'; 버렸어요 is the main verb 버리다 'to throw away', not the helper '(do) completely'
+w1937:s1:d0:0	split wrong: 살 = 사다 'to buy' + -ㄹ, not 살다 'to live'
+w1943:s1:0	wrong word: 병 here is 'illness', not 'bottle'
+w1951:s1:1	split wrong: 한 달 = 한 'one' + 달 'month', not 하다 + -ㄴ
+w1952:s1:d0:1	split wrong: 걸 = 거 (것) + -ㄹ (-ㄴ 걸 수도 있다 'might be'), not 걸다 'to hang'
+w1967:s1:0	split wrong: 사는 = 살다 'to live' + -는, not 사다 'to buy'
+w1969:s1:d0:0	split wrong: 손님 'customer' is one word, not 손 'hand' + 님
+w1969:s1:d0:1	split wrong: 손님 'customer' is one word, not 손 'hand' + 님
+w1970:s1:d0:1	split wrong: 손님 'customer' is one word, not 손 'hand' + 님
+w1995:s1:0	wrong word: 사과 here is 'apology', not 'apple'
+w2022:s1:d0:1	wrong word: 밴드 here is 'band' (music), not 'plaster'
+w2024:s1:0	split wrong: 들어요 = 듣다 'to take (a class)' + -어요, not 들다
+w2028:s1:d0:1	wrong word: 장 here is 'chapter', not the counter for sheets
+w2031:s1:0	wrong word: 과 here is 'department' (학과), not 'lesson'
+w2032:s1:d0:1	wrong word: 과 here is 'department' (학과), not 'lesson'
+w2053:s2:d0:1	wrong word: 다리 here is 'bridge', not 'leg'
+w2063:s1:0	wrong word: 싸다 here is 'to pack (a lunch)', not 'to be cheap'
+w2067:s1:1	wrong word: 가구 here is 'household', not 'furniture'
+w2067:s1:d0:1	wrong word: 일정 here is 'certain, fixed' (일정 금액), not 'schedule'
+w2071:s1:d0:1	wrong word: 비자 here is the Visa card brand, not a travel visa
+w2082:s1:d0:0	wrong word: 저 here is 'I', not 'that (over there)'
+w2084:s1:d0:0	wrong word: 분 here is the polite counter for people, not 'minute'
+w2089:s1:1	split wrong: 사는 = 살다 'to live' + -는, not 사다 'to buy'
+w2101:s1:d0:1	wrong word: 분 here is 'person (polite)', not 'minute'
+w2102:s1:d0:0	wrong word: 네 here is 'your' (네 건 = yours), not 'yes'
+w2113:s1:d0:0	wrong word: 분 here is 'person (polite)', not 'minute'
+w2113:s1:d0:1	wrong word: 분 here is 'person (polite)', not 'minute'
+w2116:s1:1	wrong word: 이상 here is 'or over' (이상 以上), not 'ideal'
+w2118:s1:d0:1	wrong word: 상 here is 'award, prize' (아카데미상), not 'table'
+w2120:s1:1	split wrong: 단순한데 = 단순하다 + -ㄴ데 'but', not -ㄴ + 데 'place'
+w2134:s1:0	wrong word: 팬 here is 'fan', not 'pan'
+w2135:s1:1	wrong word: 팬 here is 'fan', not 'pan'
+w2136:s1:d0:1	wrong word: 번 here is 'number' (이십삼 번 게이트 = gate 23), not 'times'
+w2138:s1:d0:1	wrong word: 부치다 here is 'to check in (luggage)', not 'to fry'
+w2143:s1:1	wrong word: 부치다 here is 'to check in (luggage)', not 'to fry'
+w2145:s1:d0:1	wrong word: 키 here is 'key' (카드키 = key card), not 'height'
+w2169:s1:d0:1	split wrong: 해동이 should be 해동 (defrosting) + 이 (subject marker), not 하다 + 동
+w2174:s1:0	split wrong: 기름기가 should be 기름기 (greasiness, 기름 + suffix 기) + 가, not 기 = device
+w2180:s1:1	split wrong: 통과돼서 should be 통과되다 + -어서, not 통과되다 + 서다 (to stand)
+w2206:s1:1	split wrong: 들어요 should be 들다 (to lift, carry) + -어요, not 듣다 (to listen)
+w2251:s1:d0:0	split wrong: 사고 here is the noun 사고 (accident), not 사다 (to buy) + -고
+w2257:s1:d0:0	split wrong: 없는데요 should be 없다 + -는데요 (soft ending), not -는 + 데 (place)
+w2266:s1:d0:0	split wrong: 동갑인데 should be 동갑 + 이다 + -ㄴ데 (so, and), not 데 (place); 반말해도 should be 반말하다 (to talk casually), not 반 (half) + 말하다
+w2274:s1:0	split wrong: 배우는 here is 배우 (actor) + 는 (topic marker), not 배우다 (to learn)
+w2296:s1:0	split wrong: 나서 should be 나다 + -아서 (so), not 나다 + 서다 (to stand)
+w2297:s1:0	split wrong: 못이랑 is the noun 못 (nail) + 이랑, but 못 is marked as the grammar word *못 = can't; it should be an ordinary noun glossed 'nail(s)'
+w2363:s1:0	split wrong: 내놓았어요 is 내놓다 (to put forward) + -았어요; split as 내다 + -어 + *놓다 '(-아 놓다) do in advance', which misleads
+w2382:s1:d0:1	split wrong: 대부분 (most) is one word, not 대 + 부분
+w2390:s1:d0:0	split wrong: 대학교 (university) is one word, not 대 + 학교
+w2428:s1:0	split wrong: 묻은 here is 묻다 (to get on, stick), not 묻다 (to ask)
+w2428:s1:d0:0	split wrong: 묻었어 here is 묻다 (to get on, stick), not 묻다 (to ask)
+w2434:s1:0	split wrong: 이 here is the noun 이 (tooth), not 이 (this)
+w2441:s1:d0:1	split wrong: 손님 (customer) is one word, not 손 (hand) + 님
+w2443:s1:0	split wrong: 차 here is car, read as 차 (round)
+w2449:s1:d0:0	split wrong: 대기업 (large company) is one word, not 대 + 기업
+w2450:s1:1	split wrong: 경기 here is the economy (경기가 나빠지다), not 경기 (match, game)
+w2454:s1:d0:0	split wrong: 손님 (customer) is one word, not 손 (hand) + 님
+w2486:s1:d0:0	split wrong: 사는 here is 살다 (to live), not 사다 (to buy)
+w2489:s1:1	split wrong: 사는 here is 살다 (to live), not 사다 (to buy)
+w2493:s1:1	split wrong: 다리 here is bridge, not leg
+w2502:s1:0	split wrong: 눈병 (eye infection) is one word; 병 read as bottle
+w2503:s1:0	split wrong: 맞았어요 here is 맞다 (to get an injection), not 맞다 (to be right)
+w2503:s1:1	split wrong: 병 here is disease, not bottle
+w2503:s1:d0:0	split wrong: 맞고 here is 맞다 (to get an injection), not 맞다 (to be right)
+w2511:s1:0	split wrong: 들어가서 = 들어가다 + -서 (so); 서다 (to stand) is wrong
+w2534:s1:1	split wrong: 대략적인 = 대략적 (rough) + 인, not 대략 + 이다
+w2543:s1:1	split wrong: 상 here is prize (상을 받다), not (dining) table
+w2551:s1:1	split wrong: 졌어요 here is 지다 (to bear, 책임을 지다), not 지다 (the sun sets)
+w2551:s1:d0:0	split wrong: 졌다 here is 지다 (to lose), not 지다 (the sun sets)
+w2552:s1:0	split wrong: 팬 here is fan, not pan
+w2552:s1:d0:1	split wrong: 팬 here is fan, not pan
+w2553:s1:0	split wrong: 극적인 = 극적 (dramatic) + 인, not 극 + 이다
+w2553:s1:d0:0	split wrong: 지고 here is 지다 (to lose), not 지다 (the sun sets)
+w2566:s1:1	split wrong: 길이 = 길 + subject marker 이, not 이다
+w2588:s1:0	split wrong: 말 here is horse (말을 타다), not words
+w2588:s1:d0:1	split wrong: 양 here is sheep, not amount
+w2615:s1:1	split wrong: 그만둬서 split as 그만 + 두다; should be 그만두다 (to quit)
+w2620:s1:1	split wrong: 손님 split as 손 (hand) + 님; should be 손님 (customer)
+w2722:s1:0	split wrong: 오래가요 split as 오래 + 가다; should be 오래가다 (to last)
+w2777:s1:0	split wrong: 은행잎 split as 은행 (bank) + 잎; should be 은행잎 (ginkgo leaf), 은행 here = ginkgo
+w2799:s1:0	split wrong: 사세요 analysed as 사다 (to buy); should be 살다 (to live) + -시-
+w2802:s1:0	split wrong: 예뻐하세요 analysed as 예쁘다 (to be pretty); should be 예뻐하다 (to dote on)
+w2813:s1:d0:1	wrong sense: 해 analysed as sun; here 해 = year
+w2822:s1:d0:1	split wrong: 나아 = 낫다 (to be better) + -아, not 나다
+w2830:s1:d0:0	ending gloss: -지 here = 'right?' (checking), not 'I wonder'
+w2830:s1:d0:1	ending gloss: -지 here = 'of course' (emphatic), not 'I wonder'
+w2831:s1:d0:1	ending gloss: 알았어 ends in the casual ending -어, not the joining -어
+w2833:s1:0	wrong word: 묻다 here = to get on / stick to (묻다², 묻게), not 'to ask'
+w2843:s1:1	split wrong: 캠핑장 = 캠핑 + -장 (place, ground), not 장 'grocery shopping'
+w2846:s1:d0:0	split wrong: 오는데 = 오다 + -는데 (background: 'it's raining, so'), not -는 + 데 'place'
+w2849:s1:d0:1	split wrong: 걸게 = 걸다 + -ㄹ게 (I'll …), not -게 'so that'
+w2865:s1:0	wrong word: 싸 here is 싸다 'to pack, wrap' (a homonym), not 싸다 'to be cheap'
+w2865:s1:d0:1	wrong word: 싸 here is 싸다 'to pack, wrap' (a homonym), not 싸다 'to be cheap'
+w2867:s1:0	wrong word: 부치다 here = to post, send (a parcel), not 'to fry (pancakes)'
+w2884:s1:d0:0	split wrong: 전 here is the noun 전 (Korean pancake), not 저 + -ㄴ
+w2888:s1:1	ending gloss: 해요 here is 하다 in -어야 하다 (have to), not (-긴 하다)
+w2896:s1:d0:1	ending gloss: -지 here = 'of course' (emphatic), not 'I wonder'
+w2900:s1:1	split wrong: 뭐랬어 = 뭐라고 했어 (what did I say); -라 is the quoting -라(고), not 이다 + 'because it is'
+w2911:s1:d0:1	wrong word: 말리다 here = to stop, hold back (못 말리다 = hopeless), not 'to dry'
+w2921:s1:d0:0	ending gloss: -으세요 here is a polite honorific question ('are you …?'), not 'please …'
+w2926:s1:d0:1	ending gloss: 모여 ends in the casual ending -어, not the joining -어
+w2929:s1:1	ending gloss: 해요 here is 하다 in -어야 하다 (have to), not (-긴 하다)
+w2930:s1:0	split wrong: 산 = 사다 (to buy) + -ㄴ (that …), not 산 'mountain'
+w2938:s1:1	split wrong: 알아봤어요 is 알아보다 (to recognise) + -았어요, not 알다 + -아 보다 'try doing'
+w2949:s1:d0:0	split wrong: 아프잖아 = 아프다 + -잖아 (you know), not -지 + 않다
+w2957:s1:0	ending gloss: 해요 here is 하다 in -어야 하다 (have to), not (-긴 하다)
+w2957:s1:d0:0	ending gloss: -지 here = 'right?' (checking), not 'I wonder'
+w2960:s1:d0:1	ending gloss: 하니까 here is 하다 in -려고 하다 (try to), not (-긴 하다)
+w2962:s1:d0:0	ending gloss: -으세요 here is a polite honorific question ('do you …?'), not 'please …'
+w2969:s1:1	wrong word: 양 here = sheep (羊), not 양 'amount'
+w2971:s1:1	wrong word: 미치다 here = to have (an effect), as in 영향을 미치다, not 'to go mad'
+w2975:s1:d0:0	ending gloss: -지 here = 'right?' (checking), not 'I wonder'
+w2990:s1:1	split wrong: 손님 = guest, not 손 'hand' + 님
+w2994:s1:1	ending gloss: 해요 here is 하다 in -어야 하다 (have to), not (-긴 하다)
+w3001:s1:d0:1	wrong word: 조사 here = investigation (調査), not 'particle (grammar)'
+w3003:s1:0	wrong word: 선 here = wire, line (線), not 'sun' (선크림)
+w3006:s1:d0:0	ending gloss: -지 here = 'right?' (checking), not 'I wonder'
+w3006:s1:d0:1	wrong word: 감다 here = to close (your eyes), not 'to wind, wrap'
+w3015:s1:1	split wrong: 좋아해요 = 좋아하다 (to like) + -아요; 하다 here is not (-긴 하다)
+w3017:s1:d0:0	wrong word: 열 here = fever, temperature (熱), not 'ten'
+w3019:s1:0	wrong word: 묻다 here = to get on, stick to (묻다²), not 'to ask'
+w3033:s1:0	wrong word: 타다 here = to mix (into a drink), not 'to ride, take (a vehicle)'
+w3035:s1:1	wrong word: 판 here = tray (of 30 eggs), not 'a game, a round'
+w3036:s1:0	split wrong: 사세요 here = 살다 (to live) + -세요, not 사다 'to buy'
+w3056:s1:d0:0	split wrong: 비싼데 = 비싸다 + -ㄴ데 (but), not -ㄴ + 데 'place'; 살까 = 사다 (to buy) + -ㄹ까, not 살다 'to live'
+w3056:s1:d0:1	split wrong: 살 = 사다 (to buy) + -ㄹ, not 살다 'to live'
+w3062:s1:d0:1	split wrong: 취업하고 = 취업 (getting a job) + 하고 (and), not 취업하다 + -고
+w3071:s1:d0:1	split wrong: 좋은데 = 좋다 + -은데 (but), not -은 + 데 'place'
+w3084:s1:0	split wrong: 싸 = 싸다 'to pack, wrap' (도시락을 싸다), not 싸다 'to be cheap'
+w3085:s1:d0:1	split wrong: 점심하고 = 점심 + 하고 (and), not 하다 + -고
+w3092:s1:d0:1	split wrong: 다하면 = 다하다 (to do your utmost) + -면, not 다 + 하다
+w3094:s1:0	split wrong: 건 = 거 + ㄴ (short for 는, topic marker), not -긴 하다
+w3094:s1:d0:1	split wrong: 그건 = 그거 + ㄴ (short for 는, topic marker), not -긴 하다
+w3099:s1:d0:1	split wrong: 처음엔 = 처음 + 에 + ㄴ (short for 는, topic marker), not -긴 하다
+w3100:s1:d0:1	split wrong: 이번엔 = 이번 + 에 + ㄴ (short for 는, topic marker), not -긴 하다
+w3106:s1:d0:0	split wrong: 손님 = customer/guest (one word), not 손 'hand' + 님
+w3108:s1:0	split wrong: 손님들 = 손님 (guest) + 들, not 손 'hand' + 님
+w3110:s1:1	split wrong: 외로워해요 = 외롭다 + -어하다 (shows someone's feeling); *하다 is glossed as -긴 하다
+w3112:s1:d0:1	split wrong: 사고 = 사고 'accident' (noun), not 사다 'to buy' + -고
+w3120:s1:0	split wrong: 아픈데 = 아프다 + -ㄴ데 (but), not -ㄴ + 데 'place'
+w3120:s1:1	split wrong: 건 = 거 + ㄴ (short for 는, topic marker), not -긴 하다
+w3120:s1:d0:0	split wrong: 밤새서 = 밤새다 (to stay up all night) + -어서, not 밤 + 새다 'to leak'
+w3122:s1:d0:0	split wrong: 싸 = 싸다 'to pack, wrap' (도시락을 싸다), not 싸다 'to be cheap'
+w3123:s1:0	wrong sense: 풀 here = glue, not grass
+w3129:s1:0	split wrong: 손님들 = 손님 (customer) + 들, not 손 'hand' + 님
+w3129:s1:d0:1	split wrong: 웃기만 했어 = -기만 하다 (just did …); *하다 is glossed as -긴 하다
+w3160:s1:1	split wrong: 싸서 = 싸다 'to wrap', not 싸다 'to be cheap'
+w3170:s1:d0:1	wrong sense: 달면 = 달다 'to hang, put up', not (달라고 하다) 'to ask for'
+w3172:s1:1	split wrong: 봉투하고 = 봉투 + 하고 (and), not 하다 + -고
+w3175:s1:d0:0	wrong sense: 가려 = 가리다 'to cover, block', not 'to be shy of'
+w3197:s1:d0:0	split wrong: 날엔 = 날 + 에 + ㄴ (short for 는, topic marker), not -긴 하다
+w3214:s1:1	split wrong: 해 here = 하다 'to make' (크게 하다 = to make bigger), not -긴 하다
+w3214:s1:d0:1	split wrong: 그건 = 그거 + ㄴ (short for 는, topic marker), not -긴 하다
+w3222:s1:d0:0	split wrong: 사는 = 살다 (to live) + -는, not 사다 'to buy'
+w3228:s1:1	split wrong: 건 = 거 + ㄴ (short for 는, topic marker), not -긴 하다
+w3229:s1:d0:0	split wrong: 가야 하는지 = -어야 하다 (have to) + -는지; *하다 is glossed as -긴 하다
+w3230:s1:d0:0	wrong sense: 묻었어 = 묻다 'to get on, be smeared', not 묻다 'to ask'
+w3243:s1:1	split wrong: 어떻게 되세요 = polite 'what is …?'; 되다 here is not -게 되다 'end up'
+w3250:s1:d0:1	split wrong: 볼 만했어 = -ㄹ 만하다 (worth doing); 만 is glossed '(… 만에) for the first time in' and *하 as 뻔하다
+w3253:s1:0	split wrong: 건 = 거 + ㄴ (short for 는, topic marker), not -긴 하다
+w3260:s1:d0:0	wrong sense: 달 here = moon, not month
+w3260:s1:d0:1	split wrong: 오늘이 = 오늘 + 이 (subject marker), not 이 'this'
+w3261:s1:d0:1	split wrong: 싸서 = 싸다 'to pack' (도시락을 싸다), not 싸다 'to be cheap'
+w3262:s1:0	wrong sense: 일기 here = weather (일기 예보 = weather forecast), not diary
+w3277:s1:1	split wrong: 전 here is 전 (savoury pancake, jeon), not 전 'before, ago'
+w3283:s1:1	split wrong: 보다 here is the auxiliary -어 보다 (having experienced), not 'to see'
+w3300:s1:d0:1	split wrong: 갖다 here is the contraction of 가져다 (가지다 + -어다), not 갖다 + -다 (갔다 오다); 갖다 드리다 = to bring
+w3308:s1:d0:1	split wrong: 푸는 is 풀다 (to solve) + -는, not 푸다 'to relieve'
+w3317:s1:d0:0	split wrong: 걸어 is 걷다 (to walk) + -어, not 걸다 'to hang'
+w3323:s1:d0:0	split wrong: 이 차 here is 이 'this' + 차 'tea', not 이 'two' + 차 'round'
+w3328:s1:1	split wrong: 데 is the -는 데 'for (doing)' construction, not 데 'place'
+w3334:s1:1	split wrong: 이 등 is 이 'two' (second place), not 이 'this'
+w3335:s1:d0:1	split wrong: 달 in 달님 is 달 'moon', not 'month'
+w3347:s1:0	split wrong: 유명하잖아요 is 유명하다 + -잖아요 (… you know), not -지 + 않다
+w3348:s1:d0:1	split wrong: 파리 here is Paris, not 파리 'fly'
+w3360:s1:1	split wrong: ㄴ in 그건 is the topic marker (그건 = 그것은), not -긴 하다
+w3368:s1:1	split wrong: 분 here is 분 'person (polite)', not 분 'minute(s)'
+w3370:s1:d0:1	split wrong: 한/영 is 한 (Korean) / 영 (English), not 한 'one' + 영 'zero'; 키 is 'key', not 'height'
+w3383:s1:d0:0	split wrong: 와인하고 is 와인 + particle 하고 (and), not 하다 + -고
+w3389:s1:1	split wrong: 아쉬워했어요 is 아쉽다 + -어하다 (shows someone's feelings), not -긴 하다
+w3390:s1:d0:0	split wrong: 신년회 is 신년 + 회 'gathering, party', not 회 'raw fish'
+w3392:s1:d0:0	split wrong: 분 here is 분 'person (polite)', not 'minute(s)'
+w3398:s1:1	split wrong: 데 is the -는 데 'for (doing)' construction, not 데 'place'
+w3398:s1:d0:0	split wrong: 아세요 is 알다 (to know) + -세요, not 아 'ah, oh'
+w3405:s1:1	split wrong: ㄴ in 건 is the topic marker (건 = 것은), not -긴 하다
+w3412:s1:d0:1	split wrong: 분 in 임원분들 is 분 'person (polite)', not 'minute(s)'
+w3419:s1:1	split wrong: 데 is the -는 데 'for (doing)' construction, not 데 'place'
+w3423:s1:0	split wrong: 분 here is 분 'person (polite)', not 'minute(s)'
+w3428:s1:1	split wrong: 손님 is one word (guest, visitor), not 손 'hand' + 님
+w3435:s1:d0:0	split wrong: 분 here is 분 'person (polite)', not 'minute(s)'
+w3437:s1:0	split wrong: 인사 in 인사팀 is 인사 'personnel, HR', not 인사 'greeting'
+w3454:s1:d0:1	split wrong: 나 in 내년에나 means 'not until / only then', not 'as much as, a whole'
+w3460:s1:1	split wrong: 데 is the -는 데 'for (doing)' construction, not 데 'place'
+w3469:s1:d0:1	split wrong: ㄴ in 건 is the topic marker (건 = 것은), not -긴 하다
+w3479:s1:0	split wrong: 경기 here is 경기 'economy, business conditions', not 경기 'match, game'
+w3480:s1:0	split wrong: 사는 is 살다 (to live) + -는, not 사다 'to buy'
+w3486:s1:0	split wrong: 첫해 is 첫 + 해 'year', not 해 'sun'
+w3486:s1:d0:1	split wrong: 손님 is one word (customer, guest), not 손 'hand' + 님
+w3508:s1:d0:1	split wrong: 할 is 하다 'to do' (-어야 하다 = have to), not -긴 하다
+w3511:s1:0	split wrong: 손님들 should be 손님 (customer) + 들, not 손 (hand) + 님
+w3513:s1:1	split wrong: 할지 is 하다 'to do' (-어야 하다 = have to) + -ㄹ지, not -긴 하다
+w3513:s1:d0:1	split wrong: 달게요 is 달다 'to attach' (답글을 달다 = to post a reply), not 달라고 하다
+w3515:s1:d0:1	split wrong: 다과 is one word (refreshments), not 다 (all) + 과 (lesson)
+w3519:s1:0	split wrong: 건 is 거 + 은 (topic marker), not -긴 하다
+w3553:s1:d0:0	-으세요 here is an honorific question (do you have?), not 'please …'
+w3556:s1:1	-으세요 here is an honorific statement, not 'please …'
+w3558:s1:d0:1	split wrong: 사세요 is 살다 (to live) + -세요, not 사다 (to buy)
+w3563:s1:1	split wrong: 처제하고 is 처제 + 하고 (and), not 하다 + -고
+w3563:s1:d0:1	split wrong: 아내 is one word (wife), not 아 (ah) + 내 (my)
+w3572:s1:d0:1	split wrong: 사세요 is 살다 (to live) + -세요, not 사다 (to buy)
+w3573:s1:1	split wrong: 사세요 is 살다 (to live) + -세요, not 사다 (to buy)
+w3573:s1:d0:1	-으세요 here is an honorific statement, not 'please …'
+w3574:s1:d0:0	split wrong: 사세요 is 살다 (to live) + -세요, not 사다 (to buy)
+w3574:s1:d0:1	split wrong: 사세요 is 살다 (to live) + -세요, not 사다 (to buy)
+w3575:s1:1	split wrong: 삼촌하고 is 삼촌 + 하고 (and), not 하다 + -고
+w3583:s1:d0:1	split wrong: 운동복하고 is 운동복 + 하고 (and), not 하다 + -고
+w3586:s1:0	드세요 here is an honorific statement (he can't eat), not 'please …'
+w3586:s1:d0:0	드세요 here is an honorific question (aren't you having?), not 'please …'
+w3586:s1:d0:1	split wrong: 건 is 거 + 은 (topic marker), not -긴 하다
+w3590:s1:1	split wrong: 쓰지만 is 쓰다 'to be bitter' (adjective), not 쓰다 'to use/write'
+w3608:s1:1	split wrong: 달았어요 is 달다 'to fit, attach', not 달라고 하다
+w3609:s1:1	wrong sense: 차 here is 'car', not 'round'
+w3618:s1:d0:0	split wrong: 건 is 거 + 은 (topic marker), not -긴 하다
+w3621:s1:0	split wrong: 생겨서 is 생기다 + -어서 (because), not -어 + 서다 (to stand)
+w3629:s1:d0:0	wrong sense: 언제 here is the question word 'when', not 'sometime'
+w3630:s1:d0:0	split wrong: 싸는 is 싸다 'to pack', not 싸다 'to be cheap'
+w3641:s1:d0:1	split wrong: 날것 is one word (raw food); 날 here means 'raw', not 'day'
+w3642:s1:0	split wrong: 싸서 is 싸다 'to wrap', not 싸다 'to be cheap'
+w3646:s1:1	split wrong: 쪄서 is 찌다 'to steam', not 살이 찌다 'to gain weight'
+w3647:s1:0	split wrong: 찐 is 찌다 'to steam', not 살이 찌다 'to gain weight'
+w3650:s1:0	split wrong: 위 here is 'stomach' (胃), not 'top'
+w3651:s1:1	split wrong: 해요 here is 하다 in -으려고 하다 (try to / be about to), not -긴 하다
+w3652:s1:0	split wrong: 싸 is 싸다 'to wrap', not 싸다 'to be cheap'
+w3656:s1:1	split wrong: 손님이 should be 손님 (guest) + 이, not 손 (hand) + 님
+w3673:s1:0	split wrong: 싸 is 싸다 'to pack (a lunch)', not 싸다 'to be cheap'
+w3675:s1:d0:1	split wrong: 짠 is 짜다 'to be salty', not 짜다 'to plan/squeeze'
+w3677:s1:1	split wrong: 부어 is 붓다 'to pour', not 붓다 'to swell'
+w3677:s1:d0:0	split wrong: 부을까요 is 붓다 'to pour', not 붓다 'to swell'
+w3679:s1:0	split wrong: 막걸리죠 is 막걸리 (rice wine) + 이다 + -죠, not 막 (just) + 걸리다 (to take time)
+w3683:s1:0	split wrong: 부어 is 붓다 'to pour', not 붓다 'to swell'
+w3687:s1:d0:0	split wrong: 묻었어요 is 묻다 'to get on, stain', not 묻다 'to ask'
+w3698:s1:1	wrong sense: 반 here is 'class' (반 친구들 = classmates), not 'half'
+w3705:s1:d0:1	wrong sense: 표 here is 'table, chart', not 'ticket'
+w3744:s1:1	split wrong: 손님들 split as 손=hand + 님; should be 손님=customer + 들
+w3755:s1:1	split wrong: 좋은 줄 알다 here is 'to know/realise that', not the * gloss '(-ㄹ 줄 알다) know how to'
+w3769:s1:d0:0	split wrong: 건 is 것 + topic marker 은 (건 = 것은), not *ㄴ '(-긴 하다)'
+w3769:s1:d0:1	split wrong: 얼음찜질했더니 should be 얼음=ice + 찜질=compress + 하다; 찜 + 질 split is misleading
+w3776:s1:1	split wrong: 건 is 것 + topic marker 은 (건 = 것은), not *ㄴ '(-긴 하다)'
+w3783:s1:0	split wrong: 건 is 것 + topic marker 은 (건 = 것은), not *ㄴ '(-긴 하다)'
+w3784:s1:d0:1	split wrong: 음하고 is 음=yin + 하고=and (particle), not 음=hmm + 하다 + -고
+w3796:s1:d0:1	split wrong: 없는데 is 없다 + -는데 (but), not -는 + 데 'place'
+w3798:s1:d0:0	split wrong: 옮기려고 해요 is -려고 하다 (intend to); 하다 is glossed as *(-긴 하다)
+w3801:s1:d0:0	split wrong: 못 했어요 is 하다 'to do' (못 하다 = couldn't), not *하 '(뻔하다) almost did'
+w3803:s1:1	split wrong: 건 is 것 + topic marker 은 (건 = 것은), not *ㄴ '(-긴 하다)'
+w3803:s1:d0:1	split wrong: 갖다 here is short for 가져다 (갖다 주다 = to take to someone), not 갖다 + *-다 '(갔다 오다)'
+w3804:s1:0	split wrong: 파악해야 해요 is -어야 하다 (have to); 하다 is glossed as *(-긴 하다)
+w3810:s1:d0:1	split wrong: 어딘가에 is 어딘가 (somewhere) + 에, not 어디 + 이다 + *-ㄴ가 '(-ㄴ가 보다)'
+w3811:s1:1	split wrong: 대해야 해요 is 대하다 'to treat' + -어야 하다 (have to); * glosses '(N에 대해서) about N' and '(-긴 하다)' are wrong here
+w3812:s1:0	split wrong: 건 is 것 + topic marker 은 (건 = 것은), not *ㄴ '(-긴 하다)'
+w3814:s1:0	split wrong: 건 is 것 + topic marker 은 (건 = 것은), not *ㄴ '(-긴 하다)'
+w3816:s1:d0:1	split wrong: 같은데 is 같다 + -은데 (gives background), not -은 + 데 'place'
+w3818:s1:d0:0	split wrong: 어떻게 돼요 is 'what is it (made up of)', not *되다 '(-게 되다) end up'
+w3822:s1:0	split wrong: 여건이 is a subject here (여건이 되다 = circumstances allow); *이 glossed '(with 되다/아니다) marks what something becomes' is misleading
+w3823:s1:d0:1	split wrong: 그건 is 그것 + topic marker 은 (그건 = 그것은), not *ㄴ '(-긴 하다)'
+w3826:s1:1	split wrong: 건 is 것 + topic marker 은 (건 = 것은), not *ㄴ '(-긴 하다)'
+w3831:s1:d0:1	split wrong: 갖다주셨어요 is 갖다주다 (to bring), not 갖다 + *-다 '(갔다 오다)' + 주다
+w3842:s1:0	split wrong: 늘리려고 해요 is -려고 하다 (trying to); 하다 is glossed as *(-긴 하다)
+w3850:s1:0	split wrong: 보호받아야 해요 is -어야 하다 (have to); 하다 is glossed as *(-긴 하다)
+w3860:s1:d0:0	split wrong: 볼 만한 is -ㄹ 만하다 (worth …ing); split as 만 '(… 만에)' + *하 '(뻔하다)'
+w3883:s1:1	split wrong: 손님이 split as 손=hand + 님; should be 손님=customer + 이
+w3893:s1:0	split wrong: 이름하고 is 이름 + 하고 (and, particle), not 하다 + -고
+w3893:s1:d0:0	split wrong: 그분을 is 그분 (that person, polite) + 을; 분 glossed 'minute(s)'
+w3901:s1:d0:1	split wrong: 갈 거예요 here is 갈다 (to change, replace), not 가다 'to go'
+w3904:s1:1	split wrong: 건 is 것 + topic marker 은 (건 = 것은), not *ㄴ '(-긴 하다)'
+w3916:s1:0	split wrong: 건 is 것 + topic marker 은 (건 = 것은), not *ㄴ '(-긴 하다)'
+w3925:s1:0	split wrong: 고집스러우세요 is a respectful statement (-으시- + -어요), not *-으세요 'please … (polite request)'
+w3930:s1:1	split wrong: 아껴야 해요 is -어야 하다 (have to); 하다 is glossed as *(-긴 하다)
+w3935:s1:d0:1	split wrong: 로마하고 is 로마 + 하고 (and, particle), not *하 '(뻔하다)' + -고
+w3946:s1:1	split wrong: 사는 = 살다 (to live) + -는, not 사다 (to buy)
+w3947:s1:1	split wrong: 절하고 = 절 (temple) + 하고 (and), not 절하다 + -고
+w3955:s1:d0:0	split wrong: 사세요 = 살다 (to live) + -세요, not 사다 (to buy)
+w3962:s1:0	split wrong: 손님 = guest (one word), not 손 (hand) + 님
+w3970:s1:d0:1	split wrong: 건 = 거 + topic marker -ㄴ, not (-긴 하다)
+w3974:s1:1	wrong homonym: 묻다 here = to bury, not to ask
+w3952:s1:1	split note: 데 here is the bound noun in -는 데 (in doing), not 데 'place'
+w3974:s1:d0:1	split wrong: 그건 = 그거 + topic marker -ㄴ, not (-긴 하다)
+w3982:s1:d0:1	split wrong: 이가 here = 이 (tooth) + 가 in 'N이/가 아니라' (not N but …); -라 is (-이) 아니라 'not … but', not 'because it is'
+w3984:s1:d0:1	split wrong: 검사했는데 = 검사하다 + -었 + -는데 (and/but), not -는 + 데 'place'
+w3996:s1:d0:1	split wrong: 좋은데 = 좋다 + -은데 (but), not -은 + 데 'place'
+w3995:s1:d0:1	marked 줄 gloss wrong here: -는 줄 알았다 = I thought (that), not 'know how to'
+w3953:s1:d0:1	marked 줄 gloss wrong here: -ㄴ 줄 몰랐다 = didn't realise (that), not 'know how to'
+w3997:s1:1	wrong homonym: 묻다 here = to be stained/smeared, not to ask
+w3998:s1:d0:0	wrong homonym: 달다 here = to sew on / attach, not (달라고 하다) ask for
+w4000:s1:d0:1	split wrong: 허리띠하고 = 허리띠 + particle 하고 (and), not 하다 + -고
+w4002:s1:0	wrong homonym: 올 here = thread/strand (올이 나가다 = to ladder), not 'this (year's)'
+w4003:s1:d0:0	wrong homonym: 싸다 here = to pack, not to be cheap
+w4005:s1:d0:1	wrong homonym: 뜨다 here = to knit, not to rise
+w3985:s1:1	wrong homonym: 맞다 here = to get (an injection), not to be right
+w4017:s1:d0:0	split wrong: 막차 = last train/bus (one word), not 막 'just' + 차 'car; tea'
+w4023:s1:d0:0	split wrong: 이사하고 = 이사하다 + -고 (after moving), not 이사 + particle 하고 'with, and'
+w4025:s1:d0:1	split wrong: 주는요 ends in polite 요, not 요 'this (요즘)'
+w4028:s1:0	wrong homonym: 경기 here = the economy, not match/game
+w4032:s1:0	split wrong: 시험이 = 시험 + subject marker 이, not 이다 'to be'
+w4041:s1:d0:1	split wrong: 꿈이 = 꿈 + subject marker 이, not 이다 'to be'
+w4034:s1:1	wrong homonym: 싸다 here = to pack, not to be cheap
+w4040:s1:d0:0	split wrong: 지어요 = 짓다 (to make up medicine) + -어요, not *지다 (-아/어지다)
+w4041:s1:d0:0	split wrong: 좋으세요 = 좋다 + honorific -으시 + -어요 (statement), not -으세요 'please …'
+w4044:s1:1	marked 하다 gloss wrong here: 공부해야 해요 = -어야 하다 (have to), not (-긴 하다)
+w4047:s1:0	wrong homonym: 맞다 here = to be hit by (rain), not to be right
+w4049:s1:d0:1	wrong homonym: 분 here = person (polite), not minute(s)
+w4050:s1:0	split wrong: 사셨어요 = 살다 (to live) + -시 + -었 + -어요, not 사다 (to buy)
+w4052:s1:d0:0	split wrong: 하는데 = 하다 + -는데 (but), not -는 + 데 'place'
+w4053:s1:1	marked 하다 gloss wrong here: 알아야 해요 = -어야 하다 (have to), not (-긴 하다)
+w4053:s1:d0:0	wrong homonym: 판 in 영어판 = edition/version, not 'a game, a round'
+w4054:s1:0	split wrong: 상담사하고 = 상담사 + particle 하고 (with), not 하다 + -고
+w4054:s1:d0:1	split wrong: 건 = 거 + topic marker -ㄴ, not (-긴 하다)
+w4057:s1:0	marked 하다 gloss wrong here: 절여야 해요 = -어야 하다 (have to), not (-긴 하다)
+w4062:s1:0	wrong gloss: 푸다 = to scoop/serve (rice), not to relieve (that is 풀다)
+w4062:s1:d0:0	split wrong: 풀게요 = 푸다 (to scoop/serve) + -ㄹ게요, not 풀다 (to solve; to untie)
+w4063:s1:0	split wrong: 뒤집개 = spatula (one word, 뒤집- + -개), not 뒤 + 집 'house' + 개 'dog'; 전을 = 전 (Korean pancake) + 을, not *전 'before, ago'
+w4063:s1:1	split wrong: 뒤집개 = spatula (one word), not 뒤 + 집 'house' + 개 'dog'
+w4065:s1:0	wrong homonym: 갈다 here = to grind/blend, not to change
+w4065:s1:d0:1	wrong homonym: 갈다 here = to grind/blend, not to change
+w4072:s1:d0:0	wrong homonym: 타다 here = to burn, not to ride
+w4082:s1:d0:1	split wrong: 스팸함 = 스팸 + 함 (box), not *하 + *-ㅁ
+w3941:s1:d0:0	marked 하다 gloss wrong here: 가 봐야 할 = -어야 하다 (have to), not (-긴 하다)
+w4091:s1:d0:0	split wrong: 건 = 거 + topic marker -ㄴ, not (-긴 하다)
+w4097:s1:1	wrong homonym: 지다 here = to lose (a game), not (of the sun) to set
+w4098:s1:d0:1	wrong homonym: 대 here = 'to' in scores (이 대 일 = two-one), not a counter for machines; split wrong: 이겼는데 = -었 + -는데 (but), not -는 + 데 'place'
+w4102:s1:d0:1	split wrong: 양궁하고 = 양궁 + particle 하고 (and), not 하다 + -고
+w4109:s1:1	marked 이 gloss wrong here: 결승골이 나왔어요 uses the ordinary subject marker, not (with 되다/아니다)
+w4112:s1:1	wrong homonym: 팬 here = fan (supporter), not pan
+w4115:s1:d0:0	wrong homonym: 대 here = 'to' in scores (몇 대 몇 = what's the score), not a counter for machines
+w4115:s1:d0:1	wrong homonym: 대 here = 'to' in scores (영 대 영 = nil-nil)
+w4118:s1:0	split wrong: 사는 = 살다 (to live) + -는, not 사다 (to buy)
+w4120:s1:0	marked 하다 gloss wrong here: 싶어 해요 = -고 싶어 하다 (someone else wants to), not (-긴 하다)
+w4120:s1:1	wrong homonym: 따라 here = 따르다 (to follow), not 따르다 'to pour'
+w4123:s1:0	wrong homonym: 싸다 here = to wrap, not to be cheap
+w4131:s1:d0:1	split note: 들어 here = 들다 'to go in' (들어 있다 = to be contained), not 'to hold, carry'
+w4135:s1:1	wrong homonym: 이상 here = something wrong / abnormality, not 'ideal'
+w4137:s1:d0:0	split wrong: 사셨어요 = 살다 (to live) + -시 + -었 + -어요, not 사다 (to buy)
+w4140:s1:1	split wrong: 일하고 = 일 (work) + particle 하고 (and), not 일하다 + -고; marked 하다 in 구별해야 해요 = -어야 하다 (have to), not (-긴 하다)
+w4140:s1:d0:1	split wrong: 비슷한데 = 비슷하다 + -ㄴ데 (but), not -ㄴ + 데 'place'
+w4141:s1:d0:1	wrong homonym: 이상 here = over, more than (오만 원 이상), not 'ideal'
+w4145:s1:d0:1	split wrong: 손님 = guest/customer (one word), not 손 (hand) + 님
+w4147:s1:d0:0	wrong homonym: 분 here = person (polite), not minute(s)
+w4148:s1:1	marked 하다 gloss wrong here: 반납해야 해요 = -어야 하다 (have to), not (-긴 하다)
+w4148:s1:d0:1	wrong homonym: 이 in 이 주 = two (Sino-Korean), not 'this'
+w4151:s1:0	wrong gloss: 버리다 here is the main verb 'to throw away', not auxiliary '(do) completely'
+w4152:s1:d0:1	split wrong: 그건 = 그거 + topic marker -ㄴ, not (-긴 하다)
+w4154:s1:d0:1	wrong homonym: 조사 here = survey/investigation, not 'particle (grammar)'
+w4156:s1:d0:1	split wrong: 만해요 = -ㄹ 만하다 (worth doing); 만 is not (… 만에) and 하 is not (뻔하다)
+w4160:s1:1	marked 하다 gloss wrong here: 주의해야 해요 = -어야 하다 (have to), not (-긴 하다)
+w4177:s1:d0:0	split wrong: 사세요 is 살다 (to live) + -세요, not 사다 (to buy)
+w4187:s1:0	split wrong: 손님들을 should be 손님 (customer) + 들 + 을, not 손 (hand) + 님
+w4193:s1:1	split wrong: 나아요 is 낫다 (to get better), not 나다
+w4174:s1:0	wrong homonym: 수입 here is imports (輸入), not income
+w4203:s1:1	split wrong: 사는 is 살다 (to live) + -는, not 사다 (to buy)
+w4207:s1:0	split wrong: 손님이 should be 손님 (customer) + 이, not 손 (hand) + 님
+w4225:s1:1	split wrong: 배우는 is 배우 (actor) + 는 (topic marker), not 배우다 (to learn)
+w4231:s1:d0:1	split wrong: 마지막이 is 마지막 + 이 (subject marker), not 이 'this'
+w4232:s1:d0:1	split wrong: 사는 is 살다 (to live) + -는, not 사다 (to buy)
+w4209:s1:0	wrong sense: 지다 here is 'to lose' (a game), not the sun setting
+w4247:s1:d0:0	wrong homonym: 묻다 here is 'to be stained/stuck on', not 'to ask'
+w4247:s1:d0:1	wrong homonym: 묻다 here is 'to be stained/stuck on', not 'to ask'
+w4251:s1:d0:1	wrong sense: 담그다 here is 'to dip (feet)', not pickling
+w4253:s1:0	wrong homonym: 끼다 here is 'to gather (moss)', not 'to wear'
+w4253:s1:d0:1	wrong homonym: 끼다 here is 'to gather (moss)', not 'to wear'
+w4255:s1:d0:0	wrong homonym: 달 here is 'moon', not 'month'
+w4258:s1:0	wrong homonym: 깨다 here is 'to break', not 'to wake up'
+w4270:s1:d0:0	wrong homonym: 분 (twice) here is the polite 'person', not 'minute(s)'
+w4212:s1:d0:1	wrong homonym: 분 here is the polite 'person', not 'minute(s)'
+w4272:s1:1	wrong sense: 나가다 here is 'to weigh' (체중이 나가다), not 'to go out'
+w4274:s1:d0:0	wrong homonym: 취하다 here is 'to get drunk' (醉), not 'to take (action)'
+w4293:s1:1	split wrong: 좋은데 is 좋다 + -은데 (but), not 데 'place'
+w4302:s1:1	wrong homonym: 해 in 한 해 is 'year', not 'sun'
+w4320:s1:d0:0	split wrong: 반대하는데 is 반대하다 + -는데 (but), not 데 'place'
+w4335:s1:d0:1	split wrong: 좋은데 is 좋다 + -은데 (but), not 데 'place'
+w4329:s1:d0:1	split wrong: 사는 is 살다 (to live) + -는, not 사다 (to buy)
+w4327:s1:0	wrong homonym: 사과 here is 'apology', not 'apple'
+w4352:s1:d0:0	wrong word: 저 here is 'I' (저 회사 그만둘 거예요 = I'm quitting), not 'that (over there)'
+w4353:s1:1	split wrong: 나아요 is 낫다 (to heal), not 나다
+w4368:s1:0	wrong homonym: 감다 here is 'to wash (hair)', not 'to wind'
+w4382:s1:d0:0	wrong homonym: 싸다 here is 'to pack (a lunch)', not 'to be cheap'
+w4371:s1:0	wrong sense: 돌리다 here is 'to run (a machine)', not 'to give back'
+w4412:s1:1	split wrong: 건 = 거 + topic marker ㄴ (것은), not -긴 하다
+w4419:s1:d0:1	split wrong: 화상통화 = video call (화상 here = image/video, not burn); should be one word
+w4425:s1:0	split wrong: 건 = 거 + topic marker ㄴ (것은), not -긴 하다
+w4425:s1:d0:1	split wrong: 그건 = 그거 + topic marker ㄴ, not -긴 하다
+w4426:s1:0	split wrong: 아니라 = 아니다 + -(이)라 'not N but …', not -라(서) 'because it is'
+w4429:s1:0	split wrong: 건 = 거 + topic marker ㄴ (것은), not -긴 하다
+w4429:s1:d0:0	split wrong: 저 here is 'I' (저 이번 시험…), not the hesitation word 'um'
+w4434:s1:d0:1	split wrong: 도는 = 돌다 + -는 (ㄹ drops), not 도다
+w4435:s1:d0:0	split wrong: 캠핑장 = campsite, one word; 장 is not 'grocery shopping'
+w4438:s1:0	split wrong: 수도 here = capital city, not 'water supply' (homonym)
+w4438:s1:d0:1	split wrong: 수도 here = capital city, not 'water supply' (homonym)
+w4441:s1:d0:0	split wrong: 성 here = surname, not 'castle' (homonym)
+w4446:s1:1	split wrong: 살 = 사다 'to buy' + -ㄹ, not 살다 'to live'
+w4447:s1:d0:1	split wrong: 금은 = 금 + topic marker 은, not 은 'silver'
+w4452:s1:0	split wrong: 건 = 거 + topic marker ㄴ (것은), not -긴 하다
+w4452:s1:1	split wrong: 달 here = moon, not 'month' (homonym)
+w4454:s1:0	split wrong: 달 here = moon, not 'month' (homonym)
+w4457:s1:0	split wrong: 경기 here = the economy (economic conditions), not 'match, game' (homonym)
+w4457:s1:d0:1	split wrong: 경기 here = the economy, not 'match, game' (homonym)
+w4428:s1:d0:1	split wrong: 조사 here = survey/study, not 'particle (grammar)' (homonym)
+w4461:s1:d0:1	split wrong: 경쟁력이요 = 경쟁력 + polite 이요, not subject marker 이 + 요
+w4465:s1:0	split wrong: 거리 here = street(s), not 'distance' (homonym)
+w4470:s1:1	split wrong: 이웃과 — 과 here = 'with', not 'and (joins two nouns)'
+w4479:s1:1	split wrong: 묻다 here = to get on/stain (묻다 2), not 'to ask' (homonym)
+w4483:s1:d0:0	split wrong: 대학교 = university, one word; not 대 'big' + 학교 'school'
+w4485:s1:1	split wrong: 법 here = way/method (-는 법 = how to), not 'law' (homonym)
+w4485:s1:d0:0	split wrong: 건 = 거 + topic marker ㄴ (것은), not -긴 하다
+w4488:s1:0	split wrong: 밴드 here = (music) band, not 'plaster, band-aid' (homonym)
+w4488:s1:d0:0	split wrong: 밴드 here = (music) band, not 'plaster, band-aid' (homonym)
+w4491:s1:d0:1	split wrong: 좋은데 = 좋다 + -은데 'but' (background), not -은 + 데 'place'
+w4502:s1:0	split wrong: 기사 here = article, not 'driver' (homonym)
+w4504:s1:d0:1	split wrong: 높은데 = 높다 + -은데 'but', not -은 + 데 'place'
+w4506:s1:d0:1	split wrong: 대부분 = most, one word; not 대 'big' + 부분 'part'
+w4509:s1:1	split wrong: 타다 here = to get (sun)burnt, not 'to ride' (homonym)
+w4533:s1:1	split wrong: 줄 here is -는 줄 모르다 'not realise that …', not (-ㄹ 줄 알다) know how to
+w4537:s1:1	split wrong: 묻다 here = to get on/stain (묻다 2), not 'to ask' (homonym)
+w4539:s1:d0:1	split wrong: 세일해서 = 세일하다 'to have a sale' + -어서, not 세 'three' + 일하다 'to work'
+w4545:s1:0	split wrong: 돼서 = 되다 + -어서 'so', not -어 + 서다 'to stand'
+w4547:s1:d0:1	split wrong: 달아 = 달다 'to sew on, attach', not 달다 '(달라고 하다) to ask for'
+w4556:s1:d0:1	split wrong: 경비 here = security (guard), not 'expenses' (homonym)
+w4557:s1:1	split wrong: 갖다 here = 가져다 (갖다 드리다 = take to someone), not 갖다 'to have' + -다
+w4558:s1:1	split wrong: 하는 here is -고 싶어 하다 (someone else wants), not (-긴 하다)
+w4571:s1:0	split wrong: 팬 here = fan(s), not 'pan' (homonym)
+w4576:s1:1	split wrong: 번 here = number (삼 번 플랫폼 = platform three), not 'time(s)'
+w4599:s1:1	split wrong: 쓰다 here = to wear (glasses), not 'to use/write' (homonym)
+w4603:s1:0	split wrong: 대 here = 'to/versus' in a score (일 대 일), not the counter for cars/machines
+w4607:s1:0	split wrong: 손님 = guest, one word; not 손 'hand' + 님
+w4625:s1:1	split wrong: 데가 is 데 + 가 (subject marker); the extra 에 part should not be there
+w4625:s1:d0:1	split wrong: 하고 here is plain 하다 'to make' (차갑게 하다 = to cool) + -고 'and', not -긴 하다
+w4631:s1:d0:0	wrong word: 걷었어요 is 걷다 'to collect (papers, money)', not 걷다 'to walk'
+w4638:s1:d0:0	wrong analysis: 이 차 here is 'this tea' (이 = this, 차 = tea), not 'round two'
+w4641:s1:d0:1	wrong sense: 돌리다 here is 'to run (the microwave)', not 돌려주다 'to give back'
+w4621:s1:1	split note: 까는 데 is -는 데 'in (doing)', not 데 'place'
+w4648:s1:d0:1	split wrong: 알레르기가 has only the particle; the noun 알레르기 'allergy' part is missing
+w4657:s1:1	split wrong: 써야 해요 is -어야 하다 'have to'; 하다 is glossed as -긴 하다
+w4662:s1:1	split wrong: 써야 해요 is -어야 하다 'have to'; 하다 is glossed as -긴 하다
+w4661:s1:0	wrong word: 조사 here is 'survey/investigation' (調査), not 'particle (grammar)'
+w4661:s1:d0:0	split wrong: 종이 is one word 'paper', not 종 'species' + subject marker 이
+w4666:s1:0	wrong sense: 맞으세요 is 맞다 'to reach/greet (an occasion)'; -으세요 is an honorific statement here, not 'please …'
+w4669:s1:d0:1	split wrong: 그건 is 그거 + topic marker ㄴ (= 그것은), not -긴 하다
+w4670:s1:d0:1	split wrong: 손님 'guest' is one word, not 손 'hand' + 님
+w4679:s1:0	split wrong: 건 is 거 + topic marker ㄴ (= 것은), not -긴 하다
+w4679:s1:1	split wrong: 손님 'guest' is one word, not 손 'hand' + 님
+w4683:s1:1	split wrong: 들어와서 is 들어오다 + -아서 'so'; it is split as -어 + 서다 'to stand'
+w4682:s1:1	split wrong: 뭐든지 is 뭐 + -든지 'any … at all'; no 이다 here
+w4690:s1:1	wrong word: 병 here is 'illness' (病), not 'bottle'
+w4693:s1:1	wrong word: 탔어요 is 타다 'to get tanned/burnt', not 'to ride'
+w4704:s1:0	split wrong: 한가운데 'the very middle' is one word; 한 is not 'one' here
+w4706:s1:d0:1	split wrong: 건 is 거 + topic marker ㄴ (= 것은), not -긴 하다
+w4711:s1:0	split wrong: 세탁해야 해요 is -어야 하다 'have to'; 하다 is glossed as -긴 하다
+w4718:s1:d0:1	wrong word: 때 here is 'dirt, grime', not 'time'
+w4731:s1:1	wrong sense: 비를 맞다 is 'to be caught in the rain', not 맞다 'to be right'
+w4741:s1:1	wrong word: 달았어요 is 달다 'to fit/attach', not 'to ask for'
+w4742:s1:1	split wrong: 손님 'guest' is one word, not 손 'hand' + 님
+w4744:s1:0	split wrong: 버려야 해요 is 버리다 'to throw away' + -어야 하다 'have to'; 버리다 is glossed as the auxiliary '(do) completely' and 하다 as -긴 하다
+w4746:s1:1	wrong word: 달았어요 is 달다 'to attach/hang', not 'to ask for'
+w4750:s1:1	wrong word: 달아 드렸어요 is 달다 'to pin on', not 'to ask for'
+w4750:s1:d0:0	wrong word: 달고 계세요 is 달다 'to wear (pinned on)', not 'to ask for'; 계시다 here is -고 계시다 (progressive)
+w4772:s1:d0:0	wrong word: 양식 here is 'Western food' (洋食), not 'form, template'
+w4775:s1:1	wrong word: 취해요 is 취하다 'to get drunk' (醉), not 'to take (action)'
+w4777:s1:1	split wrong: 나서 is 나다 'to come through (teeth)' + -아서, not the -고 나서 auxiliary 나서다
+w4780:s1:0	wrong word: 위 here is 'stomach' (胃), not 'top'
+w4780:s1:1	split wrong: 먹어야 해요 is -어야 하다 'have to'; 하다 is glossed as -긴 하다
+w4786:s1:0	split wrong: 줘야 해요 is -어야 하다 'have to'; 하다 is glossed as -긴 하다
+w4793:s1:1	wrong word: 도시락을 싸요 is 싸다 'to pack/wrap', not 'to be cheap'
+w4793:s1:d0:0	wrong word: 들어요 here is 들다 'to cost (money)', not 듣다 'to listen'
+w4801:s1:d0:1	split wrong: 좋은데 is 좋다 + -은데 'but' (gives background), not -은 + 데 'place'
+w4806:s1:0	wrong word: 두 배 is 배 'times, -fold' (倍), not belly/pear/boat
+w4807:s1:0	wrong word: 거리 here is 'street', not 'distance'
+w4819:s1:0	wrong word: 묻어서 is 묻다 'to get smeared/stuck on', not 'to ask'
+w4820:s1:1	wrong word: 더 이상 'any more' — 이상 is 'more than' (以上), not 'ideal'
+w4824:s1:d0:0	wrong word: 다리 here is 'bridge', not 'leg'
+w4824:s1:d0:1	wrong word: 다리 here is 'bridge', not 'leg'
+w4830:s1:d0:1	wrong word: 술 취한 is 취하다 'to get drunk' (醉), not 'to take (action)'
+w4864:s1:1	split wrong: 안은 is 안 (inside) + 은 (topic), not 안 (not)
+w4857:s1:d0:0	unclear: 화면 어떻게 봐요? is literally 'how do I view the screen?'; the English 'hold the screen' only works with the reply about vertical video
+w4875:s1:d0:0	split wrong: 이 차 here is 이 (this) + 차 (car), not 이 (two) + 차 (round)
+w4879:s1:0	split wrong: 바뀌어서 is 바뀌다 + -어서 (so), not 서다 (to stand)
+w4907:s1:1	split wrong: 일이 is 일 (work) + 이 (subject marker), not 일 (one) + 이 (two)
+w4921:s1:d0:0	split wrong: 없는데 is 없다 + -는데 (so/and), not 데 (place)
+w4929:s1:d0:1	split wrong: 어제 (yesterday) is one word, not 어 (huh?) + 저 (I)
+w4957:s1:d0:1	split wrong: 돗자리하고 is 돗자리 + 하고 (and), not 하다 (to do)
+w4958:s1:0	wrong word: 쌌어요 here is 싸다 'to wrap', not 싸다 'to be cheap'
+w5003:s1:1	wrong word: 양떼 is 양 'sheep' + 떼 'flock', not 양 'amount'
+w5027:s1:d0:1	split wrong: 한 here is 하다 + -ㄴ (that … did), not 한 'one'
+w5048:s1:d0:1	split wrong: 요가하고 is 요가 + 하고 (and), not 하다 (to do)
+w5053:s1:d0:1	split wrong: 건 is 것 + 은 (the ones = albums), not 이다
+w5057:s1:1	split wrong: 노선도 is one noun (route map), not 노선 + 도 'also'
+w5058:s1:0	split wrong: 돼서 = 되다 + -어서 'so', not -어 + 서다 'to stand'
+w5058:s1:1	split wrong: 캠핑장 = campsite; 장 here is 'place', not 장 'grocery shopping'
+w5096:s1:d0:1	split wrong: 하고 here is the particle 'and', not 하다 + -고
+w5102:s1:1	split wrong: 하고 here is the particle 'and', not 하다 + -고
+w5117:s1:d0:0	split wrong: 만한 = -ㄹ 만하다 'worth doing', not 만 + 하 (뻔하다)
+w5126:s1:d0:0	split wrong: 가는데 = 가다 + -는데 'so / and', not -는 + 데 'place'
+w5121:s1:d0:0	analyser: 이 here is 'this', not 'two'
+w5156:s1:1	split wrong: 갖다주셨어요 = 갖다주다 'to bring' + -시 + -었 + -어요, not 갖다 + -다 + 주다
+w5163:s1:1	split wrong: 드세요 here is 들다 'to take out (insurance)' + -세요, not 드시다 'to eat'
+w5164:s1:d0:1	split wrong: 단풍철 = 단풍 + 철 'season', not 철 'steel'
+w5207:s1:d0:0	split wrong: 사는 here is 살다 'to live' + -는, not 사다 'to buy'
+w5220:s1:d0:1	split wrong: 처음엔 = 처음 + 에 + ㄴ (short for 는, topic), not -긴 하다
+w5234:s1:d0:0	split wrong: 건 = 거 + ㄴ (short for 는, topic), not -긴 하다
+w5222:s1:0	analyser: 품 here is 'arms, embrace', not 품 'item'
+w5245:s1:0	split wrong: 장 볼 = 장 'grocery shopping' + 보다 + -ㄹ (장 보다 = to shop for food); 볼 is not 볼 'cheek', and 장 is not the counter for sheets
+w5299:s1:d0:1	split wrong: 어려워하세요 = 어렵다 + -어하다 (to find something difficult); the *하다 part is glossed as -긴 하다
+w5341:s1:d0:1	split wrong: 사는 = 살다 (to live), not 사다 (to buy)
+w5335:s1:1	split wrong: 데 in 조립하는 데 is the bound noun (-는 데 = in doing), not 데 'place'
+w5362:s1:1	split wrong: 해요 after -어야 is -어야 하다 (have to), but *하다 is glossed as -긴 하다
+w5382:s1:1	split wrong: 해요 after -어야 is -어야 하다 (have to), but *하다 is glossed as -긴 하다
+w5391:s1:0	split wrong: 해요 after -어야 is -어야 하다 (have to), but *하다 is glossed as -긴 하다
+w5378:s1:d0:1	split wrong: 하나 = the number one (하나), not 하다 + -나
+w5380:s1:d0:1	split wrong: 건 = 것은 (thing + topic marker), not -긴 하다
+w5383:s1:d0:1	split wrong: 있잖아요 = 있다 + -잖아요 (you know / it's obvious), not -지 않다 (not)
+w5369:s1:0	ambiguous: 이 층 can be read as '2nd floor' (이 = two); 이번 층 or 이 층 in context is fine, but the gloss said 'two'
+w5399:s1:d0:0	split wrong: 반대하는데 = 반대하다 + -는데 (even though), not -는 + 데 'place'
+w5407:s1:d0:1	split wrong: 건 = 것은 (thing + topic marker), not -긴 하다
+w5414:s1:d0:1	split wrong: 데 in 분류하는 데 is the bound noun (-는 데 = in doing), not 데 'place'
+w5436:s1:0	split wrong: 꿈이 = 꿈 + subject marker 이, not 이다 'to be'
+w5461:s1:d0:0	split wrong: 먹을 만해요 = -을 만하다 (worth doing / bearable); 만 is glossed as 만에 and *하 as 뻔하다
+w5482:s1:1	split wrong: 해요 after -어야 is -어야 하다 (have to), but *하다 is glossed as -긴 하다
+w5486:s1:1	split wrong: 해요 after -어야 is -어야 하다 (have to), but *하다 is glossed as -긴 하다
+w5493:s1:1	split wrong: 해요 after -어야 is -어야 하다 (have to), but *하다 is glossed as -긴 하다
+w5489:s1:1	split wrong: 밀려서 = 밀리다 + -어서 (so), not -어 + 서 'at, in'
+w5500:s1:d0:1	split wrong: 아니라 = 아니다 + -라 (not X but Y), but *-라 is glossed 'because it is'
+w5503:s1:d0:0	split wrong: 져요 is 지다 (해가 지다 = the sun sets), not the -아/어지다 ending
+w5522:s1:d0:1	split wrong: 손님 split as 손=hand + 님; should be 손님=guest + 한테
+w5543:s1:d0:1	split wrong: 이상한데 split as -ㄴ + 데 'place'; should be -ㄴ데 (but)
+w5546:s1:0	split wrong: 먹으려고 해요 — *하다 glossed as (-긴 하다); here it is -으려고 하다 (try to)
+w5554:s1:0	split wrong: 손님 split as 손=hand + 님; should be 손님=guest
+w5571:s1:d0:1	split wrong: 구슬치기하고 split as 하다 + -고; should be 구슬치기 + 하고 (and)
+w5576:s1:d0:1	split wrong: 아니라 — *-라 glossed 'because it is'; here -(이) 아니라 = 'not X but Y'
+w5591:s1:1	split wrong: 좋아해요 split as 좋다 + -어 + *하다 (-긴 하다); should be 좋아하다 = to like
+w5615:s1:0	split wrong: 편하게 해 줘요 — *하다 glossed as (-긴 하다); here it is -게 하다 (make …)
+w5619:s1:1	split wrong: 건 = 것 + 은 (topic marker); ㄴ glossed as (-긴 하다)
+w5621:s1:d0:1	split wrong: 노래지는 should be 노래지다 (노랗다 + -아/어지다, to turn yellow) + -는; 걸 = 것 + 을
+w5624:s1:d0:0	split wrong: 빨아야 해요 — *하다 glossed as (-긴 하다); here it is -어야 하다 (have to)
+w5625:s1:0	split wrong: 잘게 split as 잘 + 게; should be 잘다 (to be fine, small) + -게
+w5625:s1:d0:1	split wrong: 잘게 split as 잘 + 게; should be 잘다 (to be fine, small) + -게
+w5631:s1:0	split wrong: 날엔 = 날 + 에 + 는 (topic); ㄴ glossed as (-긴 하다)
+w5664:s1:1	split wrong: 손님 split as 손=hand + 님; should be 손님=customer. 맞아요 here is 맞다 = to greet (맞이하다), not 'to be right'
+w5669:s1:0	split wrong: 숨쉬기 = 숨 쉬다 (to breathe) + -기; 쉬다 glossed 'to rest'
+w5690:s1:0	split wrong: 건 = 것 + 은 (topic); ㄴ glossed as (-긴 하다)
+w5690:s1:1	split wrong: 책임져야 해요 — *하다 glossed as (-긴 하다); here it is -어야 하다 (have to)
+w5691:s1:d0:1	split wrong: 드세요 here is 들다 (to give, cite: 예를 들다) + -세요, not 드시다 (to eat)
+w5694:s1:d0:1	split wrong: 좋은데 split as -은 + 데 'place'; should be -은데 (but)
+w5697:s1:1	split wrong: 준비해야 해요 — *하다 glossed as (-긴 하다); here it is -어야 하다 (have to)
+w5698:s1:d0:1	split wrong: 있어야 해요 — *하다 glossed as (-긴 하다); here it is -어야 하다 (have to)
+w5700:s1:1	split wrong: 써야 해요 — *하다 glossed as (-긴 하다); here it is -어야 하다 (have to)
+w5701:s1:d0:1	split wrong: 그건 = 그거 + 은 (topic); ㄴ glossed as (-긴 하다)
+w5705:s1:0	split wrong: 쉬어야 한다는 — *하다 glossed as (-긴 하다), should be -어야 하다 (have to); 건 = 것 + 은 (topic), ㄴ glossed as (-긴 하다)
+w5707:s1:1	split wrong: 건 = 것 + 은 (topic); ㄴ glossed as (-긴 하다)
+w5708:s1:d0:1	split wrong: 좋은데 split as -은 + 데 'place'; should be -은데 (but)
+w5710:s1:d0:0	split wrong: 믿을 만해요 = -을 만하다 (worth …ing, reliable); 만 glossed '(… 만에) for the first time in', *하 glossed '(뻔하다) almost did'
+w5711:s1:d0:1	split wrong: 해결해야 해요 — *하다 glossed as (-긴 하다); here it is -어야 하다 (have to)
+w5712:s1:1	split wrong: 해야 해요 — *하다 glossed as (-긴 하다); here it is -어야 하다 (have to)
+w5721:s1:0	split wrong: 존중받아야 해요 — *하다 glossed as (-긴 하다); here it is -어야 하다 (have to)
+w5722:s1:0	split wrong: 독립적이어야 해요 — *하다 glossed as (-긴 하다); here it is -어야 하다 (have to)
+w5740:s1:0	split wrong: 손님 is one word (customer), not 손 hand + 님
+w5740:s1:d0:1	split wrong: 손님 is one word (customer), not 손 hand + 님
+w5741:s1:0	split wrong: 사는 is 살다 (to live) + -는, not 사다 (to buy)
+w5754:s1:d0:1	split wrong: 가는데 is 가다 + -는데 (but), not -는 + 데 (place)
+w5775:s1:0	split wrong: 불참 is one word (non-attendance), not 불 + 참 (truth)
+w5779:s1:d0:0	split wrong: 이 차 here is 이 (this) + 차 (tea), not 이 (two) + 차 (round)
+w5818:s1:1	split wrong: 아니라 here is 아니다 + -라 (not X but Y), not -라 'because it is'
+w5818:s1:d0:1	split wrong: 건 is 것 + 은 (topic marker), not ㄴ '(-긴 하다)'
+w5826:s1:d0:0	split wrong: 나아졌는데 is -었 + -는데 (but), not -는 + 데 (place)
+w5829:s1:d0:1	split wrong: 건 is 것 + 은 (topic marker), not ㄴ '(-긴 하다)'
+w5837:s1:d0:1	split wrong: 아니라 here is 아니다 + -라 (not X but Y), not -라 'because it is'
+w5850:s1:1	split wrong: 누군가 is 누구 + -ㄴ가 (someone), not -ㄴ가 '(-ㄴ가 보다) it seems'
+w5853:s1:1	split wrong: 돈만큼 is 돈 (money) + 만큼, not 돌다 + -ㄴ + 만큼
+w5854:s1:1	split wrong: 아니라 here is 아니다 + -라 (not X but Y), not -라 'because it is'
+w5867:s1:d0:0	split wrong: 어렸을 때 uses -었을 (past) + 때, not -을 'future, possibility'
+w5875:s1:d0:0	split wrong: 사셨어요 is 살다 (to live) + -시 + -었, not 사다 (to buy)
+w5882:s1:1	split wrong: 들어서 is 들어서다 (to enter) + -어, not 들다 + -어서
+w5900:s1:1	split wrong: 아니라 here is 아니다 + -라 (not X but Y), not -라 'because it is'
+w5902:s1:1	split wrong: 건 is 것 + 은 (topic marker), not ㄴ '(-긴 하다)'
+w5911:s1:0	split wrong: 아니라 here is 아니다 + -라 (not X but Y), not -라 'because it is'
+w5912:s1:d0:0	split wrong: 어렸을 때 uses -었을 (past) + 때, not -을 'future, possibility'
+w5930:s1:d0:0	split wrong: 어렸을 때 uses -었을 (past) + 때, not -을 'future, possibility'
+w5934:s1:0	split wrong: 어렸을 때 uses -었을 (past) + 때, not -을 'future, possibility'
+w5938:s1:1	split wrong: 인지했을 때 uses -었을 (past) + 때, not -을 'future, possibility'
+w5945:s1:d0:0	split wrong: 누워 있었어요 is -어 있다 (be in a state), not -고 있다 (be …ing)
+w5947:s1:d0:1	split wrong: 사는 is 살다 (to live) + -는, not 사다 (to buy)
+w5948:s1:1	split wrong: 사는 is 살다 (to live) + -는, not 사다 (to buy)
+w5948:s1:d0:1	split wrong: 해서 is 하다 + -어서, not 하 '(뻔하다) almost did'
+w5950:s1:d0:1	split wrong: 좋을 줄 알았는데 is -ㄹ 줄 알다 (to think/expect that), not 'know how to'
+w5972:s1:0	split wrong: 깊으세요 here is 깊다 + -으시- (honorific) + -어요, a statement, not -으세요 'please …'
+w5980:s1:d0:0	split wrong: 봐야 할 is -아야 하다 (have to); 할's 하다 is not -긴 하다
+w5982:s1:1	split wrong: 읽으세요 here is 읽다 + -으시- (honorific) + -어요, a statement, not -으세요 'please …'
+w5984:s1:d0:0	split wrong: 있으세요 is a polite question (honorific -으시- + -어요), not 'please …'
+w5985:s1:0	split wrong: 건 = 거 + 은 (topic marker), not -긴 하다
+w5985:s1:1	split wrong: 미신인 줄 알면서도 is -ㄴ 줄 알다 'know that', not -ㄹ 줄 알다 'know how to'
+w5987:s1:0	split wrong: 건 = 거 + 은 (topic marker), not -긴 하다
+w5988:s1:d0:0	split wrong: 맨날 is one word 'always', not 맨 'bare' + 날; 져요 is 지다 'to lose', not -아/어지다 'to become'
+w5995:s1:0	split wrong: 아니라 is 아니다 + -라 'not X but', not -라서 'because it is'
+w5996:s1:d0:1	split wrong: 그건 = 그거 + 은 (topic marker), not -긴 하다; 해야 해요's 해요 is -아야 하다 (have to), not -긴 하다
+w5998:s1:d0:0	split wrong: 지켜야 해요's 해요 is -아야 하다 (have to), not -긴 하다
+w6000:s1:1	split wrong: 해결해야 해요's 해요 is -아야 하다 (have to), not -긴 하다
+w6020:s1:1	split wrong: 악플러 is one noun 'online troll', not 악플 + -러 '(go) to do'
+w6021:s1:d0:1	split wrong: 횡령했을까 봐 is -을까 봐 'for fear that', not -을까 'shall we'
+w6027:s1:d0:0	split wrong: 아이 is 'child' (not the interjection 'oh'); 다니게 해요 is -게 하다 'let/make (someone) do', not -게 '-ly' + -긴 하다
+w6029:s1:d0:1	split wrong: 아니라 is 아니다 + -라 'not X but', not -라서 'because it is'
+w6031:s1:d0:0	split wrong: 언제 here is the question word 'when', not 'sometime'
+w6047:s1:0	split wrong: 봐야 해요's 해요 is -아야 하다 (have to), not -긴 하다
+w6052:s1:1	split wrong: 건 = 거 + 은 (topic marker), not -긴 하다
+w6052:s1:d0:1	split wrong: 손님 is one word 'customer', not 손 'hand' + 님
+w6054:s1:0	split wrong: 어디서나 is 어디 + 서 + -나 'any-' (anywhere), not -나 'as much as'
+w6061:s1:d0:0	split wrong: 손님 is one word 'customer', not 손 'hand' + 님; 없는데도 is -는데도 'even though', not -는 + 데 'place'
+w6061:s1:d0:1	split wrong: 내야 하잖아요's 하다 is -아야 하다 (have to), not -긴 하다
+w6066:s1:d0:1	split wrong: 봐야 해요's 해요 is -아야 하다 (have to), not -긴 하다
+w6067:s1:d0:0	split wrong: 살 here is 사다 'to buy' + -ㄹ, not 살다 'to live'
+w6071:s1:0	split wrong: 잘해야 해요's 해요 is -아야 하다 (have to), not -긴 하다
+w6077:s1:1	split wrong: 내야 해요's 해요 is -아야 하다 (have to), not -긴 하다
+w6082:s1:1	split wrong: 보내기도 해요's 해요 is -기도 하다 'also/sometimes does', not -긴 하다
+w6086:s1:d0:0	split wrong: 휴전하고 here is 휴전 + 하고 'and' (ceasefire and peace treaty), not 휴전하다 + -고
+w6090:s1:d0:1	split wrong: 뿐만 아니라 is 'not only … but also'; 아니라 is 아니다 + -라, not -라서 'because it is'
+w6101:s1:d0:0	split wrong: 가야 하는's 하다 is -아야 하다 (have to), not -긴 하다
+w6104:s1:1	split wrong: 가야 해요's 해요 is -아야 하다 (have to), not -긴 하다
+w6108:s1:d0:0	split wrong: 졌어요 is 지다 'to lose', not -아/어지다 'to become'
+w6114:s1:0	split wrong: 강화해야 해요's 해요 is -아야 하다 (have to), not -긴 하다
+w6119:s1:1	split wrong: 들어야 해요's 해요 is -아야 하다 (have to), not -긴 하다
+w6127:s1:1	split wrong: 내야 해요's 해요 is -아야 하다 (have to), not -긴 하다
+w6127:s1:d0:1	split wrong: 비싼데 is -ㄴ데 'and / but', not -ㄴ + 데 'place'
+w6138:s1:0	split wrong: 일하다 here is 일하다 + -다(가) 'while working', not -다 '(갔다 오다)'
+w6138:s1:d0:0	split wrong: 일하다 here is 일하다 + -다(가) 'while working', not -다 '(갔다 오다)'
+w6140:s1:0	split wrong: 써 줘야 해요's 해요 is -아야 하다 (have to), not -긴 하다
+w6144:s1:d0:0	split wrong: 써야 해요's 해요 is -아야 하다 (have to), not -긴 하다
+w6144:s1:d0:1	split wrong: 알바도 is 알바 'part-time job' + 도, not 알다 + -ㄹ + 바; 써야 해요's 해요 is -아야 하다, not -긴 하다
+w6146:s1:d0:1	split wrong: 많은데 is -은데 'and / but', not -은 + 데 'place'
+w6147:s1:1	split wrong: 불안해하고 is -어하다 (shows someone's feeling), not -긴 하다
+w6149:s1:d0:0	split wrong: 사시는 here is 살다 'to live' + -시- + -는, not 사다 'to buy'
+w6149:s1:d0:1	split wrong: 받으세요 here is 받다 + -으시- (honorific) + -어요, a statement, not -으세요 'please …'
+w6150:s1:0	split wrong: 찾아야 해요's 해요 is -아야 하다 (have to), not -긴 하다
+w6152:s1:1	split wrong: 있어야 해요's 해요 is -어야 하다 (have to), not -긴 하다
+w6155:s1:0	split wrong: 기울여야 해요's 해요 is -어야 하다 (have to), not -긴 하다
+w6157:s1:0	split wrong: 되어야 해요's 해요 is -어야 하다 (have to), not -긴 하다
+w6164:s1:1	split wrong: 생각해야 해요's 해요 is -어야 하다 (have to), not -긴 하다
+w6171:s1:0	split wrong: 말아야 해요's 해요 is -아야 하다 (have to), not -긴 하다
+w6174:s1:d0:0	split wrong: 철학과 is 'philosophy department'; 과 here is 'department', not 'lesson (unit)'
+w6176:s1:d0:1	split wrong: 건 = 거 + 은 (topic marker), not -긴 하다; 뭘까 is 뭐 + 이다 + -ㄹ까 'I wonder', not 'shall we'
+w6190:s1:d0:0	split wrong: 건 = 거 + ㄴ (topic marker 은), not -긴 하다
+w6193:s1:1	split wrong: 싶어 했어요 is -고 싶어 하다 (someone else wants), not -긴 하다
+w6193:s1:d0:0	split wrong: 상 here is 'award, prize', not 상 'table'
+w6197:s1:1	split wrong: 인상적 is 인상 'impression', not 인상 'rise'
+w6201:s1:d0:0	split wrong: -ㄹ 줄 알다 here means 'to think/expect', not 'know how to'
+w6203:s1:1	split wrong: 배우는 = 배우 (actor) + 는 (topic marker), not 배우다 + -는
+w6204:s1:0	split wrong: 첫 편 – 편 is the counter for films/instalments, not 편 (-ㄴ 편이다)
+w6206:s1:0	split wrong: 따라 is 따르다 'to follow' (따라 하다 = copy), not 'to pour'
+w6225:s1:d0:1	split wrong: 가야 해요 is -어야 하다 (have to), not -긴 하다
+w6233:s1:0	split wrong: 가야 해요 is -어야 하다 (have to), not -긴 하다
+w6235:s1:d0:1	split wrong: 써야 할지도 is -어야 하다 (have to) + -ㄹ지도 모르다, not -긴 하다
+w6238:s1:1	split wrong: 지켜봐야 해요 is -어야 하다 (have to), not -긴 하다
+w6239:s1:0	split wrong: 해야 해요 is -어야 하다 (have to), not -긴 하다
+w6241:s1:d0:0	split wrong: 입원해야 해요 is -어야 하다 (have to), not -긴 하다
+w6244:s1:1	split wrong: 있어야 해요 is -어야 하다 (have to), not -긴 하다
+w6246:s1:d0:1	split wrong: 분들 is 분 'person (polite)', not 'minute'; 이용해야 하니까요 is -어야 하다, not -긴 하다
+w6247:s1:1	split wrong: 와야 해요 is -어야 하다 (have to), not -긴 하다
+w6247:s1:d0:1	split wrong: 있어야 해요 is -어야 하다 (have to), not -긴 하다
+w6249:s1:d0:0	split wrong: 인실 = 인 (person) + 실 (room), not 실 'thread'
+w6251:s1:1	split wrong: 기다리기만 하면 is -기만 하다 (only do), not -긴 하다
+w6253:s1:d0:0	split wrong: 줄여야 해요 is -어야 하다 (have to), not -긴 하다
+w6255:s1:0	split wrong: 도와주려다가 = 도와주다 + -(으)려다가 (was about to … but), not -긴 하다
+w6256:s1:1	split wrong: 요 in 사투리는요 is the polite particle, not 요 'this'
+w6256:s1:d0:1	split wrong: 푸는데 is 풀다 'to solve' + -는데, not 푸다
+w6261:s1:1	split wrong: 손님 is one word 'customer', not 손 'hand' + 님
+w6262:s1:0	split wrong: 종 here is 'bell', not 'species'
+w6264:s1:1	split wrong: 힘든 줄 몰랐어요 is -ㄴ 줄 모르다 (not realise that), not -ㄹ 줄 알다 'know how to'
+w6272:s1:0	split wrong: 강구해야 해요 is -어야 하다 (have to), not -긴 하다
+w6273:s1:1	split wrong: 멈춰야 해요 is -어야 하다 (have to), not -긴 하다
+w6274:s1:1	split wrong: 조사 here is 'survey', not 'particle (grammar)'
+w6276:s1:0	split wrong: 받아야 해요 is -어야 하다 (have to), not -긴 하다
+w6276:s1:1	split wrong: 져야 해요 is 지다 '(책임을 지다) take responsibility' + -어야 하다, not 해가 지다 / -긴 하다
+w6279:s1:0	split wrong: 내야 해요 is -어야 하다 (have to), not -긴 하다
+w6279:s1:1	split wrong: 이행해야 해요 is -어야 하다 (have to), not -긴 하다
+w6284:s1:1	split wrong: 감수해야 해요 is -어야 하다 (have to), not -긴 하다
+w6290:s1:d0:0	split wrong: 상품권 is one word 'gift voucher' (권 = voucher, not 여권)
+w6292:s1:0	split wrong: 사는 is 살다 'to live' + -는, not 사다 'to buy'
+w6294:s1:d0:1	split wrong: 이나 in 일이나 해요 is '(just) … instead', not 'as many as'
+w6295:s1:d0:0	split wrong: 보였는데 is -었 + -는데 (but), not -는 + 데 'place'
+w6296:s1:d0:0	split wrong: 쉬어져요 is 숨(을) 쉬다 'to breathe', not 쉬다 'to rest'
+w6296:s1:d0:1	split wrong: 숨 쉬어 is 숨 쉬다 'to breathe', not 쉬다 'to rest'
+w6297:s1:0	split wrong: 열 번씩 – 열 is 'ten', not 열다 'to open'
+w6302:s1:0	split wrong: 져서 is 지다 'to lose (a game)', not 해가 지다
+w6304:s1:d0:0	split wrong: 말렸어야 is 말리다 'to stop (someone)', not 'to dry'; 했는데 is -어야 하다, not -긴 하다
+w6305:s1:d0:1	split wrong: 그건 = 그거 + ㄴ (topic marker 은), not -긴 하다
+w6308:s1:0	split wrong: 병 here is 'illness', not 'bottle'
+w6308:s1:d0:0	split wrong: 건 = 거 + ㄴ (topic marker), not -긴 하다; 병 is 'illness', not 'bottle'
+w6310:s1:1	split wrong: 있는 줄 몰랐는데 is -는 줄 모르다 (not realise that), not -ㄹ 줄 알다 'know how to'
+w6312:s1:0	split wrong: 그건 = 그거 + ㄴ (topic marker 은), not -긴 하다
+w6313:s1:0	split wrong: 무리 here is 'unreasonable, too much', not 'group'
+w6313:s1:1	split wrong: 이럴 줄 알았으면 is -ㄹ 줄 알다 'know that it would', not 'know how to'
+w6316:s1:0	split wrong: 말렸는데도 is 말리다 'to stop (someone)', not 'to dry'
+w6323:s1:0	split wrong: 타 버렸어요 is 타다 'to burn', not 'to ride'
+w6325:s1:d0:1	split wrong: 사니까 is 사다 'to buy' + -니까, not 살다
+w6326:s1:d0:0	split wrong: 졌어요 is 지다 'to lose (a game)', not -아/어지다
+w6326:s1:d0:1	split wrong: 지네요 is 지다 'to lose (a game)', not 해가 지다
+w6327:s1:d0:0	split wrong: 손님 is one word 'customer', not 손 'hand' + 님
+w6329:s1:d0:0	split wrong: 이사하는데 is -는데 (and/so), not -는 + 데 'place'
+w6334:s1:0	split wrong: 힘들어해요 is -어하다 (shows feeling), not -긴 하다
+w6335:s1:1	split wrong: 따뜻해져서 ends in -어서 (because), not 서다 'to stand'
+w6336:s1:1	split wrong: 수입 here is 'import', not 'income'
+w6338:s1:d0:0	split wrong: 수입 here is 'import', not 'income'
+w6341:s1:0	split wrong: 병 here is 'disease', not 'bottle'
+w6347:s1:d0:1	split wrong: 따뜻해져서 ends in -어서 (because), not 서 (short for 에서)
+w6350:s1:0	split wrong: 표시해야 해요 is -어야 하다 (have to), not -긴 하다
+w6352:s1:0	split wrong: 두 시간대면 – 시간대 here means 'about (two) hours', not 'time zone'
+w6354:s1:d0:1	split wrong: 2호선 is 호선 'line (number)', not 호 + 선 'sun'
+w6355:s1:1	split wrong: 해결해야 해요 is -어야 하다 (have to), not -긴 하다
+w6358:s1:d0:0	split wrong: 다리 here is 'bridge', not 'leg'
+w6359:s1:d0:0	split wrong: 수입 here is 'import', not 'income'
+w6362:s1:d0:0	split wrong: 다리 here is 'bridge', not 'leg'
+w6364:s1:1	split wrong: 건 = 거 + ㄴ (topic marker), not -긴 하다
+w6370:s1:0	split wrong: 써야 해요 is -어야 하다 (have to), not -긴 하다
+w6371:s1:0	split wrong: 발전 here is 'power generation', not 'development'
+w6372:s1:0	split wrong: 발전 here is 'power generation', not 'development'
+w6375:s1:d0:1	split wrong: 두 배 – 배 is 'times, -fold', not belly/pear/boat
+w6376:s1:d0:0	split wrong: 경고등 – 등 is 'light, lamp', not 'rank'
+w6378:s1:1	split wrong: 써야 해요 is -어야 하다 (have to), not -긴 하다
+w6381:s1:0	split wrong: 묻혀 is 묻히다 'to be buried', not 'to put on, apply'
+w6385:s1:d0:0	split wrong: 사는 is 살다 'to live' + -는, not 사다 'to buy'
+w6386:s1:d0:0	split wrong: 판 here is 'panel, board', not 'a game, a round'
+w6394:s1:0	split wrong: 하다가 말고 is -다가 말다 (stop halfway), not -지 말다; 건 = 거 + ㄴ (topic), not -긴 하다
+w6395:s1:0	split wrong: 판단해야 해요 is -어야 하다 (have to), not -긴 하다
+w6397:s1:1	split wrong: 힘들게 해요 is -게 하다 (make …), not -긴 하다
+w6397:s1:d0:0	split wrong: 짜장면이요 is 이요 (polite marker after a noun), not 이다 + -요 (part of 아니요)
+w6408:s1:0	split wrong: 들어요 here is 듣다 (to listen), not 들다
+w6416:s1:d0:0	split wrong: 팀장님이 = 팀장님 + subject marker 이, not 이 'this'
+w6417:s1:1	split wrong: 손님 (customer) split as 손 'hand' + 님
+w6422:s1:0	split wrong: 매각설 = 매각 + 설 'rumour', not 설 'Lunar New Year'
+w6446:s1:d0:1	split wrong: 지금이 = 지금 + subject marker 이, not 이 'this'
+w6450:s1:0	split wrong: 아이 (child) split as 아 'ah' + 이 'this'
+w6461:s1:1	split wrong: 아세요 is 알다 'to know' (+ -세요), not 아 'ah'
+w6461:s1:d0:0	split wrong: 이자 (interest) split as 이 'this' + 자
+w6467:s1:1	split wrong: 30대 = 'one's thirties', not the counter for machines
+w6492:s1:0	split wrong: 했는데 = 하다 + -었 + -는데 'but', not 데 'place'
+w6498:s1:d0:0	split wrong: 손님 (customer) split as 손 'hand' + 님
+w6515:s1:1	split wrong: 갈 here is 갈다 'to replace', not 가다 'to go'
+w6516:s1:d0:1	split wrong: 찾는데 = 찾다 + -는데 'and/but', not 데 'place'
+w6520:s1:d0:0	split wrong: 없는데 = 없다 + -는데, not 데 'place'
+w6523:s1:d0:1	split wrong: 그만 (stop, enough) split as 그 'he' + 만
+w6526:s1:d0:1	split wrong: 기도했어요 = 기도하다 'to pray' + -었어요, analysed as 이다 + -기 + 도 + 하다
+w6535:s1:d0:0	split wrong: 들어요 here is 들다 'to lift', not 듣다
+w6535:s1:d0:1	split wrong: 들었어요 here is 들다 'to lift', not 듣다
+w6538:s1:1	split wrong: 손님 (guest) split as 손 'hand' + 님
+w6549:s1:1	split wrong: 사람이 = 사람 + subject marker 이, not 이다
+w6568:s1:1	split wrong: 시청률 (TV ratings) split as 시청 'City Hall' + 률
+w6568:s1:d0:1	split wrong: 시청률 (TV ratings) split as 시청 'City Hall' + 률
+w6569:s1:d0:1	split wrong: 손님 (customer) split as 손 'hand' + 님
+w6570:s1:d0:1	split wrong: 보는데 = 보다 + -는데, not 데 'place'
+w6576:s1:1	split wrong: 대부분 (most) split as 대 'big' + 부분 'part'
+w6572:s1:d0:1	split wrong: 가능은 하지만 = 가능 + 은 + 하다 + -지만; 하지만 read as the conjunction 'but'
+w6608:s1:d0:1	split wrong: 들어서 = 들다 + -어서, not 서다 'to stand'
+w6611:s1:d0:0	split wrong: 사는 here is 살다 'to live', not 사다 'to buy'
+w6636:s1:d0:0	split wrong: 셋"하고 = 셋 + 하고 (and), not 하다 + -고
+w6638:s1:d0:1	split wrong: 처음엔 = 처음 + 에 + 는 (topic), not -긴 하다 / split wrong: 뜻인 줄 몰랐어요 is -ㄴ 줄 모르다 (didn't know that), not -ㄹ 줄 알다
+w6641:s1:d0:1	split wrong: 의성어는 = 의성어 + 는 (topic), not 이다 + -는
+w6642:s1:d0:0	split wrong: "늙다"하고 = 늙다 + 하고 (and), not 하다 + -고 / split wrong: 들다"는 ends in topic 는, not noun-modifier -는
+w6642:s1:d0:1	split wrong: 비슷한데 = 비슷하다 + -ㄴ데 (but), not -ㄴ + 데 (place)
+w6643:s1:d0:1	split wrong: 그건 = 그거 + 는 (topic), not -긴 하다
+w6644:s1:1	split wrong: "-요"는 = the quoted ending -요 + 는 (topic), not 이다 + -요
+w6645:s1:0	split wrong: "먹" here is the stem of 먹다 (eat), not 먹 (ink stick)
+w6646:s1:d0:0	split wrong: "예쁘다"는 ends in topic 는, not noun-modifier -는
+w6650:s1:0	split wrong: 넓다"는 ends in topic 는, not noun-modifier -는 / split wrong: 많다는 = 많다 + -다는 (meaning that), not -다 + 이다 + -는
+w6637:s1:0	split wrong: 이상 here is 以上 (more than), not 理想 (ideal)
+w6655:s1:0	split wrong: 좋다"는 ends in topic 는, not noun-modifier -는
+w6655:s1:d0:1	split wrong: 그건 = 그거 + 는 (topic), not -긴 하다
+w6656:s1:0	split wrong: 선 here is 善 (good), not sun
+w6656:s1:1	split wrong: 사고 here is 思考 (thinking), not accident
+w6653:s1:d0:0	split wrong: 시장 here is 市長 (mayor), not market
+w6662:s1:1	split wrong: 조사 here is 調査 (survey), not particle
+w6663:s1:d0:1	split wrong: 수입 here is 輸入 (imports), not income
+w6674:s1:0	split wrong: 건 = 거 + 는 (topic), not -긴 하다
+w6676:s1:d0:0	split wrong: 바로 is one adverb (straight away), not 바 + 로
+w6687:s1:d0:1	split wrong: 봤대요 is 보다 (to judge, regard), not -아/어 보다 (try doing)
+w6691:s1:d0:0	split wrong: 지원하다 here is 支援 (to support), not 志願 (to apply)
+w6694:s1:0	split wrong: 거리 here is street, not distance
+w6697:s1:0	split wrong: 부 here is 富 (wealth), not department
+w6698:s1:d0:1	split wrong: 자신 here is 自身 (oneself), not 自信 (confidence)
+w6701:s1:d0:0	split wrong: 달았어요 is 달다 (to hang, install), not 달다 (ask for)
+w6705:s1:d0:0	split wrong: 말렸어요 is 말리다 (to stop, hold back), not 말리다 (to dry)
+w6706:s1:d0:0	split wrong: 수비 is one word (defence), not 수 + 비
+w6712:s1:1	split wrong: 따라 하다 = 따르다 (to follow) + 하다 (to do: copy), not 따르다 (to pour) + -긴 하다
+w6712:s1:d0:0	split wrong: 팬 here is fan, not pan
+w6718:s1:0	split wrong: 거리 here is street, not distance
+w6724:s1:0	split wrong: 그건 = 그거 + 는 (topic), not -긴 하다
+w6725:s1:d0:0	split wrong: 기사 here is 記事 (article), not driver
+w6733:s1:0	split wrong: 맞았어요 is 맞다 (to face, meet), not 맞다 (to be right)
+w6733:s1:d0:1	split wrong: 나와서 = 나오다 + -아서 (so), not -어 + 서다 (to stand) + -어
+w6735:s1:d0:0	split wrong: 이전 here is 移轉 (relocation), not 以前 (before)
+w6736:s1:d0:0	split wrong: 밴드 here is a music band, not a plaster
+w6738:s1:d0:0	split wrong: 기사 here is 記事 (article), not driver
+w6747:s1:0	split wrong: 상 here is 賞 (award), not table
+w6759:s1:0	split wrong: 시민운동 = 시민 + 운동 (movement), not exercise
+w6757:s1:1	split wrong: 운동 here is a (social) movement, not exercise
+w6759:s1:d0:0	split wrong: 주장 here is 主將 (captain), not 主張 (claim)
+w6759:s1:d0:1	split wrong: 주장 here is 主將 (captain), not 主張 (claim)
+w6762:s1:1	split wrong: 건 = 거 + 는 (topic), not -긴 하다
+w6764:s1:d0:0	split wrong: 기사 here is 記事 (article), not driver
+w6774:s1:d0:0	split wrong: 시 here is 詩 (poem), not city
+w6774:s1:d0:1	split wrong: 시 here is 詩 (poem), not city
+w6776:s1:d0:1	split wrong: 나서기 is 나서다 (to step forward, speak up) + -기, not -고 나서 (after doing)
+w6777:s1:0	split wrong: 당하는데 = 당하다 + -는데 (while, but), not -는 + 데 (place)
+w6781:s1:d0:0	split wrong: 사과 here is 謝過 (apology), not apple
+w6786:s1:1	split wrong: 회의적 = 懷疑 (doubt) + 적 (sceptical), not 會議 (meeting)
+w6791:s1:1	split wrong: 경기 here is 景氣 (the economy), not a match
+w6795:s1:d0:0	split wrong: 맞아요 is 맞다 (to get an injection), not 맞다 (to be right)
+w6797:s1:d0:0	split wrong: 이 here is 'this', not the surname Lee
+w6799:s1:d0:1	split wrong: 일정도 = 일정 (schedule) + 도 (also), not 일 + 정도
+w6802:s1:1	split wrong: 다졌어요 is 다지다 (to strengthen, consolidate), not 'to chop finely'
+w6803:s1:d0:0	split wrong: 없는데 = 없다 + -는데 (but), not -는 + 데 (place)
+w6804:s1:d0:0	split wrong: 믿을 만해요 is -을 만하다 (worth doing), not 만 (… 만에) + 뻔하다
+w6805:s1:d0:0	split wrong: 기사 here is 記事 (article), not driver
+w6805:s1:d0:1	split wrong: 기사 here is 記事 (article), not driver
+w6812:s1:d0:0	split wrong: 내렸대요 is 내리다 (to lower, cut prices), not get off / fall
+w6813:s1:d0:1	split wrong: 질 is 지다 (to lose), not 지다 (the sun sets)
+w6814:s1:d0:0	split wrong: 먹을 만해요 is -을 만하다 (worth doing), not 만 (… 만에) + 뻔하다
+w6815:s1:1	split wrong: 건 = 거 + 는 (topic), not -긴 하다
+w6822:s1:d0:1	split wrong: 약팀 = 弱 (weak) + 팀, not 약 (medicine)
+w6837:s1:1	split wrong: 경기 here is 景氣 (the economy), not a match
+w6840:s1:d0:0	split wrong: 표 here is 表 (table, chart), not ticket
+w6841:s1:0	split wrong: 10년간 = 10년 + 간 (間, over a period), not 간 (seasoning)
+w6842:s1:1	split wrong: 두 배 = twice (倍, times), not belly / pear / boat
+w6846:s1:d0:0	split wrong: 작년엔 = 작년 + 에 + 는 (topic), not -긴 하다
+w6862:s1:0	split wrong: 사는 is 살다 (to live) + -는, not 사다 (to buy)
+w6901:s1:d0:0	split wrong: 정치인 is one noun (politician), not 정치 + 이다 + -ㄴ
+w6937:s1:0	split wrong: 곤란한데 is 곤란하다 + -ㄴ데 (but/and), not -ㄴ + 데 'place'
+w6937:s1:d0:0	split wrong: 나서야 is the verb 나서다 'to step in' + -어야, not the -고 나서 grammar word
+w6940:s1:0	split wrong: 손님 is one noun (customer), not 손 'hand' + 님
+w6960:s1:d0:1	split wrong: 적은데 is 적다 + -은데 (but), not -은 + 데 'place'
+w6993:s1:d0:1	split wrong: 한 here is 하다 + -ㄴ (통제 못 한 = not controlled), not 한 'one'
+w7002:s1:d0:1	split wrong: 편 here is the counter for papers/works (논문 한 편), not the 편 'side, tendency' grammar word
+w7014:s1:d0:0	split wrong: 있는데요 is 있다 + -는데요, not -는 + 데 'place'
+w7040:s1:0	split wrong: 손님들에게 — 손님 is one noun (guest), not 손 'hand' + 님
+w7045:s1:d0:1	split wrong: 인사고과 is one noun (staff appraisal), not 인사 'greeting' + 고과
+w7055:s1:d0:1	split wrong: 통과되는데 is 통과되다 + -는데 (and/but), not -는 + 데 'place'
+w7070:s1:d0:0	split wrong: 믿을 만해요 is -을 만하다 'worth doing' (만 + 하다), not 만 '(… 만에)' + 하 '(뻔하다)'
+w7088:s1:d0:0	split wrong: 가는데 is 가다 + -는데 (connective 'and so'), not 데 'place'
+w7124:s1:d0:1	split wrong: 들어 is 들다 'to lift', not 듣다 'to hear'
+w7126:s1:0	split wrong: 설레발치다 is one verb 'to make a premature fuss', not 설레다 + 발 + 치다
+w7126:s1:1	split wrong: 설레발을 치다 = 설레발 'premature fuss' + 치다, not 설레다 + 발
+w7135:s1:1	split wrong: 손님 is one word 'customer', not 손 'hand' + 님
+w7148:s1:0	split wrong: 나섰어요 is the verb 나서다 'to step forward' (발 벗고 나서다), not the grammar -고 나서
+w7148:s1:1	split wrong: 배우는 is 배우 'actor' + 는, not 배우다 'to learn'; 나서요 is the verb 나서다 'to step forward', not -고 나서
+w7148:s1:d0:1	split wrong: 나서서 is the verb 나서다 'to step forward', not the grammar -고 나서
+w7150:s1:1	split wrong: 손님 is one word 'customer', not 손 'hand' + 님
+w7160:s1:0	split wrong: 손님 is one word 'customer', not 손 'hand' + 님
+w7172:s1:d0:1	split wrong: 사는 is 살다 'to live', not 사다 'to buy'
+w7176:s1:1	split wrong: 원곡 is one word 'original song', not 원 'won' + 곡
+w7184:s1:0	split wrong: 항공권 is 항공 + 권 'ticket' (air ticket); 권 is not from 여권
+w7184:s1:d0:0	split wrong: 주유비 is 주유 + 비 'cost', not 비 'rain'
+w7215:s1:d0:1	split wrong: 없는데요 is 없다 + -는데요 (softening ending), not 데 'place'
+w7223:s1:d0:0	split wrong: 자전하고 is 자전 'rotation' + 하고 'and', not 자전하다
+w7229:s1:1	split wrong: 오는데도 is 오다 + -는데도 'even though', not 데 'place'
+w7234:s1:d0:1	split wrong: 쓰기 전 is 쓰다 'to use' + -기 전 'before', not the noun 쓰기 'writing'
+w7235:s1:d0:1	split wrong: 닿아서 is 닿다 + -아서, not 닿다 + 서다 'to stand'
+w7233:s1:0	split wrong: 밀리리터 is one word 'millilitre', not 밀리 + 리터
+w7278:s1:d0:0	split wrong: 철로 is one word 'railway track', not 철 'iron' + 로
+w7301:s1:d0:1	split wrong: 하셨는데 = 하다 + -시 + -었 + -는데 (but), not 데 'place'
+w7314:s1:d0:1	split wrong: 줄어드는 = 줄어들다 (to decrease), not 줄다 + 들다
+w7315:s1:0	split wrong: 사는 = 살다 (to live), not 사다 (to buy)
+w7357:s1:d0:0	split wrong: 있는데 = 있다 + -는데 (and/but), not 데 'place'
+w7401:s1:d0:0	split wrong: 임신했는데 = 임신하다 + -었 + -는데 (and/but), not 데 'place'
+w7403:s1:d0:1	split wrong: 했는데 = 하다 + -었 + -는데 (and/but), not 데 'place'
+w7406:s1:1	split wrong: 살 수 = 사다 (to buy) + -ㄹ 수, not 살다 (to live)
+w7375:s1:d0:1	split wrong: 조사 here is 'investigation', not 'particle (grammar)'
+w7389:s1:0	split wrong: 조사 here is 'questioning', not 'particle (grammar)'
+w7380:s1:0	split wrong: 모범수 = model prisoner; 수 is 'prisoner' (囚), not 'number'
+w7414:s1:d0:0	split wrong: 세일 is one loanword (sale), not 세 'three' + 일 'work'
+w7445:s1:d0:1	split wrong: 단수 is one word (water cut-off), not 단 'sweet' + 수 'number'
+w7428:s1:1	split wrong: 조사 here is 'inspection', not 'particle (grammar)'
+w7440:s1:d0:1	split: 지어서 (짓다, to build) has no gloss in the breakdown
+w7459:s1:0	split wrong: 맞춤복 = 맞춤 + 복 'clothes' (服), not 복 'luck'
+w7474:s1:d0:0	split wrong: 물어요 = 물다 (to bite), not 묻다 (to ask)
+w7481:s1:1	split wrong: 게 here is the noun 'crab', not 것 + 이; 찌다 is 'to steam', not 살이 찌다
+w7478:s1:d0:1	split wrong: 해녀분 = 해녀 + 분 (polite 'person'), not 분 'minute'
+w7515:s1:d0:0	split wrong: 못 here is the noun 'nail', not the grammar word 못 'can't' (part is marked *, so left unchanged)
+w7518:s1:d0:0	split wrong: 망치 = hammer (noun), not 망하다 + -지
+w7513:s1:d0:0	split wrong: 묻었어요 here is 묻다 'to get on, be stained', not 묻다 'to ask'
+w7527:s1:1	split wrong: 잘못하는 should be 잘못하다 (to do wrongly), not 잘 + 못 + 하다
+w7528:s1:d0:0	split wrong: 걸어요 here is 걸다 (to hang), not 걷다 (to walk)
+w7529:s1:d0:1	split wrong: 톱질했는데 should be -었 + -는데, not -는 + 데 (place)
+w7554:s1:0	split wrong: 긁혔는데 should be -었 + -는데, not -는 + 데 (place)
+w7566:s1:d0:1	split wrong: 말걸 is 말다 + -ㄹ걸 (should have), not 거 + ㄹ object marker
+w7567:s1:d0:1	split wrong: 좋은데 should be -은데 (but), not -은 + 데 (place)
+w7574:s1:0	split wrong: 손님 (customer) is one word, not 손 (hand) + 님
+w7595:s1:0	split wrong: 표시등 (indicator light) is 표시 + 등 'lamp', not 등 'back'
+w7595:s1:d0:1	split wrong: 표시등 (indicator light) is 표시 + 등 'lamp', not 등 'place, rank'
+w7614:s1:1	split wrong: 공이 is 공 (ball) + 이 (subject marker), not 공 'zero' + 이 'two'
+w7616:s1:0	split wrong: 넣었는데 should be -었 + -는데 (but), not -는 + 데 (place)
+w7617:s1:0	split wrong: 걷어냈어요 is 걷어내다 (to clear, 걷다 'to remove'), not 걷다 'to walk'
+w7630:s1:1	split wrong: 16강 is 강 (强, 'last N' round), not 강 'river'
+w7636:s1:1	split wrong: 들어요 here is 들다 (보험에 들다 = to take out insurance), not 듣다 'to listen'
+w7638:s1:d0:0	split wrong: 들어야 is 들다 (보험을 들다 = to take out insurance), not 듣다 'to listen'
+w7639:s1:d0:0	split wrong: 들었어요 is 들다 (보험을 들다 = to take out insurance), not 듣다 'to listen'
+w7647:s1:d0:0	split wrong: 없는데 should be -는데 (but), not -는 + 데 (place)
+w7666:s1:1	split wrong: 걸려서 is 걸리다 + -어서, not 걸리다 + -어 + 서다 'to stand'
+w7670:s1:1	split wrong: 너무해요 is 너무하다 (to go too far), not 너무 + 하다
+w7696:s1:d0:1	split wrong: 쓰기 here is 쓰다 (to use) + -기, not the noun 쓰기 'writing'
+w7710:s1:1	split wrong: 경고등 (warning light) is 경고 + 등 'lamp', not 등 'place, rank'
+w7710:s1:d0:1	split wrong: 갈 here is 갈다 (to change), not 가다 (to go)
+w7716:s1:d0:1	split wrong: 제 일이더라고요 is 저의 일 (my work), not 제 'number' + 일 'one'; 업무분장표 표 is 'chart', not 'ticket'
+w7728:s1:1	split wrong: 바뀌어서 is 바뀌다 + -어서, not -어 + 서다 'to stand'
+w7732:s1:d0:1	split wrong: 가져올걸 is 가져오다 + -ㄹ걸 (should have), not 거 + ㄹ object marker
+w7735:s1:1	split wrong: 세탁실 (utility room) is 세탁 + 실 'room', not 실 'thread'
+w7745:s1:0	split wrong: 캠핑장 = campsite (장 = place), not 장 "grocery shopping"
+w7748:s1:0	split wrong: 나와서 = 나오다 + -아서, not 서다 "to stand"
+w7750:s1:1	split wrong: 손님 = guest, not 손 "hand" + 님
+w7752:s1:d0:1	split wrong: 해요 = 하다 of -어야 하다 (have to), not -긴 하다
+w7758:s1:d0:0	split wrong: 할지 = 하다 of -어야 하다 (have to), not -긴 하다
+w7759:s1:d0:1	split wrong: 누구에게나 — 나 here = "-(이)나 any-, every-" (to anyone), not "as much as"
+w7763:s1:0	split wrong: 전 here = jeon (Korean pancakes), not 전 "before"
+w7769:s1:1	split wrong: 하는 = ordinary 하다 "to do", not -긴 하다
+w7775:s1:d0:0	split wrong: 할까요 = 하다 of -어야 하다 (have to), not -긴 하다
+w7776:s1:0	split wrong: 머리숱 = thickness of hair (one word), split as 머리 + 숱
+w7778:s1:d0:0	split wrong: 곧네요 = 곧다 "to be straight" + -네요, not 곧 "soon"
+w7778:s1:d0:1	split wrong: 아니라 = -(이)라 in N이 아니라 "not N but", not -라 "because it is"
+w7784:s1:d0:0	split wrong: 택배비 = postage (비 = fee), not 비 "rain"
+w7786:s1:1	split wrong: 해요 = 하다 of -어야 하다 (have to), not -긴 하다
+w7786:s1:d0:0	split wrong: 오면요 — 요 is the polite particle, not 요 "this (요즘)"
+w7788:s1:0	split wrong: 싸서 = 싸다 "to wrap", glossed as 싸다 "to be cheap"
+w7788:s1:d0:0	split wrong: 깨지지 = 깨지다 "to break", not 깨다 "to wake up" + 지다
+w7795:s1:d0:1	split wrong: 해요 = 하다 of -어야 하다 (have to), not -긴 하다
+w7796:s1:d0:1	split wrong: 해요 = 하다 of -어야 하다 (have to), not -긴 하다
+w7798:s1:d0:0	split wrong: 해요 = 하다 of -어야 하다 (have to), not -긴 하다
+w7807:s1:d0:1	split wrong: 해요 = 하다 of -기도 하다 (also do, sometimes), not -긴 하다
+w7814:s1:0	split wrong: 해요 = 하다 of -어야 하다 (have to), not -긴 하다
+w7815:s1:d0:0	split wrong: 끝나 = 끝나다 "to finish", split as 끝 + 나다
+w7815:s1:d0:1	split wrong: 끝나 = 끝나다 "to finish", split as 끝 + 나다
+w7819:s1:d0:0	split wrong: 해 = 하다 of -어야 하다 (have to), not -긴 하다
+w7824:s1:0	split wrong: 반 here = class (반 班), not 반 "half"
+w7825:s1:0	split wrong: 해요 = 하다 of -어야 하다 (have to), not -긴 하다; 달다 here = to attach, not "(달라고 하다) to ask for"
+w7827:s1:d0:1	split wrong: 반 here = class (반 班), not 반 "half"
+w7829:s1:1	split wrong: 해요 = 하다 of -어야 하다 (have to), not -긴 하다
+w7830:s1:1	split wrong: 상 here = award (상 賞), not "(dining) table"
+w7834:s1:d0:0	split wrong: 하는데 = 하다 of -어야 하다 (have to), not -긴 하다
+w7839:s1:1	split wrong: 타서 here = 타다 "to mix into a liquid", glossed as 타다 "to ride"
+w7840:s1:1	split wrong: 해요 = 하다 of -어야 하다 (have to), not -긴 하다
+w7843:s1:d0:1	split wrong: 위 here = stomach (위 胃), not 위 "top"
+w7844:s1:0	split wrong: 불안해해서 = 불안하다 + -어하다 (to feel), not -긴 하다
+w7844:s1:1	split wrong: 맞고 here = 맞다 "to get (an injection)", glossed as 맞다 "to be right"
+w7847:s1:0	split wrong: 나서 = 나다 + -아서 (a stye came up, so), not -고 나서
+w7851:s1:0	split wrong: 할지 = 하다 of -어야 하다 (have to), not -긴 하다
+w7851:s1:d0:0	split wrong: 과 here = (hospital) department (과 科), not "lesson (unit)"
+w7854:s1:0	split wrong: 이 here = tooth, teeth, not 이 "this"
+w7855:s1:0	split wrong: 이 here = tooth, not 이 "this"
+w7856:s1:1	split wrong: 이 here = tooth, teeth, not 이 "this"
+w7858:s1:1	split wrong: 해요 = 하다 of -어야 하다 (have to), not -긴 하다
+w7859:s1:d0:0	split wrong: 이 here = tooth, not 이 "this"; 해요 = 하다 of -어야 하다 (have to), not -긴 하다
+w7861:s1:1	split wrong: 잇몸병 = gum disease (병 = illness), not 병 "bottle"
+w7862:s1:1	split wrong: 위 here = stomach (위 胃), not 위 "top"; 걸 수도 = 것 + 이다 + -ㄹ 수도 (it may be that), not 것 + object marker
+w7872:s1:0	split wrong: 뜨러 here = 뜨다 "to scoop, fetch (water)", glossed as 뜨다 "to rise"
+w7879:s1:d0:1	split wrong: 부어야 = 붓다 "to pour", glossed as 붓다 "to swell"; 해요 = 하다 of -어야 하다 (have to), not -긴 하다
+w7880:s1:1	split wrong: 캠핑장 = campsite (장 = place), not 장 "grocery shopping"
+w7880:s1:d0:1	split wrong: 타는 = 타다 "to burn", glossed as 타다 "to ride"
+w7881:s1:1	split wrong: 해요 = 하다 of -기도 하다 (also do), not -긴 하다
+w7884:s1:0	split wrong: 찼어요 here = 차다 "to strap on, wear", glossed as 차다 "to be full"
+w7885:s1:0	split wrong: 해요 = 하다 of -어야 하다 (have to), not -긴 하다
+w7887:s1:1	split wrong: 해요 = 하다 of -어야 하다 (have to), not -긴 하다
+w7887:s1:d0:1	split wrong: 주의 here = caution (주의 注意), not "-ism"
+w7892:s1:1	split wrong: 맞으며 here = 맞다 "to be hit by (rain)", glossed as 맞다 "to be right"
+w7894:s1:d0:0	split wrong: 걸어요 = 걷다 "to walk", not 걸다 "to hang"
+w7905:s1:1	split wrong: 안겼어요 here = 안기다 "to be held, rush into someone's arms", glossed as 안기다 "to give (honour)"
+w7908:s1:1	split wrong: 덜컹했어요 = 덜컹하다 (덜컹 + 하다), not -긴 하다
+w7915:s1:0	split wrong: 찼어요 here = 차다 "to kick", glossed as 차다 "to be full"
+w7919:s1:d0:1	split wrong: 가는 = 가다 "to go" (a clock goes) + -는, not 가늘다 "to be thin"
+w7921:s1:d0:0	split wrong: 면 here = noodles (면 麵), not "cotton"
+w7933:s1:d0:0	split wrong: 면 here = noodles (면 麵), not "cotton"
+w7937:s1:d0:1	split wrong: 해요 = 하다 of -어야 하다 (have to), not -긴 하다
+w7939:s1:1	split wrong: 미역이 — 이 is the subject marker, not 이 "this"
+w7944:s1:1	split wrong: 선 here = line (선 線), not "sun (선크림)"
+w7949:s1:d0:0	split wrong: 저 here = me (저를), not 저 "um …"
+w7958:s1:0	split wrong: 보여 주다 here = 보이다 "to show", glossed as "to look, seem; to be seen"
+w7958:s1:d0:1	split wrong: 없는데 = 없다 + -는데 (but), not -는 + 데 "place"
+w7960:s1:1	split wrong: 취해서 here = 취하다 "to get drunk", glossed as 취하다 "to take (action)"
+w7960:s1:d0:0	split wrong: 손님 = customer, guest, not 손 "hand" + 님
+w7962:s1:1	split wrong: 해요 = 하다 of -어야 하다 (have to), not -긴 하다
+w7971:s1:d0:1	split wrong: 푸는 is 풀다 (to undo, unzip) + -는, not 푸다
+w7987:s1:0	split wrong: 졌어요 is 지다 'to lose' + -었 + -어요, not -아/어지다 'to become'
+w8027:s1:1	split wrong: 회차 is one word (screening, showing number), not 회 'raw fish' + 차 'car; tea'
+w8027:s1:d0:0	split wrong: 이 here is 'this', not 'two'; 회차 is one word (screening)
+w8031:s1:1	split wrong: 답답해해요 is 답답하다 + -어하다 (shows someone's feeling), not -긴 하다
+w8033:s1:0	split wrong: 볼일 is one noun (business; 볼일을 보다 = to relieve oneself), not 보다 + -ㄹ + 일
+w8034:s1:d0:1	split wrong: 좋아하니까 is 좋아하다 'to like' + -니까, not 좋다 + -어 + -긴 하다
+w8044:s1:d0:0	split wrong: 사회성 is one word (sociability), not 사회 + 성 '-related'
+w8044:s1:d0:1	split wrong: 놀게 해 is -게 하다 (let/make someone do); 해 is not -긴 하다
+w8047:s1:1	split wrong: 사는 is 살다 'to live' + -는, not 사다 'to buy'
+w8048:s1:0	split wrong: 싶어 해요 is -고 싶어 하다 (someone else wants); 해 is not -긴 하다
+w8059:s1:d0:1	split wrong: 없는데 is 없다 + -는데 (but/so), not -는 + 데 'place'
+w8070:s1:d0:1	split: 뿐이지 -지 here is '(it's just …,) but', not -지 말다/-지 않다
+w8091:s1:d0:1	split wrong: 가는 is 갈다 'to grate' + -는, not 가다 'to go'
+w8095:s1:d0:0	split wrong: 샀는데 is 사다 + -었 + -는데 (but), not -는 + 데 'place'
+w8095:s1:d0:1	split wrong: 샀다니 is 사다 + -었 + -다니 (surprise that …), not -다고 하다 + -니
+w8100:s1:1	split wrong: 물때 is one word (limescale, water stains), not 물 + 때 'time'
+w8102:s1:d0:1	split: 뿐이지 -지 here is '(it's just …,) but', not -지 말다/-지 않다
+w8103:s1:d0:1	split wrong: 달아요 is 달다 'to put up, install', not 닫다 'to close'
+w8110:s1:d0:1	split wrong: 없는데 is 없다 + -는데 (but/so), not -는 + 데 'place'
+w8118:s1:d0:0	split wrong: 호차 is one word (carriage number), not 호 + 차 'car; tea'
+w8121:s1:0	split wrong: 매진돼서 is 매진되다 + -어서 (so), not -어 + 서다 'to stand'
+w8123:s1:0	split wrong: 꿈이 is 꿈 + 이 (subject marker), not 이 'this'
+w8125:s1:d0:0	split wrong: 막차 is one word (last train/bus), not 막 'just' + 차 'car; tea'
+w8136:s1:d0:1	split wrong: 좋다는데 is 좋다 + -다는데 (they say … but), not -다는 + 데 'place'
+w8141:s1:d0:1	split wrong: 분들 here is 분 'person (polite)', not 분 'minute(s)'
+w8146:s1:d0:1	split wrong: 이기는 is 이기다 'to win' + -는, not 이 'this' + 기 + topic marker
+w8155:s1:d0:1	split wrong: 하면 here is ordinary 하다 'to do' + -면, not -긴 하다
+w8156:s1:d0:1	split wrong: 처음엔 is 처음 + 에 + ㄴ (= 에는, topic marker), not -긴 하다
+w8163:s1:1	split wrong: 처음엔 is 처음 + 에 + ㄴ (= 에는, topic marker), not -긴 하다
+w8165:s1:d0:1	split wrong: 건 is 거 + ㄴ (= 것은, topic marker), not -긴 하다
+w8172:s1:d0:0	split wrong: 살 is 사다 'to buy' + -ㄹ, not 살다 'to live'
+w8176:s1:0	split wrong: 떨어뜨려서 is 떨어뜨리다 + -어서 (so), not -어 + 서다 'to stand'
+w8182:s1:0	split wrong: 좋아하는 is 좋아하다 'to like' + -는, not 좋다 + -어 + -긴 하다
+w8186:s1:d0:1	split wrong: 돼서 is 되다 + -어서 (so), not -어 + 서다 'to stand'
+w8192:s1:d0:0	split wrong: 건 is 거 + ㄴ (= 것은, topic marker), not -긴 하다
+w8193:s1:1	split wrong: 도는 = 돌다 + -는 (not 도다)
+w8365:s1:1	split wrong: 불렸어요 = 불리다 'to soak (until swollen)', not 불리다 'to be called'
+w8375:s1:d0:1	split wrong: 씨 = 'seed(s)', not 씨 'Mr./Ms.'
+w8376:s1:d0:1	split wrong: 타 줄 = 타다 'to mix (a drink)', not 타다 'to ride'
+w8383:s1:1	split wrong: 발라요 = 바르다 'to pick out (fish bones)', not 바르다 'to apply (cream)'
+w8390:s1:1	split wrong: 담가 = 담그다 'to soak, immerse', not 'to make (kimchi)'
+w8403:s1:d0:1	split wrong: 파는데 = 팔다 'to sell' + -는데, not 파다 'to dig' + 데 'place'
+w8407:s1:1	split wrong: 묻었어요 = 묻다 'to get stuck on, coated', not 묻다 'to ask'
+w8412:s1:1	split wrong: 타면 = 타다 'to mix in (water)', not 타다 'to ride'
+w8414:s1:d0:1	split wrong: 부으면 = 붓다 'to pour', not 붓다 'to swell'
+w8415:s1:0	split wrong: 펄 = 'pearl(s)' (tapioca), not '(trampoline)'
+w8416:s1:d0:1	split wrong: 쓰고 = 쓰다 'to be bitter', not 쓰다 'to use, write'
+w8215:s1:d0:0	split wrong: 결과는요 = 결과 + 는 + 요 (polite ending), not 요 'this'
+w8226:s1:0	split wrong: 갈려서 = 갈리다 + -어서 (so), not 서다 'to stand'
+w8247:s1:d0:0	split wrong: 이차 = second round (of drinks/food), not 이 'this' + 차 'car/tea'
+w8249:s1:d0:0	split wrong: 묻었어요 = 묻다 'to get smeared/stained', not 묻다 'to ask'
+w8252:s1:d0:1	split wrong: 김에 = 김 (-는 김에 'while you are at it'), not the family name Kim
+w8261:s1:d0:1	split wrong: 살 = 사다 'to buy' + -ㄹ, not 살다 'to live'
+w8268:s1:d0:1	split wrong: 내놓으면 = 내놓다 'to put out' + -으면, not 내다 'to pay'
+w8269:s1:d0:1	split wrong: 맞을 = 맞다 'to be hit by (rain)', not 맞다 'to be right'
+w8277:s1:d0:0	split wrong: 없는데 = 없다 + -는데 'but', not 데 'place'
+w8278:s1:d0:0	split wrong: 묻었어요 = 묻다 'to get smeared', not 묻다 'to ask'
+w8278:s1:d0:1	split wrong: 묻었나 = 묻다 'to get smeared', not 묻다 'to ask'
+w8306:s1:d0:1	split wrong: 다는 = 달다 'to put up, fit' + -는, not 달다 '(ask someone) to do'
+w8314:s1:d0:1	split wrong: 바른 = 바르다 'to apply, spread', not 바르다 'to be upright'
+w8337:s1:1	split wrong: 그물로 = 그물 'net' + 로, not 그 'that' + 물 'water'
+w8348:s1:0	split wrong: 말았어요 = 말다 'to roll up, curl', not 말다 '(N 말고) not N'
+w8353:s1:0	split wrong: 파전 = 파 + 전 'pancake' (one noun), not 전 'before, ago'
+w8419:s1:d0:1	split wrong: 하이볼로 should be 하이볼 (highball) + 로, not 하이 + 볼 'cheek' + 로
+w8431:s1:1	split wrong: 가렸어요 is 가리다 (to cover) + -었 + -어요, not 가다 + -려고 + 하다
+w8440:s1:d0:1	split wrong: 붓기 is one word (swelling, from 붓다), not 붓 'brush' + 기 'device'
+w8422:s1:d0:1	split: 생맥주 split as 생 + 맥주 here but kept whole elsewhere
+w8460:s1:d0:0	*줄 glossed '(-ㄹ 줄 알다) know how to' but here it is -ㄴ 줄 알다 'thought (wrongly) that'
+w8493:s1:1	split wrong: 언팔해서 is 언팔하다 (to unfollow) + -어서, not 얼다 + -ㄴ + 팔하다
+w8494:s1:0	*ㄴ in 건 glossed '(-긴 하다) it is … but'; here 건 = 것은 (topic marker)
+w8502:s1:d0:1	*-라 in 아니라 glossed 'because it is'; here -가 아니라 = 'not X but Y'
+w8512:s1:d0:1	*-라 in 아니라 glossed 'because it is'; here -ㄹ 뿐 아니라 = 'not only … but also'
+w8521:s1:d0:1	split wrong: 이 in 지금이 is the subject marker, not 이 'this'
+w8532:s1:1	split wrong: 한턱내는 is 한턱내다 (to treat everyone), not 한 'one' + 턱 'chin' + 내다 'to pay'
+w8541:s1:1	*ㄴ in 건 glossed '(-긴 하다) it is … but'; here 건 = 것은 (topic marker)
+w8542:s1:d0:1	split wrong: 사 is 'four' not 사 'speech'; 등이라서 is 등 + 이다 + -라서, not -라 + 서다 'to stand'
+w8547:s1:d0:1	*수 in 수밖에요 glossed '(-ㄹ 수 있다) can'; here -ㄹ 수밖에 = 'have no choice but'
+w8554:s1:d0:1	김 in 김에 is unmarked and glossed 'Kim (a family name)'; it is -ㄴ 김에 'while you are at it'
+w8556:s1:0	split wrong: 좋아서 is 좋다 + -아서, not -어 + 서다 'to stand'
+w8563:s1:0	split: 경고등 split as 경고 + 등 'place, rank'; 등 here is 'lamp, light'
+w8567:s1:d0:1	split wrong: 오일도 is 오일 (oil) + 도 'also', not 오 'five' + 일 'one' + 도 'degree'
+w8571:s1:d0:1	split wrong: 하나 here is the number 'one', not 하다 + -나
+w8590:s1:1	split: 이로 — 이 is 'two' (Sino-Korean), glossed 'this'
+w8591:s1:0	*수 in 수가 glossed '(-ㄹ 수 있다) can'; here 수 = number
+w8592:s1:d0:1	split: 바로잡을게요 is 바로잡다 (to straighten), split as 바로 'right away' + 잡다
+w8602:s1:1	split wrong: 더했어요 is 더하다 (to add), not 더 'more' + 하다 (also in w8602:s1:d0:0, w8602:s1:d0:1)
+w8603:s1:d0:1	*수 glossed '(-ㄹ 수 있다) can' twice; here 수 = number; 하는 *하다 glossed '(-긴 하다)' but it is -게 하다 'make'
+w8605:s1:d0:1	*수 in 수를 glossed '(-ㄹ 수 있다) can'; here 수 = number
+w8617:s1:d0:1	split wrong: 널게요 is 널다 (to hang out washing) + -ㄹ게요, not 너 'you'
+w8621:s1:d0:1	*수 in 수밖에요 glossed '(-ㄹ 수 있다) can'; here -ㄹ 수밖에 = 'have no choice but / of course'
+w8625:s1:d0:1	*수 in 수밖에요 glossed '(-ㄹ 수 있다) can'; here -ㄹ 수밖에 = 'of course, inevitably'
+w8648:s1:d0:1	split wrong: 없는데 = 없다 + -는데 (but/so), not -는 + 데 'place'
+w8658:s1:d0:1	split wrong: 끝나요 = 끝나다 (to end) + -어요, not 끝 + 나다
+w8659:s1:1	wrong sense: 장 here is 'bowels/intestines', not 장 'grocery shopping'
+w8666:s1:1	wrong sense: 이상 here is 'something abnormal' (異常), not 'ideal'
+w8676:s1:0	split wrong: 손님 = guest (one word), not 손 'hand' + 님
+w8681:s1:d0:1	wrong sense: 절 here is 'a bow', not 'Buddhist temple'; 의식 is 'ceremony/ritual', not 'consciousness'
+w8684:s1:1	wrong sense: 맡다 here is 'to smell', not 'to take on'
+w8692:s1:0	wrong sense: 타다 here is 'to mix (powder into water)', not 'to ride'
+w8692:s1:d0:1	wrong sense: 타다 here is 'to mix (formula)', not 'to ride'
+w8702:s1:d0:0	split wrong: 못하는데 = 못하다 + -는데 (but), not -는 + 데 'place'
+w8703:s1:d0:1	줄 here is -는 줄 알다 'to think (wrongly) that', not '-ㄹ 줄 알다 know how to'
+w8706:s1:1	wrong sense: 침 here is 'saliva/drool', not 'acupuncture needle'
+w8706:s1:d0:1	split wrong: 먹여서 = 먹이다 (to feed) + -어서, not 먹다 + -여서
+w8707:s1:d0:1	split wrong: 물려 = 물리다 (to put in someone's mouth, causative of 물다), not 'to be bitten'
+w8711:s1:1	wrong sense: 해 here is 'harm' (害), not 'sun'
+w8716:s1:1	split wrong: 배속 = playback speed (one word), not 배 'belly' + 속 'inside'; 들었어요 is 듣다 (to listen), not 들다
+w8720:s1:d0:0	wrong sense: 정시 here is 'regular admission', not 'on time'
+w8728:s1:d0:1	wrong sense: 몰다 here is 'to bunch together' (몰아서 = all at once), not 'to drive'
+w8734:s1:d0:1	아니라 here is 'not … but' (N이 아니라), not -라 'because it is'
+w8741:s1:d0:0	split wrong: 적은데 = 적다 + -은데 (but), not -은 + 데 'place'
+w8742:s1:d0:1	split wrong: 칼퇴 = leaving work on the dot (one word), not 칼 'knife' + 퇴
+w8744:s1:d0:1	wrong sense: 치 in 하루치 is 'amount, worth', not 'someone with no sense of'
+w8745:s1:d0:0	wrong sense: 일 here is 'work, job', not 'day(s); date'
+w8750:s1:d0:1	split wrong: 독박육아 (doing all childcare alone) split as 독 'poison' + 박 + 육아; should be one word as elsewhere
+w8751:s1:d0:1	split wrong: 나오는데 = 나오다 + -는데 (but/while), not -는 + 데 'place'; 초본 (abridged copy) split as 초 'beginning' + 본
+w8754:s1:d0:1	아니라 here is '-ㄹ 뿐(만) 아니라' = not only … but also, not -라 'because it is'
+w8762:s1:0	wrong sense: 뒷자리 here is 'last digits', not 'back seat'
+w8763:s1:0	split wrong: 제가 = 저 + 가 (subject marker), not 저 + 의 + 가
+w8777:s1:1	split wrong: 내놓아요 = 내놓다 (to put out) + -아요, not 내다 'to pay' + -어 + 놓다
+w8779:s1:d0:1	wrong sense: 걸리다 here is 'to get caught', not 'to take (time)'
+w8780:s1:0	건 = 것은 (ㄴ is the topic marker), not '(-긴 하다) it is … but' — same in w8781:s1:d0:1 (그건), w8786:s1:d0:1, w8787:s1:0, w8799:s1:d0:1; 처음엔 in w8782:s1:d0:1 is 에 + 는
+w8781:s1:0	split wrong: 손님 = customer (one word), not 손 'hand' + 님
+w8784:s1:1	이 here is the ordinary subject marker, not the 되다/아니다 complement marker
+w8785:s1:d0:1	split wrong: 대부분 = most (one word), not 대 'big' + 부분
+w8787:s1:0	나 in 아무 데나 is 'any … at all' (anywhere), not 'as much as'
+w8794:s1:d0:1	split wrong: 걸어요 here is 걷다 (to walk), not 걸다 (to hang)
+w8797:s1:d0:0	split wrong: 없는데 = 없다 + -는데 (but/so), not -는 + 데 'place'
+w8798:s1:d0:0	wrong sense: 저 here is 'that' (저 킥보드), not 'um …'
+w8799:s1:1	wrong sense: 차다 here is 'to wear (on the wrist)', not 'to be full'
+w8816:s1:1	wrong sense: 딱지 here is 'paper tile (ddakji)', not 'ticket (fine)'
+w8816:s1:d0:0	split wrong: 하는데 = 하다 + -는데 (but), not -는 + 데 'place'
+w8822:s1:1	wrong sense: 선 here is 'line', not 'sun'
+w8822:s1:d0:0	split wrong: 그리고 here is 그리다 (to draw) + -고 (있다 = be …ing), not the conjunction 'and'
+w8824:s1:0	split wrong: 대보름 (first full moon) split as 대 + 보름; also 깨다 here is 'to crack (nuts)', not 'to wake up' (also w8824:s1:d0:1)
+w8825:s1:0	split wrong: 대보름 split as 대 + 보름
+w8825:s1:d0:1	wrong sense: 짓다 here is 'to cook (rice)' (밥을 짓다), not 'to build'
+w8827:s1:d0:1	split wrong: 전도 = 전 'Korean pancake' + 도; marked *전 'before, ago' is wrong
+w8832:s1:1	wrong sense: 내려지다 here is 'to be pulled down (shutter)', not 'to be issued'
+w8842:s1:d0:1	해요 here is -게 하다 'make (it) …', marked *하다 '(-긴 하다)' is wrong
+w8856:s1:d0:1	split wrong: 단소 (bamboo flute) split as 단 'sweet' + 소 'cow'
+w8859:s1:d0:0	wrong sense: 아이 here is 'child', not 'oh'
+w8863:s1:d0:1	건 = 것은 (ㄴ is the topic marker), not '(-긴 하다)'
+w8869:s1:1	split wrong: 현악 사중주 should be 현악=string (music) + 사중주=quartet; 사중주 currently has no gloss
+w8893:s1:0	split wrong: 가 here is the plain subject marker, not the 되다/아니다 complement marker
+w8879:s1:0	split wrong: 줄 here is -ㄹ 줄 알다 = to think (wrongly) that, not 'know how to'
+w8865:s1:d0:1	unnatural: 은퇴하는 대로 is odd for a future event; 은퇴하면 바로 / 은퇴하자마자 more natural
+w8906:s1:1	split wrong: 데 here is -는 데 (걸리다) 'in doing', not 데 'place'
+w8917:s1:1	split wrong: 해요 in 도와야 해요 is (-어야 하다) have to, not (-긴 하다)
+w8918:s1:d0:0	split wrong: 들어야 is 들다 (to take out insurance) + -어야, not 듣다; 해요 is (-어야 하다) have to, not (-긴 하다)
+w8920:s1:1	split wrong: 해요 in 내야 해요 is (-어야 하다) have to, not (-긴 하다)
+w8923:s1:d0:1	split wrong: 해요 in 내야 해요 is (-어야 하다) have to, not (-긴 하다)
+w8924:s1:d0:0	split wrong: 해요 in 일어나야 해요 is (-어야 하다) have to, not (-긴 하다)
+w8930:s1:d0:0	split wrong: 쌌어요 is 싸다 'to pack', not 싸다 'to be cheap'
+w8930:s1:d0:1	split wrong: 살까 봐요 here is -ㄹ까 보다 'I'm thinking of', not -ㄹ까 봐 'for fear that'
+w8937:s1:d0:1	split wrong: 어제가 should be 어제=yesterday + 가, not 어 + 저
+w8943:s1:d0:1	split wrong: 일회용기 should be 일회용=disposable + 용기=container
+w8962:s1:1	split wrong: 해요 in 줄여야 해요 is (-어야 하다) have to, not (-긴 하다)
+w8963:s1:d0:1	split wrong: 줄이래요 is 줄이다 (to cut down) + -래요 (told me to), not 줄 + 이다
+w8965:s1:d0:1	split wrong: -지 in 뿐이지 is 'it's just … (but)', not (-지 말다/-지 않다)
+w8967:s1:0	split wrong: -세요 in 드세요 is an honorific statement (he takes), not 'please …'
+w8971:s1:1	split wrong: 만두소 should be 만두=dumplings + 소=filling, not 소 'cow, beef'
+w8973:s1:0	split wrong: 전 here is 전 = savoury pancake (jeon), not 전 'before, ago'
+w8979:s1:d0:1	split wrong: 아니라 in 뿐 아니라 = 'not only … but also', -라 is not 'because it is'
+w8992:s1:1	split wrong: 늘어나서 is 늘어나다 + -아서 (so), not + 서다 'to stand'
+w8998:s1:d0:1	split wrong: 하면 in -기만 하면 되다 is (-기만 하다) just do, not (-긴 하다)
+w9001:s1:d0:1	split wrong: 그대로고 is 그대로 + 이고 (and), not 고 'high'
+w9019:s1:d0:1	split wrong: 해요 in 당겨야 해요 is (-어야 하다) have to, not (-긴 하다)
+w9025:s1:d0:1	split wrong: 달아서 is 달다 (to mount/hang) + -아서, not 닫다 'to close'
+w9026:s1:1	split wrong: 묻었어요 here is 묻다 'to get smeared on', not 묻다 'to ask'
+w9038:s1:1	split wrong: 와 in 물리치료사와 means 'with', not 'and'
+w9039:s1:1	split wrong: 와 in 영양사와 means 'with', not 'and'
+w9044:s1:d0:0	split wrong: 할지 in 사야 할지 is (-어야 하다) have to + -ㄹ지, not (-긴 하다)
+w9050:s1:d0:1	split wrong: -는데 split as -는 + 데 'place'; should be -는데 (but, background)
+w9051:s1:1	split wrong: 해요 in 있어야 해요 is (-어야 하다) have to, not (-긴 하다)
+w9054:s1:1	split wrong: 해요 in 써야 해요 is (-어야 하다) have to, not (-긴 하다)
+w9055:s1:d0:1	split wrong: 할 in 보기만 할 뿐 is (-기만 하다) just do, not (-긴 하다); 건 is 것 + 은 (topic), not (-긴 하다)
+w9063:s1:0	split wrong: 해요 in 봐야 해요 is (-어야 하다) have to, not (-긴 하다) (same in w9063:s1:d0:0 and w9063:s1:d0:1)
+w9069:s1:d0:1	split wrong: 입석 should be one word 입석=standing ticket (입 here is 'standing', not 'mouth')
+w9075:s1:d0:1	split wrong: 만해요 is -ㄹ 만하다 (to be understandable/worth), not 만에 + 뻔하다
+w9076:s1:d0:1	split wrong: 아니라 in 뿐 아니라 = 'not only … but also', -라 is not 'because it is'
+w9079:s1:d0:0	split wrong: -ㄹ까요 in 진심일까요 is 'do you think …?', not 'shall we'
+w9081:s1:d0:0	split wrong: 날 is 날다 (to fly) + -ㄹ, not 나다
+w9083:s1:d0:1	split wrong: 하는 in 뺏기만 하는 is (-기만 하다) just do; 건 is 것 + 은 (topic), not (-긴 하다)
+w9086:s1:d0:1	split wrong: 사는 is 살다 (to live) + -는, not 사다 'to buy'
+w9091:s1:d0:0	split wrong: 말 here is 'horse' (말 모양 = horse shape), not 'words'
+w9093:s1:d0:0	split wrong: 건 = 거 + 은 (topic marker), not -긴 하다
+w9093:s1:d0:1	split wrong: 아니라 = 아니다 + -라 ('not X but Y'), not 'because it is'
+w9096:s1:d0:1	split wrong: 처음엔 = 처음 + 에 + 는 (topic marker), not -긴 하다
+w9099:s1:1	split wrong: 아니라 = 아니다 + -라 ('not X but Y'), not 'because it is'
+w9094:s1:d0:1	split wrong: 있으니까 is the 있다 of -ㄹ 수 있다 (may/can), should be starred with 수
+w9111:s1:d0:1	split wrong: 아니라 here is part of -ㄹ 뿐 아니라 ('not only … but also'), not 'because it is'
+w9117:s1:d0:0	split wrong: 데서나 = 데 + 에서 + 나 ('any … at all', 아무 데서나 = anywhere), not 'as much as'
+w9141:s1:d0:0	split wrong: 날 = 날다 'to fly' + -ㄹ, not 나다; 있을까요 is the 있다 of -ㄹ 수 있다 (can) and should be starred
+w9144:s1:d0:0	split wrong: 없는데 = 없다 + -는데 ('but, so'), not -는 + 데 'place'
+w9153:s1:0	split wrong: 밤 here is 'chestnut', not 'night'
+w9153:s1:d0:0	split wrong: 밤 here is 'chestnut', not 'night'
+w9154:s1:d0:1	split wrong: 해서 is 하다 of -어야 하다 (have to), not -긴 하다
+w9158:s1:1	split wrong: 해요 is 하다 of -어야 하다 (have to), not -긴 하다
+w9157:s1:1	split wrong: 알레르기가 is missing its 알레르기=allergy part (only *가 shown)
+w9135:s1:d0:1	split wrong: 맞다 here is 'to be hit by, get (spray, rain)', not 'to be right'
+w9164:s1:d0:0	split wrong: 전은 = 전 'pancake (jeon)' + 은, not *전 'before, ago'
+w9166:s1:d0:1	split wrong: 아니라 here is part of -ㄹ 뿐 아니라 ('not only … but also'), not 'because it is'
+w9177:s1:1	split wrong: 있어요 is the 있다 of -ㄹ 수 있다 (can) and should be starred with 수
+w9178:s1:d0:1	split wrong: 있어요 is the 있다 of -ㄹ 수 있다 (can/could) and should be starred with 수
+w9183:s1:1	split wrong: 있어요 is the 있다 of -ㄹ 수 있다 (can) and should be starred with 수
+w9186:s1:1	split wrong: 없어요 is the 없다 of -ㄹ 수 없다 (cannot) and should be starred with 수
+w9195:s1:d0:1	split wrong: 있으니까 is the 있다 of -ㄹ 수도 있다 (might) and should be starred
+w9189:s1:d0:0	split wrong: 보는데 = 보다 + -는데 ('and, so'), not -는 + 데 'place'
+w9191:s1:d0:1	split wrong: 판 = 파다 'to dig' + -ㄴ, not 팔다 'to sell'
+w9193:s1:0	split wrong: 굴 here is 'burrow, tunnel', not 'oyster'
+w9195:s1:0	split wrong: 굴 here is 'burrow, sett', not 'oyster'
+w9195:s1:d0:0	split wrong: 뭔가 = 'something' (뭐 + 인가), not -ㄴ가 보다 'it seems'
+w9196:s1:d0:0	split wrong: 건 = 거 + 은 (topic marker), not -긴 하다
+w9203:s1:1	split wrong: 새 here is 'bird' (다른 새 = other birds), not 'new'
+w9206:s1:d0:0	split wrong: 새 here is 'bird', not 'new'
+w9206:s1:d0:1	split wrong: 아니라 here is part of -ㄹ 뿐 아니라 ('not only … but also'), not 'because it is'
+w9207:s1:d0:1	split wrong: 왜가리는 = 왜가리 'grey heron' + 는 (topic marker), not 왜 + 가리다 + -는
+w9209:s1:d0:1	split wrong: 아니라 here is part of -ㄹ 뿐 아니라 ('not only … but also'), not 'because it is'
+w9210:s1:1	split wrong: 장조림 = 장 'soy sauce' + 조림, not 장 'grocery shopping'
+w9211:s1:0	split wrong: 없어요 is the 없다 of -ㄹ 수 없다 (cannot) and should be starred with 수
+w9219:s1:1	split wrong: 취소돼서 = 취소되다 + -어서 ('so'), not -어 + 서다 'to stand'
+w9222:s1:1	split wrong: 처음엔 = 처음 + 에 + 는 (topic marker), not -긴 하다
+w9223:s1:0	split wrong: 분 here is the polite word for 'person', not 'minute(s)'
+w9229:s1:d0:1	split wrong: 아니라 is part of -ㄹ 뿐 아니라 ('not only … but also'); 해요 is 하다 of -기도 하다 ('also'), not -긴 하다
+w9230:s1:d0:0	split wrong: 할지 is 하다 of -어야 하다 (have to), not -긴 하다
+w9235:s1:1	split wrong: 해요 is 하다 of -어야 하다 (have to), not -긴 하다
+w9236:s1:0	split wrong: 있어요 is the 있다 of -ㄹ 수 있다 (can) and should be starred with 수
+w9239:s1:d0:1	split wrong: 걸었을 = 걸다 'to hang' + -었 + -을, not 걷다 'to walk'
+w9253:s1:d0:0	split wrong: first 가요 = 가다 + -아요 (polite ending), not -요 '(part of 아니요)'
+w9259:s1:d0:1	split wrong: 위험하진 = 위험하다 + -지 + 는 (topic), not -긴 하다
+w9260:s1:0	split wrong: 다리 here is 'bridge', not 'leg'
+w9262:s1:1	split wrong: 해요 is 하다 of -어야 하다 (have to), not -긴 하다
+w9263:s1:1	split wrong: 노 here is 'oar, paddle', not 놀다 'to play'
+w9263:s1:d0:1	split wrong: 노 here is 'oar, paddle', not 놀다 'to play'
+w9266:s1:1	split wrong: 푸세요 = 풀다 'to let go, undo' + -세요, not 푸다
+w9268:s1:d0:1	split wrong: 있어요 is the 있다 of -ㄹ 수 있다 (can) and should be starred with 수
+w9271:s1:1	split wrong: second 있어요 is the 있다 of -ㄹ 수 있다 (can) and should be starred with 수
+w9271:s1:d0:1	split wrong: 있어요 is the 있다 of -ㄹ 수 있다 (can) and should be starred with 수
+w9272:s1:0	unnatural: 도서관이 닫아서 — more natural as 도서관이 문을 닫아서 or 도서관이 닫혀서
+w9272:s1:d0:0	split wrong: 있어요 is the 있다 of -ㄹ 수 있다 (can) and should be starred with 수
+w9273:s1:d0:0	split wrong: 만한 = -ㄹ 만하다 ('worth doing'), not 만 '(… 만에)' + 뻔하다
+w9274:s1:1	split wrong: 건 = 거 + 은 (topic marker), not -긴 하다
+w9276:s1:1	split wrong: 상 here is 'prize, award', not '(dining) table'
+w9278:s1:d0:0	split wrong: 해요 is 하다 of -어야 하다 (have to), not -긴 하다
+w9279:s1:d0:1	split wrong: 있어요 is the 있다 of -ㄹ 수 있다 (can) and should be starred with 수
+w9281:s1:d0:1	split wrong: 관계도 = one noun 'relationship chart', not 관계 + 도 'also'
+w9283:s1:1	split wrong: 있어요 is the 있다 of -ㄹ 수 있다 (can) and should be starred with 수
+w9286:s1:0	split wrong: 들어요 = 듣다 'to listen' + -어요, not 들다
+w9286:s1:1	split wrong: 성우 here is 'voice actor', not '(유성우) shower'
+w9288:s1:0	split wrong: 없어요 is the 없다 of -ㄹ 수 없다 (cannot) and should be starred with 수
+w9291:s1:1	split wrong: 아니라 = 아니다 + -라 ('not X but Y'), not 'because it is'
+w9292:s1:0	split wrong: 봐요 in 즐겨 보다 is 보다 'to watch' (enjoy watching), not -아/어 보다 'try doing'
+w9306:s1:d0:0	split wrong: 해요 is 하다 of -어야 하다 (have to), not -긴 하다
+w9308:s1:d0:1	split wrong: 있는 is the 있다 of -ㄹ 수 있다 (can) and should be starred with 수
+w9309:s1:d0:1	split wrong: 해요 is 하다 of -어야 하다 (have to), not -긴 하다
+w9310:s1:d0:1	split wrong: 있어요 is the 있다 of -ㄹ 수 있다 (can) and should be starred with 수
+w9312:s1:0	split wrong: 길어서 = 길다 + -어서 ('so'), not -어 + 서다 'to stand'
+w9314:s1:d0:1	split wrong: 없는데 = 없다 + -는데 (but), not -는 + 데 'place'
+w9316:s1:d0:0	split wrong: 없는데 = 없다 + -는데 (but), not -는 + 데 'place'
+w9330:s1:d0:1	split wrong: 직송했으니까 = 직송하다 (to deliver direct) + -었 + -으니까, not 직 'position' + 송하다
+w9338:s1:0	split wrong: 회장님이 = 회장님 + subject marker 이, not 이다
+w9339:s1:d0:0	split wrong: 끝나요 = 끝나다 (to end) + -아요, not 끝 + 나다
+w9347:s1:1	split wrong: 손님이 = 손님 (customer) + 이, not 손 'hand' + 님
+w9327:s1:0	wrong homonym: 부어 is 붓다 'to pour', not 'to swell'
+w9366:s1:d0:1	split wrong: 하고 here is plain 하다 (작게 하다 = to make small), not -긴 하다; the marked gloss misleads
+w9370:s1:0	split wrong: 하다가 is part of -기만 하다 (only do), not -긴 하다; the marked gloss misleads
+w9372:s1:0	split wrong: 사세요 = 살다 (to live) + -세요, not 사다 'to buy'
+w9385:s1:d0:1	wrong sense: 배 here is 'times (two-fold)', not belly/pear/boat
+w9397:s1:1	split wrong: 손님이 = 손님 (guest) + 이, not 손 'hand' + 님
+w9398:s1:0	split wrong: 손님을 = 손님 (guest) + 을; also 맞았어요 is 맞다 'to receive (guests)', not 'to be right'
+w9398:s1:d0:1	split wrong: 손님을 = 손님 (guest) + 을, not 손 'hand' + 님
+w9402:s1:1	split wrong: 한가운데 is one word 'the very middle', not 한 'one' + 가운데
+w9414:s1:d0:1	split wrong: 본떠 = 본뜨다 (to model on, copy), not 본 + 뜨다 'to rise'
+w9416:s1:d0:0	wrong word: 저 here is 'that (over there)', not 'I, me'
+w9418:s1:0	wrong senses: 쪽 찐 머리 = hair put up in a bun (쪽 'bun', 찌다 'to put up'), not 'page' / 'gain weight'
+w9418:s1:1	split wrong: 물려주셨어요 = 물려주다 (to pass down), not 물리다 'to be bitten' + 주다
+w9421:s1:0	wrong homonym: 달았어요 is 달다 'to attach, hang', not 'to ask for'
+w9426:s1:d0:1	split wrong: 공이가 = 공이 (pestle) + 가, not 공 'ball' + 이 + 가
+w9427:s1:0	wrong homonym: 밤 here is 'chestnut', not 'night'
+w9432:s1:0	gloss wrong: 해요 here is -어 하다 (싶어 하다 = to want), not -긴 하다
+w9434:s1:0	wrong homonym: 절 here is 'a bow', not 'Buddhist temple'
+w9440:s1:0	split wrong: 한가운데 is one word 'the very middle', not 한 'one' + 가운데
+w9442:s1:0	wrong homonyms: 장수 here is 'general', not 'number of pages'; 말 is 'horse', not 'words'
+w9443:s1:0	wrong homonym: 장수 here is 'general', not 'number of pages'
+w9444:s1:d0:1	gloss wrong: 아니라 is part of -ㄹ 뿐 아니라 (not only … but also); the marked -라 'because it is' gloss misleads
+w9448:s1:d0:0	wrong homonym: 졌어요 is 지다 'to lose', not 'to set (the sun)'
+w9460:s1:0	wrong homonym: 관리 here is 'official', not 'management'
+w9460:s1:d0:1	wrong homonym: 관리 here is 'official', not 'management'
+w9461:s1:d0:1	wrong homonym: 관리 here is 'official', not 'management'
+w9464:s1:0	wrong homonym: 따르시오 is 따르다 'to obey', not 'to pour'
+w9465:s1:d0:1	wrong homonym: 벌 here is 'punishment', not 'bee'
+w9466:s1:1	wrong homonym: 벌 here is 'punishment', not 'bee'
+w9467:s1:d0:0	wrong homonym: 벌 here is 'punishment', not 'bee'
+w9468:s1:0	wrong homonym: 맞았어요 is 맞다 'to be hit', not 'to be right'
+w9469:s1:0	wrong homonym: 과거 here is the state examination (科擧), not 'the past'
+w9470:s1:1	wrong homonym: 시 here is 'poem', not 'city'
+w9473:s1:0	split wrong: 한가운데 is one word 'the very middle', not 한 'one' + 가운데
+w9485:s1:d0:1	gloss wrong: 뿐이지 is -ㄹ 뿐이지 (it's only … but); the marked -지 '(-지 말다) don't' gloss misleads
+w9492:s1:1	wrong sense: 법 in 쓰는 법 is 'how to', not 'law'
+w9499:s1:1	wrong sense: 법 in 쓰는 법 is 'how to', not 'law'
+w9512:s1:d0:0	wrong homonym: 달고 is 달다 'to put up, attach', not 'to ask for'
+w9517:s1:1	wrong homonym: 묻었어요 is 묻다 'to get on, stain', not 'to ask'
+w9520:s1:0	wrong homonym: 전선 here is 'electric cable', not 'weather front'
+w9520:s1:d0:1	split wrong: 갖다줄 = 갖다주다 (to bring) + -ㄹ; 갖다 is short for 가져다, not 갖다 'to have' + -다 '(went and came back)'
+w9521:s1:d0:0	wrong word: 홈 here is 'groove', not 'home'
+w9525:s1:0	wrong homonym: 전선 here is 'electric cable', not 'weather front'
+w9525:s1:d0:0	wrong homonym: 전선 here is 'electric cable', not 'weather front'
+w9526:s1:0	wrong homonym: 선 here is 'wire, line', not 'sun'
+w9526:s1:1	wrong homonym: 연기 here is 'smoke, fumes', not 'acting'
+w9526:s1:d0:1	wrong homonym: 선 here is 'wire, line', not 'sun'
+w9533:s1:0	wrong homonym: 차고 is 차다 'to wear (on the wrist)', not 'to be full'
+w9533:s1:d0:1	split wrong: 산 here is 사다 (to buy) + -ㄴ, not 살다 'to live'
+w9541:s1:d0:1	split wrong: 아니라 is 아니다 + -라 (not A but B), not -라 'because it is'
+w9589:s1:d0:0	split wrong: 흐린데 is 흐리다 + -ㄴ데 (… but), not -ㄴ + 데 'place'
+w9611:s1:d0:0	-으세요 here is honorific statement/question (they farm), not 'please …'; starred gloss misleads
+w9611:s1:d0:1	-으세요 here is honorific statement (they farm), not 'please …'; starred gloss misleads
+w9614:s1:d0:1	split wrong: 아니라 is 아니다 + -라 (not A but B), not -라 'because it is'
+w9615:s1:d0:1	split wrong: 가는 is 갈다 (to plough) + -는, not 가다 'to go'
+w9646:s1:d0:0	split wrong: 좋아했어요 is 좋아하다 (to like) + -었 + -어요, not 좋다 + -어 + 하다 '(-긴 하다)'
+w9662:s1:1	split wrong: 콧구멍만 한 is N + 만 하다 'the size of N' (한 = 하다 + -ㄴ), not 만 'only' + 한 'one'
+w9662:s1:d0:1	split wrong: 만 in 콧구멍만 한 is '(as big) as', not 'only'
+w9671:s1:d0:1	split wrong: 푸는 is 풀다 (to untangle) + -는, not 푸다
+w9672:s1:d0:0	split wrong: 실 is the noun 실 'thread', not 시 + ㄹ (object marker)
+w9680:s1:d0:1	split wrong: 줘요 here is plain 주다 'give (it to me)', not -아/어 주다
+w9682:s1:0	split wrong: 가렸어요 is 가리다 (to cover) + -었 + -어요, not 가다 + -려고 + 하다
+w9686:s1:d0:1	split wrong: 했을 is plain 하다 'to do' (클렌징을 하다), not (-긴 하다)
+w9689:s1:d0:0	split wrong: 가는데 is 가다 + -는데 (background: I'm going, so …), not -는 + 데 'place'
+w9734:s1:d0:1	split wrong: 척했는데 is 척하다 + -었 + -는데 (but), not -는 + 데 'place'
+w9736:s1:1	split wrong: 손님 is one word 'guest, customer', not 손 'hand' + 님
+w9738:s1:d0:1	split wrong: 모르겠어서 is 모르다 + -겠 + -어서 (because), not -어 casual + 서 'at, in'
+w9744:s1:d0:0	split wrong: 종이 is the noun 종이 'paper', not 종 'species' + 이 (subject marker)
+w9754:s1:d0:0	split wrong: 널까요 is 널다 (to hang out washing) + -ㄹ까요, not 너 'you' + 이다
+w9758:s1:1	split wrong: 불어요 is 불다 (to blow), not 붇다 'to swell'
+w9762:s1:d0:0	split wrong: 층간 is one Sino-Korean noun (層間, between floors), not 층 + 가다 + -ㄴ
+w9765:s1:0	split wrong: 종이 here is 종 (bell) + 이 (subject marker), not 종이 (paper)
+w9765:s1:d0:1	split wrong: 종이 here is 종 (bell) + 이 (subject marker), not 종이 (paper); 손님 is one word (customer), not 손 + 님
+w9776:s1:0	split wrong: 닭이 is 닭 + 이 (subject marker), not 이 'this'
+w9776:s1:d0:1	split wrong: 닭이 is 닭 + 이 (subject marker), not 이 'this'
+w9792:s1:0	split wrong: 뭔가 is one word (something), not 뭐 + 이다 + -ㄴ가
+w9813:s1:1	split wrong: 손님 is one word (customer), not 손 (hand) + 님
+w9826:s1:d0:1	split wrong: 들었을 here is 듣다 (to hear; 핀잔을 듣다 = to get told off), not 들다
+w9870:s1:1	split wrong: 나서 here is 나다 (smell comes out) + -어서 (so), not 나서다 '(after) doing'
+w9885:s1:d0:1	split wrong: 지켜봐요 is 지켜보다 (to watch), not 지키다 + -어 보다 'try doing'
+w9889:s1:d0:1	split wrong: 질 here is 지다 (to lose) + -ㄹ, not the helper -아/어지다 'to become'
+w9893:s1:d0:0	split wrong: 뭔가 is one word (something), not 뭐 + 이다 + -ㄴ가
+w9894:s1:1	split wrong: 공이 is 공 (ball) + 이 (subject marker), not 공 'zero' + 이 'two'
+w9917:s1:d0:1	split wrong: 슬픈데 is 슬프다 + -ㄴ데 (but), not -ㄴ + 데 'place'
+w9922:s1:d0:1	split wrong: 시예요 is 시 (poem) + 이다 + -예요, not the honorific -시
+w9925:s1:0	split wrong: 본떠 is 본뜨다 (to model on, copy) + -어, not 본 + 뜨다 'to rise'
+w9969:s1:d0:0	split wrong: 손님 is one word (guest, customer), not 손 (hand) + 님
+w9978:s1:1	split wrong: 이에 is 이 (tooth/teeth) + 에, not 이 'this'
+w10026:s1:0	split wrong: 따라 is 따르다 'to pour' (into bowls), not the grammar pattern (-에 따라) according to
+w10028:s1:0	split wrong: 말았어요 is 말다 'to roll', not (N 말고) not N
+w10028:s1:d0:1	split wrong: 말아 is 말다 'to roll', not (N 말고) not N
+w10044:s1:0	split wrong: 들어서 is 듣다 'to hear' (들어서 = having heard), not 들다
+w10051:s1:0	split wrong: 예뻐한다고 is 예뻐하다 (-어하다, 'to dote on'); the 하다 is not (-긴 하다)
+w10053:s1:0	split wrong: 참다 보니 is -다 보니 (after doing … for a while); the *-다 gloss '(갔다 오다)' does not fit
+w10055:s1:d0:1	split wrong: 걸 here is 거 + ㄹ (= 것일, before 거예요: 'it'll be that …'), not 것을 with the object marker
+w10058:s1:d0:1	split wrong: 좋아해요 is 좋아하다 (-어하다, 'to like'); the 하다 is not (-긴 하다)
+w10060:s1:d0:1	split wrong: 조용한데 is -ㄴ데 (… but), not -ㄴ + 데 'place'
+w10065:s1:d0:1	split wrong: 추워하는데 is 추워하다 (-어하다, 'to feel cold'); the 하다 is not (-긴 하다)
+w10070:s1:d0:0	split wrong: 오는데 is -는데 (… and / but), not -는 + 데 'place'
+w10073:s1:d0:1	split wrong: 대해 here is 대하다 'to treat (someone)', not (N에 대해서) about N
+w10076:s1:d0:1	split wrong: 아니라 is -(이)라 'not X but Y', not -라 'because it is'
+w10078:s1:d0:1	split wrong: 괄괄한데 is -ㄴ데 (… but), not -ㄴ + 데 'place'
+w10080:s1:d0:0	split wrong: 거짓말하는데 is -는데 (… and), not -는 + 데 'place'
+w10083:s1:1	split wrong: 사셨어요 is 살다 'to live' (살 + -시 + -었), not 사다 'to buy'
+w10085:s1:1	split wrong: 하기로 — the 하다 here is plain 'to do' (have the wedding) + -기로 하다 'decide to', not (-긴 하다)
+w10097:s1:0	split wrong: 하나 is the noun 하나 'one', not 하다 + -나 (-나 보다)
+w10098:s1:1	split wrong: 근저당이 — the 이 is the ordinary subject marker, not the (되다/아니다) complement marker
+w10101:s1:d0:0	split wrong: 말고 here is N 말고 'apart from N', not (-지 말다) don't
+w10113:s1:1	split wrong: 함지박만 해졌어요 is N만 하다 'as big as N' (입이 함지박만 하다 = grin from ear to ear); *만 is not 'only'
+w10127:s1:1	split wrong: 숨곤 했어요 is -곤 하다 'used to'; the *하다 gloss (-긴 하다) does not fit
+w10131:s1:d0:1	split wrong: 주세요 here is the main verb 주다 'to give' (give it to me), not (-아/어 주다) do for someone
+w10152:s1:d0:0	split wrong: 신입이 is 신입 + subject marker 이, not 이 'this'
+w10166:s1:1	split wrong: 불고하고 is 불고하다 'to disregard' (염치 불고하고 = setting shame aside), not 불다 'to blow' + -고 + 하다
+w10167:s1:d0:0	split wrong: 들어요 here is 듣다 'to listen', not 들다
+w10167:s1:d0:1	split wrong: 아니라 is -(이)라 'not X but Y', not -라 'because it is'
+w10175:s1:1	split wrong: 곳이기도 했어요 is -기도 하다 'is also'; the *하다 gloss (-긴 하다) does not fit
+w10184:s1:d0:0	split wrong: 뭘로 is spoken 뭐로 'with what'; the ㄹ is not the object marker
+w10187:s1:0	split wrong: 쓰기 is 쓰다 'to put on (a hat)' + -기, not the noun 쓰기 'writing'
+w10188:s1:1	split wrong: 풀려서 is 풀리다 + -어서 (so), not -어 + 서다 'to stand'
+w10190:s1:1	split wrong: 만들기도 해요 is -기도 하다 'sometimes / also'; the *하다 gloss (-긴 하다) does not fit
+w10196:s1:d0:0	split wrong: 채나 is 채 (counter for houses) + 나 'as many as', not *채 (-ㄴ 채로) as it is
+w10205:s1:d0:1	split wrong: 수도권에만 is 수도권 'capital region' + 에 + 만, not 수도 'water supply' + 권
+w10209:s1:0	split wrong: 정치권 = political circles (권 is 'sphere', not from 여권)
+w10215:s1:d0:0	split wrong: 밝혀졌어요 = 밝혀지다 (to come to light, passive), not 밝히다
+w10215:s1:d0:1	split wrong: 밝혀졌대요 = 밝혀지다 (to come to light, passive), not 밝히다
+w10219:s1:0	split wrong: 이사회 = board of directors, not 이 'this' + 사회 'society'
+w10224:s1:d0:0	split wrong: 바로 = straight away (one word), not 바 + 로
+w10241:s1:1	split wrong: 꺼져서 = 꺼지다 (to go off, die), not 끄다
+w10253:s1:d0:0	split wrong: 손님 = customer (one word), not 손 'hand' + 님
+w10259:s1:1	split wrong: 손님 = guest (one word), not 손 'hand' + 님
+w10267:s1:d0:0	split wrong: 손님한테 = 손님 'customer' (one word), not 손 'hand' + 님
+w10260:s1:d0:1	split wrong: 사세요 = 살다 (to live) + -세요, not 사다 'to buy'
+w10277:s1:1	split wrong: 나섰어요 = 나서다 (to step forward; 대응에 나서다 = to take action), not the -고 나서 grammar
+w10280:s1:1	split wrong: 들어 = 들다 (to lift), not 듣다
+w10280:s1:d0:1	split wrong: 봐요 = 보다 (to look after), not -아/어 보다 'try doing'
+w10301:s1:1	split wrong: 밝혀졌어요 = 밝혀지다 (to come to light, passive), not 밝히다
+w10302:s1:0	split wrong: 뒤졌는데 = 뒤지다 + -었 + -는데 'but', not 데 'place'
+w10303:s1:0	split wrong: 손님들에게 = 손님 'guest' (one word), not 손 'hand' + 님
+w10309:s1:0	split wrong: 손님까지 = 손님 'visitor' (one word), not 손 'hand' + 님
+w10314:s1:1	misread: 이 중위 = Lieutenant Lee (family name 이), not 이 'this'
+w10322:s1:0	split wrong: 소위나 = 소위 (second lieutenant) + 나 'or', not 소 'cow' + 위 'top'
+w10323:s1:0	split wrong: 분대원들과 = 분대원 (section member) = 분대 + 원, not 분 'pot' + 대원
+w10325:s1:1	split wrong: 지켜봤어요 = 지켜보다 (to watch), not 지키다 + -아/어 보다 'try doing'
+w10340:s1:d0:0	split wrong: 끝났는데 = 끝나다 (to end), not 끝 + 나다
+w10342:s1:1	split wrong: 탐지견이 = 탐지견 'sniffer dog' + 이 subject marker, not 이 'this'
+w10355:s1:d0:1	split wrong: 좋은데 = 좋다 + -은데 'but', not 데 'place'
+w10363:s1:d0:0	split wrong: 정치권 = political circles (권 is 'sphere', not from 여권)
+w10368:s1:0	split wrong: 정, 반, 합 here = thesis, antithesis, synthesis (正/反/合), not 정 'affection' / 반 'half'
+w10374:s1:0	split wrong: 걸었어요 = 걸다 (to hang), not 걷다 'to walk'
+w10375:s1:1	split wrong: 걸려 있어요 = 걸리다 'to be hung', not 'to take (time)'
+w10377:s1:0	split wrong: 걸려 있어요 = 걸리다 'to be hung', not 'to take (time)'
+w10383:s1:1	split wrong: second 절 (절을 했어요) = a bow, not 'Buddhist temple'
+w10385:s1:1	split wrong: 등 here = lantern (燈), not 'back (of the body)'
+w10411:s1:1	split wrong: 비는 = 빌다 (to pray for), not 비다 'to be empty'
+w10413:s1:0	split wrong: 술대로 = 술대 (geomungo playing stick) + 로 'with', not 술 'alcohol' + 대로 'according to'
+w10413:s1:d0:0	split wrong: 가야금하고 = 가야금 + 하고 'and' (particle), not 하다 'to do'
+w10419:s1:0	split wrong: 시예요 = 시 'poem' (詩), not 시 'city'
+w10420:s1:d0:0	split wrong: 시가는 = 시가 'poetry' (詩歌) + 는, not 'o'clock'
+w10434:s1:1	split wrong: 참빗 is one word (fine-toothed comb), not 참 'really' + 빗
+w10435:s1:1	split wrong: 인생처럼 has no part for 인생 (life); only 처럼 is listed
+w10459:s1:d0:1	split wrong: 기름기 is one word (oiliness/grease), not 기름 + 기 'device'
+w10466:s1:d0:0	split wrong: 게예요 is 게 (crab) + 이에요, not 것 'thing'
+w10470:s1:1	split wrong: 큰손 is one word (big player, big shot), not 크다 + 손 'hand'
+w10473:s1:1	split wrong: 퇴소식 is 퇴소 (leaving camp) + 식 (ceremony), not 퇴 + 소식 'news'
+w10489:s1:d0:0	split wrong: 단 is from 달다 'to wear, pin on', not 달다 'to ask for'
+w10490:s1:0	split wrong: 달아요 is 달다 'to hang (a flag)', not 닫다 'to close'; 조기 here is 'half-mast', not 'early stage'
+w10506:s1:d0:0	split wrong: 아닌데 is 아니다 + -ㄴ데 (but), not -ㄴ + 데 'place'
+w10510:s1:0	split wrong: 본초 is one word (本初, prime/original), not 보다 + -ㄴ + 초
+w10510:s1:d0:1	split wrong: 본초 is one word (prime), not 보다 + -ㄴ + 초; 지나는 is 지나다 + -는 (that passes), not -어 + topic 는
+w10524:s1:d0:0	split wrong: 캠핑장 is 캠핑 + 장 'place, ground' (campsite), not 장 'grocery shopping'
+w10526:s1:1	split wrong: 나섰어요 is the verb 나서다 'to set out' (길을 나서다), not the -고 나서 grammar word (marked part, gloss not changed)
+w10527:s1:d0:1	split wrong: 사는 is 살다 'to live' + -는, not 사다 'to buy'
+w10543:s1:d0:1	split wrong: 물가 here is 'waterside', not 물가 'prices'
+w10548:s1:0	split wrong: 차 in 오미자차 is 'tea', not 'car'
+w10549:s1:0	split wrong: 차로 is 차 'tea', not 'car'
+w10550:s1:0	split wrong: 모 is 'rice seedling', not 'cap, hat'
+w10550:s1:d0:0	split wrong: 모는 is 모 (seedling) + topic 는, not 몰다 + -는
+w10551:s1:0	split wrong: 불려서 is 불리다 'to soak, let swell', not 'to be called'
+w10557:s1:d0:0	split wrong: 씨 is 'seed', not 'Mr./Ms.'
+w10565:s1:1	split wrong: 사는 is 살다 'to live' + -는, not 사다 'to buy'
+w10570:s1:d0:0	split wrong: 두레하고 is 두레 + particle 하고 'and', not 하다 + -고
+w10571:s1:1	split wrong: 말았어요 is 말다 'to put noodles in broth', not 말다 '(N 말고) not N'
+w10572:s1:d0:0	split wrong: 달려 is 달리다 'to hang, be attached', not 'to run'
+w10576:s1:0	split wrong: 쌌어요 is 싸다 'to pack', not 'to be cheap'
+w10578:s1:d0:0	split wrong: 없는데 is 없다 + -는데 (and, but), not -는 + 데 'place'
+w10580:s1:d0:0	split wrong: 전 here is jeon (Korean pancake), not *전 'before, ago'; 중에 here means 'among' (marked parts, glosses not changed)
+w10581:s1:1	split wrong: 아이 is 'child', not the interjection 'oh'
+w10584:s1:1	split wrong: 싸서 is 싸다 'to wrap', not 'to be cheap'
+w10587:s1:d0:1	split wrong: 갈아서 is 갈다 'to grind', not 'to change, replace'
+w10593:s1:d0:0	split wrong: 이 차 is 'this tea' (이 = this, 차 = tea), not 'round two'
+w10598:s1:d0:0	split wrong: 없는데 is 없다 + -는데 (and, but), not -는 + 데 'place'
+w10599:s1:1	split wrong: 내왔어요 is the verb 내오다 'to bring out', not 내다 'to pay' + 오다
+w10600:s1:1	split wrong: 정식 here is 'set meal', not 'formal, official'
+w10600:s1:d0:0	split wrong: 공기 here is 'bowl (of rice)', not 'air'
+w10606:s1:1	split wrong: 기름기 is one word (fattiness, grease), not 기름 + 기 'device'
+w10608:s1:1	split wrong: 캠핑장 is 캠핑 + 장 'place, ground' (campsite), not 장 'grocery shopping'
+w10610:s1:0	split wrong: 기름장 is 기름 + 장 'sauce' (oil-and-salt dip), not 장 'grocery shopping'
+w10610:s1:1	split wrong: 위 here is 'stomach' (胃), not 'top, up there'
+w10610:s1:d0:1	split wrong: 위인 is 위 'stomach' + 이다, not 'top, up there'
+w10616:s1:0	split wrong: 끝났는데 is the verb 끝나다 'to end', not 끝 + 나다
+w10618:s1:1	split wrong: 나섰어요 is the verb 나서다 'to step in', not the -고 나서 grammar word (marked part, gloss not changed)
+w10618:s1:d0:0	split wrong: 사는데 is 살다 'to live' + -는데, not 사다 'to buy'
+w10623:s1:0	split wrong: 간 here is 'liver', not 'seasoning, saltiness'
+w10624:s1:0	marked ending -으세요 is glossed 'please … (polite request)' but here it is a plain honorific statement (he has dialysis)
+w10624:s1:d0:0	marked ending -으세요 in 어떠세요 is glossed 'please … (polite request)' but here it is an honorific question
+w10632:s1:0	split wrong: 포맷하고 is 포맷하다 + -고 'and then', not 포맷 + particle 하고
+w10635:s1:d0:1	split wrong: 돌려 is 돌리다 'to run (a program)', not 돌려주다 'to give back'

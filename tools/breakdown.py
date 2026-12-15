@@ -84,6 +84,27 @@ def parts_of(sentence: str):
                 form = t.form.translate(JAMO)
                 morphs.append({"form": form, "lemma": form, "tag": tag})
             i += 1
+        # Pieces the analyser splits wrongly, joined back:
+        #  - 손 + 님 is 손님 (customer), not "hand" + polite title.
+        #  - -는/-(으)ㄴ + 데 in one written word (가는데, 좋은데, 없는데도) is the ending -는데 "… and / but",
+        #    not 데 "place" (which is written apart: 가는 데, or takes a case particle: 갈 데가).
+        fixed = []
+        for j, m in enumerate(morphs):
+            nxt = morphs[j + 1] if j + 1 < len(morphs) else None
+            if fixed and fixed[-1].get("join"):
+                continue
+            if m["tag"] == "NNG" and m["form"] == "손" and nxt and nxt["tag"] == "XSN" and nxt["form"] == "님":
+                fixed.append({"form": "손님", "lemma": "손님", "tag": "NNG"})
+                fixed.append({"join": True})
+                continue
+            after = morphs[j + 2] if j + 2 < len(morphs) else None
+            if (m["tag"] == "ETM" and m["form"] in ("는", "은", "ㄴ") and nxt and nxt["tag"] == "NNB" and nxt["form"] == "데"
+                    and not (after and after["tag"] in ("JKS", "JKB", "JKO", "JKG", "VCP"))):
+                fixed.append({"form": m["form"] + "데", "lemma": m["form"] + "데", "tag": "EC"})
+                fixed.append({"join": True})
+                continue
+            fixed.append(m)
+        morphs = [m for m in fixed if not m.get("join")]
         text = chunks[idx][2].rstrip(".?!,…—")
         result.append((text, morphs))
     return result
@@ -115,6 +136,23 @@ FOLLOW = "to follow"
 GIRO_HADA = "decide to (-기로 하다)"
 # -겠 straight after -어야/-아야 (가야겠어요, 해야겠다) is "I'd better, I'll have to", not a plain future or guess.
 HAD_BETTER = "(-아/어야겠다) I'd better, I'll have to"
+# 되다 in 어떻게 되세요/돼요 asks what something is (성함이 어떻게 되세요?), not -게 되다 "end up".
+HOW_DOEDA = "to be (어떻게 되세요 = what is …?)"
+# The ㄴ of 건, 처음엔, 그건 is the topic marker 는 cut short, not -긴 하다.
+SHORT_TOPIC = "topic marker (short for 는)"
+# Helper 하다 after various endings (lexicon 하다/VX is -긴 하다, which is right only after 기 + 는).
+MUST_HADA = "(-아/어야 하다) have to"
+INTEND_HADA = "(-(으)려고 하다) intend to, be going to"
+MAKE_HADA = "(-게 하다) make, let (someone do)"
+FEEL_HADA = "(-어하다) turns a feeling into a verb (좋아하다 = to like)"
+GI_HADA = "to do (-기만/-기도 하다)"
+HELPER_HADA = "to do (helper verb)"
+THOUGHT_JUL = "(-는 줄 알다/모르다) thought that / didn't know that"
+WORTH_MAN = "(-ㄹ 만하다) worth (doing)"
+WORTH_HA = "(-ㄹ 만하다) to be worth it"
+NOT_BUT = "(A가 아니라 B) not A but B"
+RESPECT_SEYO = "polite ending (shows respect)"
+HABIT_HADA = "(-곤 하다) used to, would (as a habit)"
 
 
 def key(m) -> str:
@@ -137,6 +175,7 @@ def main():
                 x = {"ko": ko}
                 words = []
                 prev = None
+                prev2 = None  # the part before prev
                 for text, morphs in parts_of(x["ko"]):
                     last = morphs[-1] if morphs else None
                     if text in word_fix:
@@ -148,7 +187,7 @@ def main():
                             if len(fits) == 1:
                                 first["id"] = fits[0]["id"]
                         words.append({"w": text, "p": fixed})
-                        prev = last
+                        prev2, prev = None, last
                         continue
                     parts = []
                     for m in morphs:
@@ -173,6 +212,44 @@ def main():
                             gloss = AFTER_NADA
                         if k in ("되다/VV", "되다/VX") and not context.get(x["ko"], {}).get(k) and prev and prev["tag"] == "EC" and prev["form"] == "게":
                             gloss = GE_DOEDA
+                        if k in ("되다/VV", "되다/VX") and not context.get(x["ko"], {}).get(k) and gloss == GE_DOEDA and prev2 and prev2["lemma"] == "어떻다":
+                            gloss = HOW_DOEDA
+                        none_set = not context.get(x["ko"], {}).get(k)
+                        after_gi = prev2 and prev2["tag"] == "ETN" and prev2["form"] == "기"
+                        # ㄴ is -긴 하다's 는 only straight after -기; elsewhere (건, 처음엔, 그건) it is the short topic marker.
+                        if k == "ㄴ/JX" and none_set and not (prev and prev["tag"] == "ETN" and prev["form"] == "기"):
+                            gloss = SHORT_TOPIC
+                        # 하다 as a helper verb: -긴 하다 only after 기 + 는/ㄴ; otherwise by the ending before it.
+                        if k == "하다/VX" and none_set and not own and not (prev and prev["tag"] == "JX" and prev["form"] in ("ㄴ", "는") and after_gi):
+                            if prev and prev["tag"] == "EC" and prev["form"] in ("어야", "아야", "여야", "야"):
+                                gloss = MUST_HADA
+                            elif prev and prev["tag"] == "EC" and prev["form"] in ("려고", "으려고", "려", "으려", "려다", "으려다", "려다가", "으려다가"):
+                                gloss = INTEND_HADA
+                            elif prev and prev["tag"] == "EC" and prev["form"] in ("곤", "고는"):
+                                gloss = HABIT_HADA
+                            elif prev and prev["tag"] == "EC" and prev["form"] == "게":
+                                gloss = MAKE_HADA
+                            elif prev and prev["tag"] == "EC" and prev["form"] in ("어", "아", "여"):
+                                gloss = FEEL_HADA
+                            elif prev and prev["tag"] == "JX" and prev["form"] in ("만", "도") and after_gi:
+                                gloss = GI_HADA
+                            else:
+                                gloss = HELPER_HADA
+                        # 줄 after -ㄹ/-을 is "know how to"; after -는/-(으)ㄴ (먹는 줄 알았어요) it is "thought that".
+                        if k == "줄/NNB" and none_set and prev and prev["tag"] == "ETM" and prev["form"] in ("는", "ㄴ", "은", "던"):
+                            gloss = THOUGHT_JUL
+                        # -(으)ㄹ 만하다 (볼 만해요) is "worth doing", not 만에 + 뻔하다.
+                        if k == "만/NNB" and none_set and prev and prev["tag"] == "ETM" and prev["form"] in ("ㄹ", "을"):
+                            gloss = WORTH_MAN
+                        if k == "하/XSA" and none_set and prev and prev["lemma"] == "만" and prev["tag"] == "NNB":
+                            gloss = WORTH_HA
+                        # -라 straight after 아니다 (A가 아니라 B) is "not A but B", not (이)라 "because".
+                        if k == "라/EC" and none_set and prev and prev["lemma"] == "아니다":
+                            gloss = NOT_BUT
+                        # -으세요 is a request only on a verb in a statement; on an adjective (많으세요, 편찮으세요) or in a
+                        # question (어떠세요?, 있으세요?) it is just the respectful ending.
+                        if k == "으세요/EF" and none_set and prev and (prev["tag"] == "VA" or (text + "?") in x["ko"]):
+                            gloss = RESPECT_SEYO
                         if k == "든지/EC" and not context.get(x["ko"], {}).get(k) and not (prev and prev["tag"] == "VCP"):
                             gloss = OR_DEUNJI
                         if k == "따르다/VV" and not own and not context.get(x["ko"], {}).get(k) and prev:
@@ -207,7 +284,7 @@ def main():
                                 # No entry of its own (e.g. 입원하다 when only 입원 is listed): link to the headword.
                                 part["id"] = e["id"]
                         parts.append(part)
-                        prev = m
+                        prev2, prev = prev, m
                     words.append({"w": text, "p": parts})
                 # A part's meaning in this one sentence (우리 회사 → 우리 "our"), keyed by the part as shown;
                 # "f#2" is its second appearance in the sentence.
