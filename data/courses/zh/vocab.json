@@ -30224,18 +30224,20 @@
      ],
      "examples": [
       {
-       "ko": "今天有点儿阴，可能要下雨。",
-       "rom": "Jīntiān yǒudiǎnr yīn, kěnéng yào xiàyǔ.",
-       "en": "It's a bit cloudy today; it might rain.",
+       "ko": "今天阴天，可能要下雨。",
+       "rom": "Jīntiān yīntiān, kěnéng yào xiàyǔ.",
+       "en": "It's overcast today; it might rain.",
        "form": "阴",
-       "level": "neutral"
+       "level": "neutral",
+       "compound": true
       },
       {
-       "ko": "今天上午阴，下午有雨。",
-       "rom": "Jīntiān shàngwǔ yīn, xiàwǔ yǒu yǔ.",
-       "en": "This morning will be overcast, with rain in the afternoon.",
+       "ko": "今天上午阴天，下午有雨。",
+       "rom": "Jīntiān shàngwǔ yīntiān, xiàwǔ yǒu yǔ.",
+       "en": "It will be overcast this morning, with rain in the afternoon.",
        "form": "阴",
-       "level": "neutral"
+       "level": "neutral",
+       "compound": true
       }
      ],
      "dialogues": [
@@ -30243,9 +30245,9 @@
        "lines": [
         {
          "s": "A",
-         "ko": "天怎么这么阴？",
-         "rom": "Tiān zěnme zhème yīn?",
-         "en": "Why is it so overcast?"
+         "ko": "今天又是阴天。",
+         "rom": "Jīntiān yòu shì yīntiān.",
+         "en": "It's overcast again today."
         },
         {
          "s": "B",
