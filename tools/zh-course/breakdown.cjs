@@ -6,7 +6,10 @@
 // of the course with that spelling, then data/courses/zh/lexicon.json:
 //   { "words":   { "了": [{ "r": "le", "g": "completed action (了)" }, { "r": "liǎo", "g": "finish" }],
 //                  "李明": { "r": "Lǐ Míng", "g": "Li Ming (a name)" } },
-//     "context": { "z012:s1:0": ["我", "们", "好"] } }   // a different split for one sentence
+//     "context": { "z012:s1:0": ["我", "们", "好"] },     // a different split for one sentence
+//     "glosses": { "z012:s1:0": { "我们": "our", "是#2": "…" } } }
+// "glosses" gives a word its meaning in that one sentence (我们 before a noun is "our", not "we"), so the
+// meanings read in order still make the sentence. "word#2" is the word's second appearance.
 // When a word has several readings, the one matching the sentence's pinyin is used.
 //
 //   node tools/zh-course/breakdown.cjs --todo   lists words with no meaning yet (writes nothing)
@@ -15,7 +18,11 @@ const { read, write, isHan, untone, align, splitZh, sentences } = require('./lib
 
 const todoOnly = process.argv.includes('--todo');
 const vocab = read('vocab.json', { entries: [] });
-const lexicon = read('lexicon.json', { words: {}, context: {} });
+const lexicon = read('lexicon.json', { words: {}, context: {}, glosses: {} });
+lexicon.glosses ??= {};
+// "splitWords": readings for words that are only used where a "context" split asks for them (不是 "no" as an
+// answer, but 不 + 是 in 这不是我的书), so they never change how other sentences are split.
+lexicon.splitWords ??= {};
 
 const byLemma = new Map();
 const byForm = new Map();
@@ -25,7 +32,7 @@ for (const e of vocab.entries) {
 }
 const known = new Set([...Object.keys(lexicon.words), ...byLemma.keys(), ...byForm.keys()]);
 const readings = (w) => {
-  const v = lexicon.words[w];
+  const v = lexicon.words[w] ?? lexicon.splitWords[w];
   return v ? (Array.isArray(v) ? v : [v]) : [];
 };
 const sameSound = (a, b) => untone(a.replace(/\s/g, '')).plain === untone(b.replace(/\s/g, '')).plain;
@@ -86,6 +93,21 @@ for (const s of sentences(vocab.entries)) {
       continue;
     }
     words.push({ w: whole, p: [part] });
+  }
+  const over = lexicon.glosses[s.key];
+  if (over) {
+    const seen = new Map();
+    const used = new Set();
+    for (const x of words) {
+      const n = (seen.get(x.w) ?? 0) + 1;
+      seen.set(x.w, n);
+      const k = n === 1 && over[x.w] !== undefined ? x.w : `${x.w}#${n}`;
+      if (over[k] !== undefined) {
+        x.p[0].g = over[k];
+        used.add(k);
+      }
+    }
+    for (const k of Object.keys(over)) if (!used.has(k)) problems.push(`${s.key}: gloss for "${k}" matches no word in ${s.ko}`);
   }
   out[s.key] = words;
 }

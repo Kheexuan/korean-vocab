@@ -26,6 +26,8 @@ lex = json.loads(lex_path.read_text(encoding="utf-8")) if lex_path.exists() else
 lexicon = lex.get("parts", {})      # "lemma/TAG" -> English meaning
 word_fix = lex.get("words", {})     # whole word -> hand-written parts (where the analyser is wrong)
 context = lex.get("context", {})    # sentence -> {"lemma/TAG": meaning} (same spelling, different word)
+sentence_gloss = lex.get("glosses", {})  # sentence key -> {part as shown: meaning in that sentence}
+bad_gloss = []
 kiwi = Kiwi()
 
 PUNCT = {"SF", "SP", "SS", "SSO", "SSC", "SE", "SO", "SW"}
@@ -207,8 +209,27 @@ def main():
                         parts.append(part)
                         prev = m
                     words.append({"w": text, "p": parts})
+                # A part's meaning in this one sentence (우리 회사 → 우리 "our"), keyed by the part as shown;
+                # "f#2" is its second appearance in the sentence.
+                over = sentence_gloss.get(out_key)
+                if over:
+                    seen, used_keys = {}, set()
+                    for wd in words:
+                        for p in wd["p"]:
+                            n = seen[p["f"]] = seen.get(p["f"], 0) + 1
+                            k = p["f"] if n == 1 and p["f"] in over else f"{p['f']}#{n}"
+                            if k in over:
+                                p["g"] = over[k]
+                                used_keys.add(k)
+                    for k in set(over) - used_keys:
+                        bad_gloss.append(f"{out_key}: gloss for {k} matches no part of {ko}")
                 out[out_key] = words
 
+    for b in bad_gloss:
+        print("PROBLEM " + b)
+    if bad_gloss and "--todo" not in sys.argv:
+        print(f"{len(bad_gloss)} sentence glosses match nothing; breakdown.json not written.", file=sys.stderr)
+        sys.exit(1)
     if "--todo" in sys.argv or todo:
         for k, sample in todo.items():
             print(f"{k}\t{sample}")
